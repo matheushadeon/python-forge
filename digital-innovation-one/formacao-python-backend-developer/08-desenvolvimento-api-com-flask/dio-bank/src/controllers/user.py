@@ -27,7 +27,7 @@ def _list_users():
             "username": user.username,
             "role": {
                 "id": user.role.id,
-                "nome": user.role.name,
+                "name": user.role.name,
             }    
         }
         for user in users
@@ -46,7 +46,7 @@ def list_or_create_user():
     
     if request.method == "POST":
         __create_user()
-        return {"message": "User created"}, HTTPStatus.CREATED
+        return {"message": "User created!"}, HTTPStatus.CREATED
     else:
         return {"users": _list_users()}
     
