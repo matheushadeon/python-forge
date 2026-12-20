@@ -32,16 +32,20 @@ def test_eleva_quadrado_falha(test_input, exc_class, msg):
         resultado = eleva_quadrado(test_input)
     assert str(exc.value) == msg
 
+
 def test_requires_role_success(mocker):
     mock_user = mocker.Mock()
     mock_user.role.name = "admin"
 
-    with patch("src.utils.get_jwt_identity"), patch("src.utils.db.get_or_404", return_value=mock_user):
+    with (
+        patch("src.utils.get_jwt_identity"),
+        patch("src.utils.db.get_or_404", return_value=mock_user),
+    ):
         decorated_function = requires_role("admin")(lambda: "success")
         result = decorated_function()
         assert result == "success"
 
-    
+
 def test_requires_role_fail(mocker):
     # Given
     mock_user = mocker.Mock()
@@ -56,12 +60,3 @@ def test_requires_role_fail(mocker):
 
     # Then
     assert result == ({"message": "User dont have acess"}, HTTPStatus.FORBIDDEN)
-    
-    
-    
-    
-    
-    
-    
-    
-    

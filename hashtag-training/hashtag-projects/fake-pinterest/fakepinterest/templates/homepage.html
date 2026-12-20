@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <title>
+        {% block titulo %}
+        FakePinterest
+        {% endblock %}
+    </title>
+    </head>
+
+{% block body %}
+<body>
+    <h1>FakePinterest - Meu primeiro site</h1>
+
+    <p>Agora vamos continuar nosso site</p>
+    
+    {% block formulario %}
+    <form method="POST">
+        {{ form.csrf_token }}
+    
+            {{ form.email() }}
+            {{ form.email.label() }}
+        
+            {{ form.senha() }}
+            {{ form.senha.label() }}
+        
+            {{ form.botao() }}
+
+    </form>
+    {% endblock formulario %}
+    
+</body>
+{% endblock body %}
+
+</html>

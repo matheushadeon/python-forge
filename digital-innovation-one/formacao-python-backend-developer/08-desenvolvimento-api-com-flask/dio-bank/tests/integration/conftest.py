@@ -1,19 +1,16 @@
 import pytest
-from src.main import create_app, db, User, Role
+
+from src.app import create_app
+from src.models import Role, User, db
+
 
 @pytest.fixture
 def app():
-    app = create_app(    
-        {
-           "SECRET_KEY": "test",
-            "SQLALCHEMY_DATABASE_URI":"sqlite://",
-            "JWT_SECRET_KEY":'super-secret',
-        }
-    )
+    app = create_app(environment="testing")
     with app.app_context():
         db.create_all()
         yield app
-        db.drop_all()    
+        db.drop_all()
 
 
 @pytest.fixture
@@ -23,14 +20,16 @@ def client(app):
 
 @pytest.fixture
 def access_token(client):
-    role = Role(name='admin')
+    role = Role(name="admin")
     db.session.add(role)
     db.session.commit()
-            
+
     # When
     user = User(username="User-test", password="test123", role_id=role.id)
     db.session.add(user)
     db.session.commit()
-         
-    response = client.post("/auth/login", json={"username": user.username, "password": user.password}) 
+
+    response = client.post(
+        "/auth/login", json={"username": user.username, "password": user.password}
+    )
     return response.json["access_token"]
