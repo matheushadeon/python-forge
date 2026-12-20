@@ -11,8 +11,8 @@ class UserSchema(ma.SQLAlchemySchema):
         include_fk = True
 
 
-class GetUserParameter(ma.Schema):
-    user_id = fields.Int(required=True)
+class UserIdParameter(ma.Schema):
+    user_id = fields.Int(required=True, strict=True)
 
 
 class CreateUserSchema(ma.Schema):

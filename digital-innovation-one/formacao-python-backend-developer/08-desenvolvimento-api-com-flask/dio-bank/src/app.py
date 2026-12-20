@@ -56,7 +56,7 @@ def create_app(environment=os.environ["ENVIRONMENT"]):
 
     @app.route("/docs")
     def docs():
-        return spec.to_dict()
+        return spec.path(view=user.get_user).path(view=user.delete_user).to_dict()
 
     # Generic Exception Handlers
     @app.errorhandler(HTTPException)
