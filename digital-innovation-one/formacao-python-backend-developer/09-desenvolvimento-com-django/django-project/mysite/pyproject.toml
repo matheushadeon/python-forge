@@ -1,0 +1,20 @@
+[project]
+name = "django-project"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "matheushadeon",email = "matheusneves.dns@gmail.com"}
+]
+requires-python = ">=3.15"
+dependencies = [
+    "django"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+[dependency-groups]
+dev = [
+    "ipython"
+]
