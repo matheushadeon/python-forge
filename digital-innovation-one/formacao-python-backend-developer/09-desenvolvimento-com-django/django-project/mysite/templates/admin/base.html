@@ -1,0 +1,12 @@
+{% extends 'admin/base.html' %}
+
+{% block extrastyle %}{{ block.super }}
+<style>
+html[data-theme="light"], :root {
+  --primary: #000000;
+  --secondary: #810404;
+  --link-fg: #4e4e4e;
+  --link-selected-fg: #000000;
+}
+</style>
+{% endblock %}
