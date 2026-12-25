@@ -10,7 +10,11 @@ dependencies = [
     "django",
     "isort",
     "black",
-    "pytest-django"
+    "pytest-django",
+    "dj-database-url",
+    "psycopg2-binary",
+    "whitenoise[brotli]",
+    "gunicorn"
 ]
 
 [tool.poetry.group.dev.dependencies]
