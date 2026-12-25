@@ -6,7 +6,7 @@ from django.urls import reverse
 from .forms import ContactForm, NameForm
 
 
-@permission_required("contacts.add_contacts")
+@permission_required("contacts.add_contact")
 def create(request):
     if request.method == "POST":
         form = ContactForm(request.POST)
