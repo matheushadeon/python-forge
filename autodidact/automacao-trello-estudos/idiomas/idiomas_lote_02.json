@@ -1,0 +1,1221 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "ENGLISH",
+   "name": "EN 05 · C1 Avançado",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão leva você do B2 ao C1, o nível de usuário proficiente: entender textos longos e exigentes, expressar-se com fluência e naturalidade sem procurar palavras com frequência, e usar a língua de forma flexível e eficaz em contextos sociais, acadêmicos e profissionais. Cobre estruturas avançadas (inversão, cleft sentences, subjuntivo, condicionais e modais com nuances), nominalização e estilo formal, coesão e coerência, phrasal verbs, idioms e colocações avançadas, vocabulário de negócios, ciência, tecnologia e sociedade, humor e linguagem figurada, e o ajuste de registro e tom. Treina escuta de palestras e sotaques variados, leitura de textos acadêmicos e literários, escrita de ensaios, relatórios e artigos, e fala em discussões, apresentações e negociações, com preparação para as provas C1.",
+    "",
+    "**Nível:** C1 (Avançado) · **Carga estimada:** 700 a 800 horas guiadas acumuladas (valor aproximado da Cambridge English) · **Pré-requisitos:** Cartão EN 04 (B2) concluído.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O C1 é o nível exigido por universidades de ponta, por cargos de liderança internacional e por funções em que comunicar com precisão é parte do trabalho.",
+    "- É onde você deixa de 'falar bem' para 'persuadir, negociar e escrever com estilo'.",
+    "- Dá autonomia total para consumir e produzir conteúdo em inglês na sua área.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- C1 é referência para posições de gestão, consultoria, pesquisa, jornalismo, direito, ensino e tecnologia com atuação global.",
+    "- Certificados aceitos: Cambridge C1 Advanced, IELTS 7.0 a 8.0 e TOEFL iBT cerca de 95 a 113.",
+    "- Com C1, entrevistas, apresentações a executivos, publicação de artigos e redação de documentos técnicos tornam-se naturais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Entender textos e áudios longos e implícitos, incluindo ironia, humor e subtexto.",
+    "- Falar com espontaneidade e fluência, escolhendo a expressão certa para cada contexto.",
+    "- Argumentar de forma estruturada em discussões, reuniões e debates.",
+    "- Escrever textos claros, bem organizados e detalhados (ensaios, artigos, relatórios e propostas).",
+    "- Adaptar o registro e o tom ao público e à situação.",
+    "- Usar phrasal verbs, idioms e colocações com naturalidade.",
+    "- Alcançar a pontuação-alvo em um exame C1 (Cambridge C1 Advanced, IELTS ou TOEFL).",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Gramática e vocabulário**",
+    "- *Advanced Grammar in Use*, de Martin Hewings (Cambridge University Press).",
+    "- *Practical English Usage*, de Michael Swan (Oxford University Press).",
+    "- *English Vocabulary in Use: Advanced* (Cambridge).",
+    "- *English Collocations in Use: Advanced* e *English Idioms in Use: Advanced* (Cambridge).",
+    "- *Oxford Collocations Dictionary*, *Longman Dictionary of Contemporary English (LDOCE)* e *Collins COBUILD*.",
+    "- Academic Word List (Coxhead) e Oxford 5000.",
+    "",
+    "**Cursos e materiais**",
+    "- *Complete Advanced* e *Cambridge English Advanced (CAE) Practice Tests* (Cambridge).",
+    "- *English File Advanced* (Oxford) e *Headway Advanced* (Oxford).",
+    "- IELTS: *Cambridge IELTS* (volumes de prova) e materiais oficiais (ielts.org).",
+    "- TOEFL iBT: materiais oficiais do ETS (ets.org).",
+    "- Cursos universitários em inglês no Coursera e no edX (para praticar escuta e leitura acadêmicas).",
+    "",
+    "**Escuta e leitura autênticas**",
+    "- The Economist, The New Yorker, The Atlantic, The Guardian, Financial Times e Nature News.",
+    "- Podcasts: The Economist Podcasts, Radiolab, 99% Invisible, In Our Time (BBC) e Freakonomics Radio.",
+    "- Palestras: TED, Oxford Union, Intelligence Squared e palestras universitárias no YouTube.",
+    "- Romances e não ficção em inglês (por exemplo, George Orwell, Kazuo Ishiguro e Malcolm Gladwell).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- No C1 o ganho vem de nuance e naturalidade, não de gramática nova. Preste atenção em como falantes nativos combinam as palavras.",
+    "- Leia e escute conteúdo de áreas diferentes da sua para ampliar o vocabulário e o registro.",
+    "- Use cadernos de colocações e de expressões 'roubadas' de textos reais, não de listas.",
+    "- Escreva com frequência e peça correção de um tutor ou editor competente. Os erros que sobram são sutis.",
+    "- Cuidado com o excesso de formalidade e com o uso forçado de idioms. Naturalidade antes de impressionar."
+   ],
+   "checklists": [
+    {
+     "name": "Ponte B2 → C1: Diagnóstico e Planejamento",
+     "items": [
+      "Fazer o teste EF SET e registrar o resultado",
+      "Fazer o teste de nível do Cambridge English e registrar o resultado",
+      "Fazer uma redação de 250 palavras e pedir uma avaliação profissional como linha de base",
+      "Gravar 5 minutos de fala livre e pedir uma avaliação como linha de base",
+      "Definir a meta do C1 (Cambridge C1 Advanced, IELTS 7+ ou outro) e a data",
+      "Escolher o livro principal do C1 (Complete Advanced ou Advanced Grammar in Use)",
+      "Montar a rotina semanal com 6 dias de estudo e 90 minutos de imersão por dia",
+      "Mapear as 10 maiores fraquezas do B2 e priorizar",
+      "Escolher 3 áreas de interesse para ler e ouvir (por exemplo, tecnologia, economia e ciência)",
+      "Contratar um tutor profissional para 2 aulas por semana",
+      "Atualizar a planilha de progresso"
+     ]
+    },
+    {
+     "name": "Inversão, Ênfase e Estruturas Enfáticas Avançadas",
+     "items": [
+      "Revisar a inversão após advérbios negativos (hardly, seldom, scarcely)",
+      "Estudar a inversão em frases condicionais (Should you need…, Were it not for…)",
+      "Estudar a inversão com 'so' e 'such' (So great was the demand that…)",
+      "Estudar cleft sentences avançadas (What matters is…, It is X that…)",
+      "Estudar fronting e topicalização (This I cannot accept)",
+      "Estudar a ênfase com palavras intensificadoras (utterly, entirely, by far)",
+      "Estudar a anteposição de complementos para estilo literário",
+      "Escrever 20 frases enfáticas sobre temas profissionais",
+      "Ler 3 discursos e destacar as estruturas enfáticas",
+      "Usar 5 estruturas em uma apresentação de 5 minutos e gravar",
+      "Fazer 30 exercícios e conferir o gabarito"
+     ]
+    },
+    {
+     "name": "Subjuntivo, Condicionais Avançadas e Hipóteses",
+     "items": [
+      "Estudar o subjuntivo formal (It is essential that he be present)",
+      "Estudar o subjuntivo com suggest, insist, demand e recommend",
+      "Estudar as condicionais mistas e com variações (otherwise, but for, supposing)",
+      "Estudar as condicionais implícitas (A better planner would have succeeded)",
+      "Estudar a hipótese com 'as if' e 'as though'",
+      "Estudar 'it's time', 'would rather' e 'had better' com tempos verbais",
+      "Estudar wish, if only e 'would sooner'",
+      "Escrever 20 frases formais usando o subjuntivo",
+      "Analisar a linguagem de documentos legais ou de políticas e destacar as estruturas",
+      "Fazer 30 exercícios do Advanced Grammar in Use e conferir",
+      "Criar 20 cartões no Anki"
+     ]
+    },
+    {
+     "name": "Modais Avançados, Hedging e Nuance",
+     "items": [
+      "Estudar os modais para especulação e certeza em graus diferentes",
+      "Estudar 'hedging' (tend to, appear to, it would seem that)",
+      "Estudar 'boosters' e a ênfase na argumentação (undoubtedly, clearly)",
+      "Estudar a diferença entre may, might e could em contextos acadêmicos",
+      "Estudar 'be bound to', 'be liable to', 'be apt to'",
+      "Estudar a modalidade com verbos, adjetivos e advérbios (it is likely that, presumably)",
+      "Reescrever 10 frases categóricas em versões moderadas",
+      "Escrever um parágrafo acadêmico usando hedging em 5 pontos",
+      "Ler 3 artigos científicos e destacar os hedges",
+      "Fazer 30 exercícios e conferir o gabarito",
+      "Criar 20 cartões no Anki"
+     ]
+    },
+    {
+     "name": "Nominalização, Estilo Formal e Densidade Lexical",
+     "items": [
+      "Estudar a nominalização (decide → decision, fail → failure)",
+      "Estudar a transformação de verbos em substantivos em textos acadêmicos",
+      "Estudar a voz passiva e a impessoalidade em textos formais",
+      "Estudar a redução de orações e a compactação de informações",
+      "Estudar a densidade lexical e o equilíbrio entre clareza e formalidade",
+      "Reescrever 10 parágrafos informais em estilo formal",
+      "Reescrever 5 parágrafos densos em estilo mais claro",
+      "Ler um texto de 800 palavras e identificar as nominalizações",
+      "Escrever um resumo acadêmico (abstract) de 150 palavras",
+      "Receber feedback sobre o estilo de um tutor ou editor",
+      "Criar 20 cartões no Anki de verbos e nominalizações"
+     ]
+    },
+    {
+     "name": "Coesão, Coerência e Organização de Textos Longos",
+     "items": [
+      "Estudar a estrutura de um texto longo (tese, desenvolvimento e conclusão)",
+      "Estudar a progressão temática (tema e rema) e a coerência entre parágrafos",
+      "Estudar os dispositivos de coesão (referência, substituição, elipse e conectores)",
+      "Estudar os marcadores de discurso avançados (notwithstanding, by the same token)",
+      "Estudar a abertura e o fechamento eficazes",
+      "Fazer um esboço (outline) antes de cada texto",
+      "Reescrever um texto confuso para torná-lo coerente",
+      "Analisar a estrutura de 3 artigos de opinião",
+      "Escrever um texto de 400 palavras com 5 parágrafos conectados",
+      "Receber feedback sobre a coerência de um tutor",
+      "Criar uma lista pessoal de 40 conectores e transições"
+     ]
+    },
+    {
+     "name": "Phrasal Verbs e Idioms C1",
+     "items": [
+      "Aprender 60 phrasal verbs de nível C1 (bring about, fall through, get across…)",
+      "Aprender 40 idioms (the tip of the iceberg, a blessing in disguise…)",
+      "Aprender 20 expressões formais que substituem phrasal verbs",
+      "Aprender 20 binômios e expressões fixas (pros and cons, safe and sound)",
+      "Escrever 40 frases usando as novas expressões em contexto real",
+      "Reconhecer idioms em 3 episódios de série ou podcast",
+      "Usar 10 idioms em conversas de 10 minutos e pedir feedback",
+      "Fazer quizzes de idioms do Cambridge e do Oxford",
+      "Criar 60 cartões no Anki com exemplo e origem",
+      "Revisar semanalmente",
+      "Montar um mini dicionário pessoal de idioms por tema"
+     ]
+    },
+    {
+     "name": "Colocações e Precisão Lexical Avançada",
+     "items": [
+      "Estudar 60 colocações de nível C1 (exert influence, pose a threat…)",
+      "Estudar as colocações com verbos de uso geral (make, take, give, have, get)",
+      "Estudar as colocações de adjetivos e advérbios (deeply concerned, highly unlikely)",
+      "Estudar as diferenças entre sinônimos próximos (affect/impact, assume/presume)",
+      "Estudar os falsos amigos avançados (eventually, sensible, sympathetic)",
+      "Usar o Oxford Collocations Dictionary para revisar 5 textos seus",
+      "Substituir palavras genéricas por termos precisos em 10 textos",
+      "Aprender 40 verbos mais precisos que 'say', 'think' e 'get'",
+      "Criar 60 cartões no Anki",
+      "Fazer um quiz de colocações do Cambridge",
+      "Montar uma lista de 100 colocações da sua área profissional"
+     ]
+    },
+    {
+     "name": "Vocabulário: Negócios, Liderança e Economia",
+     "items": [
+      "Aprender 60 palavras de estratégia e gestão (stakeholder, leverage, roadmap)",
+      "Aprender 40 palavras de finanças e economia (inflation, equity, liquidity)",
+      "Aprender 30 palavras de liderança e cultura organizacional",
+      "Ler 10 artigos do Harvard Business Review ou The Economist e anotar o vocabulário",
+      "Ouvir 5 podcasts de negócios e resumir os argumentos",
+      "Escrever 2 relatórios de 250 palavras sobre cenários de negócio",
+      "Fazer 3 role-plays de reunião de diretoria",
+      "Escrever 3 e-mails de nível executivo",
+      "Criar 60 cartões no Anki",
+      "Fazer um quiz de vocabulário",
+      "Montar um glossário de 120 palavras"
+     ]
+    },
+    {
+     "name": "Vocabulário: Ciência, Tecnologia, IA e Dados",
+     "items": [
+      "Aprender 60 palavras de ciência e pesquisa (hypothesis, methodology, empirical…)",
+      "Aprender 60 palavras de tecnologia, IA e dados (neural network, bias, scalability…)",
+      "Ler 10 artigos da MIT Technology Review, da Nature ou do Wired",
+      "Ler 3 artigos científicos (resumo e introdução) da sua área",
+      "Ouvir 5 podcasts de ciência e tecnologia e anotar os argumentos",
+      "Escrever um resumo de 200 palavras de um artigo científico",
+      "Fazer uma apresentação de 5 minutos explicando um conceito técnico para leigos",
+      "Escrever um texto de opinião de 250 palavras sobre ética em IA",
+      "Criar 60 cartões no Anki",
+      "Fazer um quiz de vocabulário",
+      "Montar um glossário de 120 palavras"
+     ]
+    },
+    {
+     "name": "Vocabulário: Política, Direito, Sociedade e Cultura",
+     "items": [
+      "Aprender 50 palavras de política e instituições",
+      "Aprender 40 palavras de direito e regulação",
+      "Aprender 40 palavras de sociedade, desigualdade e cultura",
+      "Ler 10 editoriais do The Guardian ou do New York Times e anotar o vocabulário",
+      "Ouvir 5 podcasts de debate (Intelligence Squared ou BBC Radio 4)",
+      "Escrever um ensaio de 280 palavras sobre um tema social",
+      "Participar de um debate de 10 minutos com um tutor sobre um tema controverso",
+      "Aprender a discutir assuntos sensíveis com respeito e neutralidade",
+      "Criar 50 cartões no Anki",
+      "Fazer um quiz de vocabulário",
+      "Montar um glossário de 100 palavras"
+     ]
+    },
+    {
+     "name": "Linguagem Figurada, Humor e Ironia",
+     "items": [
+      "Estudar metáforas, símiles e metonímias",
+      "Estudar a ironia, o sarcasmo e o understatement britânico",
+      "Estudar trocadilhos (puns) e jogos de palavras",
+      "Estudar o humor em inglês (stand-up, sitcoms e sátira)",
+      "Assistir a 3 episódios de comédia britânica e a 3 de comédia americana com legenda em inglês",
+      "Anotar 20 piadas e explicar por que são engraçadas",
+      "Ler 3 colunas de humor ou sátira",
+      "Entender a diferença entre sarcasmo e ironia em contextos reais",
+      "Usar 5 recursos figurados em textos próprios",
+      "Praticar contar uma anedota de 1 minuto",
+      "Criar 30 cartões no Anki"
+     ]
+    },
+    {
+     "name": "Pragmática: Registro, Tom e Cortesia",
+     "items": [
+      "Estudar os atos de fala (pedir, recusar, criticar, elogiar e se desculpar)",
+      "Estudar a cortesia positiva e negativa",
+      "Estudar o 'indirectness' em inglês britânico e americano",
+      "Estudar o tom em e-mails (assertivo, neutro e conciliador)",
+      "Reescrever 10 mensagens duras em versões diplomáticas",
+      "Estudar como dar e receber feedback e más notícias",
+      "Estudar como recusar convites e pedidos com elegância",
+      "Praticar 5 conversas difíceis em role-play com um tutor",
+      "Analisar 3 e-mails reais e identificar o tom",
+      "Receber feedback sobre o tom em seus textos",
+      "Criar 25 cartões no Anki de fórmulas diplomáticas"
+     ]
+    },
+    {
+     "name": "Listening C1: Palestras e Falantes Nativos Rápidos",
+     "items": [
+      "Ouvir 20 episódios de podcasts de nível C1 (In Our Time, Radiolab, The Economist)",
+      "Assistir a 20 palestras universitárias ou TED Talks de 15 a 20 minutos sem legenda",
+      "Assistir a documentários da BBC e da Netflix com legenda em inglês, depois sem",
+      "Fazer shadowing de 15 minutos por dia durante 4 semanas",
+      "Fazer 20 ditados de trechos de 30 a 50 palavras",
+      "Treinar a tomada de notas em palestras (estrutura e palavras-chave)",
+      "Resumir cada palestra em 8 a 10 frases",
+      "Treinar a compreensão de números, estatísticas e datas em ritmo rápido",
+      "Fazer 5 testes de escuta do Cambridge C1 Advanced",
+      "Fazer 3 testes de escuta do IELTS",
+      "Anotar 25 expressões novas por semana e revisar"
+     ]
+    },
+    {
+     "name": "Listening C1: Filmes, Séries e Sotaques",
+     "items": [
+      "Assistir a 10 filmes ou séries sem legenda em português",
+      "Escolher 5 sotaques (britânico, americano, escocês, australiano e irlandês) e ouvir 3 horas de cada",
+      "Treinar a compreensão de gírias e de linguagem coloquial",
+      "Treinar a compreensão de fala rápida e reduzida (gonna, whaddya)",
+      "Assistir a 5 episódios de uma série e anotar 20 expressões por episódio",
+      "Assistir a 3 entrevistas longas com falantes de áreas diferentes",
+      "Treinar a compreensão de ironia e subtexto em diálogos",
+      "Ouvir 5 podcasts conversacionais e acompanhar sem transcrição",
+      "Treinar a escuta em ambientes ruidosos (restaurante, rua)",
+      "Registrar o percentual de compreensão estimado por tipo de áudio",
+      "Revisar os trechos que não entendeu com a transcrição"
+     ]
+    },
+    {
+     "name": "Reading C1: Textos Acadêmicos, Jornalísticos e Literários",
+     "items": [
+      "Ler 30 artigos de The Economist, The Atlantic, The New Yorker ou The Guardian",
+      "Ler 3 romances ou livros de não ficção em inglês (por exemplo, Orwell, Ishiguro e Gladwell)",
+      "Ler 10 artigos científicos (abstract, introdução e discussão)",
+      "Treinar a leitura rápida com cronômetro (250 a 300 palavras por minuto)",
+      "Treinar a identificação de tese, argumentos e viés do autor",
+      "Treinar a leitura crítica (o que está implícito, o que foi omitido)",
+      "Ler 5 textos longos e resumir em 10 frases",
+      "Ler um capítulo de um livro difícil e anotar a estrutura",
+      "Criar 10 cartões por texto no Anki com colocações e expressões",
+      "Fazer 5 testes de leitura do Cambridge C1 Advanced",
+      "Fazer 3 testes de leitura do IELTS"
+     ]
+    },
+    {
+     "name": "Writing C1: Ensaios e Artigos",
+     "items": [
+      "Estudar a estrutura de um ensaio argumentativo avançado",
+      "Escrever 4 ensaios de 250 a 300 palavras",
+      "Escrever 2 artigos de opinião de 300 palavras para publicação",
+      "Escrever 2 textos de discussão (for and against) de 250 palavras",
+      "Escrever 2 resenhas críticas de 250 palavras",
+      "Treinar o planejamento e a revisão em 40 minutos",
+      "Usar o checklist de revisão (estrutura, coesão, vocabulário, gramática e registro)",
+      "Reescrever cada texto depois da correção do tutor",
+      "Publicar 2 textos em um blog ou em plataforma pública em inglês",
+      "Comparar o seu texto com um modelo de nível C1 e anotar as diferenças",
+      "Guardar os textos em uma pasta 'Writing C1' com data e feedback"
+     ]
+    },
+    {
+     "name": "Writing C1: Relatórios, Propostas e Cartas Formais",
+     "items": [
+      "Estudar a estrutura de um relatório profissional",
+      "Escrever 3 relatórios de 250 a 300 palavras",
+      "Estudar a estrutura de uma proposta de projeto",
+      "Escrever 3 propostas de 250 a 300 palavras",
+      "Escrever 3 cartas formais (pedido, reclamação e recomendação) de 200 a 250 palavras",
+      "Escrever 3 e-mails de alto nível para executivos",
+      "Escrever um resumo executivo de um documento longo",
+      "Escrever uma carta de apresentação e um currículo de nível avançado",
+      "Receber feedback profissional de um tutor ou de um colega nativo",
+      "Reescrever cada texto depois da correção",
+      "Guardar os textos em uma pasta 'Writing C1 Profissional'"
+     ]
+    },
+    {
+     "name": "Speaking C1: Discussões e Apresentações",
+     "items": [
+      "Fazer 15 conversas de 40 minutos com um tutor sobre temas abstratos e complexos",
+      "Preparar e fazer 4 apresentações de 10 minutos com slides",
+      "Participar de 8 debates estruturados com tese e réplica",
+      "Falar 5 minutos sem preparação sobre temas variados",
+      "Praticar discursos de abertura, de transição e de fechamento",
+      "Aprender 40 expressões de discussão avançada (I take your point, that said…)",
+      "Praticar a resposta a perguntas difíceis e a lidar com interrupções",
+      "Gravar 5 apresentações e analisar fluência, ritmo e erros",
+      "Fazer 3 simulados do speaking do Cambridge C1 Advanced",
+      "Fazer 2 simulados do speaking do IELTS",
+      "Registrar o tempo de fala por semana"
+     ]
+    },
+    {
+     "name": "Speaking C1: Entrevistas, Reuniões e Negociações",
+     "items": [
+      "Fazer 5 simulações de entrevista de emprego para cargos sênior",
+      "Fazer 5 simulações de reunião executiva com apresentação de resultados",
+      "Fazer 3 simulações de negociação (contrato, salário e prazo)",
+      "Aprender 40 expressões de negociação e persuasão",
+      "Praticar a resposta a perguntas comportamentais com o método STAR em inglês",
+      "Praticar apresentação do seu trabalho a um público leigo",
+      "Praticar discussões de conflito com diplomacia",
+      "Fazer uma apresentação em um meetup ou comunidade online em inglês",
+      "Gravar cada simulação e anotar 3 pontos de melhoria",
+      "Receber feedback de um nativo ou tutor profissional",
+      "Repetir as simulações com os ajustes"
+     ]
+    },
+    {
+     "name": "Preparação para Exame C1",
+     "items": [
+      "Conhecer o formato e a pontuação do Cambridge C1 Advanced, do IELTS e do TOEFL iBT",
+      "Escolher o exame e a data com pelo menos 10 semanas de antecedência",
+      "Fazer um simulado completo em condições reais",
+      "Analisar o resultado por habilidade e priorizar os pontos fracos",
+      "Estudar as estratégias para cada parte da prova",
+      "Treinar a gestão de tempo em cada parte",
+      "Treinar o Use of English e a transformação de frases (se aplicável)",
+      "Fazer 4 simulados completos adicionais",
+      "Revisar os erros recorrentes dos simulados",
+      "Preparar documentos, local e logística da prova",
+      "Fazer o exame e registrar a pontuação"
+     ]
+    },
+    {
+     "name": "Checkpoint C1 e Planejamento do C2",
+     "items": [
+      "Refazer o teste EF SET e comparar com o anterior",
+      "Fazer um simulado completo do Cambridge C1 Advanced",
+      "Escrever um ensaio de 300 palavras sem consulta",
+      "Fazer uma apresentação de 10 minutos sem notas e gravar",
+      "Fazer uma conversa de 45 minutos com um tutor sem consultar notas",
+      "Ouvir uma palestra de 40 minutos e resumir em 12 frases",
+      "Ler um artigo de 2000 palavras e responder a 10 perguntas",
+      "Preencher a lista de 'eu consigo' do CEFR C1 e marcar o que falta",
+      "Escolher 3 pontos finos para refinar no C2",
+      "Registrar as conquistas e o plano de estudos",
+      "Planejar o início do C2 e a rotina das próximas 4 semanas"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "ENGLISH",
+   "name": "EN 06 · C2 Domínio",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão leva você do C1 ao C2, o nível de domínio do idioma: compreender praticamente tudo o que ouve ou lê, reconstruir argumentos de fontes diversas, e expressar-se de forma espontânea, muito fluente e precisa, distinguindo nuances de sentido mesmo em situações complexas. Cobre as nuances gramaticais finas, o refinamento de estilo, a precisão lexical e a conotação, idioms, provérbios e linguagem coloquial nativa, variedades regionais do inglês, linguagem literária e retórica, escrita criativa, acadêmica e profissional de alto nível, edição e revisão de textos, mediação linguística, escuta e leitura de materiais sem adaptação, fala em palestras, debates e persuasão, pronúncia refinada, humor e cultura, e a preparação para as provas C2.",
+    "",
+    "**Nível:** C2 (Domínio) · **Carga estimada:** 1000 a 1200 horas guiadas acumuladas (valor aproximado da Cambridge English) · **Pré-requisitos:** Cartão EN 05 (C1) concluído.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O C2 é o nível de quem usa o idioma como ferramenta profissional e intelectual sem restrições, comparável ao de um falante nativo culto.",
+    "- Exigido ou valorizado em tradução, interpretação, pesquisa, jornalismo, ensino do idioma, diplomacia e direito internacional.",
+    "- É o que permite publicar, ensinar e liderar em inglês com credibilidade.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Diferencial em cargos de alta responsabilidade, carreiras acadêmicas internacionais e funções de comunicação.",
+    "- Certificados: Cambridge C2 Proficiency, IELTS 8.5 a 9.0 e TOEFL iBT acima de 114.",
+    "- Em um mercado com tradução automática e IA, o domínio de nuances, estilo e julgamento humano é um diferencial raro.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Entender sem esforço praticamente tudo o que ouve ou lê, inclusive textos literários, técnicos e coloquiais.",
+    "- Falar com fluência, precisão e naturalidade, escolhendo o tom exato para cada situação.",
+    "- Escrever textos refinados e persuasivos, em vários gêneros, com estilo próprio.",
+    "- Editar e revisar textos de terceiros e melhorar o próprio texto com critério.",
+    "- Mediar a comunicação entre idiomas (resumir, parafrasear e explicar).",
+    "- Entender e usar variedades regionais, gírias, humor e referências culturais.",
+    "- Alcançar a pontuação-alvo em um exame C2 (Cambridge C2 Proficiency ou IELTS 8+).",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências de uso e estilo**",
+    "- *Garner's Modern English Usage*, de Bryan Garner (Oxford University Press).",
+    "- *Fowler's Dictionary of Modern English Usage* (Oxford University Press).",
+    "- *Style: Lessons in Clarity and Grace*, de Joseph Williams e Joseph Bizup.",
+    "- *The Elements of Style*, de Strunk e White.",
+    "- *On Writing Well*, de William Zinsser.",
+    "- *The Economist Style Guide* e *The Chicago Manual of Style*.",
+    "- *Advanced Grammar in Use* (Cambridge) e *Practical English Usage*, de Michael Swan.",
+    "- *Oxford English Dictionary (OED)* e *Merriam-Webster*, *Macmillan* e *Collins*.",
+    "",
+    "**Preparação e certificações**",
+    "- Cambridge C2 Proficiency (CPE): provas de amostra e preparação (cambridgeenglish.org).",
+    "- *Cambridge IELTS* (volumes de prova) e materiais oficiais (ielts.org).",
+    "",
+    "**Leitura e escuta**",
+    "- Literatura: Austen, Dickens, Orwell, Woolf, Baldwin, Morrison, Ishiguro, Zadie Smith e Ali Smith.",
+    "- Ensaios: Orwell, Didion, Baldwin, Sontag e Zadie Smith.",
+    "- Periódicos: London Review of Books, The New Yorker, The Atlantic e The Economist.",
+    "- Rádio e podcasts: BBC Radio 4, In Our Time, The Moth e This American Life.",
+    "- Comédia e teatro: stand-up (Netflix e YouTube), Shakespeare em apresentações do National Theatre e da RSC.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- O C2 se constrói com leitura extensa e variada. Nenhuma lista de vocabulário substitui anos de leitura de qualidade.",
+    "- Seja seletivo: um bom 'C2' é claro e preciso, não ornamentado.",
+    "- Procure feedback de falantes nativos cultos e de editores profissionais. Os erros restantes são de estilo e nuance.",
+    "- Mantenha a imersão ao longo do tempo. O C2 se perde sem uso regular.",
+    "- Documente o que aprende: um caderno de expressões, trechos de textos admirados e comparações entre registros."
+   ],
+   "checklists": [
+    {
+     "name": "Ponte C1 → C2: Diagnóstico e Planejamento",
+     "items": [
+      "Fazer o teste EF SET e registrar o resultado",
+      "Fazer um teste de nível C2 do Cambridge English (Test Your English)",
+      "Escrever um ensaio de 350 palavras e pedir avaliação de um profissional nativo",
+      "Gravar 10 minutos de fala livre e pedir avaliação de um profissional nativo",
+      "Definir a meta C2 (Cambridge C2 Proficiency ou IELTS 8+) e a data",
+      "Escolher os livros de referência de uso e estilo (Garner, Williams e Swan)",
+      "Montar a rotina semanal com 2 horas diárias de leitura e escuta de nível nativo",
+      "Mapear as 10 imperfeições mais frequentes de gramática, vocabulário e estilo",
+      "Contratar um tutor ou editor nativo para feedback quinzenal",
+      "Criar um caderno de estilo com trechos admirados e comentários",
+      "Atualizar a planilha de progresso"
+     ]
+    },
+    {
+     "name": "Gramática Fina: Aspecto, Modo e Concordância Sutil",
+     "items": [
+      "Estudar os usos finos dos tempos perfeitos e da forma progressiva",
+      "Estudar o subjuntivo e o 'mandative' em contextos formais",
+      "Estudar a concordância sutil (sujeitos coletivos e fraccionados, 'none is/are')",
+      "Estudar a ordem dos adjetivos e a posição de advérbios com nuance",
+      "Estudar o uso preciso de 'shall', 'ought', 'dare' e 'need'",
+      "Estudar a diferença entre 'which' e 'that', 'whom' e 'who', 'fewer' e 'less'",
+      "Estudar pontuação avançada (ponto e vírgula, travessão, dois pontos e parênteses)",
+      "Estudar a vírgula de Oxford e as normas de estilo britânico e americano",
+      "Estudar as regras do Garner's sobre erros comuns e 'pontos de polêmica'",
+      "Revisar 10 textos seus com um checklist de gramática fina",
+      "Fazer 40 exercícios do Advanced Grammar in Use e conferir"
+     ]
+    },
+    {
+     "name": "Refinamento de Estilo: Clareza, Concisão e Ritmo",
+     "items": [
+      "Ler 'Style: Lessons in Clarity and Grace' (capítulos 1 a 6)",
+      "Ler 'On Writing Well' (partes 1 e 2)",
+      "Ler 'The Elements of Style' e anotar 10 regras",
+      "Treinar a eliminação de palavras desnecessárias (cortar 20% de um texto)",
+      "Treinar o uso de verbos fortes e voz ativa",
+      "Treinar a variação do tamanho das frases e do ritmo",
+      "Treinar paralelismo e simetria em listas e argumentos",
+      "Reescrever 10 parágrafos seus aplicando os princípios",
+      "Comparar 5 textos de bons autores e identificar as escolhas de estilo",
+      "Escrever 3 textos de 400 palavras em estilos diferentes e comparar",
+      "Receber feedback de um editor ou tutor nativo"
+     ]
+    },
+    {
+     "name": "Precisão Lexical: Sinônimos, Conotação e Registro",
+     "items": [
+      "Estudar a diferença entre denotação e conotação",
+      "Estudar 60 pares de sinônimos próximos e seus usos (big/large/vast, begin/commence)",
+      "Estudar palavras de origem latina e germânica e seu efeito no registro",
+      "Estudar os eufemismos e disfemismos",
+      "Estudar os 'termos de arte' da sua área profissional",
+      "Estudar as palavras com conotação diferente em inglês britânico e americano",
+      "Usar o OED e o Merriam-Webster para consultar o histórico de 30 palavras",
+      "Escrever um texto de 300 palavras trocando 20 palavras por versões mais precisas",
+      "Criar 80 cartões no Anki com exemplos de autores e jornais",
+      "Fazer um quiz de vocabulário de nível C2",
+      "Montar um glossário de 150 palavras de alto nível"
+     ]
+    },
+    {
+     "name": "Idioms, Provérbios e Linguagem Coloquial Nativa",
+     "items": [
+      "Aprender 80 idioms de alto nível e seus usos (grasp at straws, cut to the chase…)",
+      "Aprender 30 provérbios comuns e suas aplicações",
+      "Aprender 50 expressões coloquiais de falantes nativos",
+      "Aprender 40 collocations de linguagem falada",
+      "Estudar as expressões regionais (britânicas, americanas, australianas, irlandesas)",
+      "Entender as referências culturais por trás dos idioms",
+      "Usar 15 idioms em conversas e pedir feedback sobre naturalidade",
+      "Assistir a 5 episódios de série com falantes coloquiais e anotar 30 expressões",
+      "Criar 80 cartões no Anki",
+      "Revisar semanalmente",
+      "Montar um dicionário pessoal de expressões por situação"
+     ]
+    },
+    {
+     "name": "Variedades do Inglês: Britânico, Americano e Mundial",
+     "items": [
+      "Estudar as diferenças de vocabulário, grafia e gramática entre inglês britânico e americano",
+      "Estudar as variedades australiana, canadense, irlandesa, escocesa e sul-africana",
+      "Estudar o inglês indiano, nigeriano e de Singapura (World Englishes)",
+      "Estudar os sotaques regionais do Reino Unido (Cockney, Scouse, Geordie)",
+      "Estudar os dialetos americanos (Sul, Nova York, Meio-Oeste)",
+      "Ouvir 3 horas de cada variedade principal",
+      "Assistir a 5 vídeos de cada variedade e anotar as diferenças",
+      "Treinar a adaptação do seu registro a interlocutores de variedades diferentes",
+      "Escolher uma variedade de referência para falar e escrever",
+      "Criar 40 cartões de diferenças lexicais",
+      "Fazer um quiz de variedades"
+     ]
+    },
+    {
+     "name": "Linguagem Literária e Retórica",
+     "items": [
+      "Estudar as figuras de linguagem (metáfora, metonímia, hipérbole, ironia, anáfora)",
+      "Estudar a retórica clássica (ethos, pathos e logos)",
+      "Analisar 5 discursos famosos (por exemplo, Churchill, King, Obama, Thatcher)",
+      "Estudar a prosódia, o ritmo e o som em prosa e poesia",
+      "Ler e analisar 10 poemas em inglês",
+      "Memorizar e recitar 3 trechos de prosa e 2 poemas",
+      "Escrever um discurso de 3 minutos com figuras retóricas e declamar",
+      "Analisar a voz do narrador em 3 romances",
+      "Usar 10 figuras de linguagem em textos próprios",
+      "Receber feedback sobre a retórica de um tutor",
+      "Criar um caderno com 50 trechos admirados"
+     ]
+    },
+    {
+     "name": "Escrita Criativa e Narrativa",
+     "items": [
+      "Estudar a estrutura narrativa (início, conflito e resolução)",
+      "Estudar o ponto de vista e a voz (primeira e terceira pessoa)",
+      "Estudar diálogos naturais e a caracterização",
+      "Escrever 3 contos curtos de 500 palavras",
+      "Escrever 5 cenas com diálogos em registros diferentes",
+      "Escrever 5 descrições sensoriais de 150 palavras",
+      "Escrever 2 crônicas ou ensaios pessoais de 600 palavras",
+      "Participar de um grupo de escrita criativa em inglês",
+      "Receber feedback de 3 leitores nativos",
+      "Revisar cada texto com base no feedback",
+      "Publicar 2 textos em plataformas de escrita em inglês"
+     ]
+    },
+    {
+     "name": "Escrita Acadêmica e de Pesquisa",
+     "items": [
+      "Estudar a estrutura de um artigo acadêmico (IMRaD)",
+      "Estudar a linguagem de abstract, introdução, métodos e discussão",
+      "Estudar a citação, a paráfrase e o plágio (APA, MLA e Chicago)",
+      "Estudar a argumentação acadêmica e a revisão de literatura",
+      "Escrever um abstract de 200 palavras e uma introdução de 500 palavras",
+      "Escrever uma revisão crítica de um artigo (600 palavras)",
+      "Escrever uma carta de motivação e uma proposta de pesquisa",
+      "Estudar a escrita de respostas a revisores (peer review)",
+      "Usar o Academic Phrasebank da Universidade de Manchester",
+      "Receber feedback de um acadêmico nativo ou do Writing Centre de uma universidade",
+      "Guardar os textos em uma pasta 'Writing C2 Acadêmico'"
+     ]
+    },
+    {
+     "name": "Escrita Profissional de Alto Nível",
+     "items": [
+      "Estudar a comunicação executiva (resumo executivo, one-pager e memorando)",
+      "Estudar a escrita de comunicados de imprensa e posts institucionais",
+      "Escrever 3 resumos executivos de 300 palavras",
+      "Escrever 3 comunicados e posts de 250 palavras",
+      "Escrever 3 propostas comerciais de 500 palavras",
+      "Escrever um artigo de liderança de 700 palavras",
+      "Estudar a escrita persuasiva (storytelling, dados e chamada para ação)",
+      "Escrever cartas formais difíceis (demissão, reclamação e recomendação)",
+      "Receber feedback de um profissional de comunicação nativo",
+      "Reescrever cada texto depois do feedback",
+      "Guardar os textos em uma pasta 'Writing C2 Profissional'"
+     ]
+    },
+    {
+     "name": "Edição, Revisão e Autocorreção",
+     "items": [
+      "Estudar os níveis de edição (estrutural, de linha e de revisão final)",
+      "Estudar as marcas de revisão e o uso de um guia de estilo",
+      "Editar 5 textos de terceiros e anotar as mudanças com justificativas",
+      "Editar 5 textos seus depois de 48 horas de pausa",
+      "Treinar a leitura em voz alta para revisar o ritmo e a naturalidade",
+      "Usar um corretor (Grammarly, LanguageTool ou IA) como apoio e não como substituto",
+      "Criar o checklist pessoal de revisão com os seus 20 erros recorrentes",
+      "Comparar a revisão sua com a de um editor profissional em 3 textos",
+      "Estudar os erros mais frequentes de brasileiros em nível avançado",
+      "Treinar a revisão em 20 minutos",
+      "Atualizar o checklist a cada mês"
+     ]
+    },
+    {
+     "name": "Mediação Linguística: Resumo, Paráfrase e Tradução",
+     "items": [
+      "Estudar o conceito de mediação do CEFR (Companion Volume)",
+      "Resumir 10 textos em inglês para o português e em inglês para inglês",
+      "Parafrasear 10 trechos complexos mantendo o sentido",
+      "Traduzir 5 textos curtos do inglês para o português e vice-versa",
+      "Comparar suas traduções com traduções profissionais",
+      "Estudar os problemas de tradução (falsos amigos, idioms e ironia)",
+      "Praticar a interpretação consecutiva de 5 minutos de fala",
+      "Praticar a interpretação simultânea simulada de trechos curtos",
+      "Explicar um conceito técnico em inglês para um público leigo",
+      "Receber feedback de um tradutor ou intérprete",
+      "Montar um glossário bilíngue da sua área"
+     ]
+    },
+    {
+     "name": "Listening C2: Fala Natural, Regional e Sem Adaptação",
+     "items": [
+      "Ouvir 40 horas de podcasts e rádio sem adaptação (BBC Radio 4 e NPR)",
+      "Assistir a 10 filmes ou séries sem legenda com sotaques variados",
+      "Ouvir debates parlamentares e audiências públicas (BBC Parliament e C-SPAN)",
+      "Ouvir 10 palestras acadêmicas longas e tomar notas",
+      "Fazer shadowing de 20 minutos por dia durante 4 semanas",
+      "Fazer 20 ditados de trechos de 50 a 80 palavras com ritmo rápido",
+      "Treinar a compreensão de conversas simultâneas e com ruído",
+      "Resumir áudios de 30 minutos em 15 frases",
+      "Fazer 5 testes de escuta do Cambridge C2 Proficiency",
+      "Fazer 3 testes de escuta do IELTS nível 8+",
+      "Anotar 30 expressões novas por semana e revisar"
+     ]
+    },
+    {
+     "name": "Listening C2: Comédia, Teatro e Cultura Popular",
+     "items": [
+      "Assistir a 10 especiais de stand-up (britânicos e americanos) sem legenda",
+      "Assistir a 5 peças do National Theatre ou da RSC e acompanhar o texto",
+      "Assistir a 10 episódios de sitcoms e dramas com falas rápidas",
+      "Ouvir 5 podcasts de humor e de cultura popular",
+      "Entender referências culturais, políticas e históricas nos conteúdos",
+      "Anotar e explicar 40 piadas, trocadilhos e referências",
+      "Ouvir 5 entrevistas longas com artistas e escritores",
+      "Treinar a imitação de 5 comediantes ou atores (entonação e ritmo)",
+      "Participar de uma comunidade online de cultura pop em inglês",
+      "Registrar as referências culturais em um caderno",
+      "Revisar as expressões coloquiais semanalmente"
+     ]
+    },
+    {
+     "name": "Reading C2: Literatura Clássica e Contemporânea",
+     "items": [
+      "Ler 5 romances clássicos em inglês (por exemplo, Austen, Dickens e Orwell)",
+      "Ler 5 romances contemporâneos (por exemplo, Ishiguro, Zadie Smith e Morrison)",
+      "Ler 3 livros de contos e 2 de poesia",
+      "Ler 2 peças de Shakespeare com apoio de comentário",
+      "Ler 3 livros de não ficção densos (filosofia, história ou ciência)",
+      "Fazer um diário de leitura com resumo e análise de cada livro",
+      "Estudar o vocabulário arcaico e literário",
+      "Ler em voz alta 15 minutos por dia durante 4 semanas",
+      "Criar 10 cartões por livro no Anki",
+      "Participar de um clube do livro em inglês",
+      "Escrever 3 resenhas críticas de 500 palavras"
+     ]
+    },
+    {
+     "name": "Reading C2: Jornalismo, Ensaios e Textos Técnicos",
+     "items": [
+      "Ler 40 artigos longos do The New Yorker, do The Atlantic e da London Review of Books",
+      "Ler 30 artigos de The Economist e Financial Times",
+      "Ler 10 ensaios de Orwell, Didion, Baldwin e Sontag",
+      "Ler 10 artigos científicos completos da sua área",
+      "Ler 5 documentos técnicos ou legais (contratos, normas e relatórios)",
+      "Treinar a leitura rápida e crítica com resumos de 10 linhas",
+      "Identificar o viés, a retórica e as omissões em 10 textos",
+      "Comparar a cobertura de um mesmo tema em 3 veículos",
+      "Criar 10 cartões por artigo no Anki",
+      "Fazer 5 testes de leitura do Cambridge C2 Proficiency",
+      "Fazer 3 testes de leitura do IELTS nível 8+"
+     ]
+    },
+    {
+     "name": "Speaking C2: Palestras, Discursos e Persuasão",
+     "items": [
+      "Preparar e fazer 5 palestras de 15 minutos sem slides densos",
+      "Preparar e fazer 3 discursos de 5 minutos para ocasiões diferentes",
+      "Estudar a estrutura de uma boa palestra (gancho, tese, histórias e fechamento)",
+      "Estudar técnicas de persuasão e de storytelling",
+      "Praticar o improviso por 5 minutos sobre temas variados",
+      "Gravar e analisar 5 palestras (voz, ritmo, pausas e linguagem corporal)",
+      "Participar de um clube de oratória (Toastmasters ou similar) em inglês",
+      "Apresentar em um evento, meetup ou webinar público em inglês",
+      "Fazer 3 simulados do speaking do Cambridge C2 Proficiency",
+      "Fazer 2 simulados do speaking do IELTS nível 8+",
+      "Receber feedback de um coach de oratória ou tutor nativo"
+     ]
+    },
+    {
+     "name": "Speaking C2: Debates Avançados, Entrevistas e Liderança",
+     "items": [
+      "Participar de 10 debates com posições defendidas e opostas",
+      "Praticar refutar argumentos com precisão e cortesia",
+      "Fazer 5 entrevistas simuladas de cargo de liderança",
+      "Conduzir uma reunião de 30 minutos em inglês com pauta e decisões",
+      "Conduzir uma sessão de feedback difícil em inglês (role-play)",
+      "Praticar a negociação de contratos em inglês (role-play)",
+      "Praticar o 'small talk' sofisticado em eventos sociais e jantares de negócios",
+      "Praticar a humildade intelectual e a gestão de desacordos",
+      "Gravar cada simulação e anotar 3 melhorias",
+      "Receber feedback de nativos em situações reais",
+      "Repetir as simulações com ajustes"
+     ]
+    },
+    {
+     "name": "Pronúncia e Sotaque de Alto Nível",
+     "items": [
+      "Gravar 5 minutos de fala livre e analisar com um fonetista ou tutor nativo",
+      "Escolher o sotaque-alvo (por exemplo, General American ou RP) e justificar",
+      "Treinar os 10 sons e padrões mais difíceis para falantes de português",
+      "Treinar a entonação e o ritmo em discursos e leituras",
+      "Treinar a imitação (mimicry) de 5 falantes admirados por 15 minutos por dia",
+      "Treinar a velocidade natural e as pausas estratégicas",
+      "Treinar a ênfase e o foco em frases (sentence stress)",
+      "Treinar a leitura em voz alta de textos literários",
+      "Usar ferramentas (Praat, Elsa Speak ou Speechling) para comparar",
+      "Receber feedback periódico de um coach de pronúncia",
+      "Registrar a evolução com gravações a cada mês"
+     ]
+    },
+    {
+     "name": "Cultura, Humor e Pragmática do Mundo Anglófono",
+     "items": [
+      "Estudar a história e as instituições do Reino Unido e dos EUA",
+      "Estudar as tradições, os feriados e os costumes sociais do mundo anglófono",
+      "Estudar o humor britânico, americano e australiano",
+      "Estudar os tabus, os temas sensíveis e as convenções de linguagem inclusiva",
+      "Estudar as normas de cortesia em reuniões, eventos e jantares",
+      "Estudar as referências culturais mais comuns (literatura, música e cinema)",
+      "Ler a imprensa britânica e americana por 30 dias e comparar os enfoques",
+      "Assistir a 10 filmes e séries com contexto cultural estudado antes",
+      "Participar de eventos em inglês com falantes nativos",
+      "Registrar as referências culturais em um caderno",
+      "Praticar a explicação de aspectos da cultura brasileira em inglês"
+     ]
+    },
+    {
+     "name": "Preparação para Exame C2",
+     "items": [
+      "Conhecer o formato e a pontuação do Cambridge C2 Proficiency e do IELTS",
+      "Escolher o exame e a data com pelo menos 12 semanas de antecedência",
+      "Fazer um simulado completo em condições reais",
+      "Analisar o resultado por habilidade e priorizar os pontos fracos",
+      "Estudar as estratégias para cada parte da prova",
+      "Treinar a gestão de tempo em cada parte",
+      "Treinar o Use of English avançado e as transformações de frases",
+      "Fazer 4 simulados completos adicionais",
+      "Revisar os erros recorrentes dos simulados",
+      "Preparar documentos, local e logística da prova",
+      "Fazer o exame e registrar a pontuação"
+     ]
+    },
+    {
+     "name": "Checkpoint C2 e Portfólio de Domínio",
+     "items": [
+      "Refazer o teste EF SET e comparar com o anterior",
+      "Fazer um simulado completo do Cambridge C2 Proficiency",
+      "Escrever um ensaio de 400 palavras sem consulta",
+      "Fazer uma palestra de 15 minutos sem notas e gravar",
+      "Fazer uma conversa de 60 minutos com um nativo sem consultar notas",
+      "Ouvir uma palestra de 60 minutos e resumir em 15 frases",
+      "Ler um capítulo de livro denso e analisar o estilo",
+      "Montar um portfólio com 5 textos, 3 gravações e 1 apresentação",
+      "Preencher a lista de 'eu consigo' do CEFR C2",
+      "Registrar as conquistas e um plano de manutenção",
+      "Planejar como usar o idioma na carreira (publicações, aulas ou liderança)"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "ENGLISH",
+   "name": "EN 07 · Módulo: Pronúncia e Fonética",
+   "desc": [
+    "## 📌 Resumo",
+    "Este módulo transversal treina a pronúncia do inglês do zero ao refinamento, com foco em falantes de português brasileiro. Cobre o alfabeto fonético internacional (IPA), consoantes e vogais difíceis (th, r, l, h, vogais curtas e longas, ditongos), as terminações -s e -ed, a acentuação de palavras e de frases, o ritmo do inglês (stress-timed), formas fracas e contrações, ligações, elisão e assimilação (connected speech), o flap /t/, a entonação e as atitudes emocionais, e as diferenças entre inglês americano e britânico. Inclui técnicas de shadowing, uso de ferramentas e um plano de prática diária.",
+    "",
+    "**Tipo:** módulo de habilidade · **Quando estudar:** começar no A1 e voltar ao módulo a cada nível · **Pré-requisitos:** nenhum.",
+    "",
+    "## 🎯 Por que estudar",
+    "- A pronúncia define se você será entendido e se entenderá os outros. Má pronúncia também prejudica a compreensão auditiva.",
+    "- O português e o inglês têm sistemas de sons e de ritmo muito diferentes, e os erros dos brasileiros são previsíveis e treináveis.",
+    "- A pronúncia é a habilidade mais fácil de fossilizar. Corrigir cedo poupa anos de esforço.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Em entrevistas, reuniões e apresentações, uma pronúncia clara aumenta a credibilidade e reduz mal-entendidos.",
+    "- Ferramentas de reconhecimento de voz e de transcrição automática exigem pronúncia inteligível.",
+    "- Exames como IELTS Speaking e TOEFL Speaking avaliam diretamente a pronúncia.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Ler e usar os símbolos IPA para consultar a pronúncia de qualquer palavra.",
+    "- Produzir os sons difíceis do inglês para brasileiros (th, r, h, vogais curtas e longas e ditongos).",
+    "- Acentuar corretamente palavras e frases, com o ritmo natural do inglês.",
+    "- Usar as formas fracas, as contrações e a fala conectada.",
+    "- Usar entonação adequada para perguntas, afirmações e emoções.",
+    "- Entender falas rápidas e reduzidas em áudios autênticos.",
+    "- Manter uma rotina de pronúncia sustentável e medir o progresso.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *English Pronunciation in Use* (Elementary, Intermediate e Advanced), de Mark Hancock e outros (Cambridge).",
+    "- *Ship or Sheep?* e *Tree or Three?*, de Ann Baker (Cambridge).",
+    "- *American Accent Training*, de Ann Cook.",
+    "- *Accent Reduction* e *Speak English Like an American* (Amy Walker, recursos complementares).",
+    "- *English Phonetics and Phonology*, de Peter Roach (Cambridge University Press).",
+    "",
+    "**Cursos e recursos gratuitos**",
+    "- Rachel's English (YouTube e site), com foco em inglês americano.",
+    "- Pronunciation Studio, de Geoff Lindsey (inglês britânico).",
+    "- BBC Learning English: pronúncia (BBC Pronunciation).",
+    "- Cambridge Dictionary e Oxford Learner's Dictionaries (áudios britânico e americano com IPA).",
+    "- YouGlish (palavras em contexto real), Forvo (pronúncias de nativos) e Sounds of Speech (Universidade de Iowa).",
+    "- Elsa Speak, Speechling e Praat (análise de voz) como ferramentas de apoio.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Treine 15 a 20 minutos todos os dias. É melhor que sessões longas semanais.",
+    "- Grave a sua voz e compare com o modelo. Seu ouvido interno não é confiável no início.",
+    "- Foque nos sons que mudam o significado (ship/sheep, bit/beat) antes de sons de impacto menor.",
+    "- Não ignore o ritmo e a entonação: eles pesam mais que sons isolados para ser compreendido.",
+    "- Cuidado com a vogal extra no fim das palavras ('stop-i') e com a troca do 'th' por 't' ou 'f'.",
+    "- Escolha um sotaque de referência (americano ou britânico) e seja consistente."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico de Pronúncia e Plano de Treino",
+     "items": [
+      "Gravar a leitura de um texto de 100 palavras e guardar como linha de base",
+      "Gravar 1 minuto de fala livre e guardar como linha de base",
+      "Pedir uma avaliação de pronúncia a um tutor ou a um fonetista",
+      "Listar os 10 sons que mais te causam dificuldade",
+      "Escolher o sotaque de referência (americano ou britânico) e justificar",
+      "Montar uma rotina diária de 15 a 20 minutos",
+      "Escolher os materiais principais (English Pronunciation in Use e Rachel's English)",
+      "Criar uma pasta 'Pronúncia' com gravações datadas",
+      "Criar o caderno de pronúncia com símbolos IPA",
+      "Definir marcos mensais de avaliação",
+      "Registrar o tempo diário de treino na planilha"
+     ]
+    },
+    {
+     "name": "Alfabeto Fonético Internacional (IPA)",
+     "items": [
+      "Aprender os 44 fonemas do inglês e os símbolos IPA correspondentes",
+      "Aprender os 24 símbolos de consoantes",
+      "Aprender os 12 símbolos de vogais simples",
+      "Aprender os 8 símbolos de ditongos",
+      "Ler as transcrições IPA de 50 palavras no Cambridge Dictionary",
+      "Transcrever 30 palavras em IPA e conferir",
+      "Usar o IPA para anotar a pronúncia de palavras novas no Anki",
+      "Praticar com o gráfico interativo de sons do British Council",
+      "Praticar a diferença entre o IPA britânico e o americano",
+      "Fazer um quiz de leitura de IPA",
+      "Montar uma tabela pessoal de sons com exemplos"
+     ]
+    },
+    {
+     "name": "Consoantes Difíceis I: TH, F, V, S e Z",
+     "items": [
+      "Estudar a posição da língua para /θ/ e /ð/",
+      "Treinar /θ/ em 30 palavras (think, three, thanks)",
+      "Treinar /ð/ em 30 palavras (this, that, mother)",
+      "Treinar a diferença entre /θ/, /s/ e /f/ com pares mínimos",
+      "Treinar a diferença entre /ð/, /z/ e /d/ com pares mínimos",
+      "Treinar /v/ e /w/ e a diferença entre 'very' e 'berry'",
+      "Treinar /s/ e /z/ finais em substantivos e verbos",
+      "Praticar 20 trava-línguas com th",
+      "Gravar 20 frases e comparar com o modelo",
+      "Usar o espelho e o celular para observar a boca",
+      "Fazer um quiz de pares mínimos"
+     ]
+    },
+    {
+     "name": "Consoantes Difíceis II: R, L, H e NG",
+     "items": [
+      "Estudar a posição da língua para o /r/ inglês e a diferença do 'r' do português",
+      "Treinar /r/ no começo, meio e fim das palavras",
+      "Estudar o /l/ claro e o /l/ escuro (light e milk)",
+      "Treinar a diferença entre /r/ e /l/ com pares mínimos",
+      "Estudar o /h/ aspirado e evitar a troca por 'r' (house, hotel)",
+      "Treinar /h/ em 30 palavras",
+      "Estudar o /ŋ/ e o erro de acrescentar /g/ (singing, thinking)",
+      "Estudar a diferença entre /n/ e /ŋ/",
+      "Treinar 20 frases com r, l e h juntos",
+      "Gravar e comparar com Rachel's English",
+      "Fazer um quiz de pares mínimos"
+     ]
+    },
+    {
+     "name": "Consoantes Difíceis III: Grupos Consonantais e Sons Finais",
+     "items": [
+      "Estudar os grupos consonantais iniciais (str-, spr-, sk-) e evitar a vogal inicial ('estudent')",
+      "Estudar os grupos consonantais finais (-sts, -ths, -lds) ",
+      "Evitar a vogal extra no fim das palavras (bike-i, stop-i, club-i)",
+      "Treinar as consoantes finais sonoras e surdas (bad/bat, bag/back)",
+      "Treinar os finais /t/, /d/, /k/, /g/ sem soltar o ar",
+      "Estudar as palavras com letras mudas (knife, psychology, debt)",
+      "Treinar 30 palavras com sequências difíceis (months, strengths, texts)",
+      "Treinar a leitura de 10 frases rápidas",
+      "Gravar e comparar com o modelo",
+      "Criar 30 cartões no Anki",
+      "Fazer um quiz de sons finais"
+     ]
+    },
+    {
+     "name": "Vogais Curtas e Longas",
+     "items": [
+      "Estudar /iː/ e /ɪ/ (sheep/ship, seat/sit)",
+      "Estudar /uː/ e /ʊ/ (pool/pull, fool/full)",
+      "Estudar /æ/ e /e/ (bad/bed, man/men)",
+      "Estudar /ʌ/ e /ɑː/ (cup/carp, luck/lark)",
+      "Estudar /ɒ/ e /ɔː/ (cot/caught, pot/port)",
+      "Estudar o schwa /ə/ e a sua frequência na fala",
+      "Estudar a vogal /ɜː/ (bird, work, learn)",
+      "Treinar 10 pares mínimos por dia durante 5 dias",
+      "Praticar 30 frases com vogais difíceis",
+      "Fazer um quiz de ouvido: qual palavra foi dita?",
+      "Gravar e comparar com o modelo"
+     ]
+    },
+    {
+     "name": "Ditongos e Vogais em Contextos Específicos",
+     "items": [
+      "Estudar /eɪ/, /aɪ/, /ɔɪ/, /aʊ/ e /əʊ/ (oʊ no americano)",
+      "Estudar /ɪə/, /eə/ e /ʊə/ no inglês britânico",
+      "Estudar as vogais antes de /r/ (car, bird, more) no americano",
+      "Estudar as vogais átonas e a redução ao schwa",
+      "Estudar as diferenças entre o britânico e o americano (bath, dance, lot)",
+      "Treinar as vogais em palavras de 2 e 3 sílabas",
+      "Treinar a leitura de 20 palavras com ditongos",
+      "Fazer shadowing de 10 frases curtas",
+      "Gravar e comparar com o modelo",
+      "Criar 30 cartões no Anki",
+      "Fazer um quiz de ouvido com ditongos"
+     ]
+    },
+    {
+     "name": "Terminações -s, -es e -ed",
+     "items": [
+      "Estudar as 3 pronúncias do -s (/s/, /z/, /ɪz/) e as regras",
+      "Treinar o -s em 40 substantivos plurais e verbos na 3ª pessoa",
+      "Estudar as 3 pronúncias do -ed (/t/, /d/, /ɪd/) e as regras",
+      "Treinar o -ed em 40 verbos regulares",
+      "Estudar as exceções (naked, wicked, learned/learnt)",
+      "Treinar o -'s possessivo e a contração do verbo is",
+      "Fazer ditado de 20 palavras com -s e -ed",
+      "Ler um texto de 100 palavras com muitos -s e -ed e gravar",
+      "Comparar com o áudio de referência",
+      "Criar 30 cartões no Anki",
+      "Fazer um quiz de terminações"
+     ]
+    },
+    {
+     "name": "Acentuação das Palavras (Word Stress)",
+     "items": [
+      "Estudar o conceito de sílaba tônica e átona",
+      "Estudar as regras gerais de acentuação em palavras de 2 sílabas (substantivos e verbos)",
+      "Estudar os pares de substantivo e verbo (record/record, present/present)",
+      "Estudar o acento em palavras compostas (blackboard e black board)",
+      "Estudar o acento em palavras de 3 ou mais sílabas",
+      "Treinar a acentuação de 100 palavras do Oxford 3000",
+      "Marcar o acento em 50 palavras novas ao ler um texto",
+      "Usar o Cambridge Dictionary para conferir o acento",
+      "Gravar 30 palavras e comparar com o modelo",
+      "Criar 50 cartões no Anki com o acento marcado",
+      "Fazer um quiz de acentuação"
+     ]
+    },
+    {
+     "name": "Sufixos e Prefixos que Mudam o Acento",
+     "items": [
+      "Estudar o acento antes de -tion, -sion, -ic, -ical, -ity, -ify",
+      "Estudar o acento em palavras com -ate, -ize e -ology",
+      "Estudar o deslocamento do acento (photograph, photography, photographic)",
+      "Estudar o acento em prefixos (re-, un-, over-)",
+      "Estudar o acento em números (thirteen/thirty)",
+      "Treinar 50 palavras em famílias de palavras (economy, economic, economical, economics)",
+      "Treinar a pronúncia de termos técnicos da sua área",
+      "Ler 3 textos técnicos em voz alta e gravar",
+      "Comparar com um áudio de especialistas",
+      "Criar 50 cartões no Anki",
+      "Fazer um quiz de acentuação com sufixos"
+     ]
+    },
+    {
+     "name": "Acento de Frase e Ritmo (Stress-Timed)",
+     "items": [
+      "Estudar a diferença entre línguas stress-timed (inglês) e syllable-timed (português)",
+      "Estudar palavras de conteúdo e de função",
+      "Treinar a acentuação de frases simples (She WANTS to GO HOME)",
+      "Treinar a batida (beat) com um metrônomo ou batendo na mesa",
+      "Treinar a compressão das sílabas átonas",
+      "Treinar o ritmo de 20 frases com 4 palavras de conteúdo",
+      "Treinar o ritmo em versos (limericks e rimas infantis)",
+      "Fazer shadowing de 10 minutos de um podcast, só no ritmo",
+      "Gravar 5 frases e comparar o ritmo",
+      "Fazer um quiz de acento de frase",
+      "Registrar a evolução do ritmo no caderno"
+     ]
+    },
+    {
+     "name": "Formas Fracas, Contrações e Redução",
+     "items": [
+      "Estudar as formas fracas de as, at, of, to, for, and, but, can, was, were",
+      "Estudar as contrações (I'm, you're, he's, they've, wouldn't)",
+      "Estudar as reduções informais (gonna, wanna, gotta, kinda, lemme)",
+      "Estudar a diferença entre can /kən/ e can't /kænt/",
+      "Treinar 30 frases com formas fracas",
+      "Ouvir 10 áudios e anotar as formas fracas ouvidas",
+      "Fazer dictations com fala natural",
+      "Fazer shadowing de 10 minutos",
+      "Gravar e comparar com o modelo",
+      "Criar 30 cartões no Anki",
+      "Fazer um quiz de formas fracas"
+     ]
+    },
+    {
+     "name": "Ligações, Elisão e Assimilação",
+     "items": [
+      "Estudar a ligação consoante + vogal (pick it up)",
+      "Estudar a ligação vogal + vogal com /j/ e /w/ (I am, go on)",
+      "Estudar a elisão de sons (next day, old man)",
+      "Estudar a assimilação (don't you, did you, would you)",
+      "Estudar o 'linking r' no inglês britânico",
+      "Treinar 40 frases com ligações",
+      "Ouvir 10 áudios e marcar as ligações",
+      "Fazer shadowing de 15 minutos",
+      "Gravar e comparar com o modelo",
+      "Criar 30 cartões no Anki",
+      "Fazer um quiz de ouvido com fala conectada"
+     ]
+    },
+    {
+     "name": "O Flap T, o T Glotal e Outras Variações",
+     "items": [
+      "Estudar o flap /ɾ/ do inglês americano (water, better, city)",
+      "Estudar o /t/ glotal (button, mountain) no americano e no britânico",
+      "Estudar o /t/ não solto (not bad, hot dog)",
+      "Estudar o /d/ e /t/ após /n/ (winter, center)",
+      "Estudar o 'yod dropping' e 'yod coalescence'",
+      "Treinar 30 palavras com flap t",
+      "Treinar 20 frases com variações do t",
+      "Ouvir 10 áudios e anotar as ocorrências",
+      "Gravar e comparar com o modelo",
+      "Criar 30 cartões no Anki",
+      "Fazer um quiz de ouvido"
+     ]
+    },
+    {
+     "name": "Entonação: Perguntas, Afirmações e Listas",
+     "items": [
+      "Estudar a entonação descendente em afirmações e wh-questions",
+      "Estudar a entonação ascendente em perguntas de sim ou não",
+      "Estudar a entonação em listas e em perguntas retóricas",
+      "Estudar o uso de pausas e agrupamentos de sentido (thought groups)",
+      "Treinar a entonação de 30 frases",
+      "Treinar a entonação em perguntas tag",
+      "Treinar a entonação ao ler um diálogo em voz alta",
+      "Ouvir 5 áudios e desenhar a curva da entonação",
+      "Gravar e comparar com o modelo",
+      "Criar 20 cartões no Anki",
+      "Fazer um quiz de entonação"
+     ]
+    },
+    {
+     "name": "Entonação e Atitude: Emoção, Ênfase e Contraste",
+     "items": [
+      "Estudar a entonação para surpresa, dúvida, ironia e irritação",
+      "Estudar a ênfase para contraste (I said TEN, not TEN-ty)",
+      "Estudar a ênfase para correção e confirmação",
+      "Estudar a entonação em educação e cortesia",
+      "Estudar a entonação de falantes britânicos e americanos",
+      "Treinar a mesma frase com 5 atitudes diferentes",
+      "Treinar a leitura dramática de um diálogo de série",
+      "Imitar 5 falas de personagens e gravar",
+      "Pedir feedback de um tutor nativo sobre a naturalidade",
+      "Criar 20 cartões no Anki",
+      "Fazer um quiz de atitude"
+     ]
+    },
+    {
+     "name": "Inglês Americano e Britânico: Diferenças de Pronúncia",
+     "items": [
+      "Estudar o /r/ pós-vocálico (rhotic e non-rhotic)",
+      "Estudar a vogal de 'bath' e 'trap' e de 'lot'",
+      "Estudar o /t/ intervocálico (flap versus /t/ claro)",
+      "Estudar as palavras com pronúncia diferente (schedule, privacy, vitamin)",
+      "Estudar a acentuação diferente (advertisement, garage)",
+      "Ouvir 3 horas de cada sotaque e anotar as diferenças",
+      "Escolher o sotaque de referência e manter a consistência",
+      "Treinar 50 palavras com diferenças",
+      "Gravar um texto nos dois sotaques",
+      "Criar 30 cartões no Anki",
+      "Fazer um quiz de diferenças"
+     ]
+    },
+    {
+     "name": "Shadowing, Mimicry e Prática Guiada",
+     "items": [
+      "Aprender a técnica de shadowing em 4 níveis (palavras, frases, parágrafos e discurso)",
+      "Escolher 5 áudios de 1 a 2 minutos com transcrição",
+      "Fazer shadowing de cada áudio por 5 dias",
+      "Gravar o shadowing e comparar com o original",
+      "Fazer mimicry (imitar entonação e emoção) de 3 falantes",
+      "Praticar a leitura em voz alta de 10 minutos por dia",
+      "Praticar 'tongue twisters' em inglês por 5 minutos por dia",
+      "Fazer chamadas de prática de pronúncia com um tutor, 2 vezes por semana",
+      "Registrar no caderno os 3 principais ajustes de cada sessão",
+      "Montar uma lista de 10 áudios favoritos para treino",
+      "Revisar a técnica a cada mês"
+     ]
+    },
+    {
+     "name": "Ferramentas e Tecnologia para Pronúncia",
+     "items": [
+      "Usar o Cambridge Dictionary e o Oxford Learner's Dictionaries para checar IPA e áudio",
+      "Usar o YouGlish para ouvir palavras em contexto",
+      "Usar o Forvo para pronúncias de nativos",
+      "Usar o Elsa Speak ou o Speechling para feedback",
+      "Usar o Praat para analisar sua voz (altura, duração e formantes)",
+      "Usar o reconhecimento de voz do celular como teste de inteligibilidade",
+      "Usar a transcrição automática de reuniões e comparar com o que disse",
+      "Usar um gravador no celular com controle de velocidade para shadowing",
+      "Criar um fluxo semanal de treino com essas ferramentas",
+      "Comparar o feedback das ferramentas com o de um humano",
+      "Registrar o progresso com gravações mensais"
+     ]
+    },
+    {
+     "name": "Pronúncia Profissional: Nomes, Termos Técnicos e Apresentações",
+     "items": [
+      "Aprender a pronunciar o seu nome e sobrenome de forma clara para falantes de inglês",
+      "Aprender a pronunciar nomes de empresas, tecnologias e termos da sua área",
+      "Aprender a pronunciar siglas e acrônimos (SQL, API, KPI, ROI)",
+      "Aprender a pronunciar números, datas e moedas em contexto profissional",
+      "Ler 5 textos técnicos da sua área em voz alta e gravar",
+      "Praticar uma apresentação de 5 minutos e gravar",
+      "Praticar a pronúncia de nomes de pessoas de várias origens",
+      "Ouvir 5 palestras da sua área e anotar as pronúncias",
+      "Criar um glossário sonoro com 100 termos da sua área",
+      "Revisar o glossário semanalmente",
+      "Pedir feedback de um falante nativo da sua área"
+     ]
+    },
+    {
+     "name": "Revisão e Checkpoint de Pronúncia",
+     "items": [
+      "Gravar o mesmo texto de 100 palavras da linha de base e comparar",
+      "Gravar 1 minuto de fala livre e comparar com a linha de base",
+      "Fazer um teste de pares mínimos com 40 pares",
+      "Fazer um teste de acentuação com 60 palavras",
+      "Fazer um teste de ritmo e entonação com 10 frases",
+      "Pedir uma nova avaliação de um tutor ou fonetista",
+      "Revisar os 10 sons mais difíceis e verificar o progresso",
+      "Atualizar o caderno de pronúncia",
+      "Definir os 3 focos dos próximos 3 meses",
+      "Registrar as conquistas na planilha",
+      "Planejar a manutenção semanal com 15 minutos de treino"
+     ]
+    }
+   ]
+  }
+ ]
+}

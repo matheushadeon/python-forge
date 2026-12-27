@@ -1,0 +1,1296 @@
+{
+ "board": "ESTUDANDO PROGRAMAÇÃO",
+ "cards": [
+  {
+   "list": "🟠 FASE 3 | AVANÇADO (19–28)",
+   "name": "25 · Concorrência, Paralelismo e Programação Assíncrona",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão ensina a escrever programas que fazem várias coisas ao mesmo tempo sem se perder. Cobre os conceitos de concorrência e paralelismo, threads, processos, o GIL do Python, programação assíncrona (asyncio, event loop, corrotinas), modelos de memória e sincronização, estruturas concorrentes, padrões (produtor-consumidor, pool de workers, pipeline, fan-out/fan-in), modelo de atores, CSP (goroutines e canais em Go), programação reativa, concorrência estruturada, depuração de condições de corrida e deadlocks, desempenho e testes. A prática usa Python (threading, multiprocessing, asyncio) e Go, com comparações a Java (virtual threads), JavaScript e Rust.",
+    "",
+    "**Fase:** 🟠 Avançado · **Pré-requisitos:** Cartões 04, 05, 09 (SO e sincronização) e 13 (Backend).",
+    "",
+    "## 🎯 Por que estudar",
+    "- Sistemas modernos precisam atender milhares de requisições e processar dados em paralelo em CPUs com vários núcleos.",
+    "- Bugs de concorrência são os mais difíceis de reproduzir e custam caro em produção.",
+    "- Entender async/await, threads e processos permite escolher o modelo certo para I/O ou CPU.",
+    "- É base para backend de alto desempenho, sistemas distribuídos e pipelines de dados e IA.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Vagas de backend sênior, sistemas e plataforma cobram concorrência, e entrevistas incluem problemas de sincronização.",
+    "- Go, Rust, Kotlin (corrotinas) e Java 21+ (virtual threads) cresceram justamente pelo suporte a concorrência.",
+    "- O Python avança na remoção do GIL (builds free-threaded, PEP 703), o que muda decisões de arquitetura.",
+    "- Aplicações com LLM exigem concorrência para streaming, chamadas paralelas a modelos e agentes.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Distinguir concorrência de paralelismo e escolher entre threads, processos e async para cada carga.",
+    "- Escrever código assíncrono correto com asyncio, incluindo cancelamento, timeouts e concorrência estruturada.",
+    "- Usar locks, semáforos, filas e variáveis atômicas e evitar condições de corrida e deadlocks.",
+    "- Aplicar padrões como produtor-consumidor, pool de workers e pipeline.",
+    "- Programar com goroutines e canais em Go.",
+    "- Depurar e testar código concorrente e medir ganhos reais de desempenho.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *Python Fluente* (2ª edição), de Luciano Ramalho, capítulos de concorrência.",
+    "- *Concurrency in Go*, de Katherine Cox-Buday, e *The Go Programming Language*, de Donovan e Kernighan.",
+    "- *Java Concurrency in Practice*, de Brian Goetz.",
+    "- *The Art of Multiprocessor Programming*, de Herlihy e Shavit.",
+    "- *Operating Systems: Three Easy Pieces* (OSTEP), seção de concorrência.",
+    "- *Rust Atomics and Locks*, de Mara Bos (gratuito online).",
+    "",
+    "**Documentação**",
+    "- Documentação do Python: threading, multiprocessing, concurrent.futures e asyncio.",
+    "- A Tour of Go e Go by Example.",
+    "- Documentação do Go sobre o modelo de memória e o pacote sync.",
+    "",
+    "**Palestras e cursos**",
+    "- \"Concurrency Is Not Parallelism\", de Rob Pike.",
+    "- \"Concurrency From the Ground Up\", de David Beazley.",
+    "- Curso Concurrency in Go e vídeos da PyCon sobre asyncio.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Meça antes de paralelizar. Em muitos casos o gargalo é I/O, banco ou algoritmo, não CPU.",
+    "- Prefira passar mensagens (filas e canais) a compartilhar memória com locks.",
+    "- Dados imutáveis eliminam uma classe inteira de bugs de concorrência.",
+    "- Nunca bloqueie o event loop com operações de CPU ou I/O síncrono dentro de código async.",
+    "- Sempre defina timeouts e cancelamento. Tarefas sem limite viram vazamentos.",
+    "- Testes passando não provam ausência de condições de corrida. Use detectores (go -race, ThreadSanitizer) e testes de estresse."
+   ],
+   "checklists": [
+    {
+     "name": "Conceitos Fundamentais de Concorrência",
+     "items": [
+      "Diferenciar concorrência e paralelismo",
+      "Diferenciar tarefas limitadas por CPU e por I/O",
+      "Revisar processos, threads e trocas de contexto do Cartão 09",
+      "Revisar a lei de Amdahl e a lei de Gustafson",
+      "Entender latência, vazão e escalabilidade",
+      "Entender o estado compartilhado e por que ele é perigoso",
+      "Entender atomicidade, visibilidade e ordenação",
+      "Assistir 'Concurrency Is Not Parallelism', de Rob Pike",
+      "Conhecer os modelos: threads, event loop, atores, CSP e dados paralelos",
+      "Criar o repositório estudos-concorrencia",
+      "Escrever um resumo comparando os modelos"
+     ]
+    },
+    {
+     "name": "Threads em Python e o GIL",
+     "items": [
+      "Criar threads com threading.Thread e esperar com join",
+      "Entender o GIL e por que ele limita o paralelismo de CPU",
+      "Demonstrar que threads aceleram tarefas de I/O mas não de CPU",
+      "Usar ThreadPoolExecutor e futures",
+      "Usar threading.local para dados por thread",
+      "Entender daemon threads e o encerramento do programa",
+      "Fazer downloads concorrentes de 50 URLs e medir o ganho",
+      "Conhecer a PEP 703 e os builds free-threaded do Python",
+      "Comparar com threads reais de Java e Go",
+      "Registrar os resultados das medições",
+      "Reescrever um script sequencial para usar threads"
+     ]
+    },
+    {
+     "name": "Processos e Paralelismo de CPU",
+     "items": [
+      "Usar o módulo multiprocessing (Process e Pool)",
+      "Usar ProcessPoolExecutor",
+      "Entender a serialização (pickle) entre processos e seu custo",
+      "Compartilhar dados com Queue, Pipe e memória compartilhada",
+      "Dividir um problema de CPU em partes (map e reduce)",
+      "Calcular os ganhos de desempenho e a eficiência paralela",
+      "Entender os modos de início (fork, spawn e forkserver)",
+      "Usar joblib ou Dask para paralelismo de dados",
+      "Conhecer a extensão de CPU em NumPy, Numba e Cython",
+      "Paralelizar uma simulação de Monte Carlo e medir o ganho",
+      "Comparar threads, processos e async num mesmo problema"
+     ]
+    },
+    {
+     "name": "Sincronização: Locks, Semáforos e Variáveis de Condição",
+     "items": [
+      "Reproduzir uma condição de corrida com um contador compartilhado",
+      "Corrigir com Lock e entender a seção crítica",
+      "Usar RLock e entender quando é necessário",
+      "Usar Semaphore e BoundedSemaphore para limitar o acesso a recursos",
+      "Usar Event, Condition e Barrier",
+      "Implementar o problema dos leitores e escritores",
+      "Provocar um deadlock e depois corrigi-lo com ordenação de locks",
+      "Entender livelock e inanição",
+      "Entender locks com timeout e o padrão try-lock",
+      "Escrever testes de estresse para o código concorrente",
+      "Documentar as regras de sincronização de cada estrutura compartilhada"
+     ]
+    },
+    {
+     "name": "Estruturas e Padrões Concorrentes",
+     "items": [
+      "Usar queue.Queue e entender filas limitadas e contrapressão",
+      "Implementar o padrão produtor-consumidor",
+      "Implementar um pool de workers",
+      "Implementar um pipeline de estágios com filas",
+      "Implementar fan-out e fan-in",
+      "Implementar o padrão leitor-escritor com cache",
+      "Implementar um limitador de taxa concorrente (token bucket)",
+      "Entender estruturas sem bloqueio (lock-free) de forma introdutória",
+      "Entender operações atômicas e compare-and-swap",
+      "Estudar as estruturas concorrentes de Java (ConcurrentHashMap e BlockingQueue)",
+      "Construir um crawler concorrente com fila e limite de taxa"
+     ]
+    },
+    {
+     "name": "Programação Assíncrona com asyncio",
+     "items": [
+      "Entender o event loop e o modelo cooperativo",
+      "Escrever corrotinas com async e await",
+      "Executar tarefas concorrentes com asyncio.gather e create_task",
+      "Usar asyncio.TaskGroup (concorrência estruturada)",
+      "Usar timeouts com asyncio.timeout",
+      "Tratar o cancelamento de tarefas corretamente",
+      "Usar asyncio.Queue, Semaphore e Lock",
+      "Usar iteradores e geradores assíncronos",
+      "Evitar bloquear o event loop e usar asyncio.to_thread para código bloqueante",
+      "Usar aiohttp ou httpx.AsyncClient e comparar com a versão síncrona",
+      "Reescrever o crawler com asyncio e medir a diferença"
+     ]
+    },
+    {
+     "name": "asyncio na Prática: Servidores, Bancos e Depuração",
+     "items": [
+      "Criar um servidor TCP com asyncio.start_server",
+      "Criar uma API com FastAPI e entender rotas async e sync",
+      "Usar um driver assíncrono de banco (asyncpg ou SQLAlchemy async)",
+      "Gerenciar pools de conexão em código async",
+      "Implementar streaming de respostas (SSE e WebSockets)",
+      "Ativar o modo de depuração do asyncio e detectar corrotinas nunca aguardadas",
+      "Detectar chamadas bloqueantes dentro do loop",
+      "Usar uvloop e medir o ganho",
+      "Conhecer as alternativas Trio e AnyIO",
+      "Testar código async com pytest-asyncio",
+      "Construir um chat com WebSockets e vários clientes"
+     ]
+    },
+    {
+     "name": "Concorrência em JavaScript e Java",
+     "items": [
+      "Revisar o event loop e as microtarefas do JavaScript",
+      "Usar Promise.all e Promise.allSettled com limites de concorrência",
+      "Usar Web Workers e worker_threads do Node.js",
+      "Entender SharedArrayBuffer e Atomics",
+      "Revisar ExecutorService e CompletableFuture em Java",
+      "Usar virtual threads do Java 21+",
+      "Entender a concorrência estruturada em Java",
+      "Entender as corrotinas de Kotlin",
+      "Comparar o modelo de cada linguagem em uma tabela",
+      "Implementar o mesmo problema em Python, JavaScript e Java",
+      "Escrever as diferenças de custo e de ergonomia que observou"
+     ]
+    },
+    {
+     "name": "Concorrência em Go: Goroutines e Canais",
+     "items": [
+      "Fazer o A Tour of Go, incluindo a parte de concorrência",
+      "Criar goroutines e entender o escalonador (GMP)",
+      "Usar canais com e sem buffer",
+      "Usar select, timeouts e o padrão de cancelamento",
+      "Usar sync.WaitGroup, Mutex e RWMutex",
+      "Usar context para cancelamento e prazos",
+      "Usar errgroup para concorrência com tratamento de erros",
+      "Implementar o pipeline, o fan-out e o fan-in com canais",
+      "Detectar condições de corrida com go test -race",
+      "Evitar o vazamento de goroutines",
+      "Reimplementar o crawler em Go e comparar o desempenho"
+     ]
+    },
+    {
+     "name": "Modelo de Atores, Mensagens e Concorrência Distribuída",
+     "items": [
+      "Entender o modelo de atores e o isolamento de estado",
+      "Conhecer o Erlang/Elixir e a filosofia 'let it crash'",
+      "Conhecer o Akka e o Orleans",
+      "Implementar um ator simples em Python com filas",
+      "Comparar atores, CSP e memória compartilhada",
+      "Entender supervisão e tolerância a falhas",
+      "Entender a diferença entre concorrência local e distribuída",
+      "Conhecer o Ray para computação distribuída em Python",
+      "Conhecer o Temporal para fluxos de trabalho duráveis",
+      "Implementar um sistema de ator para um carrinho de compras",
+      "Anotar temas para o Cartão 33"
+     ]
+    },
+    {
+     "name": "Programação Reativa e Fluxos de Dados",
+     "items": [
+      "Entender fluxos observáveis e programação reativa",
+      "Entender contrapressão em fluxos",
+      "Usar o RxJS e seus operadores principais",
+      "Conhecer o Reactor, o RxJava e o Kotlin Flow",
+      "Usar geradores assíncronos como fluxos em Python",
+      "Entender o padrão de eventos e streams no Node.js",
+      "Processar dados em tempo real com janelas e agregações",
+      "Comparar programação reativa com async/await",
+      "Entender quando a programação reativa compensa",
+      "Construir um painel em tempo real com fluxos de eventos",
+      "Testar o comportamento do fluxo com tempo virtual"
+     ]
+    },
+    {
+     "name": "Modelos de Memória e Corretude",
+     "items": [
+      "Entender reordenação de instruções e o modelo de memória",
+      "Entender a relação happens-before",
+      "Entender barreiras de memória e consistência sequencial",
+      "Ler o modelo de memória do Go e do Java",
+      "Entender o problema da verificação dupla de bloqueio (double-checked locking)",
+      "Entender o problema ABA",
+      "Entender operações atômicas com ordenação (acquire e release)",
+      "Conhecer a segurança de concorrência do Rust (Send e Sync)",
+      "Usar o ThreadSanitizer em um programa em C ou Go",
+      "Resolver 5 exercícios de raciocínio sobre corridas de dados",
+      "Escrever um guia pessoal de regras para código concorrente seguro"
+     ]
+    },
+    {
+     "name": "Rust e Segurança em Concorrência (Introdução)",
+     "items": [
+      "Instalar o Rust e fazer o 'The Rust Book' até o capítulo de ownership",
+      "Entender propriedade, empréstimos e tempo de vida",
+      "Entender como o compilador impede corridas de dados",
+      "Usar threads com std::thread e canais mpsc",
+      "Usar Arc e Mutex",
+      "Usar async com Tokio de forma introdutória",
+      "Comparar o modelo de Rust com o de Go",
+      "Fazer 10 exercícios do Rustlings",
+      "Implementar o pipeline do crawler em Rust (versão simples)",
+      "Registrar a curva de aprendizado e o que achou diferente",
+      "Decidir se continua com Rust como linguagem de sistemas"
+     ]
+    },
+    {
+     "name": "Desempenho, Perfis e Escalabilidade Concorrente",
+     "items": [
+      "Definir métricas: vazão, latência (p50, p95 e p99) e utilização",
+      "Usar o cProfile e o py-spy em programas concorrentes",
+      "Usar o pprof do Go e o async-profiler do Java",
+      "Entender a contenção de locks e como medi-la",
+      "Entender o falso compartilhamento de cache (false sharing)",
+      "Dimensionar pools de threads e de conexões (lei de Little)",
+      "Entender a contrapressão e o descarte de carga (load shedding)",
+      "Testar a escalabilidade com 1, 2, 4 e 8 workers",
+      "Plotar as curvas de speedup e comparar com a teoria",
+      "Escrever um relatório de desempenho",
+      "Aplicar as melhorias e medir de novo"
+     ]
+    },
+    {
+     "name": "Testes e Depuração de Código Concorrente",
+     "items": [
+      "Escrever testes que forçam intercalações específicas",
+      "Usar testes de estresse com muitas repetições",
+      "Usar o pytest-repeat ou o flag -count do Go",
+      "Usar o go test -race e o ThreadSanitizer no CI",
+      "Usar o Hypothesis para testes de propriedades em estruturas concorrentes",
+      "Conhecer a verificação de modelos (TLA+ e Jepsen) de forma introdutória",
+      "Registrar o log com identificadores de tarefa e de thread",
+      "Depurar deadlocks com despejos de pilha (faulthandler, jstack e pprof)",
+      "Reproduzir bugs de corrida com atrasos injetados",
+      "Criar um catálogo dos bugs de concorrência que encontrou",
+      "Escrever um checklist de revisão de código concorrente"
+     ]
+    },
+    {
+     "name": "Projeto Final: Sistema Concorrente de Alto Desempenho",
+     "items": [
+      "Escolher o projeto: crawler, servidor de chat, processador de arquivos ou fila de tarefas",
+      "Definir os requisitos de vazão e de latência",
+      "Implementar a versão sequencial de referência",
+      "Implementar a versão com asyncio (ou threads) e a versão com processos",
+      "Implementar a versão em Go para comparação",
+      "Aplicar contrapressão, timeouts e cancelamento",
+      "Escrever testes de estresse e rodar os detectores de corrida",
+      "Fazer perfis e identificar os gargalos",
+      "Plotar a comparação de desempenho entre as versões",
+      "Escrever o relatório com decisões, medições e lições aprendidas",
+      "Publicar no GitHub com README e adicionar ao portfólio"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "🟠 FASE 3 | AVANÇADO (19–28)",
+   "name": "26 · Desenvolvimento Mobile (Opcional)",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão (opcional, para quem quer atuar em aplicativos) ensina a construir aplicativos móveis. Cobre o ecossistema mobile (Android, iOS e multiplataforma), o ciclo de vida dos aplicativos, interfaces declarativas e navegação, estado e arquitetura (MVVM, Clean Architecture), persistência local, consumo de APIs, autenticação, notificações push, mídia, localização e sensores, desempenho e bateria, testes, segurança, publicação nas lojas (Google Play e App Store), CI/CD mobile, acessibilidade e aplicativos com IA no dispositivo. A trilha principal usa React Native com TypeScript (aproveitando os Cartões 07 e 12). Ao longo do cartão há comparações com Flutter e com Kotlin/Jetpack Compose e Swift/SwiftUI nativos.",
+    "",
+    "**Fase:** 🟠 Avançado · **Pré-requisitos:** Cartões 07 (JS/TS), 12 (Frontend) e 13 (Backend). Opcional: pode ser adiado para depois da Fase 4.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O celular é o principal computador de bilhões de pessoas, e muitos produtos são \"mobile first\".",
+    "- A mesma base React/TypeScript permite criar aplicativos para iOS e Android.",
+    "- Aprender mobile ensina restrições reais: bateria, rede instável, telas variadas e ciclo de vida.",
+    "- Publicar um aplicativo nas lojas é um forte diferencial de portfólio.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Android e iOS dominam o mercado, e há vagas nativas (Kotlin e Swift) e multiplataforma (React Native e Flutter).",
+    "- Flutter e React Native estão entre os frameworks multiplataforma mais usados segundo as pesquisas do Stack Overflow e da JetBrains.",
+    "- Kotlin Multiplatform e Compose Multiplatform ganham espaço para compartilhar lógica entre plataformas.",
+    "- IA no dispositivo (modelos locais, ML Kit, Core ML, Apple Intelligence) abre novas oportunidades.",
+    "- Lojas exigem políticas de privacidade, acessibilidade e novas versões de SDK, o que demanda manutenção contínua.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Criar aplicativos multiplataforma com React Native, Expo e TypeScript, com navegação e estado.",
+    "- Aplicar arquitetura (MVVM e camadas), persistência local e sincronização com APIs.",
+    "- Implementar autenticação, notificações push, câmera, localização e permissões.",
+    "- Otimizar desempenho, consumo de bateria e uso de rede.",
+    "- Escrever testes e configurar CI/CD para builds e publicação.",
+    "- Publicar aplicativos na Google Play e na App Store seguindo as políticas.",
+    "- Entender as diferenças entre desenvolvimento nativo, Flutter e React Native.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Documentação oficial**",
+    "- React Native (reactnative.dev) e Expo (docs.expo.dev).",
+    "- Android Developers (developer.android.com), com os cursos Android Basics with Compose.",
+    "- Apple Developer, incluindo os tutoriais SwiftUI e o curso 100 Days of SwiftUI (Paul Hudson).",
+    "- Flutter (flutter.dev) e Dart (dart.dev).",
+    "",
+    "**Livros**",
+    "- *Learning React Native*, de Bonnie Eisenman.",
+    "- *Kotlin in Action*, de Dmitry Jemerov e Svetlana Isakova.",
+    "- *Flutter in Action*, de Eric Windmill.",
+    "- *Clean Architecture for Mobile* e a documentação Guide to App Architecture, do Android.",
+    "",
+    "**Cursos e comunidade**",
+    "- Cursos de React Native da Rocketseat e da Udemy (Maximilian Schwarzmüller).",
+    "- Curso de Flutter de Angela Yu e canais Flutter Brasil.",
+    "- Philipp Lackner (Kotlin e Compose) e Sean Allen (Swift).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Comece com um stack apenas (Expo e TypeScript). Aprender nativo, Flutter e React Native ao mesmo tempo dispersa.",
+    "- Teste em dispositivos reais e em redes ruins. O simulador esconde muitos problemas.",
+    "- Considere o modo offline desde o começo: sincronização é a parte difícil.",
+    "- Peça permissões no momento de uso e explique o motivo. Isso afeta aprovação nas lojas e confiança.",
+    "- Cuidado com a política de privacidade e a declaração de dados nas lojas: rejeições são comuns.",
+    "- Acompanhe os prazos de atualização do SDK exigidos pelas lojas."
+   ],
+   "checklists": [
+    {
+     "name": "Panorama do Desenvolvimento Mobile",
+     "items": [
+      "Comparar desenvolvimento nativo, multiplataforma e web (PWA)",
+      "Conhecer o ecossistema Android (Kotlin e Jetpack Compose)",
+      "Conhecer o ecossistema iOS (Swift e SwiftUI)",
+      "Conhecer React Native, Flutter e Kotlin Multiplatform e seus trade-offs",
+      "Entender as diferenças de interface e de guias (Material Design 3 e Apple HIG)",
+      "Entender o ciclo de vida dos aplicativos móveis",
+      "Entender o modelo de distribuição pelas lojas",
+      "Escolher a trilha principal (React Native com Expo e TypeScript)",
+      "Criar o repositório estudos-mobile",
+      "Definir o aplicativo que será construído ao longo do cartão",
+      "Escrever os requisitos básicos do aplicativo"
+     ]
+    },
+    {
+     "name": "Ambiente e Primeiro Aplicativo com Expo",
+     "items": [
+      "Instalar o Node.js, o Android Studio (emulador) e o Xcode (se tiver macOS)",
+      "Criar um projeto com Expo e TypeScript",
+      "Executar no emulador e em um dispositivo real com o Expo Go",
+      "Entender a estrutura do projeto e o roteador de arquivos (Expo Router)",
+      "Entender o fluxo Metro bundler, recarregamento rápido e depuração",
+      "Usar o React Native DevTools",
+      "Entender o Expo Go, os development builds e o prebuild",
+      "Configurar ESLint, Prettier e verificação de tipos",
+      "Criar a primeira tela com texto, imagem e botão",
+      "Fazer o tutorial oficial do React Native ou do Expo",
+      "Publicar o primeiro build interno de teste"
+     ]
+    },
+    {
+     "name": "Componentes, Estilos e Layout em React Native",
+     "items": [
+      "Usar View, Text, Image, ScrollView e Pressable",
+      "Usar FlatList e SectionList e entender a virtualização",
+      "Estilizar com StyleSheet e entender as diferenças em relação ao CSS",
+      "Usar Flexbox no React Native",
+      "Criar layouts responsivos com Dimensions e useWindowDimensions",
+      "Tratar áreas seguras (safe area) e o teclado",
+      "Usar Platform e comportamentos específicos de plataforma",
+      "Implementar temas claro e escuro",
+      "Usar bibliotecas de estilo (NativeWind, Tamagui ou Restyle)",
+      "Criar uma biblioteca mínima de componentes",
+      "Recriar uma tela de um aplicativo conhecido"
+     ]
+    },
+    {
+     "name": "Navegação e Ciclo de Vida",
+     "items": [
+      "Usar o Expo Router ou o React Navigation",
+      "Criar navegação em pilha, em abas e em gaveta (drawer)",
+      "Passar parâmetros entre telas",
+      "Implementar links profundos (deep links) e links universais",
+      "Proteger rotas que exigem login",
+      "Tratar o botão voltar no Android e os gestos no iOS",
+      "Entender o ciclo de vida do aplicativo (primeiro e segundo plano)",
+      "Usar AppState e eventos de ciclo de vida",
+      "Restaurar o estado da navegação",
+      "Implementar telas de onboarding",
+      "Testar todos os caminhos de navegação do aplicativo"
+     ]
+    },
+    {
+     "name": "Estado, Arquitetura e Organização",
+     "items": [
+      "Classificar o estado: local, global, do servidor e persistido",
+      "Usar Zustand ou Redux Toolkit para o estado global",
+      "Usar o TanStack Query para o estado do servidor",
+      "Aplicar a arquitetura MVVM e camadas (UI, domínio e dados)",
+      "Organizar as pastas por funcionalidade",
+      "Injetar dependências e isolar a camada de dados",
+      "Usar formulários com React Hook Form e Zod",
+      "Tratar erros e estados de carregamento de forma consistente",
+      "Ler o guia de arquitetura do Android (Guide to App Architecture)",
+      "Comparar com a arquitetura de Flutter (Riverpod ou BLoC)",
+      "Escrever um ADR da arquitetura do aplicativo"
+     ]
+    },
+    {
+     "name": "Persistência Local e Modo Offline",
+     "items": [
+      "Usar AsyncStorage ou MMKV para dados simples",
+      "Usar o SecureStore (Keychain e Keystore) para dados sensíveis",
+      "Usar o SQLite (expo-sqlite) com migrações",
+      "Conhecer o WatermelonDB, o Realm e o Drizzle ORM",
+      "Projetar a estratégia offline-first",
+      "Implementar a fila de operações pendentes e a sincronização",
+      "Resolver conflitos de sincronização (última escrita e mesclagem)",
+      "Detectar o estado da rede com NetInfo",
+      "Implementar o cache de imagens e de respostas de API",
+      "Testar o aplicativo no modo avião",
+      "Documentar a política de sincronização"
+     ]
+    },
+    {
+     "name": "Consumo de APIs, Autenticação e Segurança",
+     "items": [
+      "Consumir uma API REST com tratamento de erros e novas tentativas",
+      "Gerenciar tokens de acesso e de renovação com armazenamento seguro",
+      "Implementar o login com OAuth 2.0 e PKCE (expo-auth-session)",
+      "Implementar o login social (Google e Apple)",
+      "Implementar a biometria (Face ID e impressão digital)",
+      "Usar certificate pinning e entender seus riscos",
+      "Ofuscar o código e entender os limites de proteger segredos no aplicativo",
+      "Não embutir chaves secretas no aplicativo",
+      "Estudar o OWASP Mobile Top 10 e o MASVS",
+      "Auditar o aplicativo com o MobSF",
+      "Corrigir os achados de segurança"
+     ]
+    },
+    {
+     "name": "Recursos do Dispositivo: Câmera, Localização e Sensores",
+     "items": [
+      "Pedir e gerenciar permissões no momento certo",
+      "Usar a câmera e a galeria (expo-camera e expo-image-picker)",
+      "Gravar e reproduzir áudio e vídeo",
+      "Usar a localização com GPS e geofencing",
+      "Exibir mapas (react-native-maps ou MapLibre)",
+      "Usar sensores: acelerômetro, giroscópio e bússola",
+      "Usar o sistema de arquivos e o compartilhamento de arquivos",
+      "Ler códigos QR e de barras",
+      "Usar contatos e calendário com a permissão do usuário",
+      "Tratar a negação de permissões com elegância",
+      "Construir uma funcionalidade que combine câmera e localização"
+     ]
+    },
+    {
+     "name": "Notificações, Tarefas em Segundo Plano e Tempo Real",
+     "items": [
+      "Entender notificações locais e remotas (push)",
+      "Configurar o FCM (Firebase Cloud Messaging) e o APNs",
+      "Usar o Expo Notifications e enviar push pelo servidor",
+      "Tratar toques em notificações e links profundos",
+      "Implementar canais de notificação no Android",
+      "Usar tarefas em segundo plano (BackgroundFetch e TaskManager) e suas restrições",
+      "Implementar WebSockets e atualizações em tempo real",
+      "Entender as restrições de bateria e de segundo plano de cada sistema",
+      "Respeitar as preferências de notificação do usuário",
+      "Medir a taxa de entrega e de abertura",
+      "Implementar um fluxo completo de notificação no aplicativo"
+     ]
+    },
+    {
+     "name": "Desempenho, Bateria e Experiência do Usuário",
+     "items": [
+      "Medir o desempenho com o React Native Performance Monitor e o Flipper (ou DevTools)",
+      "Otimizar listas longas com FlatList e FlashList",
+      "Evitar renderizações desnecessárias",
+      "Entender a nova arquitetura do React Native (Fabric e JSI)",
+      "Usar o Hermes e entender o tempo de inicialização",
+      "Otimizar o tamanho do aplicativo (bundle e imagens)",
+      "Reduzir o consumo de rede e de bateria",
+      "Usar animações performáticas com Reanimated",
+      "Medir o tempo de inicialização e a taxa de quadros",
+      "Testar em dispositivos modestos",
+      "Fazer um relatório de otimizações e dos ganhos medidos"
+     ]
+    },
+    {
+     "name": "Testes de Aplicativos Móveis",
+     "items": [
+      "Escrever testes de componentes com Jest e React Native Testing Library",
+      "Simular módulos nativos nos testes",
+      "Escrever testes de ponta a ponta com Maestro ou Detox",
+      "Testar em vários tamanhos de tela e versões de sistema",
+      "Usar o Firebase Test Lab ou o BrowserStack",
+      "Testar acessibilidade (VoiceOver e TalkBack)",
+      "Testar cenários de rede ruim e de falta de memória",
+      "Testar atualizações e migrações de dados locais",
+      "Medir a cobertura e rodar no CI",
+      "Organizar um plano de testes de lançamento",
+      "Criar um roteiro de testes manuais para cada versão"
+     ]
+    },
+    {
+     "name": "Acessibilidade, Internacionalização e Design Mobile",
+     "items": [
+      "Aplicar os guias de acessibilidade móvel (WCAG, Android e iOS)",
+      "Usar accessibilityLabel, accessibilityRole e accessibilityState",
+      "Suportar o tamanho de fonte dinâmico",
+      "Garantir alvos de toque de pelo menos 44 por 44 pontos",
+      "Suportar o modo escuro e o alto contraste",
+      "Internacionalizar o aplicativo (i18next e expo-localization)",
+      "Suportar idiomas da direita para a esquerda",
+      "Formatar datas, números e moedas por região",
+      "Seguir as guias do Material Design 3 e do Apple HIG",
+      "Testar o aplicativo com um leitor de tela",
+      "Corrigir os problemas de acessibilidade encontrados"
+     ]
+    },
+    {
+     "name": "Build, CI/CD e Publicação nas Lojas",
+     "items": [
+      "Entender assinatura de aplicativos, certificados e perfis de provisionamento",
+      "Usar o EAS Build e o EAS Submit do Expo",
+      "Configurar variantes (desenvolvimento, homologação e produção)",
+      "Criar contas de desenvolvedor na Google Play e na Apple Developer",
+      "Distribuir builds de teste (TestFlight e testes internos da Google Play)",
+      "Preparar os materiais da loja: ícones, capturas de tela e descrição",
+      "Escrever a política de privacidade e preencher a declaração de dados",
+      "Entender as políticas das lojas e as causas comuns de rejeição",
+      "Configurar o CI/CD com GitHub Actions ou EAS Workflows",
+      "Usar atualizações por ar (OTA) com o EAS Update",
+      "Publicar a primeira versão do aplicativo"
+     ]
+    },
+    {
+     "name": "Nativo e Alternativas: Kotlin, Swift e Flutter",
+     "items": [
+      "Fazer o primeiro aplicativo com Kotlin e Jetpack Compose",
+      "Entender o ciclo de vida de uma Activity e o ViewModel",
+      "Fazer o primeiro aplicativo com Swift e SwiftUI",
+      "Entender o ciclo de vida de uma View no SwiftUI",
+      "Fazer o primeiro aplicativo com Flutter e Dart",
+      "Entender o motor de renderização do Flutter",
+      "Conhecer o Kotlin Multiplatform e o Compose Multiplatform",
+      "Escrever módulos nativos para o React Native (Expo Modules)",
+      "Comparar o mesmo aplicativo nas três abordagens",
+      "Escrever os critérios para escolher cada abordagem",
+      "Decidir se vai se aprofundar em alguma delas"
+     ]
+    },
+    {
+     "name": "IA no Dispositivo e Recursos Avançados",
+     "items": [
+      "Entender a diferença entre IA no dispositivo e IA na nuvem",
+      "Usar o ML Kit e o Core ML para tarefas prontas (texto, rostos e códigos)",
+      "Executar um modelo leve com TensorFlow Lite ou ExecuTorch",
+      "Integrar um LLM por API com respostas em streaming",
+      "Projetar interfaces de chat móveis",
+      "Entender a privacidade ao enviar dados do dispositivo para modelos",
+      "Conhecer modelos pequenos executados localmente (Gemma e Phi)",
+      "Usar reconhecimento de voz e síntese de voz",
+      "Conhecer a computação com Widgets, Live Activities e extensões",
+      "Implementar uma funcionalidade de IA no aplicativo",
+      "Medir o custo e a latência da funcionalidade"
+     ]
+    },
+    {
+     "name": "Projeto Final: Aplicativo Publicado",
+     "items": [
+      "Escolher o aplicativo: finanças pessoais, hábitos, receitas, treinos ou diário",
+      "Escrever os requisitos e desenhar as telas no Figma",
+      "Implementar a navegação, o estado e a persistência offline",
+      "Integrar com uma API própria (do Cartão 13) com autenticação",
+      "Implementar notificações e pelo menos um recurso do dispositivo",
+      "Garantir acessibilidade e internacionalização",
+      "Escrever testes de componentes e de ponta a ponta",
+      "Configurar o CI/CD com builds automáticos",
+      "Auditar a segurança com o MobSF",
+      "Publicar em teste interno na Google Play e no TestFlight",
+      "Escrever o README com capturas de tela e a política de privacidade",
+      "Adicionar ao portfólio com link do repositório e vídeo de demonstração"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "🟠 FASE 3 | AVANÇADO (19–28)",
+   "name": "27 · Engenharia de Dados",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão forma o engenheiro de dados: quem constrói e mantém os sistemas que coletam, armazenam, transformam e entregam dados confiáveis para análise e IA. Cobre o ciclo de vida da engenharia de dados, modelagem dimensional, ETL e ELT, ingestão em lote e em tempo real, Apache Spark e processamento distribuído, data lakes, data warehouses e lakehouses (Parquet, Delta e Iceberg), orquestração com Airflow, transformação com dbt, streaming com Kafka, qualidade e governança de dados, catálogo e linhagem, plataformas em nuvem, DataOps e custos, e dados para ML e IA (feature stores e dados para RAG). A prática usa Python, SQL, DuckDB, Spark, dbt, Airflow e Kafka, culminando em uma plataforma de dados de ponta a ponta.",
+    "",
+    "**Fase:** 🟠 Avançado · **Pré-requisitos:** Cartões 04 (Python), 11 (SQL), 21 (NoSQL) e 22 (DevOps). Recomendado: 23 (Cloud).",
+    "",
+    "## 🎯 Por que estudar",
+    "- Análises e modelos de IA só valem tanto quanto a qualidade dos dados que os alimentam.",
+    "- Dados crescem sem parar e exigem arquiteturas distribuídas, confiáveis e de custo controlado.",
+    "- A engenharia de dados é a ponte entre o software, o negócio e a ciência de dados.",
+    "- É uma das carreiras com maior crescimento, com forte conexão com IA e analytics.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Engenheiro de Dados está entre os cargos de tecnologia mais procurados, e o Brasil tem vagas em bancos, varejo e startups.",
+    "- Stack moderna: SQL, Python, dbt, Airflow, Spark, Kafka, Snowflake, BigQuery, Databricks e formatos abertos (Iceberg e Delta).",
+    "- Lakehouses e formatos de tabela abertos reduziram a dependência de fornecedores.",
+    "- RAG e IA generativa aumentaram a demanda por pipelines de dados não estruturados e de qualidade.",
+    "- Certificações valorizadas: Databricks Data Engineer, Google Professional Data Engineer, AWS Data Engineer e Snowflake SnowPro.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Modelar dados com abordagens dimensionais (star schema) e de lakehouse (camadas medalhão).",
+    "- Construir pipelines de ETL e ELT confiáveis, idempotentes e testados.",
+    "- Orquestrar fluxos com Airflow e transformar dados com dbt.",
+    "- Processar grandes volumes com Spark e dados em tempo real com Kafka.",
+    "- Operar data lakes e lakehouses com Parquet, Delta ou Iceberg.",
+    "- Garantir qualidade, observabilidade, linhagem e governança dos dados.",
+    "- Controlar custos e aplicar DataOps (CI/CD para dados).",
+    "- Preparar dados para ML e para aplicações de IA generativa.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *Fundamentals of Data Engineering*, de Joe Reis e Matt Housley.",
+    "- *Designing Data-Intensive Applications*, de Martin Kleppmann.",
+    "- *The Data Warehouse Toolkit*, de Ralph Kimball e Margy Ross.",
+    "- *Data Pipelines Pocket Reference*, de James Densmore.",
+    "- *Spark: The Definitive Guide*, de Bill Chambers e Matei Zaharia.",
+    "- *Data Pipelines with Apache Airflow*, de Bas Harenslak e Julian de Ruiter.",
+    "- *Data Management at Scale*, de Piethein Strengholt.",
+    "",
+    "**Cursos e documentação**",
+    "- Data Engineering Zoomcamp, da DataTalks.Club (gratuito).",
+    "- DeepLearning.AI Data Engineering Professional Certificate (Coursera).",
+    "- Documentação de Airflow, dbt (dbt Learn), Spark, Kafka e Iceberg.",
+    "- Curso Databricks Academy (gratuito) e Google Cloud Skills Boost.",
+    "",
+    "**Comunidade**",
+    "- Blog e newsletter Seattle Data Guy, Data Engineering Weekly e Joe Reis.",
+    "- Comunidades brasileiras de dados e eventos como o Data Hackers.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Domine SQL e Python primeiro. A maioria dos problemas de dados se resolve com SQL bem escrito.",
+    "- Pipelines devem ser idempotentes: rodar duas vezes não pode duplicar nem corromper dados.",
+    "- Dados ruins entram em produção silenciosamente. Teste e monitore a qualidade o tempo todo.",
+    "- Não use Spark ou Kafka onde um DuckDB ou um cron resolvem. Complexidade custa caro.",
+    "- Documente o significado dos dados (contratos e dicionário). Muitos problemas são de definição, não de código.",
+    "- Cuidado com custos em nuvem: consultas sem partição e dados duplicados explodem a fatura.",
+    "- Trate dados pessoais com LGPD desde a ingestão (minimização, mascaramento e controle de acesso)."
+   ],
+   "checklists": [
+    {
+     "name": "Fundamentos de Engenharia de Dados",
+     "items": [
+      "Entender o ciclo de vida da engenharia de dados (geração, ingestão, armazenamento, transformação e serviço)",
+      "Entender as correntes subjacentes: segurança, gestão de dados, DataOps, arquitetura e orquestração",
+      "Diferenciar engenheiro de dados, analista, cientista de dados e engenheiro de ML",
+      "Entender dados estruturados, semiestruturados e não estruturados",
+      "Entender OLTP, OLAP, lote e streaming",
+      "Ler os capítulos iniciais de Fundamentals of Data Engineering",
+      "Conhecer a stack de dados moderna",
+      "Entender o custo e os trade-offs de cada etapa",
+      "Mapear o fluxo de dados de um sistema que você conhece",
+      "Criar o repositório estudos-dados",
+      "Escolher o domínio dos dados usados ao longo do cartão (por exemplo, vendas de um e-commerce)"
+     ]
+    },
+    {
+     "name": "SQL Analítico e Python para Dados",
+     "items": [
+      "Revisar CTEs e funções de janela do Cartão 11",
+      "Escrever consultas analíticas complexas (coortes, retenção e funil)",
+      "Usar pandas e entender seus limites de memória",
+      "Usar Polars e comparar o desempenho com o pandas",
+      "Usar o DuckDB para consultar arquivos CSV e Parquet",
+      "Entender o armazenamento colunar e a compressão",
+      "Ler e gravar Parquet com PyArrow",
+      "Usar tipos de dados e esquemas corretamente",
+      "Tratar fusos horários, nulos e codificações",
+      "Resolver 20 problemas de SQL analítico",
+      "Analisar um conjunto de dados de 10 milhões de linhas em uma máquina local"
+     ]
+    },
+    {
+     "name": "Modelagem de Dados Analíticos",
+     "items": [
+      "Entender o modelo dimensional de Kimball (fatos e dimensões)",
+      "Projetar um esquema estrela (star schema)",
+      "Entender a granularidade da tabela de fatos",
+      "Entender dimensões que mudam lentamente (SCD tipos 1, 2 e 3)",
+      "Entender chaves substitutas e chaves de negócio",
+      "Comparar Kimball, Inmon e Data Vault",
+      "Entender tabelas largas e one big table (OBT)",
+      "Modelar as camadas bronze, prata e ouro (arquitetura medalhão)",
+      "Modelar o esquema estrela do domínio escolhido",
+      "Implementar o modelo em DuckDB ou PostgreSQL",
+      "Escrever o dicionário de dados do modelo"
+     ]
+    },
+    {
+     "name": "Ingestão de Dados em Lote",
+     "items": [
+      "Extrair dados de APIs com paginação, limites e novas tentativas",
+      "Extrair dados de bancos relacionais (cargas completas e incrementais)",
+      "Extrair dados de arquivos (CSV, JSON, Excel e Parquet)",
+      "Implementar a ingestão incremental com marcas d'água (watermarks)",
+      "Implementar a captura de mudanças de dados (CDC) de forma introdutória",
+      "Garantir a idempotência das cargas",
+      "Tratar a evolução de esquemas",
+      "Usar ferramentas de ingestão: dlt, Airbyte e Fivetran",
+      "Armazenar os dados brutos de forma imutável",
+      "Registrar metadados da carga (origem, hora e linhas)",
+      "Construir um extrator de uma API pública para a camada bronze"
+     ]
+    },
+    {
+     "name": "ETL, ELT e Transformação com dbt",
+     "items": [
+      "Comparar ETL e ELT e quando usar cada um",
+      "Instalar o dbt Core com DuckDB ou PostgreSQL",
+      "Criar modelos, fontes e referências (ref e source)",
+      "Usar materializações: view, table, incremental e snapshot",
+      "Usar Jinja e macros",
+      "Escrever testes de dados (únicos, não nulos, relacionamentos e valores aceitos)",
+      "Documentar os modelos e gerar o site de documentação do dbt",
+      "Organizar o projeto em camadas (staging, intermediate e marts)",
+      "Usar pacotes do dbt (dbt_utils)",
+      "Executar o dbt no CI",
+      "Transformar os dados do domínio escolhido até o esquema estrela"
+     ]
+    },
+    {
+     "name": "Orquestração com Apache Airflow",
+     "items": [
+      "Entender DAGs, tarefas, operadores e dependências",
+      "Instalar o Airflow com Docker Compose",
+      "Escrever o primeiro DAG com a API TaskFlow",
+      "Usar agendamentos, preenchimento retroativo (backfill) e catchup",
+      "Passar dados entre tarefas com XCom (e conhecer seus limites)",
+      "Usar sensores, ramificações e grupos de tarefas",
+      "Configurar tentativas, tempo limite e alertas",
+      "Usar conexões e variáveis com segredos",
+      "Conhecer o Dagster e o Prefect e compará-los com o Airflow",
+      "Integrar o dbt ao Airflow",
+      "Orquestrar o pipeline completo de ingestão e transformação"
+     ]
+    },
+    {
+     "name": "Processamento Distribuído com Apache Spark",
+     "items": [
+      "Entender o MapReduce e o motivo do Spark",
+      "Entender a arquitetura do Spark (driver, executors e cluster manager)",
+      "Instalar o PySpark e usar DataFrames",
+      "Entender transformações, ações e avaliação preguiçosa",
+      "Usar o Spark SQL",
+      "Entender particionamento, embaralhamento (shuffle) e junções distribuídas",
+      "Resolver o desbalanceamento de dados (skew) com salting",
+      "Usar a UI do Spark e interpretar os planos de execução",
+      "Entender o Catalyst e o Tungsten",
+      "Processar 10 GB ou mais de dados e otimizar o desempenho",
+      "Comparar o Spark com o DuckDB e o Polars em tamanhos diferentes de dados"
+     ]
+    },
+    {
+     "name": "Data Lakes, Data Warehouses e Lakehouses",
+     "items": [
+      "Comparar data lake, data warehouse e lakehouse",
+      "Entender os formatos de arquivo: CSV, JSON, Avro, Parquet e ORC",
+      "Entender os formatos de tabela abertos: Delta Lake, Apache Iceberg e Hudi",
+      "Entender transações ACID, viagem no tempo e evolução de esquema nesses formatos",
+      "Entender particionamento e clustering para desempenho e custo",
+      "Usar o Delta Lake ou o Iceberg com Spark ou DuckDB",
+      "Conhecer data warehouses em nuvem: BigQuery, Snowflake, Redshift e Databricks SQL",
+      "Entender a separação entre armazenamento e computação",
+      "Estimar custos de consultas e de armazenamento",
+      "Comparar duas plataformas em um mesmo conjunto de dados",
+      "Escrever um ADR escolhendo a arquitetura de armazenamento"
+     ]
+    },
+    {
+     "name": "Streaming e Dados em Tempo Real",
+     "items": [
+      "Entender eventos, tópicos, partições e consumidores no Kafka",
+      "Subir o Kafka com Docker (modo KRaft)",
+      "Produzir e consumir mensagens com Python",
+      "Entender grupos de consumidores, offsets e a entrega pelo menos uma vez",
+      "Usar o Schema Registry com Avro ou Protobuf",
+      "Processar fluxos com Spark Structured Streaming ou Flink",
+      "Entender janelas, marcas d'água e dados atrasados",
+      "Conhecer o Kafka Connect e o Debezium para CDC",
+      "Comparar o Kafka com Kinesis, Pub/Sub e Redpanda",
+      "Entender a arquitetura Lambda e Kappa",
+      "Construir um pipeline de streaming que agrega eventos por janela"
+     ]
+    },
+    {
+     "name": "Qualidade e Observabilidade de Dados",
+     "items": [
+      "Entender as dimensões da qualidade de dados (completude, validade, unicidade e atualidade)",
+      "Escrever expectativas com Great Expectations ou Soda",
+      "Usar os testes do dbt e a Pandera",
+      "Implementar contratos de dados entre produtores e consumidores",
+      "Detectar anomalias de volume e de distribuição",
+      "Monitorar a atualidade (freshness) das tabelas",
+      "Configurar alertas acionáveis e donos de dados",
+      "Entender a observabilidade de dados (Monte Carlo e Elementary)",
+      "Registrar a linhagem de dados com o OpenLineage",
+      "Criar um painel de qualidade dos dados",
+      "Simular um incidente de dados e escrever o postmortem"
+     ]
+    },
+    {
+     "name": "Governança, Catálogo, Segurança e LGPD",
+     "items": [
+      "Entender governança de dados e os papéis (dono, curador e custodiante)",
+      "Entender catálogos e metadados (DataHub e OpenMetadata)",
+      "Documentar os ativos de dados e a linhagem",
+      "Classificar dados sensíveis e pessoais",
+      "Aplicar mascaramento, tokenização e pseudonimização",
+      "Aplicar o controle de acesso por papéis e por coluna e linha",
+      "Aplicar a LGPD: bases legais, retenção e direito ao esquecimento",
+      "Implementar a eliminação de dados pessoais em lakehouses",
+      "Entender o conceito de data mesh e de produtos de dados",
+      "Escrever um contrato de dado e a política de retenção",
+      "Fazer um inventário de dados do domínio escolhido"
+     ]
+    },
+    {
+     "name": "Plataformas em Nuvem e Infraestrutura de Dados",
+     "items": [
+      "Escolher uma nuvem para os dados (AWS, GCP ou Azure)",
+      "Usar o S3 (ou o GCS) como data lake com particionamento",
+      "Usar o Athena ou o BigQuery para consultas sob demanda",
+      "Usar serviços gerenciados de ETL (Glue, Dataflow e Data Factory)",
+      "Usar o Databricks Community Edition",
+      "Provisionar a infraestrutura de dados com Terraform",
+      "Configurar o IAM com o menor privilégio para os pipelines",
+      "Usar o Docker Compose para a stack de dados local",
+      "Entender o custo de cada serviço e configurar alertas",
+      "Implantar o pipeline em um ambiente de nuvem",
+      "Documentar a arquitetura com diagramas"
+     ]
+    },
+    {
+     "name": "DataOps: CI/CD, Testes e Operação",
+     "items": [
+      "Versionar o código de dados e os modelos no Git",
+      "Criar ambientes de desenvolvimento, homologação e produção",
+      "Configurar o CI para rodar o dbt e os testes de dados",
+      "Usar dados de teste e amostras sintéticas",
+      "Implementar implantações com revisão de mudanças de esquema",
+      "Monitorar a duração e os custos dos pipelines",
+      "Definir SLAs de atualização dos dados",
+      "Criar runbooks de falhas dos pipelines",
+      "Entender FinOps para dados",
+      "Medir as métricas DORA do projeto de dados",
+      "Documentar o processo de mudança de um pipeline"
+     ]
+    },
+    {
+     "name": "Entrega de Dados: BI, APIs e Camada Semântica",
+     "items": [
+      "Entender a camada semântica e as métricas centrais",
+      "Usar o Metabase, o Superset ou o Looker Studio",
+      "Criar um painel de negócio com 5 indicadores",
+      "Expor dados por meio de uma API (FastAPI)",
+      "Entender reverse ETL e ferramentas como Census e Hightouch",
+      "Entender a diferença entre métricas de negócio e métricas técnicas",
+      "Usar o dbt Semantic Layer ou o Cube",
+      "Definir um dicionário de métricas com fórmulas claras",
+      "Entender caches e agregações pré-calculadas",
+      "Validar os números com as áreas de negócio",
+      "Escrever a documentação para os consumidores dos dados"
+     ]
+    },
+    {
+     "name": "Dados para Machine Learning e IA Generativa",
+     "items": [
+      "Entender o papel da engenharia de dados no ciclo de ML",
+      "Construir conjuntos de treinamento reproduzíveis e versionados",
+      "Entender feature stores (Feast) e a consistência entre treino e serviço",
+      "Entender o vazamento de dados (data leakage) e como evitá-lo",
+      "Versionar dados com DVC ou lakeFS",
+      "Construir pipelines de ingestão de documentos para RAG (extração, limpeza e divisão em trechos)",
+      "Gerar embeddings em lote e armazenar em bancos vetoriais",
+      "Atualizar índices vetoriais de forma incremental",
+      "Monitorar a deriva de dados (data drift)",
+      "Criar um conjunto de dados de avaliação (evals) a partir de dados reais",
+      "Anotar temas para os Cartões 29, 31 e 32"
+     ]
+    },
+    {
+     "name": "Arquiteturas de Referência e Estudos de Caso",
+     "items": [
+      "Estudar a arquitetura de dados de uma empresa conhecida (Netflix, Uber, Airbnb e Nubank)",
+      "Estudar a arquitetura medalhão da Databricks",
+      "Estudar a arquitetura de dados moderna da Fivetran e da dbt Labs",
+      "Estudar o padrão de data mesh",
+      "Comparar as arquiteturas em custo, complexidade e equipe necessária",
+      "Escolher a arquitetura adequada para uma startup e para um banco",
+      "Ler 3 posts de engenharia de dados de blogs corporativos",
+      "Participar de uma comunidade de dados (Data Hackers ou DataTalks.Club)",
+      "Fazer um mock de entrevista de system design de dados",
+      "Escrever o ADR da arquitetura do seu projeto final",
+      "Revisar as decisões com alguém mais experiente"
+     ]
+    },
+    {
+     "name": "Projeto Final: Plataforma de Dados de Ponta a Ponta",
+     "items": [
+      "Escolher o domínio: e-commerce, mobilidade, finanças ou dados abertos do governo brasileiro",
+      "Definir os requisitos, as perguntas de negócio e os SLAs",
+      "Implementar a ingestão em lote de pelo menos duas fontes para a camada bronze",
+      "Implementar um fluxo de streaming com Kafka para eventos em tempo real",
+      "Transformar os dados com dbt (staging, intermediate e marts) em esquema estrela",
+      "Armazenar em formato aberto (Parquet com Iceberg ou Delta)",
+      "Orquestrar todo o fluxo com o Airflow",
+      "Implementar testes de qualidade, contratos de dados e monitoramento",
+      "Criar o painel de BI e uma API de consulta",
+      "Configurar o CI/CD e a infraestrutura como código",
+      "Documentar o catálogo, a linhagem e o custo da plataforma",
+      "Publicar no GitHub com um README e adicionar ao portfólio"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "🟠 FASE 3 | AVANÇADO (19–28)",
+   "name": "28 · Estatística e Ciência de Dados",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão forma a base de Ciência de Dados: transformar dados em conhecimento e decisões. Cobre o processo de ciência de dados (CRISP-DM), Python para análise (NumPy, pandas, Matplotlib, Seaborn e Plotly), limpeza e preparação de dados, análise exploratória, estatística descritiva e inferencial (distribuições, testes de hipótese, intervalos de confiança, regressão), probabilidade e simulação, testes A/B e inferência causal, séries temporais, visualização e storytelling com dados, SQL analítico, ética e vieses, comunicação de resultados, notebooks e reprodutibilidade. A prática usa conjuntos de dados reais do Kaggle, de dados abertos brasileiros (IBGE, Datasus e dados.gov.br) e de projetos próprios.",
+    "",
+    "**Fase:** 🟠 Avançado · **Pré-requisitos:** Cartões 02 (matemática, probabilidade e estatística), 04 (Python) e 11 (SQL). Este cartão é a base do Cartão 29 (Machine Learning).",
+    "",
+    "## 🎯 Por que estudar",
+    "- Decisões baseadas em dados evitam achismos e reduzem riscos, em qualquer área.",
+    "- A estatística é o que separa uma conclusão sólida de uma coincidência ou de um erro.",
+    "- Ciência de Dados é pré-requisito natural para Machine Learning, IA e análises de produto.",
+    "- Comunicar resultados com clareza é tão importante quanto calcular corretamente.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Analista de dados, cientista de dados e analista de produto continuam entre as profissões de tecnologia mais procuradas.",
+    "- As ferramentas de IA generativa automatizam parte do trabalho (código e gráficos), o que eleva o valor de quem entende estatística e sabe validar resultados.",
+    "- Testes A/B e experimentação são práticas centrais em empresas de produto e de e-commerce.",
+    "- Cada vez mais áreas (marketing, finanças, saúde e governo) exigem pessoas com letramento em dados.",
+    "- A ética e a regulação (LGPD e AI Act) pesam nas decisões com dados pessoais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Conduzir um projeto de ciência de dados do problema de negócio até a recomendação.",
+    "- Limpar, transformar e explorar dados com pandas, Polars e SQL.",
+    "- Aplicar estatística descritiva e inferencial: testes de hipótese, intervalos de confiança e regressão.",
+    "- Planejar, executar e interpretar testes A/B, evitando erros comuns.",
+    "- Analisar séries temporais e fazer previsões simples.",
+    "- Criar visualizações claras e honestas e narrar uma história com dados.",
+    "- Identificar vieses, vazamentos e armadilhas estatísticas (correlação não é causalidade).",
+    "- Documentar análises reprodutíveis em notebooks e relatórios.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *Estatística Prática para Cientistas de Dados*, de Peter Bruce, Andrew Bruce e Peter Gedeck.",
+    "- *Python para Análise de Dados*, de Wes McKinney (criador do pandas).",
+    "- *Storytelling com Dados*, de Cole Nussbaumer Knaflic.",
+    "- *Think Stats*, de Allen Downey (gratuito).",
+    "- *Statistical Rethinking*, de Richard McElreath, e *Estatística Básica*, de Bussab e Morettin.",
+    "- *Trustworthy Online Controlled Experiments*, de Ron Kohavi, Diane Tang e Ya Xu.",
+    "- *The Book of Why*, de Judea Pearl, e *Causal Inference: The Mixtape*, de Scott Cunningham (gratuito).",
+    "- *Naked Statistics*, de Charles Wheelan.",
+    "",
+    "**Cursos**",
+    "- Khan Academy (Estatística e Probabilidade), em português.",
+    "- Curso Data Science Specialization da Johns Hopkins e IBM Data Science (Coursera).",
+    "- Kaggle Learn (cursos gratuitos de Python, pandas, visualização e SQL).",
+    "- StatQuest com Josh Starmer (YouTube) e o curso de Estatística da UNIVESP.",
+    "",
+    "**Prática e dados**",
+    "- Kaggle, dados.gov.br, IBGE, Datasus, Base dos Dados e Our World in Data.",
+    "- Documentação do pandas, do SciPy, do statsmodels, do Seaborn e do Plotly.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Comece sempre pela pergunta de negócio, não pelos dados. Uma análise sem pergunta vira apenas gráficos.",
+    "- Olhe os dados (distribuições, nulos e outliers) antes de qualquer modelo ou teste.",
+    "- Correlação não é causalidade. Desconfie de conclusões causais vindas de dados observacionais.",
+    "- Cuidado com a \"pescaria de p-valores\": testar muitas hipóteses até algo dar significativo.",
+    "- Defina o tamanho da amostra e o critério de decisão antes de começar um teste A/B.",
+    "- Gráficos devem ser honestos: eixos truncados e escalas enganosas distorcem a mensagem.",
+    "- Reprodutibilidade: fixe sementes, versione dados e código, e documente as decisões."
+   ],
+   "checklists": [
+    {
+     "name": "Processo de Ciência de Dados e Perguntas de Negócio",
+     "items": [
+      "Conhecer o processo CRISP-DM e suas fases",
+      "Diferenciar análise descritiva, diagnóstica, preditiva e prescritiva",
+      "Transformar um problema de negócio em uma pergunta analítica mensurável",
+      "Definir métricas de sucesso e hipóteses",
+      "Entender os papéis em um time de dados",
+      "Estudar 3 estudos de caso de projetos de dados reais",
+      "Ler os capítulos iniciais de Estatística Prática para Cientistas de Dados",
+      "Escolher um tema de interesse para o projeto ao longo do cartão",
+      "Criar o repositório estudos-ciencia-dados",
+      "Configurar o ambiente com uv, JupyterLab e VS Code",
+      "Escrever a pergunta, as hipóteses e os critérios do projeto"
+     ]
+    },
+    {
+     "name": "NumPy: Computação Numérica",
+     "items": [
+      "Entender arrays NumPy, tipos de dados e formas (shapes)",
+      "Criar arrays com arange, linspace, zeros, ones e random",
+      "Usar indexação, fatiamento e indexação booleana",
+      "Entender operações vetorizadas e comparar com laços",
+      "Entender o broadcasting",
+      "Usar funções de agregação com o argumento axis",
+      "Fazer álgebra linear com numpy.linalg",
+      "Entender a diferença entre cópias e visões",
+      "Medir o ganho de desempenho da vetorização",
+      "Resolver 20 exercícios do NumPy (numpy-100)",
+      "Implementar a regressão linear usando apenas NumPy"
+     ]
+    },
+    {
+     "name": "pandas: Manipulação de Dados",
+     "items": [
+      "Entender Series e DataFrames",
+      "Ler dados de CSV, Excel, JSON, Parquet e SQL",
+      "Selecionar dados com loc, iloc e filtros booleanos",
+      "Criar e transformar colunas com apply, map e query",
+      "Agrupar com groupby, agg e transform",
+      "Combinar tabelas com merge, join e concat",
+      "Reformatar com pivot, melt e stack",
+      "Trabalhar com datas e séries temporais (resample e rolling)",
+      "Trabalhar com texto usando os métodos .str",
+      "Otimizar a memória com tipos categóricos e downcasting",
+      "Comparar as mesmas operações com o Polars"
+     ]
+    },
+    {
+     "name": "Limpeza e Preparação de Dados",
+     "items": [
+      "Diagnosticar a qualidade dos dados (tipos, nulos, duplicatas e inconsistências)",
+      "Tratar valores ausentes (remoção, imputação e indicadores)",
+      "Entender os mecanismos de dados ausentes (MCAR, MAR e MNAR)",
+      "Remover e tratar duplicatas",
+      "Padronizar texto, categorias, datas e unidades",
+      "Detectar e tratar outliers com critérios estatísticos",
+      "Validar os dados com Pandera ou Great Expectations",
+      "Documentar cada decisão de limpeza e o motivo",
+      "Construir um pipeline de limpeza reprodutível",
+      "Limpar um conjunto de dados bagunçado de dados abertos do Brasil",
+      "Medir o impacto da limpeza nos resultados da análise"
+     ]
+    },
+    {
+     "name": "Análise Exploratória de Dados (EDA)",
+     "items": [
+      "Conhecer a estrutura dos dados e os resumos estatísticos",
+      "Analisar distribuições univariadas (histogramas, boxplots e densidades)",
+      "Analisar relações bivariadas (dispersão, correlação e tabelas cruzadas)",
+      "Analisar variáveis categóricas e suas frequências",
+      "Detectar padrões, tendências e sazonalidades",
+      "Usar o ydata-profiling ou o Sweetviz como ponto de partida",
+      "Formular hipóteses a partir da exploração",
+      "Entender o paradoxo de Simpson com um exemplo",
+      "Evitar conclusões precipitadas e o viés de confirmação",
+      "Escrever as descobertas da EDA em um notebook narrativo",
+      "Fazer a EDA completa do projeto escolhido"
+     ]
+    },
+    {
+     "name": "Visualização de Dados",
+     "items": [
+      "Aprender a escolher o gráfico certo para cada pergunta",
+      "Usar Matplotlib (figuras, eixos e personalização)",
+      "Usar Seaborn para gráficos estatísticos",
+      "Usar Plotly e Altair para gráficos interativos",
+      "Aplicar os princípios de percepção visual (posição, comprimento e cor)",
+      "Escolher paletas de cores acessíveis (daltonismo)",
+      "Evitar gráficos enganosos (eixos truncados e 3D desnecessário)",
+      "Ler Storytelling com Dados, de Cole Nussbaumer Knaflic",
+      "Redesenhar 3 gráficos ruins de reportagens",
+      "Criar um painel com Streamlit ou Dash",
+      "Criar 10 visualizações do projeto escolhido"
+     ]
+    },
+    {
+     "name": "Estatística Descritiva e Probabilidade Aplicada",
+     "items": [
+      "Revisar média, mediana, moda, variância e desvio padrão",
+      "Entender quartis, percentis e o intervalo interquartil",
+      "Entender assimetria e curtose",
+      "Revisar probabilidade condicional e o Teorema de Bayes",
+      "Revisar as distribuições Normal, Binomial, Poisson, Exponencial e Uniforme",
+      "Entender a lei dos grandes números e o teorema central do limite",
+      "Simular as distribuições e o TCL em Python",
+      "Entender amostragem e tipos de viés de amostragem",
+      "Usar o SciPy.stats para trabalhar com distribuições",
+      "Entender a diferença entre média e mediana em dados assimétricos",
+      "Resolver 15 problemas de probabilidade com simulação de Monte Carlo"
+     ]
+    },
+    {
+     "name": "Inferência Estatística: Intervalos de Confiança e Bootstrap",
+     "items": [
+      "Entender população, amostra e estimadores",
+      "Entender o erro padrão e a distribuição amostral",
+      "Calcular intervalos de confiança para a média e para proporções",
+      "Interpretar corretamente um intervalo de confiança",
+      "Implementar o bootstrap para intervalos de confiança",
+      "Entender o viés e a variância de estimadores",
+      "Entender a estimação por máxima verossimilhança de forma introdutória",
+      "Conhecer a abordagem bayesiana e o PyMC de forma introdutória",
+      "Comparar a abordagem frequentista e a bayesiana",
+      "Calcular o tamanho de amostra necessário para uma pesquisa",
+      "Estimar um intervalo de confiança para uma métrica do projeto"
+     ]
+    },
+    {
+     "name": "Testes de Hipótese",
+     "items": [
+      "Entender a hipótese nula, a alternativa e o p-valor",
+      "Entender os erros tipo I e tipo II e o poder estatístico",
+      "Aplicar o teste t (uma amostra, duas amostras e pareado)",
+      "Aplicar o teste qui-quadrado para variáveis categóricas",
+      "Aplicar a ANOVA para comparar vários grupos",
+      "Aplicar testes não paramétricos (Mann-Whitney e Kruskal-Wallis)",
+      "Verificar as premissas de cada teste (normalidade e homocedasticidade)",
+      "Entender os testes de permutação",
+      "Entender o problema das comparações múltiplas e as correções (Bonferroni e FDR)",
+      "Ler a declaração da ASA sobre p-valores e entender suas limitações",
+      "Aplicar testes de hipótese a duas perguntas do projeto"
+     ]
+    },
+    {
+     "name": "Regressão e Modelagem Estatística",
+     "items": [
+      "Entender a regressão linear simples e múltipla",
+      "Ajustar modelos com o statsmodels e interpretar os coeficientes",
+      "Interpretar R², R² ajustado, erro padrão e p-valores dos coeficientes",
+      "Verificar as premissas: linearidade, independência, homocedasticidade e normalidade dos resíduos",
+      "Detectar multicolinearidade com o VIF",
+      "Identificar pontos de alavancagem e influentes",
+      "Usar variáveis categóricas e interações",
+      "Entender a regressão logística e os odds ratios",
+      "Entender regularização (Ridge e Lasso) de forma introdutória",
+      "Entender a diferença entre explicar e prever",
+      "Construir um modelo explicativo para uma pergunta do projeto"
+     ]
+    },
+    {
+     "name": "Experimentos e Testes A/B",
+     "items": [
+      "Entender experimentos controlados e a aleatorização",
+      "Definir a hipótese, a métrica principal e as métricas de guarda",
+      "Calcular o tamanho da amostra e a duração do teste",
+      "Analisar um teste A/B de conversão com o teste de proporções",
+      "Entender o problema de espiar os resultados (peeking) e os testes sequenciais",
+      "Entender o efeito de novidade e a sazonalidade",
+      "Entender a interferência entre grupos e o SRM (Sample Ratio Mismatch)",
+      "Conhecer os testes multivariados e os bandits",
+      "Ler Trustworthy Online Controlled Experiments",
+      "Simular um teste A/B com dados sintéticos",
+      "Escrever o relatório de um experimento com recomendação"
+     ]
+    },
+    {
+     "name": "Inferência Causal",
+     "items": [
+      "Entender a diferença entre correlação e causalidade",
+      "Entender confundidores, mediadores e colisores",
+      "Desenhar diagramas causais (DAGs) com o DAGitty",
+      "Entender o modelo de resultados potenciais",
+      "Conhecer o pareamento e os escores de propensão",
+      "Conhecer a diferença em diferenças",
+      "Conhecer a descontinuidade de regressão e as variáveis instrumentais",
+      "Usar as bibliotecas DoWhy ou CausalML",
+      "Ler partes de Causal Inference: The Mixtape",
+      "Analisar um estudo observacional e listar os confundidores possíveis",
+      "Escrever uma análise causal simples no projeto"
+     ]
+    },
+    {
+     "name": "Séries Temporais e Previsão",
+     "items": [
+      "Entender tendência, sazonalidade, ciclo e ruído",
+      "Decompor uma série temporal",
+      "Entender a estacionariedade, a autocorrelação e as diferenças",
+      "Aplicar as médias móveis e a suavização exponencial",
+      "Ajustar um modelo ARIMA ou SARIMA",
+      "Usar o Prophet ou o statsforecast",
+      "Validar com janelas deslizantes (backtesting) e evitar o vazamento temporal",
+      "Medir o erro de previsão (MAE, RMSE e MAPE)",
+      "Detectar anomalias em séries temporais",
+      "Conhecer os modelos de previsão com ML e redes neurais",
+      "Prever a demanda de um produto com dados reais"
+     ]
+    },
+    {
+     "name": "Análise de Dados com SQL e Ferramentas de BI",
+     "items": [
+      "Escrever consultas analíticas para métricas de produto (DAU, retenção e funil)",
+      "Calcular análise de coorte em SQL",
+      "Calcular o valor do tempo de vida do cliente (LTV) e o churn",
+      "Construir indicadores com funções de janela",
+      "Usar o DuckDB para analisar dados de arquivos grandes",
+      "Criar painéis no Metabase, no Power BI ou no Looker Studio",
+      "Definir métricas com fórmulas claras e consistentes",
+      "Conhecer o Excel e as planilhas como ferramenta de análise",
+      "Automatizar relatórios recorrentes",
+      "Comparar a análise em SQL e em pandas no mesmo problema",
+      "Entregar um painel com os indicadores do projeto"
+     ]
+    },
+    {
+     "name": "Ética, Vieses, Privacidade e Reprodutibilidade",
+     "items": [
+      "Estudar os vieses em dados (seleção, medição, sobrevivência e histórico)",
+      "Estudar casos de discriminação algorítmica",
+      "Entender as noções de justiça e as métricas de equidade",
+      "Aplicar a LGPD à análise de dados pessoais",
+      "Aplicar a anonimização, a agregação e a privacidade diferencial de forma introdutória",
+      "Evitar o p-hacking e o HARKing e pré-registrar as análises",
+      "Entender a crise de replicação na ciência",
+      "Versionar dados e código (Git e DVC)",
+      "Fixar as sementes e documentar o ambiente",
+      "Usar notebooks reprodutíveis (Quarto, Jupytext e papermill)",
+      "Escrever a seção de limitações e ética do projeto"
+     ]
+    },
+    {
+     "name": "Projeto Final: Análise de Dados de Ponta a Ponta",
+     "items": [
+      "Escolher um problema real com dados abertos do Brasil ou um conjunto do Kaggle",
+      "Escrever a pergunta de negócio, as hipóteses e as métricas",
+      "Coletar, documentar e limpar os dados com um pipeline reprodutível",
+      "Fazer a análise exploratória completa com visualizações",
+      "Aplicar testes de hipótese e regressão para responder às perguntas",
+      "Incluir um teste A/B simulado ou uma análise causal",
+      "Fazer uma previsão com série temporal, se aplicável",
+      "Criar um painel interativo com Streamlit ou Power BI",
+      "Escrever um relatório executivo de uma página com a recomendação",
+      "Registrar as limitações, os vieses e as considerações éticas",
+      "Publicar no GitHub com README e o notebook em Quarto",
+      "Escrever um artigo sobre o projeto e adicionar ao portfólio"
+     ]
+    }
+   ]
+  }
+ ]
+}

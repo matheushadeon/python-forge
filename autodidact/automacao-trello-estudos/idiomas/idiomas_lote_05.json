@@ -1,0 +1,1316 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "ENGLISH",
+   "name": "EN 14 · Módulo: Exames e Certificação",
+   "desc": [
+    "## 📌 Resumo",
+    "Este módulo transversal prepara você para certificar o seu inglês. Ajuda a escolher o exame certo para o seu objetivo (estudo, trabalho, imigração ou currículo), entender o formato e a pontuação de cada prova (IELTS, TOEFL iBT, Cambridge B2 First, C1 Advanced e C2 Proficiency, Duolingo English Test, PTE Academic, Linguaskill e TOEIC), planejar o cronograma e a inscrição, e treinar cada seção com estratégias, simulados cronometrados e análise de erros. Inclui gestão de tempo e de ansiedade, interpretação de resultados e plano de nova tentativa.",
+    "",
+    "**Tipo:** módulo de habilidade · **Quando estudar:** a partir do B1 (preparação mais intensa no B2 ou acima) · **Pré-requisitos:** nível mínimo para o exame escolhido.",
+    "",
+    "## 🎯 Por que estudar",
+    "- Um certificado comprova o seu nível para universidades, empresas, bolsas e processos migratórios.",
+    "- Saber o formato e as estratégias de cada prova pode valer vários pontos, mesmo sem mudar o seu inglês.",
+    "- Treinar sob condições reais reduz a ansiedade e evita surpresas no dia.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- IELTS, TOEFL iBT e Cambridge são amplamente aceitos por universidades e por órgãos de imigração, com regras que variam por instituição e por país.",
+    "- No Brasil, empresas costumam usar TOEIC, Linguaskill e testes próprios para contratação e promoção.",
+    "- Testes online (Duolingo English Test e outros) ficaram mais aceitos, mas nem todas as instituições os reconhecem. Sempre confirme com a instituição de destino.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Escolher o exame mais adequado ao seu objetivo, com base em requisitos oficiais.",
+    "- Planejar inscrição, datas, custos e validade do certificado.",
+    "- Executar cada seção da prova com estratégia e controle de tempo.",
+    "- Analisar simulados e priorizar os pontos fracos.",
+    "- Lidar com a ansiedade e a logística do dia da prova.",
+    "- Interpretar os resultados e decidir sobre recorreção ou nova tentativa.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Fontes oficiais (sempre confirme formato, preços e regras atuais)**",
+    "- IELTS: ielts.org e o parceiro British Council.",
+    "- TOEFL iBT e TOEIC: ets.org.",
+    "- Cambridge English (A2 Key, B1 Preliminary, B2 First, C1 Advanced e C2 Proficiency) e Linguaskill: cambridgeenglish.org.",
+    "- Duolingo English Test: englishtest.duolingo.com.",
+    "- PTE Academic: pearsonpte.com.",
+    "",
+    "**Materiais de preparação**",
+    "- *Cambridge IELTS* (coleção de provas reais anteriores, publicada pela Cambridge University Press).",
+    "- *The Official Cambridge Guide to IELTS*.",
+    "- *Official TOEFL iBT Tests* e *The Official Guide to the TOEFL Test* (ETS).",
+    "- *Cambridge English Preparation Tests* para cada nível Cambridge.",
+    "- *Complete First*, *Complete Advanced* e *Complete Proficiency* (Cambridge).",
+    "",
+    "**Complementos**",
+    "- Descritores públicos de nota de speaking e de writing de cada exame.",
+    "- Documentos de equivalência com o CEFR publicados pelos organizadores (os valores são aproximados).",
+    "- Comunidades e canais de preparação, usados com cuidado e checados contra as fontes oficiais.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Escolha o exame depois de confirmar o que a sua instituição ou o seu empregador aceita. Mudar de exame depois custa tempo e dinheiro.",
+    "- Faça um simulado completo cedo, para saber a distância real até a nota-alvo.",
+    "- Treine em condições reais (tempo, silêncio e sem consulta). A gestão do tempo é metade da prova.",
+    "- Nunca confie só em listas de dicas de terceiros. Regras, preços e formatos mudam, e o site oficial é a fonte final.",
+    "- Reserve os últimos 10 dias para revisão leve e descanso. Evite aprender conteúdo novo na véspera.",
+    "- Validade e política de uso de resultados variam: confira antes de se inscrever."
+   ],
+   "checklists": [
+    {
+     "name": "Panorama dos Exames de Proficiência",
+     "items": [
+      "Listar os exames mais comuns (IELTS, TOEFL iBT, Cambridge, Duolingo English Test, PTE, Linguaskill e TOEIC)",
+      "Entender a diferença entre exames para estudo, trabalho e imigração",
+      "Entender a diferença entre exames em centros de prova e exames online",
+      "Entender a diferença entre IELTS Academic e IELTS General Training",
+      "Entender a diferença entre exames de nível único (Cambridge) e exames de faixa ampla (IELTS)",
+      "Ler a página oficial de cada exame e anotar o formato geral",
+      "Pesquisar o preço aproximado de cada exame no Brasil e a moeda cobrada",
+      "Pesquisar onde fazer cada exame na sua cidade ou online",
+      "Montar uma tabela comparativa dos exames com formato, duração, preço, validade e aceitação",
+      "Anotar as fontes oficiais consultadas e a data da consulta",
+      "Registrar as dúvidas para confirmar com a instituição de destino"
+     ]
+    },
+    {
+     "name": "Escolher o Exame Certo para o Seu Objetivo",
+     "items": [
+      "Escrever o objetivo da certificação (estudo, bolsa, emprego, imigração ou currículo)",
+      "Listar as instituições, as empresas ou os programas de destino",
+      "Verificar no site de cada destino quais exames e quais pontuações são aceitos",
+      "Verificar se há exigência de nota mínima por seção",
+      "Verificar a validade exigida do certificado (data de emissão)",
+      "Verificar se o destino aceita exames online ou apenas em centro de provas",
+      "Comparar o seu perfil com cada exame (você escreve melhor digitando ou à mão? Prefere falar com pessoa ou com computador?)",
+      "Pedir orientação a um tutor, a um orientador ou ao setor de admissões",
+      "Escolher o exame principal e uma alternativa",
+      "Registrar a decisão e a justificativa",
+      "Revisar a decisão se algum requisito mudar"
+     ]
+    },
+    {
+     "name": "Níveis CEFR e Equivalências de Pontuação",
+     "items": [
+      "Estudar a escala global do CEFR (A1 a C2) e os descritores 'eu consigo'",
+      "Consultar as tabelas oficiais de equivalência de cada exame com o CEFR",
+      "Entender que as equivalências são aproximadas e variam por habilidade",
+      "Entender a escala do IELTS (0 a 9, em meias bandas)",
+      "Entender a escala do TOEFL iBT e as mudanças recentes (confirmar no site da ETS)",
+      "Entender a Cambridge English Scale e a relação com os níveis",
+      "Entender as escalas do Duolingo English Test, do PTE Academic e do TOEIC",
+      "Definir a pontuação-alvo total e a mínima por seção",
+      "Comparar a sua linha de base com a pontuação-alvo",
+      "Registrar a distância a percorrer por habilidade",
+      "Atualizar a tabela de equivalências a cada semestre"
+     ]
+    },
+    {
+     "name": "Requisitos de Instituições e Países (Fontes Oficiais)",
+     "items": [
+      "Listar as 5 principais instituições, empresas ou programas de interesse",
+      "Entrar nos sites oficiais e anotar o exame, a nota mínima e as regras de cada uma",
+      "Verificar os requisitos de visto e de imigração em sites governamentais oficiais",
+      "Verificar se há isenção de exame (por exemplo, por estudo anterior em inglês)",
+      "Verificar a política de aceitação de 'MyBest' ou 'superscore' (melhor combinação de resultados)",
+      "Verificar os prazos de envio de resultados oficiais",
+      "Verificar os custos de envio de resultados às instituições",
+      "Entrar em contato com o setor de admissões em caso de dúvida e guardar as respostas",
+      "Criar uma planilha com os requisitos e os prazos",
+      "Revisar os requisitos 3 meses antes da inscrição",
+      "Registrar as fontes e as datas de consulta"
+     ]
+    },
+    {
+     "name": "Planejamento: Cronograma, Custos e Inscrição",
+     "items": [
+      "Definir a data-alvo da prova e contar o tempo disponível de preparação",
+      "Montar o cronograma reverso (simulados, revisão e descanso)",
+      "Consultar as datas disponíveis e os locais de prova",
+      "Estimar o custo total (inscrição, materiais, aulas e deslocamento)",
+      "Verificar as políticas de remarcação, de cancelamento e de reembolso",
+      "Verificar os documentos aceitos para identificação no dia",
+      "Fazer a inscrição com antecedência e guardar a confirmação",
+      "Planejar uma data reserva em caso de nova tentativa",
+      "Definir as horas semanais de estudo",
+      "Adicionar os marcos do cronograma na agenda",
+      "Registrar o plano na planilha"
+     ]
+    },
+    {
+     "name": "Diagnóstico e Linha de Base",
+     "items": [
+      "Escolher um simulado oficial completo do exame escolhido",
+      "Fazer o simulado em condições reais (tempo, silêncio e sem consulta)",
+      "Corrigir as seções objetivas com o gabarito oficial",
+      "Pedir a avaliação de writing e speaking a um tutor qualificado",
+      "Comparar a pontuação com a nota-alvo e com os descritores",
+      "Classificar os erros por tipo (vocabulário, gramática, estratégia e tempo)",
+      "Identificar a seção mais fraca e a mais forte",
+      "Definir as 3 prioridades de estudo",
+      "Ajustar o cronograma de acordo com o resultado",
+      "Guardar o simulado e a análise na pasta de preparação",
+      "Registrar a linha de base na planilha"
+     ]
+    },
+    {
+     "name": "IELTS: Formato, Pontuação e Estratégia Geral",
+     "items": [
+      "Ler o guia oficial do IELTS (ielts.org) sobre formato e duração",
+      "Entender as 4 seções (Listening, Reading, Writing e Speaking) e o tempo de cada uma",
+      "Entender a diferença entre IELTS em papel e em computador",
+      "Entender como a nota geral é calculada a partir das seções",
+      "Ler os descritores públicos de bandas de writing e de speaking",
+      "Fazer o IELTS Academic ou o General Training conforme o objetivo",
+      "Baixar os testes oficiais e os livros Cambridge IELTS",
+      "Montar um plano semanal com as 4 seções",
+      "Aprender as regras de ortografia (britânica ou americana, de forma consistente)",
+      "Aprender as regras de contagem de palavras e de tempo",
+      "Registrar as estratégias gerais em um caderno"
+     ]
+    },
+    {
+     "name": "IELTS Listening",
+     "items": [
+      "Entender as 4 partes do Listening e o tipo de áudio de cada uma",
+      "Treinar as questões de completar formulários, notas e tabelas",
+      "Treinar as questões de múltipla escolha e de associação",
+      "Treinar as questões de mapas e de diagramas",
+      "Treinar a leitura das perguntas antes do áudio",
+      "Treinar a escuta de números, datas, nomes e endereços soletrados",
+      "Treinar a ortografia de palavras comuns e os plurais",
+      "Treinar os sotaques usados na prova (britânico, americano, australiano e neozelandês)",
+      "Fazer 6 testes completos de Listening em condições reais",
+      "Analisar os erros por tipo de questão",
+      "Registrar as notas na planilha"
+     ]
+    },
+    {
+     "name": "IELTS Reading",
+     "items": [
+      "Entender as 3 seções do Reading e os tipos de texto",
+      "Treinar as questões de verdadeiro, falso e não informado",
+      "Treinar as questões de associação de títulos e de informações",
+      "Treinar as questões de completar frases, resumos e tabelas",
+      "Treinar as questões de múltipla escolha",
+      "Treinar skimming e scanning com cronômetro",
+      "Treinar a identificação de paráfrases entre o texto e as perguntas",
+      "Treinar a gestão do tempo (20 minutos por texto)",
+      "Fazer 6 testes completos de Reading em condições reais",
+      "Analisar os erros por tipo de questão",
+      "Registrar as notas na planilha"
+     ]
+    },
+    {
+     "name": "IELTS Writing Task 1",
+     "items": [
+      "Entender as diferenças entre a Task 1 do Academic (gráficos) e do General (cartas)",
+      "Estudar a estrutura de uma descrição de gráfico (introdução, visão geral e detalhes)",
+      "Aprender o vocabulário de tendências (rise, fluctuate, peak) e de comparação",
+      "Aprender a escrever a 'overview' que resume as principais características",
+      "Treinar a escrita de cartas formais, semiformais e informais (General Training)",
+      "Escrever 10 respostas de Task 1 em 20 minutos",
+      "Pedir a correção de 5 respostas com os descritores oficiais",
+      "Contar as palavras (mínimo de 150) e treinar o limite",
+      "Analisar o seu padrão de erros em Task 1",
+      "Reescrever as respostas depois do feedback",
+      "Registrar as notas na planilha"
+     ]
+    },
+    {
+     "name": "IELTS Writing Task 2",
+     "items": [
+      "Estudar os tipos de pergunta (opinião, discussão, problema e solução, duas partes)",
+      "Estudar a estrutura de um ensaio de 4 a 5 parágrafos",
+      "Treinar o planejamento de 5 minutos e a tese clara",
+      "Treinar o desenvolvimento de argumentos com exemplos",
+      "Treinar a conclusão que retoma a tese",
+      "Treinar o vocabulário e a coesão (sem exagero de conectores)",
+      "Escrever 15 ensaios em 40 minutos",
+      "Pedir a correção de 8 ensaios com os descritores oficiais",
+      "Contar as palavras (mínimo de 250) e treinar o limite",
+      "Reescrever os ensaios depois do feedback",
+      "Registrar as notas na planilha"
+     ]
+    },
+    {
+     "name": "IELTS Speaking",
+     "items": [
+      "Entender as 3 partes do Speaking (apresentação, cartão de tópico e discussão)",
+      "Ler os descritores públicos de bandas (fluência, vocabulário, gramática e pronúncia)",
+      "Treinar as respostas da Parte 1 com 40 perguntas comuns",
+      "Treinar a Parte 2 falando por 1 a 2 minutos com 20 cartões de tópico",
+      "Treinar a Parte 3 com perguntas abstratas e argumentação",
+      "Treinar a naturalidade e evitar respostas decoradas",
+      "Gravar 10 simulações completas e analisar",
+      "Fazer 5 simulados com um tutor qualificado",
+      "Treinar a gestão de pausas, reformulações e hesitações",
+      "Revisar a pronúncia dos pontos fracos",
+      "Registrar as notas na planilha"
+     ]
+    },
+    {
+     "name": "TOEFL iBT: Formato e Pontuação (Confirmar Versão Atual)",
+     "items": [
+      "Ler a página oficial do TOEFL iBT na ETS e confirmar o formato e a escala atuais",
+      "Entender as 4 seções e como são avaliadas",
+      "Entender como o resultado é reportado e a validade",
+      "Entender a política de 'MyBest scores' (confirmar se vigente)",
+      "Baixar os testes e os materiais oficiais da ETS",
+      "Fazer o simulado oficial e registrar a linha de base",
+      "Treinar a leitura de textos acadêmicos longos",
+      "Treinar a escuta de aulas e de conversas de campus",
+      "Treinar o uso do computador (digitação e navegação)",
+      "Montar um plano semanal para as 4 seções",
+      "Registrar as estratégias gerais em um caderno"
+     ]
+    },
+    {
+     "name": "TOEFL iBT: Reading, Listening, Speaking e Writing",
+     "items": [
+      "Treinar as questões de Reading de vocabulário, inferência e resumo",
+      "Treinar a tomada de notas em Listening com aulas e conversas",
+      "Treinar as tarefas integradas (ler, ouvir e falar ou escrever)",
+      "Treinar as tarefas independentes de speaking com 40 temas",
+      "Treinar o ensaio independente e o ensaio integrado de writing",
+      "Treinar o tempo de preparação e de resposta de cada tarefa",
+      "Gravar 10 respostas de speaking e analisar",
+      "Escrever 10 respostas de writing e pedir correção",
+      "Fazer 4 simulados completos em condições reais",
+      "Analisar os erros por seção",
+      "Registrar as notas na planilha"
+     ]
+    },
+    {
+     "name": "Cambridge B2 First, C1 Advanced e C2 Proficiency: Reading e Use of English",
+     "items": [
+      "Entender o formato do exame do seu nível no site da Cambridge English",
+      "Entender o formato das partes de Reading e de Use of English",
+      "Treinar as questões de lacuna com múltipla escolha",
+      "Treinar as questões de lacuna aberta (open cloze)",
+      "Treinar as questões de formação de palavras (word formation)",
+      "Treinar as questões de transformação de frases (key word transformations)",
+      "Treinar as questões de leitura de textos longos",
+      "Fazer 5 testes completos de Reading e Use of English",
+      "Analisar os erros por tipo de parte",
+      "Criar 50 cartões de colocações e de estruturas",
+      "Registrar as notas na planilha"
+     ]
+    },
+    {
+     "name": "Cambridge: Writing, Listening e Speaking",
+     "items": [
+      "Entender o formato de Writing do nível escolhido (ensaio e tarefas opcionais)",
+      "Treinar os gêneros (ensaio, carta, relatório, proposta e resenha)",
+      "Escrever 10 textos em condições de prova e pedir correção",
+      "Entender o formato de Listening e treinar as 4 partes",
+      "Fazer 5 testes completos de Listening",
+      "Entender o formato de Speaking (em pares) e treinar com um parceiro",
+      "Treinar a interação, a colaboração e a tomada de turnos",
+      "Fazer 4 simulados de Speaking com um tutor",
+      "Analisar os erros por parte",
+      "Reescrever os textos depois do feedback",
+      "Registrar as notas na planilha"
+     ]
+    },
+    {
+     "name": "Duolingo English Test, PTE Academic e Linguaskill",
+     "items": [
+      "Pesquisar nos sites oficiais o formato, o preço e a validade de cada exame",
+      "Verificar se as instituições de destino aceitam esses exames",
+      "Entender o formato adaptativo do Duolingo English Test",
+      "Entender o formato do PTE Academic (computador e correção automática)",
+      "Entender o formato do Linguaskill (Cambridge) para empresas e instituições",
+      "Fazer os testes de prática oficiais de cada exame",
+      "Treinar os tipos de tarefa específicos (ditado, descrever imagens e repetir frases)",
+      "Preparar o ambiente de prova online (câmera, internet e regras)",
+      "Comparar o seu desempenho com a pontuação-alvo",
+      "Decidir se vale a pena fazer o exame com base no destino",
+      "Registrar os resultados na planilha"
+     ]
+    },
+    {
+     "name": "TOEIC e Testes Corporativos",
+     "items": [
+      "Entender o TOEIC Listening and Reading e o TOEIC Speaking and Writing",
+      "Verificar se a sua empresa ou as vagas de interesse pedem o TOEIC",
+      "Treinar as partes de Listening (fotografias, perguntas e respostas, conversas)",
+      "Treinar as partes de Reading (lacunas, textos curtos e textos duplos)",
+      "Aprender o vocabulário de negócios e de situações de trabalho",
+      "Treinar a velocidade de leitura e a gestão do tempo",
+      "Fazer 4 simulados completos",
+      "Pesquisar outros testes usados no Brasil (Password, Linguaskill e testes internos)",
+      "Verificar a validade e o reconhecimento de cada teste",
+      "Analisar os erros por parte",
+      "Registrar as notas na planilha"
+     ]
+    },
+    {
+     "name": "Vocabulário e Gramática Específicos para Provas",
+     "items": [
+      "Listar as estruturas gramaticais mais cobradas no seu exame",
+      "Estudar o Academic Word List e as colocações acadêmicas",
+      "Estudar 100 palavras de temas frequentes (meio ambiente, tecnologia, educação, saúde e trabalho)",
+      "Estudar 60 conectores e expressões de coesão",
+      "Estudar a variação de vocabulário para evitar repetições",
+      "Estudar as armadilhas comuns de ortografia e de plural",
+      "Estudar a diferença entre inglês britânico e americano nas provas",
+      "Criar 100 cartões de vocabulário de prova",
+      "Fazer 60 exercícios de formação de palavras e de preposições",
+      "Revisar as listas todos os dias",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Gestão de Tempo, Ansiedade e Dia da Prova",
+     "items": [
+      "Treinar cada seção com cronômetro até se sentir confortável",
+      "Definir uma estratégia de tempo por seção e por tipo de questão",
+      "Estudar técnicas de respiração e de controle da ansiedade",
+      "Fazer um simulado em condições idênticas às do dia da prova",
+      "Preparar o kit do dia (documentos, itens permitidos e itens proibidos)",
+      "Verificar o local, o trajeto e o horário com antecedência",
+      "Dormir bem nos 3 dias antes da prova",
+      "Fazer uma revisão leve nas últimas 48 horas",
+      "Planejar a alimentação e o descanso no dia",
+      "Definir um plano para lidar com um mau começo na prova",
+      "Registrar o plano do dia em uma folha de uma página"
+     ]
+    },
+    {
+     "name": "Simulados Completos e Análise de Erros",
+     "items": [
+      "Fazer 1 simulado completo por semana nas últimas 6 semanas",
+      "Corrigir cada simulado com o gabarito oficial",
+      "Registrar a pontuação por seção em um gráfico",
+      "Classificar os erros por tipo (compreensão, vocabulário, gramática, estratégia e tempo)",
+      "Identificar os 5 erros que mais custam pontos",
+      "Criar exercícios específicos para cada tipo de erro",
+      "Refazer as questões erradas após 7 dias",
+      "Pedir feedback de writing e speaking a um tutor qualificado",
+      "Ajustar o plano de estudos a cada simulado",
+      "Comparar o último simulado com a linha de base",
+      "Decidir se está pronto para a data marcada ou se precisa remarcar"
+     ]
+    },
+    {
+     "name": "Resultado, Recorreção e Nova Tentativa",
+     "items": [
+      "Verificar o prazo de divulgação do resultado",
+      "Entender como ler o boletim de resultados e as notas por seção",
+      "Verificar se o resultado atende aos requisitos de cada instituição",
+      "Verificar o procedimento e o custo da recorreção (enquiry on results) quando houver",
+      "Enviar o resultado oficial às instituições dentro do prazo",
+      "Analisar o resultado e identificar o que melhorar em caso de nova tentativa",
+      "Verificar a política de intervalo mínimo para nova tentativa",
+      "Planejar o novo ciclo de estudos de 4 a 8 semanas",
+      "Guardar o resultado e a data de validade",
+      "Registrar a experiência e os aprendizados",
+      "Registrar o resultado na planilha"
+     ]
+    },
+    {
+     "name": "Checkpoint de Exames",
+     "items": [
+      "Refazer o simulado de linha de base e comparar",
+      "Fazer um simulado final em condições reais",
+      "Avaliar o desempenho por seção e comparar com a nota-alvo",
+      "Verificar se a documentação e a inscrição estão em ordem",
+      "Revisar as estratégias de cada seção",
+      "Revisar o plano do dia da prova",
+      "Fazer uma conversa de 15 minutos com um tutor como ensaio de speaking",
+      "Escrever 1 ensaio final em condições de prova",
+      "Identificar as 3 últimas lacunas e reforçar",
+      "Registrar as conquistas na planilha",
+      "Definir o próximo objetivo de certificação"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "ENGLISH",
+   "name": "EN 15 · Fluência e Manutenção",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão fecha a jornada do inglês: ele ajuda você a consolidar a fluência, a manter e ampliar o nível ao longo dos anos e a transformar o idioma em ferramenta de carreira e de vida. Cobre a avaliação do nível real, um plano de manutenção de 12 meses, rotinas diárias e semanais mínimas, projetos de longo prazo (blog, podcast, canal e portfólio), conversas regulares com falantes nativos, metas anuais de leitura, escuta e escrita, prevenção da perda do idioma (language attrition), reciclagem de vocabulário, aprendizado por meio do ensino e da mentoria, contribuição em comunidades e em projetos de código aberto, liderança em inglês, networking internacional, uso responsável de IA e a transferência do método para outros idiomas.",
+    "",
+    "**Tipo:** cartão de fechamento · **Quando estudar:** a partir do B2, especialmente do C1 em diante · **Pré-requisitos:** cartões de nível correspondentes e módulos de habilidade.",
+    "",
+    "## 🎯 Por que estudar",
+    "- Sem uso regular, o idioma se deteriora. Planejar a manutenção protege o investimento de centenas de horas.",
+    "- A fluência não é um ponto de chegada, e sim uma prática contínua de uso e de refinamento.",
+    "- Um plano de longo prazo transforma o inglês em vantagem competitiva na carreira.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Profissionais que usam inglês com regularidade em reuniões, documentos e liderança têm mais mobilidade internacional.",
+    "- Projetos públicos em inglês (artigos, palestras e código aberto) constroem reputação e geram oportunidades.",
+    "- Em um cenário com ferramentas de tradução automática, a fluência real, a confiança e a presença são diferenciais humanos.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Avaliar de forma honesta e periódica o seu nível em cada habilidade.",
+    "- Manter uma rotina sustentável que preserve e amplie o nível.",
+    "- Conduzir projetos e produzir conteúdo em inglês de forma contínua.",
+    "- Manter relações regulares com falantes nativos e não nativos em inglês.",
+    "- Usar o inglês como ferramenta de liderança, de networking e de carreira.",
+    "- Usar ferramentas de IA para praticar sem substituir o seu aprendizado.",
+    "- Aplicar o método aprendido a outros idiomas.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros e ideias**",
+    "- *Fluent Forever*, de Gabriel Wyner.",
+    "- *Atomic Habits*, de James Clear (construção de rotinas).",
+    "- *Deep Work*, de Cal Newport (foco e prática deliberada).",
+    "- *Peak: Secrets from the New Science of Expertise*, de Anders Ericsson e Robert Pool (prática deliberada).",
+    "- *Make It Stick*, de Peter Brown, Henry Roediger e Mark McDaniel (aprendizagem e retenção).",
+    "",
+    "**Ferramentas e comunidades**",
+    "- Anki, Language Reactor, italki, Preply, HelloTalk e Tandem.",
+    "- Toastmasters International, Meetup, Discord e Reddit.",
+    "- Dev.to, Medium, Substack e LinkedIn (publicação).",
+    "- GitHub (contribuições em código aberto e documentação).",
+    "",
+    "**Conteúdo para sustentar o nível**",
+    "- The Economist, The New Yorker, The Atlantic, London Review of Books e BBC Radio 4.",
+    "- Podcasts: In Our Time, Radiolab, The Daily e Hidden Brain.",
+    "- Audiolivros (Audible e Libby) e clubes do livro em inglês.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Defina um mínimo diário (por exemplo, 30 minutos) que você consegue cumprir mesmo nos piores dias.",
+    "- Use o inglês para algo que você ama (hobbies, trabalho e comunidade). Manter por obrigação não dura.",
+    "- Planeje 1 projeto público por ano (um artigo, uma palestra ou uma contribuição) para ter metas concretas.",
+    "- Cuidado com o platô: sem desafios novos, o progresso estaciona. Mude os gêneros, os temas e os interlocutores.",
+    "- Use a IA como parceira de prática, mas mantenha sempre a produção própria (falar e escrever você mesmo).",
+    "- Faça uma avaliação a cada 6 meses e registre o progresso para se manter motivado."
+   ],
+   "checklists": [
+    {
+     "name": "O que é Fluência: Avaliação Honesta do Nível Real",
+     "items": [
+      "Estudar a diferença entre fluência, precisão, complexidade e naturalidade",
+      "Fazer um autodiagnóstico em 4 habilidades com os descritores do CEFR (C1 e C2)",
+      "Gravar 5 minutos de fala livre e pedir uma avaliação externa",
+      "Escrever um texto de 400 palavras e pedir uma avaliação externa",
+      "Fazer um teste de escuta de 20 minutos sem legenda e medir a compreensão",
+      "Fazer um teste de leitura de um texto de 2000 palavras e medir a compreensão",
+      "Identificar os 5 pontos fracos que mais atrapalham a comunicação",
+      "Identificar os 5 pontos fortes que você pode explorar",
+      "Definir o que 'fluência' significa para os seus objetivos pessoais e profissionais",
+      "Registrar o diagnóstico em um documento datado",
+      "Repetir o diagnóstico a cada 6 meses"
+     ]
+    },
+    {
+     "name": "Plano de Manutenção e Crescimento de 12 Meses",
+     "items": [
+      "Definir o objetivo anual (manter, ampliar ou especializar)",
+      "Dividir o ano em 4 trimestres com foco temático",
+      "Definir as metas de horas de uso por habilidade por mês",
+      "Definir os projetos públicos do ano (artigo, palestra e contribuição)",
+      "Definir os livros, os cursos e os eventos do ano",
+      "Reservar o orçamento do ano para aulas, livros e eventos",
+      "Escolher as métricas de acompanhamento (horas, palavras e conversas)",
+      "Programar as revisões trimestrais e a avaliação semestral",
+      "Escolher uma pessoa que cobre o seu progresso (parceiro de estudos)",
+      "Escrever o plano de uma página",
+      "Revisar o plano a cada trimestre"
+     ]
+    },
+    {
+     "name": "Rotina Diária Mínima de Contato com o Inglês",
+     "items": [
+      "Definir o mínimo diário que você consegue cumprir sempre (por exemplo, 30 minutos)",
+      "Escolher 3 atividades fixas (por exemplo, leitura, escuta e revisão no Anki)",
+      "Associar a rotina a gatilhos do dia (café, transporte ou antes de dormir)",
+      "Definir um plano de contingência para dias difíceis (versão de 10 minutos)",
+      "Usar um acompanhador de hábitos e marcar os dias",
+      "Eliminar as barreiras (fones prontos, aplicativos na tela inicial)",
+      "Recompensar as sequências de 30, 60 e 100 dias",
+      "Revisar a rotina a cada mês",
+      "Ajustar a rotina às mudanças de vida e de trabalho",
+      "Registrar a sequência de dias na planilha",
+      "Compartilhar a meta com um parceiro de prática"
+     ]
+    },
+    {
+     "name": "Rotina Semanal: Fala, Escrita e Aprofundamento",
+     "items": [
+      "Agendar 2 conversas semanais de 30 minutos em inglês",
+      "Agendar 1 sessão semanal de escrita de 45 minutos",
+      "Agendar 1 sessão semanal de leitura longa de 60 minutos",
+      "Agendar 1 sessão semanal de escuta de conteúdo denso (palestra ou podcast longo)",
+      "Agendar 1 sessão semanal de revisão de erros e vocabulário",
+      "Alternar os temas para evitar o platô (técnico, cultural e pessoal)",
+      "Incluir 1 atividade 'desconfortável' por semana (um tema novo ou um sotaque novo)",
+      "Planejar a semana no domingo e revisar na sexta",
+      "Registrar o que fez e o que aprendeu",
+      "Ajustar a semana quando houver imprevistos",
+      "Manter o registro na planilha"
+     ]
+    },
+    {
+     "name": "Projeto de Longo Prazo: Blog, Podcast ou Canal",
+     "items": [
+      "Escolher o formato (blog, newsletter, podcast ou canal de vídeo)",
+      "Escolher o tema e o público do projeto",
+      "Definir a frequência (semanal ou quinzenal) e o calendário editorial",
+      "Escolher a plataforma (Dev.to, Medium, Substack, YouTube ou Spotify)",
+      "Produzir os 5 primeiros conteúdos e pedir feedback",
+      "Publicar o primeiro conteúdo",
+      "Publicar 12 conteúdos em 3 meses",
+      "Analisar as métricas e o feedback e ajustar",
+      "Interagir com as pessoas que comentam em inglês",
+      "Escrever uma retrospectiva do projeto depois de 6 meses",
+      "Decidir se continua, ajusta ou encerra o projeto"
+     ]
+    },
+    {
+     "name": "Conversas Regulares com Falantes Nativos e Não Nativos",
+     "items": [
+      "Manter 2 parceiros de conversa regulares (nativo e não nativo)",
+      "Agendar conversas de 30 a 60 minutos por semana",
+      "Preparar 5 temas de conversa por mês",
+      "Praticar conversas sobre temas sérios (trabalho, política e cultura) com respeito",
+      "Praticar conversas leves (hobbies, humor e viagens)",
+      "Aprender a dar e a receber correções durante a conversa",
+      "Participar de conversas em grupo por voz ou em eventos",
+      "Gravar 1 conversa por mês (com autorização) e analisar",
+      "Ampliar a rede com novas pessoas a cada trimestre",
+      "Registrar o que aprendeu em cada conversa",
+      "Manter a regularidade por 12 meses"
+     ]
+    },
+    {
+     "name": "Meta Anual de Leitura",
+     "items": [
+      "Definir a meta anual (por exemplo, 12 livros e 100 artigos longos)",
+      "Montar a lista de leitura com variedade de gêneros e de níveis de dificuldade",
+      "Incluir 4 livros fora da sua zona de conforto",
+      "Ler 30 minutos por dia ou 40 páginas por semana",
+      "Participar de um clube do livro em inglês",
+      "Manter o diário de leitura com resenhas curtas",
+      "Ler 1 livro por trimestre em formato audiolivro com o texto",
+      "Compartilhar 4 resenhas publicamente",
+      "Revisar a lista a cada trimestre",
+      "Registrar as leituras na planilha",
+      "Celebrar cada livro concluído"
+     ]
+    },
+    {
+     "name": "Meta Anual de Escuta e Imersão",
+     "items": [
+      "Definir a meta anual de horas de escuta (por exemplo, 250 horas)",
+      "Escolher 10 podcasts e 10 canais de qualidade",
+      "Variar os sotaques e os temas a cada mês",
+      "Assistir a 12 palestras longas e a 6 filmes ou séries sem legenda",
+      "Ouvir 12 audiolivros ou séries documentais",
+      "Praticar a escuta ativa (notas e resumos) 1 vez por semana",
+      "Participar de 4 eventos ao vivo em inglês no ano (webinars, palestras e conferências)",
+      "Registrar as horas na planilha",
+      "Avaliar o percentual de compreensão a cada trimestre",
+      "Ajustar os conteúdos que ficaram fáceis demais",
+      "Compartilhar os melhores conteúdos com sua rede"
+     ]
+    },
+    {
+     "name": "Meta Anual de Escrita",
+     "items": [
+      "Definir a meta anual (por exemplo, 24 textos de 500 palavras e 50 mensagens profissionais)",
+      "Manter um diário em inglês por pelo menos 3 meses",
+      "Escrever 1 artigo mensal sobre a sua área",
+      "Escrever 1 texto criativo ou pessoal por trimestre",
+      "Pedir revisão de 1 texto por mês a um profissional ou a um nativo",
+      "Publicar 6 textos em plataformas públicas",
+      "Escrever 4 documentos profissionais de alto nível (propostas, relatórios ou apresentações)",
+      "Manter o checklist de revisão com os erros mais comuns",
+      "Registrar a evolução com 3 textos comparados ao longo do ano",
+      "Registrar os textos na planilha",
+      "Celebrar as publicações"
+     ]
+    },
+    {
+     "name": "Vocabulário Ativo Avançado e Registro",
+     "items": [
+      "Manter 10 minutos de revisão diária no Anki",
+      "Aprender 20 palavras novas por semana de alta qualidade (colocações e expressões)",
+      "Estudar sinônimos, nuances e conotações das palavras que usa muito",
+      "Estudar as diferenças de registro e de variedades do inglês",
+      "Criar um glossário da sua área com 500 termos",
+      "Ativar 10 palavras novas por semana em conversas e textos",
+      "Ler 1 artigo por semana de uma área diferente",
+      "Fazer o Vocabulary Size Test a cada 6 meses",
+      "Eliminar os cartões que já não agregam",
+      "Registrar o progresso na planilha",
+      "Compartilhar o glossário com colegas"
+     ]
+    },
+    {
+     "name": "Prevenção de Atrito (Perda do Idioma)",
+     "items": [
+      "Entender o conceito de atrito de línguas (language attrition)",
+      "Identificar quais habilidades se perdem primeiro (fala, vocabulário ativo e escrita)",
+      "Manter um contato mínimo semanal com cada habilidade",
+      "Planejar períodos de imersão intensiva (uma semana por trimestre)",
+      "Prever os períodos de risco (mudanças de emprego, viagens e doenças) e planejar a manutenção",
+      "Usar lembretes e metas para não passar mais de 7 dias sem contato com o idioma",
+      "Praticar a retomada em caso de pausa longa (plano de 2 semanas)",
+      "Monitorar sinais de perda (hesitação, palavras esquecidas e erros que voltam)",
+      "Fazer um teste de nível depois de cada pausa longa",
+      "Registrar as pausas e as retomadas",
+      "Compartilhar o plano com um parceiro de estudos"
+     ]
+    },
+    {
+     "name": "Reciclagem Periódica de Conteúdos",
+     "items": [
+      "Reservar 1 semana por trimestre para reciclar a gramática avançada",
+      "Reservar 1 semana por trimestre para reciclar o vocabulário e as colocações",
+      "Reservar 1 semana por semestre para reciclar a pronúncia",
+      "Refazer testes de gramática dos níveis B2, C1 e C2 a cada 6 meses",
+      "Reler os textos antigos e reescrevê-los com o nível atual",
+      "Reassistir a conteúdos antigos e comparar a compreensão",
+      "Revisar os cadernos de erros e eliminar os resolvidos",
+      "Atualizar os checklists e as listas",
+      "Registrar as descobertas",
+      "Ajustar o plano trimestral",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Aprender Ensinando: Mentoria e Tutoria",
+     "items": [
+      "Entender por que ensinar consolida o aprendizado (efeito protégé)",
+      "Mentorar 1 pessoa iniciante por 8 semanas",
+      "Dar 1 workshop ou aula curta sobre um tema que domina",
+      "Criar 3 materiais didáticos (lista, resumo ou vídeo)",
+      "Responder a dúvidas em fóruns de aprendizado de inglês",
+      "Corrigir textos de colegas com explicações claras",
+      "Estudar noções básicas de didática de idiomas",
+      "Considerar certificações de ensino (por exemplo, TEFL ou CELTA) se houver interesse",
+      "Receber feedback de quem você ajudou",
+      "Registrar os aprendizados",
+      "Decidir se quer continuar mentorando"
+     ]
+    },
+    {
+     "name": "Contribuições em Comunidades e em Código Aberto",
+     "items": [
+      "Escolher 2 projetos de código aberto ou comunidades de interesse",
+      "Ler o guia de contribuição e o código de conduta",
+      "Abrir 5 issues bem escritas",
+      "Enviar 3 pull requests (documentação, testes ou correções)",
+      "Traduzir ou revisar documentação (inglês e português)",
+      "Participar de 5 discussões técnicas por escrito",
+      "Participar de reuniões e de chamadas da comunidade em inglês",
+      "Receber e responder a revisões de código",
+      "Registrar as contribuições no GitHub e no LinkedIn",
+      "Celebrar as contribuições aceitas",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Voluntariado e Trabalho em Inglês",
+     "items": [
+      "Procurar oportunidades de voluntariado em inglês (online ou presencial)",
+      "Candidatar-se a 3 oportunidades de voluntariado",
+      "Procurar projetos ou freelas em inglês",
+      "Procurar vagas remotas ou internacionais compatíveis com o seu perfil",
+      "Participar de projetos internacionais com equipes diversas",
+      "Praticar reuniões, e-mails e documentos de trabalho em inglês",
+      "Pedir feedback aos colegas e líderes",
+      "Registrar as experiências no currículo e no LinkedIn",
+      "Estudar a cultura de trabalho dos países envolvidos",
+      "Avaliar o que aprendeu com cada experiência",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Liderança, Reuniões e Apresentações em Inglês",
+     "items": [
+      "Conduzir 3 reuniões em inglês com pauta e atas",
+      "Fazer 3 apresentações de 15 a 20 minutos em inglês",
+      "Fazer 1 palestra em um meetup ou em uma conferência online",
+      "Praticar o feedback difícil em inglês (role-play)",
+      "Praticar a mediação de conflitos em inglês",
+      "Praticar a liderança de uma discussão técnica",
+      "Gravar as apresentações e analisar",
+      "Participar de um clube de oratória em inglês",
+      "Receber feedback de um coach",
+      "Registrar as lições aprendidas",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Networking Internacional e Presença Profissional",
+     "items": [
+      "Atualizar o LinkedIn em inglês com resultados e projetos",
+      "Seguir e interagir com 20 profissionais internacionais da sua área",
+      "Participar de 4 eventos internacionais online ou presenciais por ano",
+      "Escrever 12 posts profissionais em inglês",
+      "Fazer 12 conversas de networking em 12 meses",
+      "Manter um sistema de contatos (planilha ou CRM pessoal)",
+      "Pedir 3 recomendações de colegas internacionais",
+      "Participar de comunidades profissionais (Slack, Discord e associações)",
+      "Preparar o seu 'elevator pitch' de 30 segundos",
+      "Registrar o networking na planilha",
+      "Revisar a estratégia a cada trimestre"
+     ]
+    },
+    {
+     "name": "Portfólio de Comunicação em Inglês",
+     "items": [
+      "Reunir 5 textos escritos em inglês (artigos, resenhas ou relatórios)",
+      "Reunir 3 gravações de fala (apresentação, entrevista e conversa)",
+      "Reunir os links de contribuições e projetos públicos",
+      "Reunir recomendações e feedbacks escritos",
+      "Organizar tudo em uma página pessoal (site, Notion ou GitHub Pages)",
+      "Escrever uma apresentação pessoal em inglês de 150 palavras",
+      "Escrever um resumo do seu 'caminho com o inglês' em 300 palavras",
+      "Pedir uma revisão a um nativo",
+      "Adicionar o link ao LinkedIn e ao currículo",
+      "Atualizar o portfólio a cada 6 meses",
+      "Compartilhar o portfólio com a sua rede"
+     ]
+    },
+    {
+     "name": "Aprender com IA: Prática com Limites",
+     "items": [
+      "Definir os usos produtivos da IA (conversação, simulação de entrevistas e explicação de erros)",
+      "Definir os usos a evitar (escrever textos inteiros por você e traduzir tudo)",
+      "Praticar 20 minutos de conversa por voz com uma IA por semana",
+      "Usar a IA para simular entrevistas e reuniões com feedback",
+      "Usar a IA para explicar erros e criar exercícios personalizados",
+      "Conferir as respostas da IA com dicionários e gramáticas de referência",
+      "Pedir à IA diferentes níveis de registro e comparar",
+      "Manter o hábito de escrever primeiro e só depois pedir a revisão",
+      "Registrar os prompts que funcionaram melhor",
+      "Revisar mensalmente se a IA está ajudando ou substituindo o seu aprendizado",
+      "Compartilhar boas práticas com colegas"
+     ]
+    },
+    {
+     "name": "Transferir o Método para Outros Idiomas",
+     "items": [
+      "Listar os hábitos e as técnicas que funcionaram no inglês (Anki, shadowing e imersão)",
+      "Listar os erros e os desperdícios de tempo para evitar em outros idiomas",
+      "Usar o inglês como apoio para aprender outro idioma (materiais em inglês)",
+      "Escolher o próximo idioma da lista (espanhol, francês, italiano ou mandarim) e o objetivo",
+      "Montar a rotina para o novo idioma sem prejudicar a manutenção do inglês",
+      "Estudar as semelhanças e as diferenças entre os idiomas (família linguística)",
+      "Evitar a mistura entre os idiomas (interferência) com momentos separados de prática",
+      "Reaproveitar o seu sistema de Anki, caderno e planilhas",
+      "Definir marcos para o novo idioma",
+      "Registrar a decisão e o plano",
+      "Começar o primeiro cartão do novo idioma"
+     ]
+    },
+    {
+     "name": "Prova de Domínio: Certificação ou Portfólio",
+     "items": [
+      "Decidir se vai buscar uma certificação (C1 ou C2) ou um portfólio de domínio",
+      "Fazer um simulado oficial de C1 ou C2 como diagnóstico",
+      "Fazer os ajustes necessários e agendar a prova, se for o caso",
+      "Preparar uma apresentação de 15 minutos sem notas",
+      "Escrever 2 textos de nível C2 e pedir avaliação profissional",
+      "Fazer uma conversa de 60 minutos com um nativo",
+      "Revisar o portfólio de comunicação",
+      "Fazer a prova ou apresentar o portfólio",
+      "Registrar o resultado",
+      "Celebrar o marco",
+      "Definir o plano pós-certificação"
+     ]
+    },
+    {
+     "name": "Checkpoint Final e Próximos Passos",
+     "items": [
+      "Refazer o autodiagnóstico do cartão e comparar com o primeiro",
+      "Refazer o teste EF SET e comparar com o primeiro",
+      "Refazer o Vocabulary Size Test e comparar com o primeiro",
+      "Revisar as horas totais de estudo e de imersão da jornada",
+      "Escrever uma carta para si mesmo sobre a jornada em inglês",
+      "Listar as 10 maiores conquistas",
+      "Listar as 5 lições mais importantes para os próximos idiomas",
+      "Agradecer e compartilhar a conquista com quem ajudou",
+      "Definir o foco dos próximos 12 meses",
+      "Agendar a avaliação semestral",
+      "Passar para o próximo idioma ou para a especialização"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "ENGLISH",
+   "name": "EN 16 · Extra: Inglês para Tecnologia e Carreira",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão opcional prepara você para usar o inglês no dia a dia da carreira em tecnologia, conectando o plano de idiomas ao de programação. Cobre o vocabulário técnico de desenvolvimento, dados, IA, DevOps, cloud, segurança, produto e gestão; a leitura e a escrita de documentação técnica; code reviews, pull requests, issues e commits; stand-ups, reuniões e apresentações técnicas; entrevistas (comportamental, live coding e system design) em inglês; currículo, LinkedIn e GitHub; negociação de ofertas internacionais; comunicação assíncrona e trabalho remoto global; mentoria e liderança técnica; e produção de artigos e palestras técnicas. Termina com um projeto prático de código aberto documentado e apresentado em inglês.",
+    "",
+    "**Tipo:** cartão especializado (opcional) · **Quando estudar:** a partir do B1, com maior proveito no B2 ou acima · **Pré-requisitos:** noções de programação (Cartões 01 a 13 do plano de programação são úteis).",
+    "",
+    "## 🎯 Por que estudar",
+    "- Quase toda a documentação, as ferramentas e as comunidades de tecnologia funcionam em inglês.",
+    "- Comunicar-se bem em inglês no trabalho técnico é tão importante quanto saber programar.",
+    "- Entrevistas e oportunidades internacionais exigem narrar o seu raciocínio técnico em inglês com clareza.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Equipes distribuídas e vagas remotas internacionais valorizam clareza escrita e comunicação assíncrona.",
+    "- Contribuições em código aberto, artigos técnicos e palestras em inglês aumentam a visibilidade profissional.",
+    "- Ferramentas de IA exigem prompts, documentação e comunicação técnica em inglês para melhores resultados.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Ler e escrever documentação técnica, READMEs, ADRs, issues e pull requests claros.",
+    "- Participar de stand-ups, reuniões de planejamento e retrospectivas em inglês.",
+    "- Explicar decisões técnicas, trade-offs e arquiteturas a públicos diferentes.",
+    "- Conduzir entrevistas técnicas e comportamentais em inglês, narrando o raciocínio.",
+    "- Montar currículo, LinkedIn e GitHub em inglês e negociar ofertas.",
+    "- Comunicar-se de forma eficaz em equipes remotas e globais.",
+    "- Produzir artigos, apresentações e contribuições em código aberto em inglês.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Documentação e estilo**",
+    "- Google Developer Documentation Style Guide e Microsoft Writing Style Guide.",
+    "- Google Technical Writing One e Two (cursos gratuitos).",
+    "- Write the Docs (guia e comunidade) e Conventional Commits.",
+    "- MDN Web Docs, documentação de Python, de Kubernetes e dos projetos que você usa.",
+    "",
+    "**Livros e materiais**",
+    "- *The Pragmatic Programmer*, de David Thomas e Andrew Hunt.",
+    "- *The Software Engineer's Guidebook*, de Gergely Orosz.",
+    "- *Cracking the Coding Interview*, de Gayle Laakmann McDowell.",
+    "- *Professional English in Use ICT* (Cambridge) e *Oxford English for Information Technology*.",
+    "- *The Culture Map*, de Erin Meyer (comunicação intercultural).",
+    "",
+    "**Comunidades e prática**",
+    "- GitHub (issues e pull requests), Stack Overflow, Hacker News, Dev.to e freeCodeCamp.",
+    "- The Pragmatic Engineer (newsletter) e blogs de engenharia de empresas.",
+    "- Meetups e conferências técnicas em inglês, e Toastmasters para oratória.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Escreva mensagens técnicas curtas, com contexto, ação pedida e prazo. Clareza vale mais que formalidade.",
+    "- Leia código e documentação em inglês todos os dias. É a imersão mais barata que existe.",
+    "- Em entrevistas, narre o raciocínio em voz alta (clarify, plan, code, test). É isso que é avaliado.",
+    "- Evite traduzir termos técnicos para o português na fala. Use os termos em inglês quando a comunidade os usa.",
+    "- Nunca copie documentação ou texto sem citar a fonte.",
+    "- Peça feedback a colegas nativos ou fluentes sobre os seus textos e apresentações."
+   ],
+   "checklists": [
+    {
+     "name": "Mapa de Situações do Profissional de Tecnologia em Inglês",
+     "items": [
+      "Listar as 15 situações em que você usa ou usará inglês no trabalho",
+      "Classificar cada situação por frequência e por risco (baixo, médio e alto)",
+      "Identificar as habilidades mais críticas (leitura de docs, reuniões, escrita e entrevistas)",
+      "Fazer um diagnóstico do seu inglês atual em cada situação",
+      "Definir as 3 situações prioritárias para os próximos 3 meses",
+      "Criar a pasta 'English for Tech' com subpastas por tema",
+      "Criar o glossário inicial com 50 termos da sua área",
+      "Criar a planilha de progresso por situação",
+      "Definir a rotina semanal de estudo deste cartão",
+      "Escolher um colega ou um mentor para dar feedback",
+      "Registrar o plano em uma página"
+     ]
+    },
+    {
+     "name": "Vocabulário de Desenvolvimento de Software",
+     "items": [
+      "Aprender 60 termos de desenvolvimento (compile, refactor, dependency, endpoint, payload)",
+      "Aprender 40 termos de controle de versão (branch, merge, rebase, cherry-pick)",
+      "Aprender 40 termos de arquitetura (monolith, microservice, latency, throughput)",
+      "Aprender 30 termos de teste (mock, fixture, regression, coverage)",
+      "Aprender 30 termos de banco de dados (schema, index, transaction, query plan)",
+      "Aprender 30 termos de frontend e UX (viewport, responsive, accessibility)",
+      "Aprender a pronúncia dos termos e das siglas (API, SQL, JSON, YAML)",
+      "Aprender os phrasal verbs de código (roll back, spin up, tear down, clean up)",
+      "Criar 100 cartões de frase com termos reais de código e documentação",
+      "Usar os termos em 5 explicações orais e escritas",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Vocabulário de Dados, IA e Machine Learning",
+     "items": [
+      "Aprender 60 termos de dados (pipeline, schema, outlier, aggregation)",
+      "Aprender 60 termos de ML (overfitting, training set, loss function, embedding)",
+      "Aprender 40 termos de IA generativa (prompt, hallucination, fine-tuning, context window)",
+      "Aprender 30 termos de estatística (variance, confidence interval, p-value)",
+      "Aprender a pronúncia dos termos e dos nomes de bibliotecas (NumPy, pandas, PyTorch)",
+      "Ler 10 artigos ou posts de IA e dados e anotar o vocabulário",
+      "Explicar 5 conceitos de ML em inglês de forma simples (2 minutos cada)",
+      "Escrever um resumo de 200 palavras de um artigo da área",
+      "Criar 80 cartões de frase",
+      "Usar os termos em uma apresentação curta",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Vocabulário de DevOps, Cloud e Segurança",
+     "items": [
+      "Aprender 60 termos de DevOps (pipeline, deployment, rollback, artifact, observability)",
+      "Aprender 50 termos de cloud (instance, region, autoscaling, bucket, serverless)",
+      "Aprender 50 termos de segurança (vulnerability, exploit, authentication, least privilege)",
+      "Aprender 30 termos de redes (latency, packet, DNS, load balancer)",
+      "Aprender 30 termos de incidentes (outage, postmortem, root cause, mitigation)",
+      "Aprender a pronúncia das siglas (CI/CD, IaC, IAM, VPC, SLA, SLO)",
+      "Ler 3 postmortems públicos e anotar o vocabulário",
+      "Explicar um incidente simulado em inglês em 3 minutos",
+      "Criar 100 cartões de frase",
+      "Escrever um resumo de postmortem de 200 palavras",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Vocabulário de Produto, Agile e Gestão de Projetos",
+     "items": [
+      "Aprender 50 termos de agile (sprint, backlog, velocity, retrospective, epic)",
+      "Aprender 40 termos de produto (roadmap, stakeholder, MVP, KPI, churn)",
+      "Aprender 40 termos de gestão (deadline, scope creep, dependency, milestone, blocker)",
+      "Aprender 30 termos de negócios (revenue, margin, ROI, OKR)",
+      "Aprender as expressões comuns de reuniões (let's take this offline, circle back, loop in)",
+      "Aprender a pronúncia das siglas e dos termos de negócio",
+      "Ler 5 artigos sobre gestão de produto e de projetos e anotar o vocabulário",
+      "Participar de uma simulação de planning em inglês",
+      "Criar 80 cartões de frase",
+      "Usar os termos em 3 e-mails e em 2 reuniões simuladas",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Ler Documentação Técnica em Inglês",
+     "items": [
+      "Escolher 5 documentações da sua stack (linguagem, framework, banco, cloud e ferramenta)",
+      "Aprender a estrutura típica de uma documentação (quickstart, guides, reference e FAQ)",
+      "Ler 1 guia completo por semana durante 8 semanas",
+      "Treinar a leitura de referências de API (parâmetros, retornos e exemplos)",
+      "Treinar a leitura de mensagens de erro e de logs em inglês",
+      "Ler 5 RFCs, propostas de design ou ADRs de projetos conhecidos",
+      "Ler 10 READMEs de projetos de código aberto e avaliar a qualidade",
+      "Anotar os padrões de escrita (voz ativa, imperativo e exemplos curtos)",
+      "Resumir cada leitura em 5 frases em inglês",
+      "Criar 50 cartões com frases de documentação",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Escrever Documentação: README, ADR e Runbook",
+     "items": [
+      "Fazer o curso Technical Writing One do Google",
+      "Fazer o curso Technical Writing Two do Google",
+      "Escrever um README completo de um projeto seu (problema, instalação, uso e contribuição)",
+      "Escrever 2 ADRs (contexto, decisão, alternativas e consequências)",
+      "Escrever 1 runbook de resposta a um alerta",
+      "Escrever 1 tutorial de 600 palavras para iniciantes",
+      "Escrever 3 comentários de código claros e úteis",
+      "Aplicar o guia de estilo do Google ou da Microsoft em um documento",
+      "Pedir revisão de um documento a um colega fluente",
+      "Reescrever depois do feedback",
+      "Guardar os documentos na pasta 'English for Tech'"
+     ]
+    },
+    {
+     "name": "Code Review e Pull Requests em Inglês",
+     "items": [
+      "Estudar o guia de code review do Google (Engineering Practices)",
+      "Aprender 40 expressões de feedback técnico (Consider…, Nit:, Could we…, LGTM)",
+      "Escrever 10 descrições de pull request (o quê, por quê, como testar e riscos)",
+      "Escrever 20 comentários de review de forma clara, objetiva e respeitosa",
+      "Praticar discordar com educação (I see your point, but…)",
+      "Praticar responder a comentários (Good catch, fixed in…, I'd prefer to keep because…)",
+      "Ler 10 pull requests de projetos de código aberto e anotar o tom",
+      "Revisar 5 pull requests de colegas ou de projetos abertos em inglês",
+      "Enviar 3 pull requests a projetos abertos",
+      "Pedir feedback sobre os seus comentários",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Issues, Bug Reports e Solicitações",
+     "items": [
+      "Aprender a estrutura de um bom bug report (título, ambiente, passos, esperado e obtido)",
+      "Aprender a estrutura de uma feature request (problema, proposta e alternativas)",
+      "Escrever 5 bug reports claros e reproduzíveis",
+      "Escrever 3 feature requests bem fundamentadas",
+      "Escrever 5 respostas a issues de outras pessoas",
+      "Aprender expressões de triagem (cannot reproduce, duplicate, needs more info)",
+      "Praticar a comunicação de más notícias (won't fix, out of scope) com educação",
+      "Ler 10 issues bem avaliadas de projetos conhecidos",
+      "Abrir 3 issues em projetos de código aberto",
+      "Pedir feedback sobre a clareza",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Commits, Changelogs e Comunicação no Repositório",
+     "items": [
+      "Aprender o formato do Conventional Commits (feat, fix, docs, refactor, chore)",
+      "Escrever 20 mensagens de commit claras e no imperativo",
+      "Aprender a escrever um changelog e as notas de lançamento",
+      "Escrever 3 notas de lançamento de versões de um projeto",
+      "Aprender a redigir descrições de release e de migração (breaking changes)",
+      "Estudar os guias de contribuição de 3 projetos conhecidos",
+      "Escrever um guia de contribuição para um projeto seu",
+      "Revisar o histórico de commits de um projeto seu e propor melhorias",
+      "Praticar o resumo de mudanças em 3 frases",
+      "Pedir feedback sobre os commits",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Pedir Ajuda e Participar de Fóruns Técnicos",
+     "items": [
+      "Aprender a escrever uma boa pergunta (contexto, o que tentou e exemplo mínimo)",
+      "Ler o guia 'How to ask a good question' do Stack Overflow",
+      "Escrever 5 perguntas técnicas em inglês",
+      "Responder a 10 perguntas de outras pessoas em inglês",
+      "Aprender a usar a linguagem educada em fóruns (Thanks in advance, Hope this helps)",
+      "Praticar a explicação de uma solução passo a passo",
+      "Participar de 3 discussões em comunidades (Reddit, Discord ou Hacker News)",
+      "Aprender a lidar com críticas e respostas duras",
+      "Seguir 10 pessoas e projetos da sua área e interagir",
+      "Pedir feedback sobre o seu inglês nessas interações",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Stand-ups e Atualizações de Status",
+     "items": [
+      "Aprender 40 expressões de stand-up (yesterday I…, today I'm planning to…, I'm blocked by…)",
+      "Praticar atualizações de 1 minuto sobre o seu trabalho",
+      "Praticar a descrição de bloqueios e de pedidos de ajuda",
+      "Praticar a comunicação de atrasos e de mudanças de escopo",
+      "Praticar a comunicação de resultados e de métricas",
+      "Gravar 10 atualizações e analisar a clareza",
+      "Fazer 3 stand-ups simulados com um tutor ou colega",
+      "Escrever 10 atualizações escritas (Slack e e-mail)",
+      "Aprender a ser conciso e objetivo",
+      "Pedir feedback sobre a clareza",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Reuniões Técnicas: Planning, Retro e Design Reviews",
+     "items": [
+      "Aprender 50 expressões de reunião (let's align on…, to summarize…, can we park this?)",
+      "Praticar opinar, concordar e discordar em reuniões",
+      "Praticar fazer perguntas de esclarecimento",
+      "Praticar facilitar uma reunião de 30 minutos com pauta e decisões",
+      "Praticar a participação em uma retrospectiva (what went well, what didn't, actions)",
+      "Praticar a participação em uma design review",
+      "Fazer 5 simulações de reunião com um tutor ou colegas",
+      "Escrever 3 atas de reunião com decisões e ações",
+      "Aprender a pedir repetição e esclarecimento sem constrangimento",
+      "Gravar uma simulação e analisar",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Explicar Decisões Técnicas e Trade-offs",
+     "items": [
+      "Aprender a estrutura de uma explicação (contexto, opções, trade-offs e recomendação)",
+      "Aprender 40 expressões de trade-off (on the one hand…, at the cost of…, it depends on…)",
+      "Explicar 5 decisões técnicas suas em inglês (3 minutos cada)",
+      "Explicar uma arquitetura com diagrama em 5 minutos",
+      "Explicar o mesmo conceito para 3 públicos (iniciante, colega e gestor)",
+      "Aprender a usar analogias em inglês",
+      "Escrever 3 ADRs em inglês e apresentá-los",
+      "Praticar a defesa de uma decisão sob críticas",
+      "Gravar e analisar as explicações",
+      "Pedir feedback de um colega fluente",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Apresentações Técnicas e Demos",
+     "items": [
+      "Estudar a estrutura de uma boa demo (problema, solução, demonstração e próximos passos)",
+      "Aprender 40 expressões de apresentação técnica",
+      "Preparar e fazer uma demo de 5 minutos de um projeto seu",
+      "Preparar e fazer uma apresentação de 15 minutos com slides",
+      "Praticar a narração de código ao vivo",
+      "Praticar a resposta a perguntas ao vivo",
+      "Lidar com falhas na demonstração (plano B e frases de recuperação)",
+      "Gravar e analisar 3 apresentações",
+      "Apresentar em um meetup ou em um evento online",
+      "Receber feedback e reapresentar",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Entrevistas Técnicas em Inglês: Comportamental",
+     "items": [
+      "Preparar 8 histórias STAR em inglês (conflito, falha, liderança, prazo, impacto e aprendizado)",
+      "Preparar a resposta de 'Tell me about yourself' em 90 segundos",
+      "Preparar as respostas para 'Why this company?' e 'Why are you leaving?'",
+      "Preparar respostas para pontos fracos, falhas e feedbacks",
+      "Estudar os princípios de liderança de 3 empresas-alvo",
+      "Preparar 5 perguntas para fazer ao entrevistador",
+      "Fazer 5 entrevistas simuladas com um tutor ou colega",
+      "Gravar e analisar as respostas",
+      "Praticar o 'small talk' do início e do fim da entrevista",
+      "Pedir feedback detalhado",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Entrevistas Técnicas em Inglês: Live Coding",
+     "items": [
+      "Aprender o roteiro de narração (clarify, examples, approach, code, test, optimize)",
+      "Aprender 40 expressões para narrar o raciocínio (Let me think out loud…, One approach would be…)",
+      "Praticar a clarificação do problema e dos casos de borda em voz alta",
+      "Praticar a explicação da complexidade (time and space) em inglês",
+      "Praticar a explicação de alternativas e de trade-offs",
+      "Praticar a depuração em voz alta quando o código falha",
+      "Resolver 20 problemas narrando em inglês",
+      "Fazer 5 simulações completas de live coding em inglês",
+      "Gravar e analisar as simulações",
+      "Pedir feedback de um engenheiro fluente",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Entrevistas Técnicas em Inglês: System Design",
+     "items": [
+      "Revisar o roteiro de system design do plano de programação",
+      "Aprender 50 expressões de design (let's start with requirements, the bottleneck would be…)",
+      "Praticar fazer perguntas de requisitos em inglês",
+      "Praticar estimativas de capacidade narradas em inglês",
+      "Praticar a descrição do diagrama de alto nível",
+      "Praticar a discussão de trade-offs e de falhas",
+      "Fazer 5 designs completos de 45 minutos em inglês",
+      "Gravar e analisar os designs",
+      "Pedir feedback de um engenheiro sênior fluente",
+      "Estudar blogs de engenharia em inglês",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Currículo, LinkedIn e GitHub em Inglês para Tecnologia",
+     "items": [
+      "Escrever o currículo de 1 página em inglês com verbos de ação e resultados mensuráveis",
+      "Escrever o resumo profissional de 3 linhas",
+      "Adaptar o currículo a 3 vagas diferentes com palavras-chave",
+      "Escrever o LinkedIn em inglês (título, sobre, experiências e competências)",
+      "Escrever o README de apresentação do GitHub",
+      "Escrever o README dos 4 principais projetos",
+      "Pedir revisão a 2 pessoas fluentes",
+      "Escrever 3 versões de e-mail de candidatura",
+      "Escrever 2 mensagens de abordagem a recrutadores",
+      "Verificar o currículo em um verificador de ATS",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Negociação de Salário e Ofertas Internacionais",
+     "items": [
+      "Pesquisar faixas salariais em Levels.fyi, Glassdoor e outras fontes",
+      "Entender os componentes de uma oferta (base, bônus, ações, benefícios e férias)",
+      "Aprender 40 expressões de negociação (I'd like to discuss the compensation…)",
+      "Preparar o roteiro de negociação (alvo, mínimo e alternativas)",
+      "Praticar 5 simulações de negociação em inglês",
+      "Entender os modelos de contratação (employee, contractor e EOR)",
+      "Aprender a pedir o prazo para decidir e a oferta por escrito",
+      "Escrever e-mails de aceite, de contraproposta e de recusa educada",
+      "Comparar ofertas com uma matriz de decisão",
+      "Pedir feedback sobre as simulações",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Comunicação Assíncrona: Slack, E-mail e Documentos",
+     "items": [
+      "Aprender os princípios da comunicação assíncrona (contexto, pedido, prazo e proprietário)",
+      "Escrever 20 mensagens de Slack claras e sem ambiguidade",
+      "Escrever 10 e-mails técnicos e de status",
+      "Escrever 3 documentos de proposta (RFC) curtos",
+      "Aprender 40 expressões de tom e de cortesia (Just a gentle reminder, Could you take a look?)",
+      "Evitar mal-entendidos de tom (humor e ironia por escrito)",
+      "Aprender a usar emojis e reações de forma profissional",
+      "Aprender a resumir threads longos (TL;DR)",
+      "Pedir feedback de colegas sobre a clareza",
+      "Reescrever 5 mensagens ruins em versões claras",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Trabalho Remoto Global e Fusos Horários",
+     "items": [
+      "Estudar as práticas de trabalho remoto e assíncrono de empresas distribuídas",
+      "Aprender a comunicar a disponibilidade e os fusos (UTC e horários locais)",
+      "Aprender a agendar reuniões entre fusos horários em inglês",
+      "Aprender expressões de agenda e de disponibilidade (I'm available between…)",
+      "Aprender as normas de reuniões remotas (câmera, microfone e pausas)",
+      "Praticar a participação em reuniões de equipes com sotaques variados",
+      "Estudar 'The Culture Map' e aplicar aos casos de trabalho global",
+      "Praticar a construção de relacionamento à distância (small talk e check-ins)",
+      "Escrever o seu 'manual de trabalho' (working agreement) em inglês",
+      "Pedir feedback de um colega internacional",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Mentoria, Liderança Técnica e Gestão de Pessoas em Inglês",
+     "items": [
+      "Aprender 40 expressões de mentoria e de feedback (Here's what I noticed…)",
+      "Praticar a condução de uma sessão 1:1 em inglês",
+      "Praticar o feedback construtivo em inglês (situação, comportamento e impacto)",
+      "Praticar a delegação e o alinhamento de expectativas",
+      "Praticar a facilitação de uma retrospectiva em inglês",
+      "Praticar a comunicação de más notícias e de mudanças",
+      "Mentorar 1 pessoa em inglês por 4 semanas",
+      "Estudar 'The Staff Engineer's Path' e 'The Manager's Path' em inglês",
+      "Escrever 3 documentos de liderança (visão, plano e comunicado)",
+      "Pedir feedback de um líder sênior",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Artigos Técnicos, Palestras e Visibilidade",
+     "items": [
+      "Escolher 3 temas técnicos para escrever em inglês",
+      "Escrever e publicar 3 artigos técnicos de 800 a 1500 palavras",
+      "Escrever um 'call for papers' para um meetup ou conferência",
+      "Preparar uma palestra de 20 minutos em inglês",
+      "Fazer a palestra em um meetup ou evento online",
+      "Gravar a palestra e publicar",
+      "Interagir com os comentários em inglês",
+      "Compartilhar os conteúdos no LinkedIn e em comunidades",
+      "Analisar as métricas e o feedback",
+      "Planejar o próximo conteúdo",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Projeto Final: Contribuição Aberta Documentada e Apresentada em Inglês",
+     "items": [
+      "Escolher um projeto de código aberto ou criar um projeto próprio com público internacional",
+      "Escrever o README completo em inglês",
+      "Escrever o guia de contribuição e o código de conduta",
+      "Abrir issues bem descritas e organizar o backlog",
+      "Enviar pelo menos 3 pull requests com descrições claras",
+      "Responder a reviews em inglês e fazer os ajustes",
+      "Escrever um ADR e um changelog em inglês",
+      "Preparar uma demo de 5 minutos em inglês e gravar",
+      "Escrever um artigo técnico sobre o projeto",
+      "Apresentar o projeto em um meetup ou evento",
+      "Publicar tudo no GitHub e no LinkedIn e adicionar ao portfólio"
+     ]
+    },
+    {
+     "name": "Revisão, Feedback e Checkpoint de Inglês Técnico",
+     "items": [
+      "Refazer o diagnóstico inicial das situações e comparar",
+      "Reler os documentos escritos e comparar com os primeiros",
+      "Fazer uma entrevista técnica simulada em inglês e avaliar",
+      "Fazer uma reunião técnica simulada em inglês e avaliar",
+      "Fazer uma apresentação técnica de 10 minutos e avaliar",
+      "Medir o glossário de termos técnicos ativos",
+      "Pedir feedback de 3 pessoas (colega, mentor e tutor)",
+      "Identificar as 3 maiores lacunas atuais",
+      "Planejar as próximas 8 semanas de prática",
+      "Registrar as conquistas na planilha",
+      "Definir o próximo objetivo (certificação, vaga ou publicação)"
+     ]
+    }
+   ]
+  }
+ ]
+}

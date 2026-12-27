@@ -1,0 +1,1276 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "ITALIAN",
+   "name": "IT 01 · A1 Iniciante",
+   "desc": [
+    "## 📌 Resumo",
+    "Primeiro nível do italiano para brasileiros, do zero ao A1 do CECRL. Cobre o alfabeto e a pronúncia (c e g, gli, gn, sc, consoantes duplas e acento tônico), cumprimentos, apresentações, essere, avere e stare, artigos, gênero e número, adjetivos, presente dos verbos em -are, -ere e -ire, números, horas, família, comida, cidade, casa, compras, restaurante, direções, clima, verbos modais e piacere. Aproveita a proximidade com o português, com atenção aos falsos amigos e às consoantes duplas. Termina com um checkpoint e uma introdução ao exame de nível A1 (CILS, CELI, PLIDA ou outro).",
+    "",
+    "**Nível:** A1 (iniciante) · **Carga estimada:** 80 a 120 horas guiadas, cerca de 8 a 12 semanas com 1 hora por dia · **Pré-requisitos:** nenhum",
+    "",
+    "## 🎯 Por que estudar",
+    "- A proximidade com o português permite avanço rápido, mas também cria a falsa impressão de que 'já sei'. O A1 constrói a base correta.",
+    "- Pronúncia e consoantes duplas são o que mais denuncia o aprendiz. Aprender certo desde o início evita fossilização.",
+    "- Em poucas semanas já é possível se virar em viagem, no restaurante e em conversas simples.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- A Itália é uma das maiores economias da Europa, com forte presença em moda, design, automotivo, alimentos, turismo, máquinas e arte. Confirme dados atuais em fontes oficiais.",
+    "- O Brasil tem uma enorme comunidade de descendentes de italianos, e muitos brasileiros buscam o italiano por herança, cidadania, estudo ou trabalho.",
+    "- Horas e prazos são estimativas. Os requisitos de cidadania, de visto e de exames mudam: confirme sempre nos sites oficiais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Pronunciar o italiano com clareza, incluindo as consoantes duplas e o acento.",
+    "- Apresentar-se, falar da família, da rotina e do que gosta.",
+    "- Pedir comida, comprar e perguntar direções.",
+    "- Usar o presente dos verbos regulares e dos principais irregulares.",
+    "- Entender textos e diálogos muito simples.",
+    "- Escrever mensagens curtas e preencher formulários.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Cursos e livros (consulte as edições atuais)**",
+    "- *Nuovo Contatto A1* (Loescher), *Nuovo Espresso 1* (Alma Edizioni) e *Italiano Terra Nuova*.",
+    "- *Grammatica Italiana per Stranieri* e gramáticas de referência para brasileiros.",
+    "- Dicionários: Treccani, Garzanti Linguistica, WordReference e Reverso.",
+    "",
+    "**Mídia**",
+    "- Rai Scuola, Rai Play, Italiano con Alberto, Learn Italian with Lucrezia e ItalianPod101.",
+    "- Podcasts: Coffee Break Italian, Learn Italian Podcast e Podcast Italiano (começando pelos iniciantes).",
+    "",
+    "**Prática**",
+    "- Anki, Tandem, HelloTalk, iTalki, Preply e grupos de conversação da Società Dante Alighieri.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Falsos amigos para brasileiros: *burro* (manteiga), *camera* (quarto), *cena* (jantar), *caldo* (quente), *salire* (subir), *parenti* (parentes, e não apenas pais) e *esquisito* (ótimo, em italiano 'squisito').",
+    "- Consoantes duplas mudam o sentido: *pena/penna*, *caro/carro*, *nono/nonno*. Pratique desde o início.",
+    "- Não pronuncie 'ti' e 'di' como 'tchi' e 'dji': em italiano é 'ti' e 'di'.",
+    "- Estude o gênero do substantivo com o artigo (il, lo, la) e não só a palavra.",
+    "- Fale desde a primeira semana, mesmo com poucas palavras."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Plano de Estudo do Italiano",
+     "items": [
+      "Definir o motivo (viagem, cidadania, trabalho, estudo ou prazer)",
+      "Definir a meta de 3 e de 6 meses",
+      "Fazer um teste de nível inicial (para registrar a linha de base)",
+      "Definir o tempo diário de estudo (30 a 60 minutos)",
+      "Escolher o curso principal e um material de apoio",
+      "Criar a pasta digital e o caderno de italiano",
+      "Instalar o Anki e criar o baralho 'IT A1'",
+      "Montar o calendário semanal com horários fixos",
+      "Listar as suas dúvidas e expectativas",
+      "Definir como vai medir o progresso",
+      "Marcar a primeira revisão após 4 semanas"
+     ]
+    },
+    {
+     "name": "Alfabeto, Pronúncia Básica e Ortografia",
+     "items": [
+      "Aprender as 21 letras do alfabeto italiano e as letras estrangeiras (j, k, w, x, y)",
+      "Aprender o nome das letras e soletrar o seu nome",
+      "Estudar as vogais e a pronúncia aberta e fechada de e e o (noções)",
+      "Estudar c e g antes de e e i (ce, ci, ge, gi) e antes de a, o, u",
+      "Estudar ch e gh (che, chi, ghe, ghi)",
+      "Estudar gn, gli e sc (scena, sci, scuola)",
+      "Estudar a letra h (muda) e a letra z (ts e dz)",
+      "Estudar as consoantes duplas e o alongamento do som",
+      "Ler em voz alta 30 palavras por dia",
+      "Gravar-se e comparar com um áudio nativo",
+      "Criar 60 cartões com áudio"
+     ]
+    },
+    {
+     "name": "Acento Tônico, Entonação e Ritmo",
+     "items": [
+      "Entender as palavras paroxítonas, que são a maioria em italiano",
+      "Entender as palavras oxítonas com acento gráfico (città, caffè, perché)",
+      "Entender as palavras proparoxítonas (tavolo, medico)",
+      "Ouvir 20 pares mínimos de acento (ancora/àncora, principi/prìncipi)",
+      "Praticar a entonação de frases afirmativas e interrogativas",
+      "Praticar o ritmo e o encadeamento de palavras",
+      "Fazer shadowing de 10 diálogos curtos",
+      "Praticar trava-línguas simples",
+      "Corrigir a interferência do português (vogais átonas e o 'r')",
+      "Criar 40 cartões de acentos",
+      "Gravar um áudio de 1 minuto lendo um texto simples"
+     ]
+    },
+    {
+     "name": "Cumprimentos, Apresentações e Primeiros Contatos",
+     "items": [
+      "Aprender os cumprimentos (ciao, buongiorno, buonasera, arrivederci e a presto)",
+      "Aprender a se apresentar (mi chiamo, sono, vengo da)",
+      "Aprender a perguntar o nome e a procedência (come ti chiami, di dove sei)",
+      "Aprender as fórmulas de cortesia (per favore, grazie, prego e scusi)",
+      "Aprender a diferença entre tu e Lei (formal)",
+      "Aprender a dizer que não entende e a pedir repetição",
+      "Aprender a soletrar e a dizer o telefone e o e-mail",
+      "Fazer 5 diálogos de apresentação",
+      "Gravar uma apresentação de 1 minuto",
+      "Criar 50 cartões",
+      "Praticar com um tutor ou parceiro"
+     ]
+    },
+    {
+     "name": "Verbos Essere, Avere e Stare",
+     "items": [
+      "Estudar o presente de essere em todas as pessoas",
+      "Estudar o presente de avere em todas as pessoas",
+      "Estudar o presente de stare e a diferença entre essere e stare",
+      "Estudar o uso de avere em expressões (avere fame, sete, caldo, freddo, anni)",
+      "Estudar o uso de essere para identidade, profissão, origem e estado",
+      "Estudar a forma negativa (non)",
+      "Estudar a forma interrogativa",
+      "Fazer 60 exercícios",
+      "Escrever 15 frases sobre você",
+      "Criar 40 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Artigos, Gênero e Número dos Substantivos",
+     "items": [
+      "Estudar o artigo definido (il, lo, la, l', i, gli, le) e as regras de uso",
+      "Estudar o artigo indefinido (un, uno, una, un')",
+      "Estudar o gênero dos substantivos (-o masculino, -a feminino, -e ambos)",
+      "Estudar o plural regular (-o/-i, -a/-e, -e/-i)",
+      "Estudar os plurais com -co, -go, -cia e -gia (noções)",
+      "Estudar os substantivos invariáveis e os de origem estrangeira",
+      "Estudar os falsos amigos de gênero em relação ao português",
+      "Fazer 80 exercícios de artigo e plural",
+      "Criar 80 cartões com o artigo",
+      "Escrever 15 frases",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Adjetivos, Concordância e Cores",
+     "items": [
+      "Estudar os adjetivos em -o/-a/-i/-e",
+      "Estudar os adjetivos em -e (grande, verde, felice)",
+      "Estudar a posição do adjetivo (geralmente depois do substantivo)",
+      "Aprender os adjetivos de descrição física e de caráter",
+      "Aprender as cores (e as invariáveis rosa, viola, blu)",
+      "Estudar bello, buono e grande antes do substantivo (noções)",
+      "Estudar a concordância em gênero e número",
+      "Descrever 5 pessoas e 5 objetos",
+      "Fazer 60 exercícios",
+      "Criar 60 cartões",
+      "Escrever um texto de 50 palavras"
+     ]
+    },
+    {
+     "name": "Presente Indicativo: Verbos em -are",
+     "items": [
+      "Estudar a conjugação regular em -are (parlare, mangiare, abitare)",
+      "Estudar as formas com -ca/-ga (cercare, pagare)",
+      "Estudar os verbos em -iare (mangiare, cominciare)",
+      "Estudar os verbos irregulares andare e dare",
+      "Estudar o uso do presente para o futuro próximo",
+      "Aprender 40 verbos em -are mais usados",
+      "Fazer 60 exercícios",
+      "Escrever 15 frases sobre a rotina",
+      "Criar 60 cartões",
+      "Praticar a conjugação em voz alta",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Presente Indicativo: Verbos em -ere e -ire",
+     "items": [
+      "Estudar a conjugação regular em -ere (prendere, scrivere, vedere)",
+      "Estudar a conjugação regular em -ire (dormire, partire, sentire)",
+      "Estudar os verbos em -ire com -isc- (capire, finire, preferire)",
+      "Estudar os irregulares fare, dire, venire e uscire",
+      "Estudar os irregulares bere, sapere e rimanere (noções)",
+      "Aprender 40 verbos em -ere e -ire",
+      "Fazer 80 exercícios",
+      "Escrever 15 frases",
+      "Criar 60 cartões",
+      "Fazer um quiz de conjugação",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Números, Datas, Horas e Calendário",
+     "items": [
+      "Aprender os números de 0 a 100",
+      "Aprender os números de 100 a 1000 e os ordinais mais comuns",
+      "Aprender a dizer o telefone, o preço e a idade",
+      "Aprender os dias da semana e os meses (em minúscula em italiano)",
+      "Aprender as estações e as datas",
+      "Aprender a dizer as horas (che ore sono, che ora è, mezzogiorno e mezzanotte)",
+      "Aprender expressões de frequência (sempre, spesso, mai e ogni giorno)",
+      "Fazer 60 exercícios",
+      "Praticar com a sua agenda",
+      "Criar 60 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Família, Pessoas e Relações",
+     "items": [
+      "Aprender 40 palavras de família e relações",
+      "Aprender os possessivos (mio, tuo, suo, nostro, vostro e loro) e o artigo com eles",
+      "Entender o caso especial dos parentes no singular (mia madre, e não la mia madre)",
+      "Aprender a descrever a família",
+      "Aprender o estado civil e a profissão",
+      "Aprender as nacionalidades",
+      "Descrever a sua família em 80 palavras",
+      "Fazer 5 diálogos",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Comida, Bebidas e o Bar",
+     "items": [
+      "Aprender 100 palavras de alimentos e bebidas",
+      "Aprender a pedir no bar (un caffè, un cappuccino, un panino)",
+      "Aprender os costumes (cappuccino só de manhã, caffè ao balcão)",
+      "Aprender os artigos partitivos (del, dello, della, dei, degli, delle)",
+      "Aprender a dizer gostos (mi piace, non mi piace)",
+      "Aprender a pagar (il conto, lo scontrino e la mancia)",
+      "Fazer 5 diálogos de bar e de restaurante",
+      "Ler 3 cardápios reais",
+      "Criar 80 cartões",
+      "Fazer um role-play",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Restaurante e Pratos Italianos",
+     "items": [
+      "Aprender a estrutura do menu (antipasto, primo, secondo, contorno e dolce)",
+      "Aprender 60 palavras de pratos, de massas e de molhos",
+      "Aprender a reservar uma mesa",
+      "Aprender a pedir recomendações e a fazer pedidos",
+      "Aprender a dizer alergias e restrições alimentares",
+      "Aprender a pedir a conta e a reclamar com educação",
+      "Aprender as palavras de cozinha (bollire, friggere e al dente)",
+      "Fazer 5 diálogos",
+      "Fazer um role-play completo",
+      "Criar 60 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Cidade, Lugares e Direções",
+     "items": [
+      "Aprender 60 palavras de lugares da cidade",
+      "Aprender c'è e ci sono",
+      "Aprender as preposições de lugar (a, in, di, da, su e fra)",
+      "Aprender as direções (a destra, a sinistra e sempre dritto)",
+      "Aprender a perguntar e a dar direções",
+      "Aprender os meios de transporte e o vocabulário de bilhetes",
+      "Aprender a usar o mapa e o transporte público",
+      "Fazer 5 diálogos",
+      "Criar 60 cartões",
+      "Descrever o seu bairro em 80 palavras",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Casa, Móveis e Objetos",
+     "items": [
+      "Aprender 80 palavras de casa, cômodos e móveis",
+      "Aprender as preposições de lugar (sopra, sotto, davanti a, dietro, vicino a)",
+      "Aprender a descrever a sua casa",
+      "Aprender a procurar um apartamento (affitto, camera e bagno)",
+      "Aprender os números dos andares",
+      "Aprender os verbos domésticos",
+      "Descrever a sua casa em 80 palavras",
+      "Fazer 3 diálogos",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Rotina Diária e Verbos Reflexivos",
+     "items": [
+      "Aprender os pronomes reflexivos (mi, ti, si, ci, vi, si)",
+      "Aprender os verbos reflexivos (svegliarsi, alzarsi, lavarsi e vestirsi)",
+      "Aprender a descrever a rotina do dia",
+      "Aprender as expressões de tempo (alle sette, di mattina e la sera)",
+      "Aprender as partes do dia",
+      "Aprender os verbos de rotina",
+      "Escrever a rotina em 100 palavras",
+      "Fazer 60 exercícios",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Compras, Roupas, Dinheiro e Preços",
+     "items": [
+      "Aprender 80 palavras de roupas e de lojas",
+      "Aprender a perguntar o preço (quanto costa e quanto costano)",
+      "Aprender a perguntar o tamanho e a cor",
+      "Aprender os demonstrativos (questo, quello e codesto)",
+      "Aprender a pagar (contanti, carta e resto)",
+      "Aprender a pedir desconto e devolução de forma simples",
+      "Aprender o vocabulário de supermercado e de feira",
+      "Fazer 5 diálogos",
+      "Criar 60 cartões",
+      "Fazer um role-play de compra",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Verbos Modais: Potere, Volere, Dovere e Sapere",
+     "items": [
+      "Estudar o presente de potere",
+      "Estudar o presente de volere",
+      "Estudar o presente de dovere",
+      "Estudar o presente de sapere e a diferença entre sapere e conoscere",
+      "Estudar a estrutura modal + infinitivo",
+      "Estudar a posição dos pronomes com modais (noções)",
+      "Praticar pedidos educados (vorrei, potrebbe)",
+      "Fazer 60 exercícios",
+      "Escrever 15 frases",
+      "Criar 40 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Gostos, Preferências e o Verbo Piacere",
+     "items": [
+      "Estudar o verbo piacere (mi piace e mi piacciono)",
+      "Estudar os pronomes indiretos (mi, ti, gli, le, ci, vi, gli)",
+      "Estudar a construção com a + pessoa (a me, a te e a lui)",
+      "Estudar também, neanche e nemmeno",
+      "Estudar outros verbos como piacere (servire, mancare e interessare)",
+      "Aprender 50 palavras de hobbies e de esportes",
+      "Falar dos seus gostos",
+      "Fazer 60 exercícios",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Perguntas, Negação e Palavras Interrogativas",
+     "items": [
+      "Estudar as palavras interrogativas (chi, che, cosa, dove, quando, come, perché, quanto e quale)",
+      "Estudar a negação simples (non) e a dupla (non… mai e non… niente)",
+      "Estudar a diferença entre perché (por que) e perché (porque)",
+      "Estudar sì e no e as respostas curtas",
+      "Estudar as perguntas de confirmação (vero, no)",
+      "Fazer 60 exercícios",
+      "Fazer 5 mini-entrevistas",
+      "Criar 40 cartões",
+      "Escrever 20 perguntas e respostas",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Clima, Estações, Corpo e Saúde Básica",
+     "items": [
+      "Aprender as palavras de clima (piove, c'è il sole, fa freddo e fa caldo)",
+      "Aprender as estações e o vocabulário de tempo",
+      "Aprender as partes do corpo (50 palavras)",
+      "Aprender a dizer sintomas simples (ho mal di testa)",
+      "Aprender a ir ao médico e à farmácia (noções)",
+      "Aprender a pedir ajuda e números de emergência",
+      "Fazer 3 diálogos",
+      "Criar 60 cartões",
+      "Escrever um texto de 60 palavras",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Introdução ao Passado Próximo (Passato Prossimo)",
+     "items": [
+      "Estudar o passato prossimo com avere (ho mangiato)",
+      "Estudar o passato prossimo com essere (sono andato)",
+      "Estudar os particípios regulares e alguns irregulares (fatto, detto e visto)",
+      "Estudar os advérbios de tempo (ieri, ieri sera e la settimana scorsa)",
+      "Contar o que fez ontem em 60 palavras",
+      "Fazer 60 exercícios",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor",
+      "Registrar os erros",
+      "Retomar no A2"
+     ]
+    },
+    {
+     "name": "Escuta, Leitura e Escrita do A1",
+     "items": [
+      "Ouvir 30 áudios curtos de nível A1",
+      "Ler 20 textos curtos de nível A1",
+      "Escrever 10 mensagens curtas (cartão, e-mail e SMS)",
+      "Preencher 5 formulários",
+      "Fazer ditados de 5 frases por semana",
+      "Fazer 3 simulados de leitura",
+      "Fazer 3 simulados de escuta",
+      "Pedir correção de 5 textos",
+      "Criar cartões com o que errou",
+      "Registrar o desempenho",
+      "Revisar o plano"
+     ]
+    },
+    {
+     "name": "Conversação do A1 e Simulação de Situações",
+     "items": [
+      "Fazer 10 sessões de conversação com tutor ou parceiro",
+      "Fazer um role-play de aeroporto e hotel",
+      "Fazer um role-play de restaurante e de compras",
+      "Fazer um role-play de apresentação em um grupo",
+      "Gravar 5 áudios de 1 minuto",
+      "Praticar as perguntas pessoais",
+      "Praticar pedidos de repetição e de esclarecimento",
+      "Registrar as expressões novas",
+      "Revisar as gravações",
+      "Avaliar a fluência",
+      "Definir as metas do A2"
+     ]
+    },
+    {
+     "name": "Checkpoint A1 e Introdução ao Exame (CILS, CELI e PLIDA)",
+     "items": [
+      "Fazer um simulado completo de A1",
+      "Comparar o resultado com a linha de base",
+      "Listar o que domina e o que falta",
+      "Revisar os cartões do Anki",
+      "Conhecer o formato dos exames de A1 (CILS, CELI e PLIDA) no site oficial",
+      "Conferir datas, preços e locais no site oficial",
+      "Decidir se vai fazer o exame de A1 ou seguir para o A2",
+      "Montar o plano de revisão",
+      "Registrar as conquistas",
+      "Comemorar a conclusão",
+      "Planejar o início do A2"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "ITALIAN",
+   "name": "IT 02 · A2 Básico",
+   "desc": [
+    "## 📌 Resumo",
+    "Segundo nível do italiano. Cobre passato prossimo e imperfetto, preposições articuladas, pronomes diretos e indiretos, ci e ne, futuro simples, condicional de cortesia, imperativo, comparativos e superlativos, pronomes combinados (noções), si impersonale, e vocabulário de viagem, saúde, trabalho, moradia e vida social. Prepara para conversas do dia a dia e para o exame de A2 (CILS A2, CELI 1 ou PLIDA A2).",
+    "",
+    "**Nível:** A2 (básico) · **Carga estimada:** 100 a 150 horas guiadas, cerca de 3 a 4 meses com 1 hora por dia · **Pré-requisitos:** A1 concluído",
+    "",
+    "## 🎯 Por que estudar",
+    "- O A2 é o nível em que o italiano passa a ser realmente útil para viajar, morar e trabalhar em situações simples.",
+    "- É o nível mais crítico para consolidar a gramática de base. Erros aqui se fossilizam.",
+    "- Permite entender muita coisa do dia a dia e se comunicar sem depender de tradução.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- A Itália é uma das maiores economias da Europa, com forte presença em moda, design, automotivo, alimentos, turismo, máquinas e arte. Confirme dados atuais em fontes oficiais.",
+    "- O Brasil tem uma enorme comunidade de descendentes de italianos, e muitos brasileiros buscam o italiano por herança, cidadania, estudo ou trabalho.",
+    "- Horas e prazos são estimativas. Os requisitos de cidadania, de visto e de exames mudam: confirme sempre nos sites oficiais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Contar eventos passados com passato prossimo e imperfetto.",
+    "- Usar pronomes diretos, indiretos, ci e ne em frases simples.",
+    "- Falar do futuro e fazer pedidos educados.",
+    "- Dar instruções e conselhos com o imperativo.",
+    "- Comparar pessoas, lugares e coisas.",
+    "- Resolver situações de viagem, saúde, trabalho e moradia.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Cursos e livros (consulte as edições atuais)**",
+    "- *Nuovo Contatto A2* (Loescher), *Nuovo Espresso 2* e *Italiano Terra Nuova A2*.",
+    "- *Grammatica Italiana* (Dardano e Trifone) e *Gramática Ativa* para referência.",
+    "",
+    "**Mídia**",
+    "- Rai Scuola, Rai Play, Podcast Italiano (nível iniciante e intermediário), Learn Italian with Lucrezia e Italiano Automatico.",
+    "- Séries e vídeos com legendas em italiano (consulte a disponibilidade).",
+    "",
+    "**Prática**",
+    "- Anki, iTalki, Preply, Tandem, HelloTalk e grupos da Società Dante Alighieri.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Passato prossimo: escolha entre essere e avere (verbos de movimento e reflexivos pedem essere).",
+    "- O particípio concorda com o sujeito quando se usa essere.",
+    "- Não confunda imperfetto e passato prossimo: pratique com narrativas.",
+    "- Cuidado com as preposições: *in* e *a*, *da* e *di* não são as mesmas do português.",
+    "- O 'ci' e o 'ne' causam confusão: estude com muitos exemplos.",
+    "- Mantenha o contato diário com o italiano falado."
+   ],
+   "checklists": [
+    {
+     "name": "Revisão do A1, Diagnóstico e Metas do A2",
+     "items": [
+      "Revisar o checkpoint do A1",
+      "Fazer um teste de nível de A2",
+      "Listar as lacunas do A1 (conjugações, artigos e pronúncia)",
+      "Definir a meta de 3 e de 6 meses",
+      "Montar o calendário semanal",
+      "Criar o baralho 'IT A2' no Anki",
+      "Escolher o curso e o material de apoio",
+      "Definir como vai medir o progresso",
+      "Definir os tópicos de maior interesse",
+      "Marcar a revisão após 4 semanas",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Passato Prossimo com Avere",
+     "items": [
+      "Revisar o presente de avere",
+      "Estudar a formação (avere + particípio passado)",
+      "Estudar os particípios regulares (-ato, -uto e -ito)",
+      "Estudar os particípios irregulares mais comuns (fatto, detto, scritto, visto, preso, messo e aperto)",
+      "Estudar a negação e a ordem das palavras",
+      "Estudar os advérbios (già, ancora, mai e appena)",
+      "Escrever 20 frases sobre o que fez",
+      "Fazer 80 exercícios",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Passato Prossimo com Essere e Concordância",
+     "items": [
+      "Estudar os verbos de movimento e de estado (andare, venire, partire e arrivare)",
+      "Estudar os verbos reflexivos no passado (mi sono alzato)",
+      "Estudar a concordância do particípio com o sujeito",
+      "Estudar os verbos que aceitam os dois auxiliares (noções)",
+      "Estudar a diferença entre essere e avere em verbos como iniziare e finire",
+      "Estudar o particípio com os pronomes diretos (noções)",
+      "Escrever 20 frases",
+      "Fazer 80 exercícios",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Contar um fim de semana em 100 palavras"
+     ]
+    },
+    {
+     "name": "Imperfetto: Formas e Usos",
+     "items": [
+      "Estudar a formação do imperfetto dos verbos regulares",
+      "Estudar os irregulares (essere, fare, dire, bere e porre)",
+      "Estudar o uso para hábitos e descrições no passado",
+      "Estudar o uso para ações em curso e pano de fundo",
+      "Estudar o uso para idade, hora e clima no passado",
+      "Estudar o contraste entre passato prossimo e imperfetto",
+      "Escrever um texto de 100 palavras sobre a infância",
+      "Fazer 80 exercícios",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Contar Histórias no Passado: Passato Prossimo × Imperfetto",
+     "items": [
+      "Revisar os usos de cada tempo",
+      "Ler 5 pequenas narrativas e marcar os tempos",
+      "Reescrever narrativas trocando os tempos",
+      "Aprender os conectores de narração (prima, poi, dopo, mentre e all'improvviso)",
+      "Escrever uma narrativa de 150 palavras",
+      "Contar uma história oralmente por 2 minutos",
+      "Fazer 80 exercícios de contraste",
+      "Criar 40 cartões",
+      "Pedir correção",
+      "Fazer um quiz",
+      "Registrar os erros"
+     ]
+    },
+    {
+     "name": "Preposições Simples e Articuladas",
+     "items": [
+      "Revisar as preposições simples (a, di, da, in, con, su, per, tra e fra)",
+      "Estudar as preposições articuladas (del, nel, sul, dal, al e as formas plurais)",
+      "Estudar a escolha entre a e in com cidades, países e lugares",
+      "Estudar da (origem, lugar, tempo e função)",
+      "Estudar di (posse, matéria e assunto)",
+      "Estudar as preposições com verbos e adjetivos comuns",
+      "Estudar as armadilhas de português (estar em casa, ir a casa)",
+      "Fazer 100 exercícios",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Escrever 20 frases"
+     ]
+    },
+    {
+     "name": "Pronomes Diretos (Lo, La, Li, Le)",
+     "items": [
+      "Estudar os pronomes diretos (mi, ti, lo, la, ci, vi, li e le)",
+      "Estudar a posição antes do verbo e junto ao infinitivo",
+      "Estudar o uso com os modais (lo voglio fare e voglio farlo)",
+      "Estudar a concordância com o particípio (l'ho visto e l'ho vista)",
+      "Estudar a diferença entre pronome direto e artigo",
+      "Substituir complementos em 40 frases",
+      "Fazer 80 exercícios",
+      "Criar 50 cartões",
+      "Praticar em diálogos",
+      "Fazer um quiz",
+      "Escrever 20 frases"
+     ]
+    },
+    {
+     "name": "Pronomes Indiretos e Pronomes Tônicos",
+     "items": [
+      "Estudar os pronomes indiretos (mi, ti, gli, le, ci, vi e gli)",
+      "Estudar a posição dos pronomes indiretos",
+      "Estudar os verbos que pedem objeto indireto (dare, dire, telefonare e piacere)",
+      "Estudar os pronomes tônicos (a me, a te e a lui)",
+      "Estudar as combinações com modais e infinitivo",
+      "Estudar a diferença entre gli (a ele) e gli (a eles)",
+      "Fazer 80 exercícios",
+      "Criar 50 cartões",
+      "Praticar em diálogos",
+      "Fazer um quiz",
+      "Escrever 20 frases"
+     ]
+    },
+    {
+     "name": "Ci e Ne: Usos Principais",
+     "items": [
+      "Estudar ci como lugar (ci vado)",
+      "Estudar ci com verbos (pensarci, crederci e contarci)",
+      "Estudar ne como quantidade (ne ho due)",
+      "Estudar ne como origem (ne vengo) e assunto (ne parlo)",
+      "Estudar a diferença entre ci, ne e os pronomes pessoais",
+      "Estudar c'è e ci sono em relação ao ci",
+      "Fazer 80 exercícios",
+      "Criar 50 cartões",
+      "Praticar em diálogos",
+      "Fazer um quiz",
+      "Escrever 20 frases"
+     ]
+    },
+    {
+     "name": "Futuro Simples e Planos",
+     "items": [
+      "Estudar a formação do futuro semplice (-are, -ere e -ire)",
+      "Estudar os verbos irregulares (essere, avere, andare, fare e venire)",
+      "Estudar o uso para planos, previsões e hipóteses",
+      "Estudar o futuro de probabilidade (sarà a casa)",
+      "Estudar a alternativa com o presente e com stare per",
+      "Aprender as expressões de futuro (domani, l'anno prossimo)",
+      "Escrever um texto de 100 palavras sobre os planos",
+      "Fazer 80 exercícios",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Condicional de Cortesia e Pedidos",
+     "items": [
+      "Estudar a formação do condizionale presente",
+      "Estudar os irregulares (vorrei, potrei, dovrei e sarei)",
+      "Estudar o uso para pedidos educados (vorrei, mi potrebbe)",
+      "Estudar o uso para conselhos (dovresti)",
+      "Estudar o uso para desejos e sugestões",
+      "Estudar a diferença entre presente e condicional em pedidos",
+      "Escrever 20 pedidos educados",
+      "Fazer 60 exercícios",
+      "Criar 40 cartões",
+      "Fazer um role-play",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Imperativo: Instruções, Receitas e Conselhos",
+     "items": [
+      "Estudar o imperativo informal (tu, noi e voi)",
+      "Estudar o imperativo formal (Lei e Loro)",
+      "Estudar os irregulares (va', fa', di', sta', da' e sii)",
+      "Estudar a posição dos pronomes (dimmi, dammelo e mi dica)",
+      "Estudar o imperativo negativo (non parlare)",
+      "Escrever instruções de uma receita",
+      "Dar direções e conselhos em 100 palavras",
+      "Fazer 80 exercícios",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Comparativos e Superlativos",
+     "items": [
+      "Estudar o comparativo de maioria e minoria (più… di e meno… di)",
+      "Estudar più… che e a diferença entre che e di",
+      "Estudar o comparativo de igualdade (così… come e tanto… quanto)",
+      "Estudar o superlativo relativo (il più bello)",
+      "Estudar o superlativo absoluto (bellissimo e molto bello)",
+      "Estudar as formas irregulares (migliore, peggiore, maggiore e minore)",
+      "Estudar os advérbios (meglio e peggio)",
+      "Comparar 10 cidades, pessoas ou objetos",
+      "Fazer 60 exercícios",
+      "Criar 40 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Reflexivos, Recíprocos e Verbos Pronominais",
+     "items": [
+      "Revisar os verbos reflexivos no presente",
+      "Estudar os verbos reflexivos no passado (essere)",
+      "Estudar os verbos recíprocos (ci vediamo e si scrivono)",
+      "Estudar verbos pronominais comuns (andarsene e farcela)",
+      "Estudar o imperativo dos reflexivos",
+      "Estudar a posição dos reflexivos com modais",
+      "Escrever 20 frases",
+      "Fazer 60 exercícios",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Si Impersonale, Si Passivante e Estruturas Úteis",
+     "items": [
+      "Estudar o si impersonale (si mangia bene qui)",
+      "Estudar o si passivante (si vendono case)",
+      "Estudar a concordância com si",
+      "Estudar as expressões impessoais (bisogna, è necessario e basta)",
+      "Estudar o uso de stare + gerúndio (sto mangiando)",
+      "Estudar stare per + infinitivo",
+      "Fazer 60 exercícios",
+      "Criar 40 cartões",
+      "Escrever 15 frases",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Viagem: Hotéis, Transporte e Turismo",
+     "items": [
+      "Aprender 100 palavras de viagem",
+      "Aprender a reservar hotel e a fazer check-in",
+      "Aprender a comprar bilhetes de trem e ônibus (Trenitalia e Italo)",
+      "Aprender a pedir informações turísticas",
+      "Aprender a resolver imprevistos (atraso e perda de bagagem)",
+      "Aprender a alugar carro e usar táxi",
+      "Fazer 5 role-plays",
+      "Planejar uma viagem em italiano",
+      "Escrever um relato de 120 palavras",
+      "Criar 80 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Saúde, Farmácia e Emergências",
+     "items": [
+      "Aprender 80 palavras de saúde e de corpo",
+      "Aprender a descrever sintomas e dores",
+      "Aprender a marcar uma consulta",
+      "Aprender a comprar remédios na farmácia",
+      "Aprender a explicar alergias e condições",
+      "Aprender a pedir ajuda em emergências (pronto soccorso)",
+      "Fazer 3 role-plays",
+      "Criar 60 cartões",
+      "Escrever um diálogo",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Trabalho, Estudo e Profissões",
+     "items": [
+      "Aprender 100 palavras de trabalho e de profissões",
+      "Aprender a falar da sua profissão e da rotina",
+      "Aprender a escrever um e-mail simples",
+      "Aprender a ler um anúncio de emprego",
+      "Aprender a falar de estudos e de cursos",
+      "Aprender a marcar reuniões e a falar ao telefone",
+      "Escrever um currículo simples",
+      "Fazer 3 role-plays",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Moradia, Aluguel e Serviços",
+     "items": [
+      "Aprender 80 palavras de aluguel e de contas",
+      "Aprender a ler um anúncio de aluguel (affitto e spese)",
+      "Aprender a falar com o proprietário e os vizinhos",
+      "Aprender a resolver problemas (guasto e riparazione)",
+      "Aprender o vocabulário de banco e correio",
+      "Aprender a preencher formulários",
+      "Fazer 3 role-plays",
+      "Criar 60 cartões",
+      "Escrever um e-mail",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Vida Social, Convites e Telefone",
+     "items": [
+      "Aprender a convidar, aceitar e recusar",
+      "Aprender a marcar encontros",
+      "Aprender a falar ao telefone e por mensagem",
+      "Aprender as expressões de emoção (che bello e peccato)",
+      "Aprender a dar parabéns e condolências",
+      "Aprender a gíria básica e as abreviações de mensagens",
+      "Fazer 5 diálogos",
+      "Criar 60 cartões",
+      "Escrever 5 mensagens",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Escuta, Leitura e Escrita do A2",
+     "items": [
+      "Ouvir 40 áudios de nível A2",
+      "Ler 30 textos de nível A2",
+      "Escrever 12 textos de 80 a 120 palavras",
+      "Fazer ditados semanais",
+      "Fazer 3 simulados de leitura",
+      "Fazer 3 simulados de escuta",
+      "Pedir correção de 6 textos",
+      "Fazer 20 minutos de shadowing por semana",
+      "Registrar o desempenho",
+      "Criar cartões com os erros",
+      "Revisar o plano"
+     ]
+    },
+    {
+     "name": "Conversação do A2 e Role-plays",
+     "items": [
+      "Fazer 15 sessões de conversação",
+      "Fazer role-plays de viagem, saúde e trabalho",
+      "Gravar 6 áudios de 2 minutos",
+      "Contar histórias do passado",
+      "Falar dos planos de futuro",
+      "Praticar pedidos educados e conselhos",
+      "Registrar as expressões novas",
+      "Revisar as gravações",
+      "Avaliar a fluência",
+      "Corrigir os erros recorrentes",
+      "Definir as metas do B1"
+     ]
+    },
+    {
+     "name": "Checkpoint A2 e Preparação para o Exame (CILS A2, CELI 1 e PLIDA A2)",
+     "items": [
+      "Fazer um simulado completo de A2",
+      "Comparar o resultado com a linha de base",
+      "Listar o que domina e o que falta",
+      "Revisar os cartões do Anki",
+      "Conhecer o formato dos exames de A2 no site oficial",
+      "Conferir datas, preços e locais no site oficial",
+      "Decidir se vai fazer o exame de A2 ou seguir para o B1",
+      "Montar o plano de revisão",
+      "Registrar as conquistas",
+      "Comemorar a conclusão",
+      "Planejar o início do B1"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "ITALIAN",
+   "name": "IT 03 · B1 Intermediário",
+   "desc": [
+    "## 📌 Resumo",
+    "Terceiro nível do italiano, o do usuário independente. Cobre o trapassato prossimo, o passato remoto (reconhecimento), o congiuntivo presente e passato, o periodo ipotetico, pronomes combinados, pronomes relativos, a voz passiva, o gerúndio e o particípio, o futuro anteriore, o discurso indireto, os conectivos, e a comunicação sobre trabalho, mídia, meio ambiente e sociedade. Prepara para o exame de B1 (CILS B1, CELI 2 ou PLIDA B1), que também é importante em processos de cidadania italiana, quando o B1 é exigido (confirme as regras atuais nos sites oficiais).",
+    "",
+    "**Nível:** B1 (intermediário) · **Carga estimada:** 150 a 200 horas guiadas, cerca de 4 a 6 meses com 1 hora por dia · **Pré-requisitos:** A2 concluído",
+    "",
+    "## 🎯 Por que estudar",
+    "- O B1 é o nível em que você deixa de ser iniciante e passa a se virar sozinho, inclusive para conversas e textos mais longos.",
+    "- Em muitos contextos de cidadania, residência e estudo na Itália, o B1 é o nível mínimo exigido. Confirme no site oficial.",
+    "- O congiuntivo é a principal marca do italiano intermediário. Dominá-lo muda a qualidade da fala.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- A Itália é uma das maiores economias da Europa, com forte presença em moda, design, automotivo, alimentos, turismo, máquinas e arte. Confirme dados atuais em fontes oficiais.",
+    "- O Brasil tem uma enorme comunidade de descendentes de italianos, e muitos brasileiros buscam o italiano por herança, cidadania, estudo ou trabalho.",
+    "- Horas e prazos são estimativas. Os requisitos de cidadania, de visto e de exames mudam: confirme sempre nos sites oficiais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Narrar, opinar e argumentar com clareza em textos e conversas.",
+    "- Usar o congiuntivo nos contextos mais comuns.",
+    "- Formular hipóteses com o periodo ipotetico.",
+    "- Combinar pronomes e usar pronomes relativos.",
+    "- Entender notícias, filmes e conversas em ritmo normal.",
+    "- Escrever textos coesos de 150 a 250 palavras.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Cursos e livros (consulte as edições atuais)**",
+    "- *Nuovo Contatto B1* (Loescher), *Nuovo Espresso 3* e *Percorsi B1*.",
+    "- *Grammatica Avanzata della Lingua Italiana* e *Una grammatica italiana per tutti*.",
+    "",
+    "**Mídia**",
+    "- Rai Play, RaiNews, Podcast Italiano (nível intermediário), Il Post, La Repubblica e Corriere della Sera (artigos curtos).",
+    "- Séries e filmes italianos com legendas em italiano (consulte a disponibilidade).",
+    "",
+    "**Prática**",
+    "- Anki, iTalki, Preply, Tandem, HelloTalk e clubes de leitura da Società Dante Alighieri.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- O congiuntivo exige estudo cuidadoso: aprenda os gatilhos (credo che, penso che, bisogna che e sebbene).",
+    "- No italiano falado informal, usa-se muito o indicativo no lugar do congiuntivo, mas no exame e na escrita ele é esperado.",
+    "- O passato remoto é comum na leitura e em regiões do sul. Aprenda a reconhecer, antes de produzir.",
+    "- Cuidado com os pronomes combinados (glielo e se lo): treine em voz alta.",
+    "- Assista, ouça e leia com volume: o B1 se consolida com muito input.",
+    "- Peça correção regularmente: o erro fossilizado no B1 é difícil de remover."
+   ],
+   "checklists": [
+    {
+     "name": "Revisão do A2, Diagnóstico e Metas do B1",
+     "items": [
+      "Revisar o checkpoint do A2",
+      "Fazer um teste de nível de B1",
+      "Listar as lacunas (passato prossimo, imperfetto e pronomes)",
+      "Definir a meta de 3 e de 6 meses",
+      "Montar o calendário semanal",
+      "Criar o baralho 'IT B1' no Anki",
+      "Escolher o curso principal e os materiais de apoio",
+      "Definir como vai medir o progresso",
+      "Definir os tópicos de interesse",
+      "Marcar a revisão após 4 semanas",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Trapassato Prossimo e Concordância dos Tempos Passados",
+     "items": [
+      "Estudar a formação do trapassato prossimo (avevo mangiato e ero andato)",
+      "Estudar o uso para ações anteriores a outra ação passada",
+      "Estudar a diferença entre trapassato, passato prossimo e imperfetto",
+      "Estudar a concordância do particípio",
+      "Estudar os conectores (prima che, dopo che e già)",
+      "Ler 5 narrativas e marcar os tempos",
+      "Escrever um texto de 150 palavras",
+      "Fazer 80 exercícios",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Passato Remoto: Reconhecimento e Uso",
+     "items": [
+      "Estudar a formação do passato remoto (regulares)",
+      "Estudar os irregulares mais comuns (fui, ebbi, feci, dissi, vidi e venni)",
+      "Estudar o uso na literatura, nas notícias históricas e no sul da Itália",
+      "Estudar a diferença com o passato prossimo",
+      "Ler 3 trechos literários e marcar o passato remoto",
+      "Ouvir 3 podcasts históricos",
+      "Fazer 60 exercícios de reconhecimento",
+      "Criar 40 cartões",
+      "Escrever um parágrafo curto",
+      "Fazer um quiz",
+      "Praticar a leitura em voz alta"
+     ]
+    },
+    {
+     "name": "Pronomes Combinados (Glielo, Me Lo e Ce Ne)",
+     "items": [
+      "Revisar os pronomes diretos e indiretos",
+      "Estudar as combinações (me lo, te lo, glielo e ce ne)",
+      "Estudar as mudanças de forma (mi + lo = me lo e gli + lo = glielo)",
+      "Estudar a posição com o infinitivo e o imperativo",
+      "Estudar a combinação com os tempos compostos e a concordância",
+      "Estudar os pronomes combinados com os reflexivos",
+      "Fazer 100 exercícios",
+      "Criar 50 cartões",
+      "Praticar em diálogos",
+      "Fazer um quiz",
+      "Escrever 20 frases"
+     ]
+    },
+    {
+     "name": "Pronomes Relativos (Che, Cui, Il Quale)",
+     "items": [
+      "Estudar che como sujeito e objeto",
+      "Estudar cui com preposições (a cui, di cui e in cui)",
+      "Estudar il quale, la quale e as formas plurais",
+      "Estudar chi (quem) e quello che / ciò che",
+      "Estudar a diferença entre dove e in cui",
+      "Estudar a combinação de orações relativas",
+      "Fazer 80 exercícios",
+      "Criar 40 cartões",
+      "Escrever 15 frases",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Congiuntivo Presente: Formação e Verbos Irregulares",
+     "items": [
+      "Estudar a formação regular do congiuntivo presente",
+      "Estudar os verbos irregulares (essere, avere, andare, fare, dire e venire)",
+      "Estudar as formas em -isc- (finisca)",
+      "Estudar a regra da pessoa única (che io / tu / lui)",
+      "Estudar as formas com -ca/-ga e -cia/-gia",
+      "Fazer 100 exercícios de conjugação",
+      "Criar 60 cartões",
+      "Praticar em voz alta",
+      "Escrever 20 frases",
+      "Fazer um quiz",
+      "Revisar com um tutor"
+     ]
+    },
+    {
+     "name": "Congiuntivo Presente: Usos e Gatilhos",
+     "items": [
+      "Estudar os verbos de opinião (credo che, penso che e mi sembra che)",
+      "Estudar os verbos de desejo e de emoção (voglio che e spero che)",
+      "Estudar as expressões impessoais (bisogna che e è necessario che)",
+      "Estudar as conjunções (affinché, benché, sebbene e a meno che)",
+      "Estudar quando usar o infinitivo em vez do congiuntivo",
+      "Estudar o congiuntivo na linguagem informal",
+      "Fazer 100 exercícios",
+      "Criar 60 cartões de gatilhos",
+      "Escrever um texto de opinião com 5 usos",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Congiuntivo Passato e Concordância dos Tempos",
+     "items": [
+      "Estudar a formação do congiuntivo passato (abbia mangiato e sia andato)",
+      "Estudar o uso para ações anteriores",
+      "Estudar a concordância dos tempos entre principal e subordinada",
+      "Estudar a diferença entre congiuntivo presente e passato",
+      "Estudar o congiuntivo imperfetto (noções, em preparação ao periodo ipotetico)",
+      "Fazer 80 exercícios",
+      "Criar 50 cartões",
+      "Escrever 15 frases",
+      "Fazer um quiz",
+      "Praticar com um tutor",
+      "Registrar os erros"
+     ]
+    },
+    {
+     "name": "Periodo Ipotetico (Tipos 1 e 2)",
+     "items": [
+      "Estudar o período ipotético da realidade (se + indicativo)",
+      "Estudar o período ipotético da possibilidade (se + congiuntivo imperfetto + condizionale)",
+      "Estudar a formação do congiuntivo imperfetto",
+      "Estudar os irregulares (fossi, facessi, dessi e dicessi)",
+      "Estudar o uso para desejos e hipóteses",
+      "Estudar a diferença com o português",
+      "Fazer 80 exercícios",
+      "Criar 50 cartões",
+      "Escrever 15 frases",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Condicional Composto e Futuro Anteriore",
+     "items": [
+      "Estudar a formação do condizionale passato (avrei mangiato)",
+      "Estudar o uso para arrependimentos e conselhos no passado",
+      "Estudar o futuro anteriore (avrò finito)",
+      "Estudar o uso para hipóteses e ações anteriores ao futuro",
+      "Estudar o condizionale como futuro no passado",
+      "Fazer 80 exercícios",
+      "Criar 40 cartões",
+      "Escrever 15 frases",
+      "Fazer um quiz",
+      "Praticar com um tutor",
+      "Registrar os erros"
+     ]
+    },
+    {
+     "name": "Voz Passiva e Formas Impessoais",
+     "items": [
+      "Estudar a voz passiva com essere (è stato scritto)",
+      "Estudar a voz passiva com venire e andare",
+      "Estudar o complemento de agente (da)",
+      "Estudar o si passivante e o si impersonale",
+      "Estudar quando evitar a passiva",
+      "Transformar 30 frases ativas em passivas",
+      "Fazer 80 exercícios",
+      "Criar 40 cartões",
+      "Escrever um parágrafo",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Gerúndio, Particípio e Infinito em Orações Reduzidas",
+     "items": [
+      "Estudar o gerúndio presente e passato (parlando e avendo parlato)",
+      "Estudar o uso para causa, tempo e modo",
+      "Estudar stare + gerúndio, andare + gerúndio e venire + gerúndio",
+      "Estudar o particípio presente e passado em orações",
+      "Estudar o infinito com preposições (prima di, dopo e senza)",
+      "Fazer 80 exercícios",
+      "Criar 40 cartões",
+      "Reescrever 15 frases com orações reduzidas",
+      "Fazer um quiz",
+      "Praticar com um tutor",
+      "Escrever um texto de 150 palavras"
+     ]
+    },
+    {
+     "name": "Discurso Indireto e Relatos",
+     "items": [
+      "Estudar a mudança dos tempos no discurso indireto",
+      "Estudar as mudanças de pronomes e de expressões de tempo",
+      "Estudar os verbos de relato (dire, chiedere e raccontare)",
+      "Estudar o relato de perguntas e de ordens",
+      "Estudar as armadilhas do português",
+      "Fazer 80 exercícios",
+      "Criar 40 cartões",
+      "Relatar uma conversa em 120 palavras",
+      "Fazer um quiz",
+      "Praticar com um tutor",
+      "Registrar os erros"
+     ]
+    },
+    {
+     "name": "Conectivos, Coesão e Organização do Discurso",
+     "items": [
+      "Estudar os conectivos de adição, contraste e causa (inoltre, però e perché)",
+      "Estudar os conectivos de consequência e finalidade (quindi e affinché)",
+      "Estudar os conectivos de concessão e condição (sebbene e purché)",
+      "Estudar os conectivos de tempo e de sequência",
+      "Estudar os marcadores do discurso oral (allora, dunque, cioè e insomma)",
+      "Estudar os conectivos para opinar (secondo me e a mio parere)",
+      "Reescrever um texto com mais conectivos",
+      "Fazer 80 exercícios",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Opinião, Argumentação e Debate Simples",
+     "items": [
+      "Aprender as fórmulas para opinar, concordar e discordar",
+      "Aprender a estruturar um argumento (tese, razão e exemplo)",
+      "Aprender a fazer concessões e contra-argumentos",
+      "Escolher 5 temas de debate (tecnologia, ambiente e trabalho)",
+      "Escrever um texto de opinião de 200 palavras",
+      "Fazer 3 debates curtos com um tutor",
+      "Gravar um áudio argumentando por 3 minutos",
+      "Criar 60 cartões de fórmulas",
+      "Pedir correção",
+      "Fazer um quiz",
+      "Registrar os erros"
+     ]
+    },
+    {
+     "name": "Mídia, Notícias e Redes Sociais",
+     "items": [
+      "Aprender 100 palavras de notícias e de mídia",
+      "Ler 20 notícias curtas (Il Post, ANSA e RaiNews)",
+      "Ouvir 10 boletins de notícias",
+      "Estudar o vocabulário de redes sociais e de tecnologia",
+      "Estudar o estilo jornalístico e os títulos",
+      "Resumir 10 notícias em 60 palavras",
+      "Comentar uma notícia em 120 palavras",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Discutir uma notícia com um tutor",
+      "Registrar as expressões novas"
+     ]
+    },
+    {
+     "name": "Trabalho, Carreira e Comunicação Profissional",
+     "items": [
+      "Aprender 100 palavras de trabalho e de negócios",
+      "Escrever um e-mail formal e uma candidatura",
+      "Escrever um currículo e uma carta de apresentação (CV europeu)",
+      "Preparar uma entrevista de emprego básica",
+      "Aprender a participar de reuniões simples",
+      "Aprender a falar de projetos e de resultados",
+      "Fazer 3 role-plays profissionais",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor",
+      "Registrar as fórmulas"
+     ]
+    },
+    {
+     "name": "Meio Ambiente, Sociedade e Temas Atuais",
+     "items": [
+      "Aprender 100 palavras de ambiente, política e sociedade",
+      "Ler 10 textos sobre temas atuais",
+      "Ouvir 5 podcasts sobre sociedade",
+      "Estudar como falar de problemas e de soluções",
+      "Estudar a estrutura de um texto de opinião",
+      "Escrever 2 textos de 200 palavras",
+      "Discutir 3 temas com um tutor",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Registrar as expressões novas",
+      "Revisar as opiniões"
+     ]
+    },
+    {
+     "name": "Expressões Idiomáticas, Provérbios e Registro Informal",
+     "items": [
+      "Aprender 60 expressões idiomáticas comuns (in bocca al lupo e non vedo l'ora)",
+      "Aprender 30 provérbios comuns",
+      "Aprender as expressões de gíria e de fala informal",
+      "Aprender os gestos italianos mais comuns",
+      "Aprender as diferenças entre registro formal e informal",
+      "Aprender as interjeições e os marcadores informais (magari, boh e dai)",
+      "Ouvir 10 diálogos informais",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Usar 10 expressões em conversas",
+      "Registrar as expressões novas"
+     ]
+    },
+    {
+     "name": "Escuta, Leitura e Escrita do B1",
+     "items": [
+      "Ouvir 50 áudios de nível B1",
+      "Ler 40 textos de nível B1",
+      "Escrever 12 textos de 150 a 250 palavras",
+      "Fazer ditados semanais",
+      "Fazer 3 simulados de leitura",
+      "Fazer 3 simulados de escuta",
+      "Pedir correção de 8 textos",
+      "Fazer 20 minutos de shadowing por semana",
+      "Registrar o desempenho",
+      "Criar cartões com os erros",
+      "Revisar o plano"
+     ]
+    },
+    {
+     "name": "Conversação do B1 e Fluência",
+     "items": [
+      "Fazer 20 sessões de conversação",
+      "Fazer role-plays de trabalho, viagem e debate",
+      "Gravar 8 áudios de 3 minutos",
+      "Contar histórias e experiências",
+      "Falar de planos, hipóteses e opiniões",
+      "Praticar respostas rápidas e perguntas abertas",
+      "Registrar as expressões novas",
+      "Revisar as gravações",
+      "Avaliar a fluência e a pronúncia",
+      "Corrigir os erros recorrentes",
+      "Definir as metas do B2"
+     ]
+    },
+    {
+     "name": "Checkpoint B1 e Preparação para o Exame (CILS B1, CELI 2 e PLIDA B1)",
+     "items": [
+      "Fazer um simulado completo de B1",
+      "Comparar o resultado com a linha de base",
+      "Listar o que domina e o que falta",
+      "Revisar os cartões do Anki",
+      "Conhecer o formato dos exames de B1 no site oficial",
+      "Conferir datas, preços e locais no site oficial",
+      "Se o objetivo é cidadania ou residência, confirmar no site oficial qual certificado e qual nível são exigidos",
+      "Decidir se vai fazer o exame de B1 ou seguir para o B2",
+      "Montar o plano de revisão",
+      "Comemorar a conclusão",
+      "Planejar o início do B2"
+     ]
+    }
+   ]
+  }
+ ]
+}

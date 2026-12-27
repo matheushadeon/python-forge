@@ -1,0 +1,779 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "MANDARIM | CHINESE",
+   "name": "ZH 16 · Módulo: Exames e Certificação (HSK e HSKK)",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de exames e certificação de mandarim para brasileiros. Cobre o HSK (provas escritas dos níveis 1 a 6 e a estrutura dos níveis 7 a 9 na versão 3.0), o HSKK (prova oral de nível iniciante, intermediário e avançado), outras provas e certificações (Chinese Test, YCT para jovens e provas de ensino de chinês), a escolha da prova conforme o objetivo (estudo, trabalho, bolsa ou visto), a inscrição, a logística e os custos, a leitura do edital e das regras oficiais, a estratégia por seção (compreensão auditiva, leitura e escrita), os simulados cronometrados, o controle da ansiedade, o dia da prova, a interpretação dos resultados, a validade, o uso do certificado e o plano B em caso de resultado abaixo do esperado.",
+    "",
+    "**Nível:** HSK 1 a HSK 9 e HSKK · **Carga estimada:** 6 a 12 semanas de preparação por prova · **Pré-requisitos:** nível de estudo compatível com a prova escolhida",
+    "",
+    "## 🎯 Por que estudar",
+    "- Um certificado reconhecido abre portas em universidades, bolsas, vistos e empresas.",
+    "- Preparar para a prova organiza o estudo, dá metas claras e permite medir o progresso.",
+    "- Conhecer o formato reduz a ansiedade e melhora a nota, mesmo com o mesmo nível de língua.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Certificados de proficiência em mandarim (HSK e HSKK) são aceitos por universidades, bolsas e empresas. Cada instituição define o nível exigido: confirme com ela.",
+    "- O HSK passou por reforma (de 6 níveis na versão 2.0 para 9 níveis na versão 3.0). Formatos, datas, modalidades (presencial ou online), validade e preços mudam: confirme sempre em chinesetest.cn e no centro aplicador mais próximo.",
+    "- Horas e prazos são estimativas. Não use números de memória: consulte os sites oficiais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Escolher a prova e o nível mais adequados ao objetivo.",
+    "- Entender o formato, o tempo e os critérios de cada seção.",
+    "- Aplicar estratégias de prova com segurança.",
+    "- Fazer simulados cronometrados e analisar os erros.",
+    "- Cuidar da logística, da saúde e do emocional no dia da prova.",
+    "- Usar o resultado em candidaturas e em currículos.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Fontes oficiais (sempre confirme)**",
+    "- chinesetest.cn (HSK e HSKK), o site do Instituto Confúcio e do centro aplicador mais próximo, e o Hanban/CLEC (consulte o nome atual da instituição responsável).",
+    "- Provas oficiais anteriores e amostras de questões disponibilizadas nos sites oficiais.",
+    "",
+    "**Materiais (consulte as edições atuais)**",
+    "- *HSK Standard Course*, *Official Examination Papers of HSK* e *HSK Mock Tests* dos níveis correspondentes.",
+    "- Cursos e simuladores (Hello Chinese, Du Chinese e plataformas de simulados; avalie a atualização à versão 3.0).",
+    "",
+    "**Prática**",
+    "- Tutores especializados (iTalki e Preply), grupos de estudo de HSK e comunidades de candidatos.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Confirme a versão da prova (2.0 ou 3.0), o formato (papel ou computador) e os níveis no site oficial antes de comprar materiais.",
+    "- Não escolha a prova pelo prestígio: escolha pelo que a instituição de destino pede.",
+    "- Treine no formato real, com o tempo real: saber a língua não basta, é preciso gerir o tempo.",
+    "- No HSKK, a oral é gravada: pratique falar para um gravador e ouça os seus erros.",
+    "- Não deixe o registro para a última hora: vagas e prazos variam.",
+    "- Um resultado abaixo do esperado é informação, não fracasso: ajuste o plano e refaça."
+   ],
+   "checklists": [
+    {
+     "name": "Objetivo, Prova Certa e Nível-Alvo",
+     "items": [
+      "Definir o objetivo (estudo, trabalho, bolsa, visto ou autoconhecimento)",
+      "Consultar a exigência da instituição de destino",
+      "Escolher entre HSK, HSKK, YCT ou outra prova",
+      "Escolher o nível-alvo e justificar",
+      "Definir o prazo-alvo",
+      "Estimar as horas necessárias com base no seu nível atual",
+      "Listar o orçamento disponível",
+      "Registrar a decisão em um documento",
+      "Marcar a revisão da decisão após o simulado de diagnóstico",
+      "Compartilhar o plano com um tutor",
+      "Definir um plano B"
+     ]
+    },
+    {
+     "name": "Panorama do HSK: Versões 2.0 e 3.0",
+     "items": [
+      "Estudar a estrutura do HSK 2.0 (níveis 1 a 6)",
+      "Estudar a estrutura do HSK 3.0 (níveis 1 a 9, com 7–9 agrupados)",
+      "Verificar qual versão está sendo aplicada hoje no seu centro",
+      "Comparar o que muda no vocabulário e nas habilidades",
+      "Estudar a diferença entre HSK escrito e HSKK oral",
+      "Verificar a validade dos certificados de cada versão",
+      "Verificar os formatos (papel, computador e online) e as regiões disponíveis",
+      "Registrar as diferenças em uma tabela",
+      "Confirmar tudo em chinesetest.cn",
+      "Anotar a data da consulta",
+      "Atualizar a tabela a cada 3 meses"
+     ]
+    },
+    {
+     "name": "HSK 1 e 2: Estrutura e Estratégias",
+     "items": [
+      "Ler o formato oficial de cada seção",
+      "Conferir o tempo e o número de questões em fontes oficiais",
+      "Praticar a compreensão auditiva com os áudios de amostra",
+      "Praticar a leitura com as amostras oficiais",
+      "Estudar os formatos de questões (verdadeiro/falso e correspondência)",
+      "Fazer 2 simulados completos",
+      "Analisar os erros por seção",
+      "Criar 60 cartões com os erros",
+      "Registrar a pontuação",
+      "Planejar o reforço",
+      "Decidir se está pronto para a inscrição"
+     ]
+    },
+    {
+     "name": "HSK 3 e 4: Estrutura e Estratégias",
+     "items": [
+      "Ler o formato oficial de cada seção",
+      "Conferir o tempo e o número de questões em fontes oficiais",
+      "Estudar a escrita (ordenação de frases e redação curta)",
+      "Praticar a compreensão auditiva com notas de rascunho",
+      "Praticar a leitura com leitura rápida",
+      "Estudar as armadilhas de cada tipo de questão",
+      "Fazer 3 simulados completos",
+      "Analisar os erros por seção",
+      "Criar 80 cartões com os erros",
+      "Registrar a pontuação",
+      "Decidir se está pronto para a inscrição"
+     ]
+    },
+    {
+     "name": "HSK 5: Estrutura e Estratégias",
+     "items": [
+      "Ler o formato oficial de cada seção",
+      "Conferir o tempo e o número de questões em fontes oficiais",
+      "Estudar a escrita (reordenação de frases, redação de 80 caracteres e descrição de imagem)",
+      "Praticar a compreensão auditiva em ritmo natural",
+      "Praticar a leitura de textos longos com gestão de tempo",
+      "Estudar chengyu e expressões frequentes",
+      "Fazer 4 simulados completos",
+      "Analisar os erros por seção",
+      "Criar 100 cartões com os erros",
+      "Registrar a pontuação",
+      "Decidir se está pronto para a inscrição"
+     ]
+    },
+    {
+     "name": "HSK 6: Estrutura e Estratégias",
+     "items": [
+      "Ler o formato oficial de cada seção",
+      "Conferir o tempo e o número de questões em fontes oficiais",
+      "Estudar a correção de frases e a leitura crítica",
+      "Estudar a redação-resumo (ler e resumir em tempo limitado)",
+      "Praticar a compreensão auditiva com conteúdo autêntico",
+      "Praticar a leitura de textos densos e de registro literário",
+      "Fazer 4 simulados completos",
+      "Analisar os erros por seção",
+      "Criar 100 cartões com os erros",
+      "Registrar a pontuação",
+      "Decidir se está pronto para a inscrição"
+     ]
+    },
+    {
+     "name": "HSK 7–9: Estrutura, Conteúdo e Preparação",
+     "items": [
+      "Ler a documentação oficial dos níveis 7 a 9 (HSK 3.0)",
+      "Confirmar a disponibilidade e o formato de aplicação",
+      "Listar as exigências de vocabulário e de tradução",
+      "Estudar a produção escrita de textos longos",
+      "Estudar a compreensão de registros acadêmico, literário e jornalístico",
+      "Ler 10 textos densos por semana",
+      "Treinar a interpretação e a tradução",
+      "Fazer simulados disponíveis",
+      "Analisar os erros",
+      "Registrar o plano de preparação",
+      "Consultar um tutor especializado"
+     ]
+    },
+    {
+     "name": "HSKK: Estrutura da Prova Oral",
+     "items": [
+      "Estudar os níveis do HSKK (iniciante, intermediário e avançado)",
+      "Verificar o formato (gravação em cabine ou computador)",
+      "Estudar as seções (repetir frases, ouvir e responder, e falar sobre um tema)",
+      "Conferir o tempo de resposta e de preparação",
+      "Estudar os critérios de avaliação (pronúncia, fluência, vocabulário e gramática)",
+      "Ouvir 5 amostras oficiais",
+      "Gravar e comparar as suas respostas",
+      "Criar 60 cartões de fórmulas orais",
+      "Registrar a pontuação",
+      "Planejar o reforço",
+      "Confirmar tudo no site oficial"
+     ]
+    },
+    {
+     "name": "Estratégia de Compreensão Auditiva",
+     "items": [
+      "Ler as perguntas antes do áudio quando permitido",
+      "Aprender a anotar números, nomes e palavras-chave",
+      "Treinar a atenção à pergunta final do diálogo",
+      "Treinar a previsão de respostas",
+      "Treinar a eliminação de alternativas",
+      "Treinar com áudios em velocidade natural",
+      "Fazer 10 sessões de 30 minutos",
+      "Registrar os erros por tipo",
+      "Criar 60 cartões",
+      "Revisar as transcrições",
+      "Medir a evolução"
+     ]
+    },
+    {
+     "name": "Estratégia de Leitura",
+     "items": [
+      "Treinar a leitura em duas passagens (visão geral e detalhe)",
+      "Treinar a identificação de palavras-chave e de conectivos",
+      "Treinar a inferência de palavras desconhecidas pelos caracteres",
+      "Treinar a gestão de tempo por texto",
+      "Treinar a eliminação de alternativas",
+      "Treinar com textos de temas variados",
+      "Fazer 10 sessões de 30 minutos",
+      "Registrar os erros por tipo",
+      "Criar 60 cartões",
+      "Medir a evolução",
+      "Ajustar a estratégia"
+     ]
+    },
+    {
+     "name": "Estratégia de Escrita",
+     "items": [
+      "Estudar os formatos de escrita da prova escolhida",
+      "Treinar a ordenação de frases",
+      "Treinar a redação com palavras dadas",
+      "Treinar a descrição de imagens",
+      "Treinar o resumo de textos",
+      "Estudar os modelos e as fórmulas aceitas",
+      "Escrever 10 textos cronometrados",
+      "Pedir correção de um tutor",
+      "Reescrever com as correções",
+      "Registrar os erros",
+      "Criar 60 cartões"
+     ]
+    },
+    {
+     "name": "Estratégia de Fala (HSKK)",
+     "items": [
+      "Treinar a repetição de frases com ritmo natural",
+      "Treinar a resposta rápida a perguntas",
+      "Treinar o discurso de 2 a 3 minutos sobre temas comuns",
+      "Estruturar as respostas (introdução, ideias e conclusão)",
+      "Praticar os tons e a pronúncia com um tutor",
+      "Evitar pausas longas e fórmulas de preenchimento (这个, 那个 e 嗯)",
+      "Gravar e ouvir as suas respostas",
+      "Fazer 10 sessões de 30 minutos",
+      "Criar 60 cartões",
+      "Registrar a evolução",
+      "Pedir feedback"
+     ]
+    },
+    {
+     "name": "Simulado de Diagnóstico",
+     "items": [
+      "Escolher uma prova oficial ou um simulado confiável",
+      "Reservar um ambiente silencioso",
+      "Cronometrar rigorosamente",
+      "Fazer o simulado completo em uma única sessão",
+      "Corrigir com o gabarito oficial",
+      "Calcular a pontuação por seção",
+      "Listar os pontos fortes e os fracos",
+      "Comparar com a nota mínima esperada",
+      "Registrar o resultado",
+      "Ajustar o plano de estudo",
+      "Marcar o próximo simulado"
+     ]
+    },
+    {
+     "name": "Plano de Preparação de 8 a 12 Semanas",
+     "items": [
+      "Definir a data-alvo da prova",
+      "Dividir as semanas em ciclos (base, treino e simulados)",
+      "Definir as horas por semana",
+      "Definir as metas semanais por seção",
+      "Reservar o dia de simulado semanal",
+      "Planejar as revisões do Anki",
+      "Planejar os descansos",
+      "Registrar o plano em um quadro",
+      "Revisar a cada 2 semanas",
+      "Ajustar com base nos resultados",
+      "Compartilhar com um tutor"
+     ]
+    },
+    {
+     "name": "Simulados Cronometrados e Análise de Erros",
+     "items": [
+      "Fazer 1 simulado completo por semana nas últimas 6 semanas",
+      "Cronometrar rigorosamente",
+      "Corrigir com o gabarito",
+      "Classificar os erros (vocabulário, gramática, atenção e tempo)",
+      "Criar um cartão para cada erro",
+      "Revisar os erros antes do próximo simulado",
+      "Registrar a pontuação em um gráfico",
+      "Identificar os padrões",
+      "Ajustar o plano",
+      "Comemorar as melhorias",
+      "Fazer o último simulado 5 dias antes"
+     ]
+    },
+    {
+     "name": "Gestão do Tempo, da Atenção e da Ansiedade",
+     "items": [
+      "Treinar a divisão do tempo por seção",
+      "Treinar a regra de pular e voltar",
+      "Treinar a respiração e o relaxamento",
+      "Treinar a simulação do ambiente da prova",
+      "Treinar a leitura rápida de instruções",
+      "Dormir bem nos 3 dias anteriores",
+      "Evitar estudar coisas novas na véspera",
+      "Planejar a alimentação do dia da prova",
+      "Preparar frases de calma",
+      "Registrar o que funciona",
+      "Ajustar a rotina"
+     ]
+    },
+    {
+     "name": "Inscrição, Documentos e Custos",
+     "items": [
+      "Encontrar o centro aplicador mais próximo (chinesetest.cn)",
+      "Verificar as datas, os prazos e a modalidade",
+      "Verificar os documentos exigidos (passaporte ou documento de identidade)",
+      "Conferir o valor da taxa e as formas de pagamento",
+      "Conferir a política de cancelamento e de remarcação",
+      "Registrar-se na conta oficial do candidato",
+      "Preencher os dados exatamente como no documento",
+      "Guardar o comprovante",
+      "Anotar a data, o local e o horário",
+      "Planejar o deslocamento",
+      "Registrar o custo total"
+     ]
+    },
+    {
+     "name": "Logística e Rotina do Dia da Prova",
+     "items": [
+      "Conferir o local, o horário e o transporte",
+      "Preparar os documentos e o comprovante",
+      "Conferir os materiais permitidos e proibidos",
+      "Preparar o lanche e a água permitidos",
+      "Planejar a chegada com antecedência",
+      "Dormir bem e comer leve",
+      "Fazer um aquecimento leve (áudios curtos)",
+      "Seguir as instruções do aplicador",
+      "Administrar o tempo",
+      "Registrar a experiência",
+      "Reservar a comemoração"
+     ]
+    },
+    {
+     "name": "Resultados, Pontuação e Validade",
+     "items": [
+      "Entender como o resultado é divulgado (prazo e formato)",
+      "Entender a escala de pontuação e a nota mínima de aprovação",
+      "Entender a validade do certificado",
+      "Solicitar a via impressa ou digital, se necessário",
+      "Verificar a autenticidade online",
+      "Guardar o certificado em local seguro",
+      "Registrar a pontuação por seção",
+      "Comparar com o simulado",
+      "Listar os pontos de melhoria",
+      "Decidir o próximo passo",
+      "Atualizar o currículo"
+     ]
+    },
+    {
+     "name": "Usar o Certificado: Bolsas, Estudo, Trabalho e Visto",
+     "items": [
+      "Pesquisar as bolsas e os programas (Chinese Government Scholarship e Instituto Confúcio; confirme nos sites oficiais)",
+      "Pesquisar as exigências de universidades chinesas e taiwanesas",
+      "Pesquisar as exigências de vistos e de empregos (fontes oficiais)",
+      "Listar as exigências de nível de HSK e de HSKK",
+      "Preparar o currículo com o certificado",
+      "Preparar a carta de motivação em chinês",
+      "Preparar os documentos traduzidos e legalizados, quando exigido",
+      "Montar um cronograma de candidaturas",
+      "Pedir cartas de recomendação",
+      "Acompanhar os prazos",
+      "Confirmar tudo com cada instituição"
+     ]
+    },
+    {
+     "name": "Plano B, Nova Tentativa e Próximo Nível",
+     "items": [
+      "Analisar o relatório de pontuação",
+      "Identificar as seções que ficaram abaixo",
+      "Verificar o prazo e a política de nova tentativa",
+      "Refazer o plano de estudo com foco nas fraquezas",
+      "Fazer 3 novos simulados",
+      "Planejar a nova inscrição",
+      "Decidir se vale subir de nível ou consolidar",
+      "Considerar outras provas ou certificados",
+      "Registrar as lições aprendidas",
+      "Compartilhar com um tutor",
+      "Comemorar o esforço"
+     ]
+    },
+    {
+     "name": "Checkpoint Final de Exames",
+     "items": [
+      "Revisar o objetivo inicial",
+      "Comparar a pontuação inicial e a final",
+      "Listar o que funcionou",
+      "Listar o que não funcionou",
+      "Atualizar o currículo e o perfil profissional",
+      "Planejar a manutenção do certificado (revalidação, se aplicável)",
+      "Escolher a próxima meta (outro nível ou HSKK)",
+      "Registrar as conquistas",
+      "Integrar com Fluência e Manutenção",
+      "Compartilhar o resultado com a comunidade",
+      "Comemorar a conclusão"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "MANDARIM | CHINESE",
+   "name": "ZH 17 · Módulo: Fluência e Manutenção",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de fluência e manutenção do mandarim para brasileiros. Cobre a avaliação do nível real (com ou sem prova), o platô e a sensação de estagnação, o atrito linguístico (language attrition), a rotina semanal de treino das quatro habilidades, a prática de fala, de escuta, de leitura e de escrita sustentada, o plano de 12 meses, projetos de longo prazo, o trabalho e a carreira com mandarim, o uso de inteligência artificial como apoio, o Anki de longo prazo, a imersão sustentável, o retorno após pausas, a manutenção do tom e dos caracteres, a transferência do método para outras línguas, a comunidade, a motivação, o checkpoint final e a celebração.",
+    "",
+    "**Nível:** HSK 4 em diante (aplicável a qualquer nível) · **Carga estimada:** Contínuo: 5 a 10 horas semanais · **Pré-requisitos:** recomendado: HSK 3 ou 4 concluído",
+    "",
+    "## 🎯 Por que estudar",
+    "- A fluência não é um destino: sem manutenção, o idioma perde nitidez, sobretudo os caracteres e os tons.",
+    "- O platô é normal e passageiro. Com método e variação, a evolução volta.",
+    "- Um hábito sustentável vale mais do que picos de esforço seguidos de abandono.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- O mandarim funcional é diferencial em comércio exterior, tecnologia, indústria, turismo, ensino e tradução. A fluência real (falar e ler sem esforço) pesa mais do que o certificado em muitas vagas.",
+    "- Manter a língua viva valoriza o currículo e abre portas para projetos, viagens e parcerias com a China.",
+    "- Dados de mercado e de salários variam. Consulte fontes atuais e confirme as exigências de cada empresa ou instituição.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Avaliar o seu nível real com honestidade.",
+    "- Manter uma rotina semanal sustentável por meses e anos.",
+    "- Superar o platô com novas estratégias.",
+    "- Voltar a estudar depois de uma pausa sem recomeçar do zero.",
+    "- Usar o mandarim em projetos, trabalho e vida social.",
+    "- Aplicar o método a novos objetivos e novas línguas.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Ferramentas e referências**",
+    "- Anki (com FSRS), Pleco, Skritter, Hanzi Writer e dicionários.",
+    "- Podcasts (consulte a oferta atual), YouTube, Bilibili, notícias e livros graduados.",
+    "- Tutores e grupos de conversação (iTalki, Preply, Tandem e HelloTalk).",
+    "",
+    "**Materiais**",
+    "- *Fluent Forever* (Gabriel Wyner), *Make It Stick* (Brown, Roediger e McDaniel) e *How Languages Are Learned* para métodos de aprendizado.",
+    "- Livros graduados por nível HSK e a leitura de autores contemporâneos.",
+    "",
+    "**Comunidade**",
+    "- Reddit (r/ChineseLanguage), Discord, grupos de conversação, institutos Confúcio e eventos culturais.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Procure variar o input e a prática: o mesmo exercício repetido leva ao platô.",
+    "- Mantenha o contato diário, mesmo de 10 minutos: é a melhor defesa contra o atrito linguístico.",
+    "- Não abandone os caracteres: digite e escreva um pouco todos os dias.",
+    "- Use a língua para algo que importa para você: trabalho, hobby, amigos ou viagem.",
+    "- Após uma pausa, volte devagar: revise, ouça muito e deixe o Anki reconstruir a memória.",
+    "- Comemore os marcos: motivação também se constrói."
+   ],
+   "checklists": [
+    {
+     "name": "Avaliação do Nível Real e Mapa de Competências",
+     "items": [
+      "Fazer um teste de nível (simulado do HSK ou conversa com um tutor)",
+      "Avaliar a compreensão auditiva, a fala, a leitura e a escrita separadamente",
+      "Avaliar o vocabulário ativo e o passivo",
+      "Avaliar os tons e a pronúncia",
+      "Avaliar o reconhecimento e a escrita de caracteres",
+      "Listar as 3 maiores forças",
+      "Listar as 3 maiores fraquezas",
+      "Comparar com o seu objetivo",
+      "Registrar a linha de base",
+      "Marcar a reavaliação a cada 3 meses",
+      "Compartilhar com um tutor"
+     ]
+    },
+    {
+     "name": "Objetivos de Longo Prazo e Visão de Fluência",
+     "items": [
+      "Definir o que fluência significa para você",
+      "Definir os contextos de uso (trabalho, viagem e amizades)",
+      "Definir metas de 6 e de 12 meses",
+      "Definir metas para cada habilidade",
+      "Escolher as métricas (horas, textos e conversas)",
+      "Escolher os marcos de comemoração",
+      "Criar um painel de acompanhamento",
+      "Escrever a sua 'carta de intenção' em chinês",
+      "Compartilhar o plano com um tutor",
+      "Marcar a revisão trimestral",
+      "Registrar a motivação"
+     ]
+    },
+    {
+     "name": "Rotina Semanal Sustentável",
+     "items": [
+      "Definir os blocos diários (10 a 60 minutos)",
+      "Definir as sessões semanais (conversa, leitura e escrita)",
+      "Combinar estudo ativo e imersão passiva",
+      "Escolher os horários fixos",
+      "Definir um plano mínimo para dias ruins (10 minutos)",
+      "Definir um dia de descanso",
+      "Usar lembretes e hábitos-âncora",
+      "Registrar o cumprimento em um calendário",
+      "Revisar a rotina a cada mês",
+      "Ajustar a carga",
+      "Comemorar as sequências"
+     ]
+    },
+    {
+     "name": "Fala Sustentada: Conversação Regular",
+     "items": [
+      "Agendar 2 sessões de conversa por semana com um tutor ou parceiro",
+      "Preparar temas e vocabulário antes de cada sessão",
+      "Gravar as conversas (com permissão)",
+      "Revisar os erros e as palavras novas",
+      "Praticar o shadowing por 10 minutos por dia",
+      "Participar de um grupo de conversação mensal",
+      "Falar sozinho em mandarim por 10 minutos por dia",
+      "Fazer chamadas de voz em mandarim com amigos",
+      "Registrar as horas de fala",
+      "Criar cartões com as correções",
+      "Avaliar a evolução a cada mês"
+     ]
+    },
+    {
+     "name": "Escuta Sustentada: Podcasts, Vídeos e Séries",
+     "items": [
+      "Escolher 3 podcasts em mandarim do seu nível",
+      "Escolher 2 canais de vídeo (YouTube ou Bilibili)",
+      "Escolher 1 série para acompanhar",
+      "Escutar 30 minutos por dia",
+      "Alternar a escuta ativa (com transcrição) e a passiva",
+      "Usar legendas em chinês",
+      "Anotar as palavras novas",
+      "Revisar as transcrições uma vez por semana",
+      "Subir de dificuldade a cada mês",
+      "Registrar as horas",
+      "Avaliar a compreensão"
+     ]
+    },
+    {
+     "name": "Leitura Sustentada: Livros, Notícias e Redes",
+     "items": [
+      "Escolher 1 livro graduado ou um romance adequado ao seu nível",
+      "Ler 20 minutos por dia",
+      "Ler 1 notícia por dia",
+      "Ler 3 posts de redes sociais por dia",
+      "Usar o Pleco e o dicionário de forma moderada",
+      "Anotar as palavras úteis",
+      "Revisar as palavras novas no Anki",
+      "Escrever um resumo curto de cada livro",
+      "Subir de dificuldade a cada trimestre",
+      "Registrar as páginas lidas",
+      "Avaliar a velocidade e a compreensão"
+     ]
+    },
+    {
+     "name": "Escrita Sustentada: Diário, Blog e Mensagens",
+     "items": [
+      "Escolher um formato (diário, blog ou mensagens)",
+      "Escrever 3 a 5 frases por dia",
+      "Escrever 1 texto semanal de 150 a 300 caracteres",
+      "Pedir correção a um nativo todo mês",
+      "Digitar mensagens em chinês no dia a dia",
+      "Escrever à mão 10 minutos por semana para manter os caracteres",
+      "Reescrever os textos com as correções",
+      "Publicar em uma comunidade",
+      "Criar cartões com as correções",
+      "Registrar a evolução",
+      "Avaliar a cada trimestre"
+     ]
+    },
+    {
+     "name": "Platô: Diagnóstico e Estratégias de Saída",
+     "items": [
+      "Entender por que o platô acontece (retornos decrescentes e falta de desafio)",
+      "Identificar em que habilidade você estagnou",
+      "Aumentar o desafio (conteúdo mais difícil e tópicos novos)",
+      "Mudar a forma de estudo (de passivo para ativo)",
+      "Estudar áreas de vocabulário novas (profissional e acadêmico)",
+      "Mudar de professor ou de método por um período",
+      "Fazer um projeto novo (vídeo, podcast ou artigo)",
+      "Fazer uma imersão intensiva de 1 a 2 semanas",
+      "Descansar sem culpa quando necessário",
+      "Registrar o que funcionou",
+      "Reavaliar após 4 semanas"
+     ]
+    },
+    {
+     "name": "Atrito Linguístico: Como Evitar a Perda do Idioma",
+     "items": [
+      "Entender o atrito linguístico (language attrition)",
+      "Identificar o que se perde primeiro (caracteres, tons e vocabulário ativo)",
+      "Definir o contato mínimo diário",
+      "Manter o Anki em dia (mesmo com poucos cartões novos)",
+      "Manter pelo menos 1 conversa por semana",
+      "Manter a leitura e a escuta regulares",
+      "Manter a digitação e a escrita à mão",
+      "Fazer testes periódicos (a cada 3 meses)",
+      "Registrar os sinais de perda",
+      "Planejar reforços",
+      "Revisar o plano"
+     ]
+    },
+    {
+     "name": "Anki de Longo Prazo: Higiene e Manutenção",
+     "items": [
+      "Revisar a configuração do Anki e do FSRS",
+      "Limpar os cartões ruins ou duplicados",
+      "Resolver os cartões problemáticos (leeches)",
+      "Rever as etiquetas e os baralhos",
+      "Definir o limite diário de cartões novos",
+      "Definir o tempo diário de revisão",
+      "Fazer backup mensal",
+      "Criar cartões a partir da leitura e da escuta",
+      "Avaliar a retenção a cada 3 meses",
+      "Ajustar a configuração",
+      "Registrar as lições"
+     ]
+    },
+    {
+     "name": "Imersão Sustentável no Cotidiano",
+     "items": [
+      "Manter o celular, as redes e os aplicativos em chinês",
+      "Seguir 30 contas e canais em chinês",
+      "Ouvir mandarim em deslocamentos",
+      "Pensar em chinês durante tarefas rotineiras",
+      "Cozinhar com receitas em chinês",
+      "Assistir a esportes e a programas em chinês",
+      "Participar de eventos culturais",
+      "Escrever listas e notas em chinês",
+      "Registrar as horas de imersão",
+      "Ajustar o ambiente a cada 4 semanas",
+      "Evitar o esgotamento"
+     ]
+    },
+    {
+     "name": "Plano de 12 Meses",
+     "items": [
+      "Definir as metas por trimestre",
+      "Definir os projetos por trimestre",
+      "Definir os marcos de avaliação (a cada 3 meses)",
+      "Definir os recursos e o orçamento",
+      "Reservar as semanas de imersão intensiva",
+      "Definir os eventos (provas, viagens e encontros)",
+      "Montar o calendário",
+      "Compartilhar o plano com um tutor",
+      "Registrar o plano em um documento",
+      "Revisar a cada mês",
+      "Ajustar conforme o progresso"
+     ]
+    },
+    {
+     "name": "Projetos de Longo Prazo",
+     "items": [
+      "Escolher 3 projetos (podcast, blog, livro, tradução, vídeo ou apresentação)",
+      "Definir o escopo e o cronograma",
+      "Pesquisar fontes em chinês",
+      "Preparar o primeiro rascunho",
+      "Pedir feedback a nativos",
+      "Revisar e finalizar",
+      "Publicar ou apresentar",
+      "Compartilhar com a comunidade",
+      "Registrar o aprendizado",
+      "Planejar o próximo projeto",
+      "Comemorar a entrega"
+     ]
+    },
+    {
+     "name": "Mandarim no Trabalho e na Carreira",
+     "items": [
+      "Mapear as oportunidades com mandarim na sua área",
+      "Atualizar o currículo e o LinkedIn com o seu nível",
+      "Aprender o vocabulário profissional da sua área",
+      "Praticar apresentações e reuniões em chinês",
+      "Praticar e-mails e propostas em chinês",
+      "Participar de eventos e de câmaras de comércio Brasil–China",
+      "Buscar projetos ou clientes com a China",
+      "Buscar tradução ou interpretação como atividade complementar (avalie a exigência de certificação)",
+      "Montar um portfólio de projetos",
+      "Registrar os resultados",
+      "Atualizar o plano de carreira"
+     ]
+    },
+    {
+     "name": "Inteligência Artificial como Apoio ao Mandarim",
+     "items": [
+      "Usar a IA como parceira de conversa em mandarim",
+      "Usar a IA para correção de textos, pedindo explicações",
+      "Usar a IA para gerar exercícios e textos graduados",
+      "Usar a IA para explicar nuances de palavras e de gramática",
+      "Conferir as respostas da IA com fontes e com nativos",
+      "Evitar a dependência de tradutores automáticos",
+      "Usar o reconhecimento de voz para treinar os tons",
+      "Criar cartões com os resultados",
+      "Registrar os prompts que funcionam",
+      "Definir limites de uso",
+      "Avaliar o efeito no aprendizado a cada 3 meses"
+     ]
+    },
+    {
+     "name": "Tons, Pronúncia e Caracteres: Manutenção Fina",
+     "items": [
+      "Revisar os tons e os pares mínimos a cada mês",
+      "Gravar e comparar com um nativo",
+      "Praticar o shadowing de áudios novos",
+      "Corrigir os fossilizados (erros persistentes)",
+      "Revisar os caracteres mais confundidos",
+      "Praticar a escrita à mão por 10 minutos por semana",
+      "Treinar a digitação em pinyin com texto livre",
+      "Fazer um teste de reconhecimento de caracteres",
+      "Registrar os erros persistentes",
+      "Planejar o reforço",
+      "Avaliar a cada trimestre"
+     ]
+    },
+    {
+     "name": "Voltar Após uma Pausa: Protocolo de Retomada",
+     "items": [
+      "Aceitar a pausa sem culpa",
+      "Retomar com 10 a 15 minutos por dia",
+      "Começar pela escuta e pela leitura fáceis",
+      "Reativar o Anki em ritmo reduzido",
+      "Fazer um teste de nível leve",
+      "Retomar a conversa com o tutor",
+      "Subir a carga ao longo de 2 a 4 semanas",
+      "Registrar o que foi mais esquecido",
+      "Ajustar o plano",
+      "Evitar comparar-se com o passado",
+      "Comemorar a retomada"
+     ]
+    },
+    {
+     "name": "Comunidade, Rede e Motivação",
+     "items": [
+      "Manter a participação em 2 comunidades",
+      "Encontrar um parceiro de responsabilidade",
+      "Participar de desafios (30 dias de chinês)",
+      "Compartilhar o progresso com a comunidade",
+      "Ajudar os iniciantes",
+      "Participar de eventos presenciais e online",
+      "Criar rituais de comemoração",
+      "Registrar a motivação (por que estudo chinês)",
+      "Revisar o 'porquê' a cada 3 meses",
+      "Lidar com os dias de baixa energia",
+      "Evitar o esgotamento"
+     ]
+    },
+    {
+     "name": "Transferência do Método para Outras Línguas e Habilidades",
+     "items": [
+      "Listar o que funcionou no mandarim (rotina, Anki e imersão)",
+      "Listar o que não funcionou",
+      "Identificar os princípios gerais (input, repetição espaçada e produção)",
+      "Escolher outra língua ou habilidade para aplicar o método",
+      "Adaptar a rotina à nova meta",
+      "Reaproveitar as ferramentas e as comunidades",
+      "Evitar a interferência entre línguas",
+      "Planejar a distribuição de tempo",
+      "Registrar o plano",
+      "Começar um piloto de 30 dias",
+      "Avaliar os resultados"
+     ]
+    },
+    {
+     "name": "Checkpoint Final: Reavaliação e Próximos Passos",
+     "items": [
+      "Refazer o teste de nível da linha de base",
+      "Comparar as habilidades antes e depois",
+      "Revisar as horas totais de estudo",
+      "Listar as maiores conquistas",
+      "Listar as lacunas que restam",
+      "Definir as metas dos próximos 12 meses",
+      "Atualizar o plano de manutenção",
+      "Atualizar o currículo e o perfil profissional",
+      "Agradecer a quem ajudou",
+      "Compartilhar a jornada (texto ou vídeo em chinês)",
+      "Comemorar a fluência alcançada"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1286 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "ENGLISH",
+   "name": "EN 08 · Módulo: Listening (Compreensão Auditiva)",
+   "desc": [
+    "## 📌 Resumo",
+    "Este módulo transversal treina a compreensão auditiva do inglês do A1 ao C2. Combina escuta extensiva (muito áudio compreensível), escuta intensiva (trechos curtos analisados em detalhe), ditado, shadowing, tomada de notas e estratégias de compreensão. Está organizado por faixas de nível, com materiais graduados e autênticos (podcasts, notícias, palestras, séries, filmes e reuniões), e inclui treino de sotaques, números e nomes, fala conectada, listening profissional e para exames, além de métricas para acompanhar o progresso. Pode ser estudado em paralelo aos cartões de nível.",
+    "",
+    "**Tipo:** módulo de habilidade · **Quando estudar:** do A1 ao C2, em paralelo aos cartões de nível · **Pré-requisitos:** nenhum.",
+    "",
+    "## 🎯 Por que estudar",
+    "- Entender o inglês falado é a habilidade que mais limita brasileiros: lemos bem, mas não acompanhamos a velocidade nem a fala conectada.",
+    "- A escuta alimenta todas as outras habilidades: vocabulário, pronúncia, gramática intuitiva e fala.",
+    "- Em reuniões, entrevistas, aulas e calls, entender na hora é indispensável.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Reuniões e entrevistas remotas com falantes de várias origens e sotaques são rotina em empresas globais.",
+    "- Exames como IELTS, TOEFL e Cambridge têm provas de listening com peso próprio, e a nota costuma ser o ponto fraco dos candidatos brasileiros.",
+    "- Conteúdo educacional e técnico (cursos, palestras, podcasts e vídeos) está majoritariamente em inglês.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Entender frases e diálogos lentos e claros no A1 e A2, e conversas cotidianas no B1.",
+    "- Acompanhar podcasts, notícias e séries no B2, com apoio mínimo de legenda.",
+    "- Entender palestras, debates e falantes nativos rápidos no C1.",
+    "- Entender praticamente qualquer fala, inclusive coloquial e regional, no C2.",
+    "- Fazer ditados, tomar notas e resumir o que ouviu.",
+    "- Reconhecer sotaques, formas reduzidas e números e nomes em contexto real.",
+    "- Usar estratégias para lidar com lacunas sem perder o fio da conversa.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Teoria e método**",
+    "- *Principles and Practice in Second Language Acquisition*, de Stephen Krashen (input compreensível).",
+    "- *Teaching and Researching Listening*, de Michael Rost (Routledge).",
+    "- *Listening in the Language Classroom*, de John Field (Cambridge University Press).",
+    "",
+    "**Materiais graduados e gratuitos**",
+    "- British Council LearnEnglish (Listening, níveis A1 a C1).",
+    "- BBC Learning English (6 Minute English, The English We Speak, English at Work).",
+    "- VOA Learning English (notícias lentas com transcrição).",
+    "- Cambridge English: áudios de amostra e simulados oficiais.",
+    "",
+    "**Materiais autênticos**",
+    "- Podcasts: All Ears English, Luke's English Podcast, The Economist, NPR, In Our Time (BBC), The Daily e Radiolab.",
+    "- TED, TED-Ed, Oxford Union e palestras universitárias (YouTube).",
+    "- Séries e filmes com legenda em inglês, e canais de criadores de conteúdo.",
+    "",
+    "**Ferramentas**",
+    "- Language Reactor (legendas duplas na Netflix e no YouTube), YouGlish, Anki, Podcast apps com controle de velocidade e Transcribe/Whisper para transcrição.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Escute todos os dias, mesmo que 20 minutos. A constância pesa mais que a duração.",
+    "- Prefira áudios em que você entende cerca de 70% a 90%. Muito fácil não ensina e muito difícil frustra.",
+    "- Use a transcrição para conferir depois, não antes. Ouça primeiro sem texto.",
+    "- Não dependa de legenda em português. Passe para legenda em inglês e depois para nenhuma.",
+    "- Trabalhe a fala conectada (gonna, whaddya, 'd've). Muita falha de compreensão vem daí, não de vocabulário.",
+    "- Varie sotaques e velocidades para não se acostumar com um único falante."
+   ],
+   "checklists": [
+    {
+     "name": "Fundamentos de Escuta e Método",
+     "items": [
+      "Estudar o conceito de input compreensível (i+1) de Krashen",
+      "Entender a diferença entre escuta extensiva e escuta intensiva",
+      "Entender o processamento 'bottom-up' (sons) e 'top-down' (contexto e conhecimento)",
+      "Entender por que a fala rápida é difícil (conexão, redução e ritmo)",
+      "Definir a meta de escuta por nível (horas por semana)",
+      "Fazer um teste de escuta (British Council ou Cambridge) e registrar a linha de base",
+      "Escolher 3 áreas de interesse para o conteúdo de escuta",
+      "Montar o plano semanal: 70% extensiva e 30% intensiva",
+      "Criar um caderno de escuta com data, fonte, tema e % de compreensão",
+      "Criar a planilha de horas de escuta por semana",
+      "Definir um dia semanal de revisão dos trechos que não entendeu"
+     ]
+    },
+    {
+     "name": "Ferramentas e Biblioteca de Escuta",
+     "items": [
+      "Instalar um aplicativo de podcast com controle de velocidade",
+      "Assinar 5 podcasts de níveis diferentes (A2, B1, B2 e C1)",
+      "Instalar o Language Reactor e testar com um vídeo do YouTube",
+      "Criar uma playlist de 20 vídeos do YouTube com legenda em inglês",
+      "Configurar o Anki para criar cartões de áudio de frases ouvidas",
+      "Salvar 10 sites com transcrição (BBC LE, VOA, TED e British Council)",
+      "Testar uma ferramenta de transcrição (Whisper ou similar) para áudios sem texto",
+      "Montar uma pasta com 30 áudios curtos para repetição",
+      "Escolher fones de ouvido de boa qualidade",
+      "Definir um horário de escuta passiva (transporte ou tarefas) e um de escuta ativa",
+      "Registrar as fontes preferidas na planilha"
+     ]
+    },
+    {
+     "name": "A1: Sons, Palavras e Frases Muito Lentas",
+     "items": [
+      "Ouvir 20 áudios do British Council LearnEnglish nível A1",
+      "Ouvir o alfabeto e soletrar palavras ouvidas (10 por dia durante 5 dias)",
+      "Ouvir os números de 0 a 100 e anotar 30 números ditos aleatoriamente",
+      "Ouvir 20 saudações e apresentações e repetir em voz alta",
+      "Ouvir 30 palavras de vocabulário básico e escrever cada uma",
+      "Diferenciar pares mínimos básicos (ship/sheep, bad/bed) em 20 áudios",
+      "Ouvir 10 frases curtas e escolher a imagem correta",
+      "Fazer 5 ditados de frases de 4 a 6 palavras",
+      "Fazer shadowing de 10 frases curtas por dia",
+      "Ouvir 3 músicas infantis ou canções simples e acompanhar a letra",
+      "Registrar o que entendeu no caderno de escuta"
+     ]
+    },
+    {
+     "name": "A1: Diálogos Curtos e Informações Pessoais",
+     "items": [
+      "Ouvir 15 diálogos curtos de apresentação e responder a perguntas",
+      "Ouvir 10 diálogos de compras e anotar os preços",
+      "Ouvir 10 diálogos de restaurante e anotar o pedido",
+      "Ouvir 10 diálogos com horas e dias e anotar os horários",
+      "Ouvir 10 descrições de pessoas e escolher a imagem correta",
+      "Ouvir 5 mensagens de voz curtas e anotar a informação principal",
+      "Fazer ditado de números de telefone, datas e endereços",
+      "Assistir a 5 vídeos do BBC Learning English para iniciantes com legenda em inglês",
+      "Ouvir cada diálogo 3 vezes: sem texto, com texto e sem texto de novo",
+      "Fazer um mini teste de escuta A1 do Cambridge",
+      "Registrar o percentual de acerto na planilha"
+     ]
+    },
+    {
+     "name": "A2: Conversas do Cotidiano",
+     "items": [
+      "Ouvir 20 áudios do British Council LearnEnglish nível A2",
+      "Ouvir 15 conversas sobre rotina, família e trabalho e resumir em 2 frases",
+      "Ouvir 10 conversas de viagem (aeroporto, hotel e transporte) e anotar os dados",
+      "Ouvir 10 conversas de saúde e farmácia e anotar os conselhos",
+      "Ouvir 10 conversas de convites e planos e anotar os horários",
+      "Assistir a 10 vídeos do BBC Learning English (nível elementary) com legenda em inglês",
+      "Fazer 10 ditados de frases de 8 a 12 palavras",
+      "Fazer shadowing de 10 minutos por dia durante 2 semanas",
+      "Ouvir cada áudio 3 vezes com estratégias diferentes (ideia geral, detalhes e conferência)",
+      "Criar 20 cartões de frases ouvidas no Anki",
+      "Fazer um teste de escuta do Cambridge A2 Key"
+     ]
+    },
+    {
+     "name": "A2: Avisos, Mensagens e Vídeos Curtos",
+     "items": [
+      "Ouvir 10 anúncios de aeroporto, de estação e de loja e anotar as informações",
+      "Ouvir 10 mensagens de voz e de caixa postal e responder",
+      "Ouvir 10 previsões do tempo e anotar as temperaturas",
+      "Ouvir 10 instruções (receitas e direções) e executar as tarefas",
+      "Assistir a 10 vídeos curtos de criadores de nível A2 com legenda em inglês",
+      "Assistir a 5 episódios de uma série infantil ou de aprendizagem com legenda em inglês",
+      "Ouvir 5 notícias do VOA Learning English e anotar 3 fatos",
+      "Fazer 10 ditados de trechos de 15 palavras",
+      "Anotar 5 expressões novas por áudio e revisar",
+      "Fazer um mini teste de escuta A2",
+      "Registrar o percentual de compreensão"
+     ]
+    },
+    {
+     "name": "B1: Podcasts e Notícias em Ritmo Moderado",
+     "items": [
+      "Ouvir 20 episódios do BBC 6 Minute English com transcrição",
+      "Ouvir 15 episódios do VOA Learning English e resumir em 3 frases",
+      "Ouvir 10 episódios do All Ears English ou do Luke's English Podcast",
+      "Ouvir 10 entrevistas curtas e anotar as ideias principais",
+      "Ouvir 10 relatos pessoais e anotar a ordem dos eventos",
+      "Treinar a captar opiniões e atitudes (concordo, discordo e dúvida)",
+      "Fazer 15 ditados de trechos de 20 a 25 palavras",
+      "Fazer shadowing de 10 minutos por dia durante 3 semanas",
+      "Criar 30 cartões de expressões ouvidas",
+      "Fazer um teste de escuta do Cambridge B1 Preliminary",
+      "Registrar o percentual de compreensão"
+     ]
+    },
+    {
+     "name": "B1: Vídeos, Séries e Fala Natural com Apoio",
+     "items": [
+      "Assistir a 10 TED Talks de até 10 minutos com legenda em inglês",
+      "Assistir a 5 episódios de uma série em inglês com legenda em inglês",
+      "Assistir a 10 vídeos de criadores de conteúdo da sua área",
+      "Usar o Language Reactor para pausar e repetir trechos difíceis",
+      "Treinar a escuta de formas reduzidas (gonna, wanna, gotta) em 20 trechos",
+      "Treinar a escuta de contrações (I'd, we've, they'll) em 20 trechos",
+      "Anotar 10 phrasal verbs ouvidos por episódio e entender o sentido pelo contexto",
+      "Rever a cena sem legenda depois de ver com legenda",
+      "Criar 30 cartões de frases de séries",
+      "Fazer shadowing de 3 cenas",
+      "Registrar o que entendeu sem legenda (percentual)"
+     ]
+    },
+    {
+     "name": "B2: Podcasts, Palestras e Debates",
+     "items": [
+      "Ouvir 20 episódios de podcasts de nível B2 (NPR, The Economist e BBC)",
+      "Assistir a 20 TED Talks de 10 a 18 minutos com legenda e depois sem",
+      "Ouvir 10 debates ou painéis e anotar os argumentos de cada lado",
+      "Ouvir 10 entrevistas longas e identificar a posição do entrevistado",
+      "Treinar a compreensão de opiniões, atitudes e sentimentos do falante",
+      "Treinar a compreensão de exemplos e de digressões",
+      "Fazer 15 ditados de trechos de 30 a 40 palavras",
+      "Fazer shadowing de 15 minutos por dia durante 4 semanas",
+      "Resumir cada áudio em 5 a 8 frases",
+      "Fazer um teste de escuta do Cambridge B2 First",
+      "Fazer um teste de escuta do IELTS"
+     ]
+    },
+    {
+     "name": "B2: Séries, Filmes e Conteúdo Autêntico Sem Adaptação",
+     "items": [
+      "Assistir a 10 episódios de séries em inglês com legenda em inglês e depois sem",
+      "Assistir a 5 filmes em inglês, 2 vezes cada (com legenda e sem)",
+      "Assistir a 10 documentários curtos e anotar o vocabulário",
+      "Assistir a 20 vídeos de criadores de conteúdo sobre temas variados",
+      "Treinar a compreensão de humor e de ironia em 5 cenas",
+      "Treinar a compreensão de falas sobrepostas e de interrupções",
+      "Anotar 20 expressões novas por semana",
+      "Criar 40 cartões de frases de séries e filmes",
+      "Fazer shadowing de 5 cenas por semana",
+      "Registrar o percentual de compreensão sem legenda por tipo de conteúdo",
+      "Revisar os trechos mais difíceis com a transcrição"
+     ]
+    },
+    {
+     "name": "C1: Palestras Acadêmicas e Debates Densos",
+     "items": [
+      "Assistir a 20 palestras universitárias de 30 a 50 minutos",
+      "Ouvir 20 episódios de podcasts densos (In Our Time, Radiolab e Freakonomics)",
+      "Ouvir 10 debates de política e economia (Intelligence Squared)",
+      "Treinar a tomada de notas por tópicos e por mapas mentais",
+      "Treinar a identificação de tese, argumentos e exemplos",
+      "Treinar a identificação de marcadores de discurso (on the other hand, to sum up)",
+      "Fazer 20 ditados de trechos de 40 a 60 palavras",
+      "Fazer shadowing de 20 minutos por dia durante 4 semanas",
+      "Resumir cada palestra em 8 a 12 frases",
+      "Fazer um teste de escuta do Cambridge C1 Advanced",
+      "Fazer um teste de escuta do IELTS nível 7+"
+     ]
+    },
+    {
+     "name": "C1: Falantes Nativos Rápidos e Informalidade",
+     "items": [
+      "Assistir a 20 episódios de séries e programas de entrevista sem legenda",
+      "Ouvir 20 podcasts conversacionais de falantes nativos (dois ou mais participantes)",
+      "Treinar a compreensão de gírias e de linguagem coloquial",
+      "Treinar a compreensão de piadas, ironia e subtexto",
+      "Treinar a compreensão de falas simultâneas e de interrupções",
+      "Ouvir vídeos de criadores e de streamers com fala rápida",
+      "Anotar 25 expressões coloquiais por semana",
+      "Criar 50 cartões de expressões e frases coloquiais",
+      "Fazer shadowing de cenas rápidas por 15 minutos por dia",
+      "Registrar o percentual de compreensão por tipo de conteúdo",
+      "Revisar os trechos mais difíceis com a transcrição"
+     ]
+    },
+    {
+     "name": "C2: Fala Sem Adaptação, Regional e Complexa",
+     "items": [
+      "Ouvir 40 horas de rádio e de podcasts sem adaptação (BBC Radio 4 e NPR)",
+      "Assistir a 10 filmes ou séries sem legenda com sotaques variados",
+      "Ouvir debates parlamentares e audiências públicas (BBC Parliament e C-SPAN)",
+      "Ouvir 10 palestras acadêmicas longas e tomar notas detalhadas",
+      "Assistir a 10 especiais de stand-up e entender 80% ou mais das piadas",
+      "Treinar a compreensão de dialetos regionais (escocês, irlandês, sul dos EUA)",
+      "Ouvir 5 peças de teatro ou audiolivros de literatura clássica",
+      "Fazer 20 ditados de trechos de 60 a 80 palavras com ritmo rápido",
+      "Resumir áudios de 30 minutos em 15 frases",
+      "Fazer um teste de escuta do Cambridge C2 Proficiency",
+      "Anotar 30 expressões novas por semana e revisar"
+     ]
+    },
+    {
+     "name": "Ditado Progressivo (Dictation)",
+     "items": [
+      "Aprender o método: ouvir, escrever, conferir e analisar os erros",
+      "Fazer ditados A1: frases de 4 a 6 palavras (20 ditados)",
+      "Fazer ditados A2: frases de 8 a 12 palavras (20 ditados)",
+      "Fazer ditados B1: trechos de 20 a 25 palavras (20 ditados)",
+      "Fazer ditados B2: trechos de 30 a 40 palavras (15 ditados)",
+      "Fazer ditados C1: trechos de 40 a 60 palavras (15 ditados)",
+      "Fazer ditados C2: trechos de 60 a 80 palavras (10 ditados)",
+      "Classificar os erros (som, vocabulário, gramática e ortografia)",
+      "Criar 'listas de erros' por categoria e reforçar",
+      "Usar o Whisper ou a transcrição automática para comparar com o seu ditado",
+      "Registrar o percentual de acerto por semana"
+     ]
+    },
+    {
+     "name": "Shadowing Progressivo",
+     "items": [
+      "Aprender a técnica de shadowing (ouvir e repetir quase ao mesmo tempo)",
+      "Escolher 5 áudios por nível, com transcrição",
+      "Fazer shadowing de frases de 1 a 2 segundos (A1 e A2)",
+      "Fazer shadowing de parágrafos de 30 segundos (B1)",
+      "Fazer shadowing de trechos de 1 minuto (B2)",
+      "Fazer shadowing de discursos de 2 minutos (C1)",
+      "Fazer shadowing de entrevistas e de debates rápidos (C2)",
+      "Gravar o shadowing e comparar com o áudio original",
+      "Fazer shadowing 'sem texto' depois de 5 repetições",
+      "Registrar o tempo de shadowing na planilha",
+      "Avaliar a mudança no ritmo e na entonação a cada mês"
+     ]
+    },
+    {
+     "name": "Tomada de Notas, Resumos e Compreensão Profunda",
+     "items": [
+      "Aprender técnicas de anotação (Cornell, tópicos e mapas mentais)",
+      "Praticar a anotação de palavras-chave em 10 áudios curtos",
+      "Praticar a anotação de números, nomes e datas em 10 áudios",
+      "Praticar a reconstrução de um áudio a partir das notas",
+      "Resumir 20 áudios em 3 a 5 frases",
+      "Resumir 10 áudios em um parágrafo de 80 a 100 palavras",
+      "Responder a perguntas de inferência (o que o falante quis dizer)",
+      "Praticar a anotação em uma palestra de 30 minutos",
+      "Comparar suas notas com a transcrição",
+      "Escrever a opinião pessoal sobre 10 áudios",
+      "Registrar o percentual de informações capturadas"
+     ]
+    },
+    {
+     "name": "Sotaques e Variedades do Inglês",
+     "items": [
+      "Estudar as diferenças entre o inglês britânico e o americano",
+      "Ouvir 3 horas de inglês americano (NPR e podcasts dos EUA)",
+      "Ouvir 3 horas de inglês britânico (BBC e podcasts do Reino Unido)",
+      "Ouvir 2 horas de inglês australiano e neozelandês",
+      "Ouvir 2 horas de inglês indiano",
+      "Ouvir 2 horas de inglês irlandês e escocês",
+      "Ouvir 2 horas de inglês de falantes não nativos (conferências internacionais)",
+      "Ouvir 2 horas de inglês de falantes nigerianos, sul-africanos e canadenses",
+      "Anotar os padrões de cada sotaque (vogais, 'r' e entonação)",
+      "Fazer 10 testes de reconhecimento de sotaque",
+      "Registrar o percentual de compreensão por sotaque"
+     ]
+    },
+    {
+     "name": "Números, Nomes, Siglas e Dados",
+     "items": [
+      "Treinar a escuta de números de 0 a 1000 em ritmo normal",
+      "Treinar a escuta de números grandes (milhões e bilhões)",
+      "Treinar a escuta de datas, anos e horas",
+      "Treinar a escuta de preços, moedas e porcentagens",
+      "Treinar a escuta de números de telefone e de endereços",
+      "Treinar a escuta de nomes próprios soletrados",
+      "Treinar a escuta de siglas e acrônimos (API, KPI, ROI, SQL)",
+      "Treinar a escuta de estatísticas e de gráficos descritos",
+      "Fazer 20 ditados de números e de dados",
+      "Praticar a diferença entre 15/50, 16/60, 17/70, 18/80, 19/90",
+      "Registrar o percentual de acerto"
+     ]
+    },
+    {
+     "name": "Fala Conectada e Reduções (para Compreensão)",
+     "items": [
+      "Estudar a ligação entre palavras (pick it up)",
+      "Estudar a elisão e a assimilação (don't you, next day)",
+      "Estudar as formas fracas (to, for, of, and, can)",
+      "Estudar as reduções informais (gonna, wanna, gotta, kinda, lemme)",
+      "Estudar o flap /t/ americano (water, better)",
+      "Estudar as contrações negativas e de modais perfeitos (shouldn't've, would've)",
+      "Treinar a escuta de 50 frases em velocidade natural, com transcrição depois",
+      "Fazer 20 ditados com fala rápida",
+      "Fazer shadowing de 10 frases com muitas reduções por dia",
+      "Anotar as reduções ouvidas em séries",
+      "Criar 40 cartões de áudio no Anki com reduções"
+     ]
+    },
+    {
+     "name": "Estratégias de Compreensão e Lacunas",
+     "items": [
+      "Aprender a antecipar o assunto antes de ouvir (título, imagens e contexto)",
+      "Aprender a ouvir a ideia geral antes dos detalhes",
+      "Aprender a captar palavras-chave e marcadores de discurso",
+      "Aprender a inferir o sentido de palavras desconhecidas pelo contexto",
+      "Aprender a seguir em frente quando perde uma palavra",
+      "Aprender a pedir repetição e esclarecimento em conversas reais",
+      "Treinar a escuta com ruído de fundo",
+      "Treinar a concentração por períodos de 20, 30 e 45 minutos",
+      "Fazer 10 sessões de escuta com perguntas antes e depois",
+      "Registrar quais estratégias funcionam melhor para você",
+      "Revisar as estratégias a cada mês"
+     ]
+    },
+    {
+     "name": "Listening para Exames",
+     "items": [
+      "Conhecer o formato de listening do IELTS, do TOEFL iBT e do Cambridge",
+      "Fazer um simulado de listening do exame escolhido e registrar a nota",
+      "Treinar as perguntas de múltipla escolha, de completar e de associação",
+      "Treinar a leitura das perguntas antes do áudio",
+      "Treinar a gestão do tempo entre as seções",
+      "Treinar a escuta de áudios tocados uma única vez",
+      "Treinar a grafia de palavras ouvidas (plural, ortografia britânica e americana)",
+      "Fazer 5 simulados completos de listening",
+      "Analisar os erros por tipo de questão",
+      "Reforçar os tipos de questão com mais erros",
+      "Fazer um simulado final e comparar com o inicial"
+     ]
+    },
+    {
+     "name": "Listening Profissional: Reuniões, Calls e Webinars",
+     "items": [
+      "Assistir a 10 webinars da sua área em inglês",
+      "Ouvir 5 gravações de reuniões ou de calls (públicas ou simuladas)",
+      "Treinar a compreensão de apresentações com slides e com dados",
+      "Treinar a compreensão de perguntas e respostas ao vivo",
+      "Treinar a compreensão de falantes com sotaques diversos em calls",
+      "Praticar a escuta com baixa qualidade de áudio (microfone ruim)",
+      "Aprender as expressões comuns de reuniões e de calls",
+      "Fazer 5 simulações de reunião com um tutor e anotar as decisões",
+      "Usar a transcrição automática de reuniões para conferir o que entendeu",
+      "Escrever 5 atas e resumos de reuniões a partir de áudios",
+      "Criar 30 cartões de expressões profissionais"
+     ]
+    },
+    {
+     "name": "Revisão, Métricas e Checkpoint de Listening",
+     "items": [
+      "Refazer o teste de escuta da linha de base e comparar",
+      "Calcular as horas totais de escuta no período",
+      "Calcular o percentual de compreensão médio por tipo de conteúdo",
+      "Fazer um teste de escuta em condições reais do nível-alvo",
+      "Ouvir um áudio novo de 10 minutos e resumi-lo",
+      "Assistir a 20 minutos de conteúdo sem legenda e registrar o percentual",
+      "Revisar os 50 cartões de áudio mais difíceis do Anki",
+      "Identificar as 3 maiores dificuldades atuais",
+      "Planejar as próximas 8 semanas de escuta",
+      "Registrar as conquistas na planilha",
+      "Definir a meta de escuta do próximo nível"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "ENGLISH",
+   "name": "EN 09 · Módulo: Speaking (Conversação e Fala)",
+   "desc": [
+    "## 📌 Resumo",
+    "Este módulo transversal treina a produção oral do inglês do A1 ao C2: falar com fluência, clareza e naturalidade, de conversas simples a debates, apresentações, entrevistas e negociações. Combina prática regular com tutores e parceiros, role-plays, gravação e autoanálise, automatização de estruturas e vocabulário ativo, técnicas de fluência (pausas, fillers e circunlocução), pronúncia aplicada, conversa social e profissional, e preparação para a parte oral de exames. Foi pensado para quem estuda no Brasil sem imersão, com um ambiente de prática construído ativamente.",
+    "",
+    "**Tipo:** módulo de habilidade · **Quando estudar:** do A1 ao C2, em paralelo aos cartões de nível · **Pré-requisitos:** nenhum.",
+    "",
+    "## 🎯 Por que estudar",
+    "- Falar é a habilidade que mais depende de prática ativa. Quem só lê e escuta entende, mas trava ao falar.",
+    "- É o que mais impacta entrevistas, reuniões, networking e vida social em inglês.",
+    "- Falar com frequência acelera a aquisição de vocabulário, gramática e pronúncia.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Entrevistas, reuniões e apresentações em inglês são centrais em empresas globais e em equipes distribuídas.",
+    "- IELTS, TOEFL e Cambridge têm provas orais avaliadas por fluência, vocabulário, gramática e pronúncia.",
+    "- A confiança ao falar costuma ser decisiva para promoções e participação em projetos internacionais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Manter conversas simples (A1 e A2) e conversas sobre experiências e opiniões (B1).",
+    "- Participar de discussões e fazer apresentações com fluência (B2).",
+    "- Argumentar, persuadir e negociar de forma estruturada (C1).",
+    "- Falar com precisão, naturalidade e estilo em qualquer contexto (C2).",
+    "- Usar técnicas para ganhar tempo, reformular e lidar com palavras desconhecidas.",
+    "- Falar em reuniões, entrevistas e apresentações com segurança.",
+    "- Avaliar a própria fala e usar feedback para melhorar.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Método e teoria**",
+    "- *Fluent Forever*, de Gabriel Wyner (aprendizado de idiomas com repetição espaçada e pronúncia).",
+    "- *Learning Vocabulary in Another Language*, de Paul Nation (Cambridge University Press).",
+    "- *TED Talks: The Official TED Guide to Public Speaking*, de Chris Anderson.",
+    "- *Talk Like TED*, de Carmine Gallo.",
+    "",
+    "**Prática com pessoas**",
+    "- italki, Preply e Cambly (aulas com tutores profissionais e informais).",
+    "- HelloTalk e Tandem (troca de idiomas com falantes nativos).",
+    "- Toastmasters International (clubes de oratória, inclusive em português e em inglês).",
+    "- Comunidades de prática em Discord e meetups de idiomas.",
+    "",
+    "**Prática com tecnologia**",
+    "- Speechling (feedback de coaches), Elsa Speak (pronúncia) e gravações no celular.",
+    "- Assistentes de IA com voz para conversas de prática e simulações.",
+    "",
+    "**Exames**",
+    "- IELTS Speaking (descritores públicos de bandas), TOEFL iBT Speaking e Cambridge Speaking (amostras oficiais).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Fale desde o primeiro dia, mesmo com erros. Comunicação vence perfeição.",
+    "- Prefira muitas sessões curtas a poucas longas. Três vezes por semana por 30 minutos funciona bem.",
+    "- Grave suas conversas e ouça. Você vai perceber padrões de erro que não percebe ao falar.",
+    "- Fale sobre temas que você domina. É mais fácil ganhar fluência com conteúdo conhecido.",
+    "- Não 'pense em português e traduza'. Treine blocos de frases (chunks) prontos.",
+    "- Peça correções de poucos erros por sessão (3 a 5). Mais que isso paralisa."
+   ],
+   "checklists": [
+    {
+     "name": "Fundamentos: Mentalidade, Ansiedade e Comunicação",
+     "items": [
+      "Entender a diferença entre fluência, precisão e complexidade",
+      "Entender que comunicar bem importa mais que falar de forma perfeita",
+      "Listar os medos ao falar inglês e anotar o que ajuda a diminuí-los",
+      "Estudar técnicas de redução de ansiedade (respiração e preparação)",
+      "Definir a meta de fala por nível (minutos por semana)",
+      "Gravar 1 minuto de fala livre e guardar como linha de base",
+      "Fazer um teste de speaking (simulado do IELTS ou do Cambridge) como linha de base",
+      "Montar o plano semanal: 3 sessões de 30 minutos de fala",
+      "Criar um caderno de fala com temas, erros e frases úteis",
+      "Criar a planilha de minutos falados por semana",
+      "Definir um dia semanal de revisão das gravações"
+     ]
+    },
+    {
+     "name": "Montar o Ambiente de Prática de Fala",
+     "items": [
+      "Escolher e testar 3 plataformas de tutores (italki, Preply e Cambly)",
+      "Agendar uma aula experimental com 3 tutores diferentes",
+      "Escolher um tutor principal e combinar um plano de aulas",
+      "Criar conta no HelloTalk ou no Tandem e iniciar 3 conversas",
+      "Encontrar 1 parceiro de troca de idiomas e fixar um horário semanal",
+      "Procurar um clube de conversação ou um meetup de inglês (online ou presencial)",
+      "Procurar um clube Toastmasters em inglês",
+      "Configurar um assistente de IA com voz para conversas de prática",
+      "Montar um espaço silencioso para falar e gravar",
+      "Definir um orçamento mensal para aulas",
+      "Registrar a rotina de prática na planilha"
+     ]
+    },
+    {
+     "name": "A1: Sobrevivência Oral e Frases-Chave",
+     "items": [
+      "Memorizar 50 frases de sobrevivência (cumprimentar, pedir, agradecer e se desculpar)",
+      "Praticar a apresentação pessoal em 30 segundos até ficar natural",
+      "Praticar a soletração do seu nome e do e-mail",
+      "Praticar os números, as horas e os preços em voz alta",
+      "Praticar pedir repetição (Sorry? Could you say that again?) e ajuda",
+      "Praticar frases de restaurante e de compras",
+      "Praticar frases de direção e de transporte",
+      "Gravar 20 frases e comparar com o modelo",
+      "Fazer 3 aulas experimentais de 30 minutos com um tutor",
+      "Criar 30 cartões de frases-chave em áudio",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "A1: Perguntas e Respostas Pessoais",
+     "items": [
+      "Praticar 20 perguntas pessoais (nome, idade, origem, trabalho)",
+      "Praticar 20 perguntas sobre família e casa",
+      "Praticar 20 perguntas sobre rotina e gostos",
+      "Responder a cada pergunta com 2 a 3 frases",
+      "Fazer uma entrevista de 5 minutos com um tutor",
+      "Gravar uma apresentação de 1 minuto e comparar com a linha de base",
+      "Praticar perguntas de volta (And you?)",
+      "Fazer 5 sessões de perguntas rápidas por 10 minutos",
+      "Aprender 10 formas de reagir a uma resposta (Really? That's great!)",
+      "Criar 30 cartões de perguntas e respostas",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "A2: Role-Plays do Cotidiano",
+     "items": [
+      "Fazer 10 role-plays de loja e de compras",
+      "Fazer 10 role-plays de restaurante e de cafeteria",
+      "Fazer 10 role-plays de hotel e de aeroporto",
+      "Fazer 5 role-plays de consulta médica e de farmácia",
+      "Fazer 5 role-plays de ligação telefônica simples",
+      "Praticar convites, sugestões e recusas educadas",
+      "Praticar o uso de 'Could I…?', 'Would you like…?' e 'Shall we…?'",
+      "Gravar 5 role-plays e anotar 3 erros por gravação",
+      "Fazer 5 aulas de 30 minutos com um tutor focadas em role-plays",
+      "Criar 30 cartões de frases de role-plays",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "A2: Narrar o Passado e Falar de Planos",
+     "items": [
+      "Contar o que fez ontem em 5 frases, 10 vezes",
+      "Contar o fim de semana passado em 8 frases, 5 vezes",
+      "Contar a última viagem em 10 frases",
+      "Falar dos planos para o fim de semana e para as férias",
+      "Falar sobre experiências de vida (Have you ever…?)",
+      "Usar conectores (and, but, because, so, then) em 5 histórias curtas",
+      "Fazer 5 aulas de 30 minutos focadas em passado e planos",
+      "Gravar 5 narrativas de 1 minuto e anotar os erros de tempo verbal",
+      "Fazer 20 perguntas e respostas sobre passado e futuro",
+      "Criar 30 cartões com frases no passado e no futuro",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "B1: Contar Histórias e Experiências",
+     "items": [
+      "Preparar e contar 5 histórias pessoais de 2 minutos",
+      "Contar 3 histórias de trabalho ou estudo de 2 minutos",
+      "Descrever 10 fotos por 1 minuto cada",
+      "Aprender 25 conectores de narrativa (meanwhile, eventually, as a result)",
+      "Praticar o uso de passado simples, contínuo e perfeito em uma história",
+      "Praticar descrever sentimentos e reações",
+      "Fazer 8 aulas de 30 a 40 minutos com histórias e perguntas do tutor",
+      "Gravar 5 histórias e ouvir: onde há hesitações e erros",
+      "Reescrever as 3 melhores histórias e memorizar as frases-chave",
+      "Criar 40 cartões de frases e de expressões de narrativa",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "B1: Dar Opiniões e Justificar",
+     "items": [
+      "Aprender 30 expressões para dar opinião (In my view, I'd say that…)",
+      "Aprender 20 expressões para concordar, discordar e ponderar",
+      "Praticar a estrutura opinião, razão e exemplo em 20 temas",
+      "Falar 2 minutos sobre 10 temas comuns (trabalho, tecnologia, educação, saúde, viagens)",
+      "Praticar condicionais e hipóteses (If I were…) em 10 respostas",
+      "Fazer 8 aulas de 30 a 40 minutos com discussão de temas",
+      "Gravar 5 respostas e anotar os erros de gramática e de vocabulário",
+      "Praticar perguntas de acompanhamento (Why do you think so?)",
+      "Fazer uma conversa de 15 minutos sobre um tema com um parceiro",
+      "Criar 40 cartões de expressões de opinião",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "B2: Discussão, Debate e Argumentação",
+     "items": [
+      "Aprender 40 expressões de debate (I see your point, but…, That's debatable)",
+      "Praticar discussões de 10 minutos com um tutor sobre 10 temas",
+      "Praticar a defesa de uma posição e depois da oposta",
+      "Praticar a resposta a objeções e a perguntas difíceis",
+      "Praticar a reformulação do que o outro disse (So what you're saying is…)",
+      "Praticar a mediação de desacordos",
+      "Assistir a 3 debates e anotar as estratégias",
+      "Participar de 3 debates em um clube de conversação",
+      "Gravar 5 debates e analisar fluência, argumentos e erros",
+      "Criar 40 cartões de expressões de debate",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "B2: Apresentações Estruturadas",
+     "items": [
+      "Estudar a estrutura de uma apresentação (gancho, tese, pontos e conclusão)",
+      "Aprender 40 expressões para organizar a fala (Let me start by…, Moving on…)",
+      "Preparar e fazer 3 apresentações de 5 minutos sobre temas da sua área",
+      "Preparar e fazer 1 apresentação de 10 minutos com slides",
+      "Praticar o uso de dados, gráficos e exemplos na fala",
+      "Praticar perguntas e respostas ao final da apresentação",
+      "Gravar cada apresentação e analisar voz, ritmo e pausas",
+      "Fazer uma apresentação para colegas ou em um meetup",
+      "Receber feedback de um tutor e de 2 ouvintes",
+      "Reapresentar depois de incorporar o feedback",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "C1: Argumentação, Persuasão e Retórica Oral",
+     "items": [
+      "Estudar técnicas de persuasão (ethos, pathos e logos) na fala",
+      "Aprender 40 expressões de argumentação avançada (That said…, Be that as it may…)",
+      "Praticar discursos de 5 minutos com tese clara e exemplos",
+      "Praticar o uso de histórias (storytelling) para sustentar argumentos",
+      "Praticar o uso de perguntas retóricas e de repetição para ênfase",
+      "Analisar 5 discursos de líderes e anotar as técnicas",
+      "Fazer 8 debates avançados com um tutor ou parceiro",
+      "Gravar 5 discursos e avaliar impacto, clareza e ritmo",
+      "Receber feedback de um tutor ou de um coach de oratória",
+      "Criar 40 cartões de expressões avançadas",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "C1: Entrevistas, Negociação e Liderança",
+     "items": [
+      "Fazer 5 simulações de entrevista de emprego para cargos sênior",
+      "Praticar o método STAR em inglês com 8 histórias",
+      "Fazer 5 simulações de negociação (contrato, salário e prazo)",
+      "Aprender 40 expressões de negociação e de persuasão",
+      "Fazer 5 simulações de reunião executiva",
+      "Praticar dar feedback e más notícias com diplomacia",
+      "Praticar liderar uma reunião de 30 minutos em inglês",
+      "Gravar cada simulação e anotar 3 melhorias",
+      "Receber feedback de um nativo ou tutor profissional",
+      "Repetir as simulações com os ajustes",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "C2: Improviso, Palestras e Humor",
+     "items": [
+      "Improvisar 5 minutos sobre temas aleatórios, 3 vezes por semana",
+      "Preparar e fazer 5 palestras de 15 minutos",
+      "Praticar o uso de humor e de ironia na fala",
+      "Praticar o 'small talk' sofisticado e a conversa social em eventos",
+      "Praticar a adaptação do registro ao público",
+      "Praticar a resposta a perguntas inesperadas e hostis",
+      "Participar de um clube de oratória (Toastmasters ou similar) em inglês",
+      "Apresentar em um evento, meetup ou webinar público",
+      "Receber feedback de um coach de oratória ou de um nativo culto",
+      "Gravar e analisar 3 palestras",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Fluência: Pausas, Fillers e Circunlocução",
+     "items": [
+      "Aprender 30 'fillers' naturais (well, you know, I mean, let me think)",
+      "Aprender a reformular quando não lembra uma palavra (it's a kind of…, something that…)",
+      "Aprender a explicar uma palavra desconhecida com sinônimos e exemplos",
+      "Treinar 20 minutos de fala sem parar, mesmo com erros",
+      "Treinar a técnica de 4/3/2 (contar a mesma história em 4, 3 e 2 minutos)",
+      "Treinar a técnica de 'speed talking' com tema conhecido",
+      "Treinar o corte de hesitações e repetições",
+      "Gravar e contar o número de hesitações por minuto",
+      "Reduzir as hesitações em 30% em 8 semanas",
+      "Fazer 5 sessões focadas em fluência",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Vocabulário Ativo: do Passivo ao Ativo",
+     "items": [
+      "Identificar 100 palavras que entende mas não usa",
+      "Escolher 10 palavras por semana para ativar",
+      "Criar 5 frases com cada palavra e falar em voz alta",
+      "Usar as palavras em conversas com um tutor",
+      "Treinar colocações em vez de palavras isoladas",
+      "Treinar o uso de 20 chunks (blocos de frases) por semana",
+      "Usar o método 'shadow and substitute' (repetir e trocar uma palavra)",
+      "Registrar em quais conversas usou as palavras novas",
+      "Revisar com o Anki as palavras do vocabulário ativo",
+      "Montar um mini glossário de palavras usadas",
+      "Medir a quantidade de palavras ativas por mês"
+     ]
+    },
+    {
+     "name": "Automatizar Gramática na Fala",
+     "items": [
+      "Escolher 5 estruturas que ainda erra ao falar",
+      "Criar 10 frases-modelo para cada estrutura",
+      "Praticar cada estrutura em voz alta em 5 contextos diferentes",
+      "Praticar a transformação de frases (afirmativa → negativa → pergunta)",
+      "Praticar a técnica de 'drilling' com um tutor",
+      "Praticar a troca de tempos verbais em uma mesma história",
+      "Usar um gravador para checar o uso correto na fala espontânea",
+      "Anotar os erros recorrentes em conversas e criar o 'caderno de erros orais'",
+      "Reforçar os 3 erros mais comuns por 2 semanas cada",
+      "Revisar o caderno de erros orais a cada semana",
+      "Medir a queda de erros por minuto de fala"
+     ]
+    },
+    {
+     "name": "Pronúncia Aplicada à Fala Espontânea",
+     "items": [
+      "Gravar 5 minutos de fala livre e marcar os sons difíceis",
+      "Praticar os 10 sons mais difíceis em frases curtas",
+      "Praticar a acentuação das palavras que usa com frequência",
+      "Praticar o ritmo e a entonação em respostas de 30 segundos",
+      "Praticar a fala conectada em 20 frases comuns",
+      "Praticar o shadowing de 10 minutos por dia",
+      "Pedir feedback de pronúncia a um tutor a cada 2 semanas",
+      "Usar o Elsa Speak ou o Speechling para feedback",
+      "Comparar gravações mensais para ver o progresso",
+      "Criar 20 cartões de palavras difíceis",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Conversa Social, Small Talk e Relacionamento",
+     "items": [
+      "Aprender 40 frases de small talk (How's it going? What have you been up to?)",
+      "Praticar começar e terminar uma conversa com naturalidade",
+      "Praticar a escuta ativa (Really? Tell me more…)",
+      "Praticar falar sobre tempo, trabalho, viagens, comida e esportes",
+      "Praticar o humor leve e a empatia",
+      "Praticar conversas em grupo, com várias pessoas ao mesmo tempo",
+      "Aprender a tomar a vez e a interromper com educação",
+      "Participar de 3 eventos sociais ou de networking em inglês",
+      "Fazer 5 conversas de 20 minutos com falantes diferentes",
+      "Registrar o que aprendeu com cada conversa",
+      "Criar 30 cartões de frases sociais"
+     ]
+    },
+    {
+     "name": "Telefone, Videochamada e Comunicação Remota",
+     "items": [
+      "Aprender 30 frases de telefone (Could I speak to…? Let me check…)",
+      "Praticar atender e fazer ligações simuladas",
+      "Praticar a comunicação em videochamada (microfone, câmera e pausas)",
+      "Praticar o uso de expressões para confirmar o entendimento (Just to confirm…)",
+      "Praticar a comunicação quando a conexão é ruim",
+      "Praticar a fala em chamadas com várias pessoas",
+      "Praticar a apresentação de tela e a explicação de documentos",
+      "Fazer 5 ligações simuladas com um tutor",
+      "Gravar 3 videochamadas e analisar a clareza",
+      "Criar 30 cartões de frases de chamadas",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Falar Profissionalmente: Stand-ups, Reuniões e Apresentações",
+     "items": [
+      "Aprender 40 expressões de stand-up e de atualizações de status",
+      "Praticar atualizações de 1 minuto (ontem, hoje e bloqueios)",
+      "Praticar a participação em reuniões (opinar, perguntar e discordar)",
+      "Praticar a apresentação de resultados e de métricas",
+      "Praticar a explicação de decisões técnicas a públicos diferentes",
+      "Praticar o uso de analogias para explicar conceitos complexos",
+      "Fazer 5 simulações de reunião com um tutor",
+      "Fazer 3 apresentações simuladas para a equipe",
+      "Gravar cada simulação e anotar 3 melhorias",
+      "Receber feedback de um colega ou de um mentor",
+      "Criar 40 cartões de frases profissionais"
+     ]
+    },
+    {
+     "name": "Gravação, Autoanálise e Feedback",
+     "items": [
+      "Definir um modelo de autoavaliação (fluência, vocabulário, gramática e pronúncia)",
+      "Gravar 1 conversa por semana e avaliar com o modelo",
+      "Transcrever 3 trechos por mês e anotar os erros",
+      "Usar uma ferramenta de transcrição automática para identificar palavras ininteligíveis",
+      "Pedir feedback de um tutor a cada 2 semanas com 3 pontos de melhoria",
+      "Criar uma lista de 'erros-chave' e reforçar semanalmente",
+      "Comparar gravações de 3 meses atrás com as atuais",
+      "Registrar as melhoras em um diário de fala",
+      "Ajustar o plano de estudos a cada mês com base nos resultados",
+      "Definir as metas do mês seguinte",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Speaking para Exames",
+     "items": [
+      "Conhecer o formato de speaking do IELTS, do TOEFL iBT e do Cambridge",
+      "Estudar os descritores públicos de nota (fluência, vocabulário, gramática e pronúncia)",
+      "Fazer um simulado de speaking e registrar a nota",
+      "Treinar as respostas curtas de apresentação e as de 2 minutos",
+      "Treinar a discussão de um tema com argumentação",
+      "Treinar a descrição de gráficos e de imagens",
+      "Treinar a gestão do tempo e a resposta rápida",
+      "Fazer 5 simulados completos",
+      "Analisar os erros por critério de avaliação",
+      "Reforçar os critérios mais fracos",
+      "Fazer um simulado final e comparar com o inicial"
+     ]
+    },
+    {
+     "name": "Checkpoint e Métricas de Speaking",
+     "items": [
+      "Gravar 1 minuto de fala livre e comparar com a linha de base",
+      "Calcular os minutos totais falados no período",
+      "Contar as hesitações por minuto e comparar com a linha de base",
+      "Fazer um simulado de speaking do nível-alvo",
+      "Fazer uma conversa de 30 minutos sem consultar notas",
+      "Pedir uma avaliação de um tutor profissional",
+      "Identificar as 3 maiores dificuldades atuais",
+      "Planejar as próximas 8 semanas de prática",
+      "Registrar as conquistas na planilha",
+      "Definir a meta de fala do próximo nível",
+      "Compartilhar uma gravação de 2 minutos com alguém e coletar feedback"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "ENGLISH",
+   "name": "EN 10 · Módulo: Reading (Leitura)",
+   "desc": [
+    "## 📌 Resumo",
+    "Este módulo transversal treina a leitura em inglês do A1 ao C2, da compreensão de placas e frases simples à leitura crítica de ensaios, artigos científicos, textos jurídicos e literatura. Combina leitura extensiva (muito texto compreensível e prazeroso) e intensiva (análise detalhada), estratégias de leitura (skimming, scanning e inferência), vocabulário por contexto e morfologia, leitura técnica (documentação, README e papers), leitura crítica, leitura rápida, leitura de web e redes, anotação e resumo, e preparação para exames. Foi organizado por faixas de nível, com materiais graduados e autênticos.",
+    "",
+    "**Tipo:** módulo de habilidade · **Quando estudar:** do A1 ao C2, em paralelo aos cartões de nível · **Pré-requisitos:** nenhum.",
+    "",
+    "## 🎯 Por que estudar",
+    "- Ler muito em inglês é a forma mais barata e eficiente de ampliar vocabulário, gramática intuitiva e escrita.",
+    "- É a habilidade mais usada no trabalho: documentação, e-mails, relatórios, artigos e código.",
+    "- Quem lê com fluência consome fontes originais (artigos, livros e notícias) sem esperar tradução.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Grande parte da documentação técnica, dos artigos científicos e dos cursos está em inglês.",
+    "- Em tecnologia, ler documentação, issues, RFCs e papers em inglês é parte do trabalho diário.",
+    "- IELTS, TOEFL e Cambridge avaliam a leitura com textos acadêmicos e jornalísticos, com tempo apertado.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Entender placas, mensagens e textos simples (A1 e A2).",
+    "- Ler notícias, e-mails e textos de opinião com apoio mínimo de dicionário (B1 e B2).",
+    "- Ler artigos acadêmicos, técnicos e literários com compreensão e crítica (C1).",
+    "- Ler textos densos, jurídicos e literários de qualquer época, captando nuances e subtexto (C2).",
+    "- Usar skimming, scanning e inferência de vocabulário.",
+    "- Ler documentação e papers técnicos da sua área com autonomia.",
+    "- Resumir e comentar o que leu.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Teoria e método**",
+    "- *Learning Vocabulary in Another Language*, de Paul Nation (Cambridge University Press), incluindo o princípio da cobertura de 98% do texto.",
+    "- *How to Read a Book*, de Mortimer Adler e Charles Van Doren.",
+    "- Extensive Reading Foundation (erfoundation.org) e o guia de leitura extensiva.",
+    "",
+    "**Leitores graduados**",
+    "- Oxford Bookworms, Penguin Readers e Cambridge English Readers (níveis 1 a 6).",
+    "- Macmillan Readers e Pearson English Graded Readers.",
+    "",
+    "**Materiais autênticos**",
+    "- VOA Learning English e BBC Learning English (notícias graduadas).",
+    "- Newsela (textos em níveis diferentes), The Guardian, BBC News, The Economist, The Atlantic e The New Yorker.",
+    "- Livros populares e de não ficção em inglês (por exemplo, Orwell, Ishiguro e Gladwell).",
+    "- Documentação técnica (MDN, Python Docs e RFCs) e artigos científicos (arXiv e Google Scholar).",
+    "",
+    "**Ferramentas**",
+    "- Kindle e leitores com dicionário integrado, Readlang, LingQ, Anki e extensões de tradução pontual.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Leia por prazer em um nível confortável (cerca de 98% das palavras conhecidas). Esse é o motor da leitura extensiva.",
+    "- Use dicionário somente para palavras que se repetem ou que bloqueiam o sentido. Parar a cada palavra mata o ritmo.",
+    "- Alterne leitura extensiva e leitura intensiva com análise de frases difíceis.",
+    "- Mantenha um registro de leitura com título, páginas, palavras novas e resumo.",
+    "- Leia na área que você domina. O conhecimento prévio facilita a compreensão e a retenção.",
+    "- Leia em voz alta de vez em quando. Isso conecta a escrita ao som."
+   ],
+   "checklists": [
+    {
+     "name": "Fundamentos: Leitura Extensiva e Intensiva",
+     "items": [
+      "Entender o princípio da cobertura de 98% do texto (Nation)",
+      "Entender a diferença entre leitura extensiva e leitura intensiva",
+      "Entender o papel do conhecimento prévio na compreensão",
+      "Fazer um teste de leitura (British Council ou Cambridge) como linha de base",
+      "Medir sua velocidade de leitura em inglês (palavras por minuto) como linha de base",
+      "Definir a meta de leitura por nível (páginas ou palavras por semana)",
+      "Escolher 3 áreas de interesse para ler",
+      "Montar o plano semanal: 70% extensiva e 30% intensiva",
+      "Criar o diário de leitura (título, data, páginas, palavras novas e resumo)",
+      "Criar a planilha de palavras lidas por mês",
+      "Definir um horário fixo diário de leitura"
+     ]
+    },
+    {
+     "name": "Ferramentas e Biblioteca de Leitura",
+     "items": [
+      "Escolher um leitor digital com dicionário integrado (Kindle ou similar)",
+      "Criar contas no VOA Learning English, no BBC Learning English e no Newsela",
+      "Instalar o Readlang ou o LingQ para leitura com apoio",
+      "Escolher o dicionário monolíngue principal (Cambridge ou Oxford Learner's)",
+      "Configurar o Anki para criar cartões a partir da leitura",
+      "Montar uma biblioteca com 20 leitores graduados dos níveis 1 a 6",
+      "Montar uma lista de 20 sites de leitura da sua área",
+      "Assinar 3 newsletters em inglês de interesse",
+      "Criar uma lista de 10 livros para ler no próximo ano",
+      "Definir o orçamento de livros ou a assinatura de biblioteca digital",
+      "Registrar as fontes preferidas na planilha"
+     ]
+    },
+    {
+     "name": "A1: Palavras, Placas e Frases Simples",
+     "items": [
+      "Ler 50 palavras do dia a dia em imagens e em placas",
+      "Ler 20 placas de rua e avisos comuns",
+      "Ler 20 rótulos de produtos e cardápios simples",
+      "Ler 20 frases curtas e associar à imagem",
+      "Ler 10 formulários simples (nome, idade e endereço)",
+      "Ler 15 textos do British Council LearnEnglish nível A1",
+      "Ler 3 livros graduados nível Starter ou 1 (Oxford Bookworms ou Penguin)",
+      "Ler os textos em voz alta e gravar",
+      "Anotar 10 palavras novas por texto e criar cartões",
+      "Fazer um mini teste de leitura A1",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "A1: Textos Curtos e Diálogos Escritos",
+     "items": [
+      "Ler 20 diálogos curtos e responder a perguntas",
+      "Ler 20 descrições de pessoas e de lugares de 40 a 60 palavras",
+      "Ler 10 mensagens de texto e de redes sociais simples",
+      "Ler 10 e-mails de 30 a 50 palavras",
+      "Ler 10 anúncios simples (aluguel, vagas e produtos)",
+      "Ler 5 histórias muito curtas (100 palavras)",
+      "Responder a perguntas de verdadeiro ou falso sobre cada texto",
+      "Sublinhar os verbos e os pronomes em 10 textos",
+      "Criar 20 cartões de frases lidas",
+      "Fazer um mini teste de leitura A1",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "A2: Mensagens, E-mails e Textos Práticos",
+     "items": [
+      "Ler 20 e-mails informais e formais de 60 a 100 palavras",
+      "Ler 15 mensagens de redes sociais e de aplicativos de mensagens",
+      "Ler 10 anúncios de emprego simples e anotar os requisitos",
+      "Ler 10 itinerários, horários e mapas",
+      "Ler 10 resenhas curtas de produtos e de filmes",
+      "Ler 20 textos do British Council LearnEnglish nível A2",
+      "Responder a perguntas de compreensão após cada texto",
+      "Treinar a inferência de sentido pelo contexto em 20 palavras",
+      "Criar 30 cartões de frases lidas",
+      "Fazer um teste de leitura do Cambridge A2 Key",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "A2: Textos Informativos e Leitores Graduados",
+     "items": [
+      "Ler 10 notícias simples do VOA Learning English (nível 1) e resumir em 2 frases",
+      "Ler 10 artigos simples de curiosidades e de ciência",
+      "Ler 5 biografias curtas de 150 a 200 palavras",
+      "Ler 3 livros graduados nível 2 (Oxford Bookworms ou Cambridge English Readers)",
+      "Ler 20 páginas por dia durante 2 semanas",
+      "Anotar 10 palavras novas por capítulo",
+      "Resumir cada capítulo em 2 frases",
+      "Ler os textos em voz alta por 5 minutos por dia",
+      "Criar 30 cartões de palavras e colocações",
+      "Fazer um mini teste de leitura A2",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "B1: Notícias, Artigos e Textos de Opinião Curtos",
+     "items": [
+      "Ler 20 notícias do VOA Learning English (nível 2 ou 3) e resumir em 3 frases",
+      "Ler 20 artigos do BBC Learning English",
+      "Ler 10 textos de opinião curtos e identificar a opinião do autor",
+      "Ler 10 reportagens sobre a sua área de interesse",
+      "Ler 20 textos do British Council LearnEnglish nível B1",
+      "Treinar skimming (ideia geral) em 10 textos com cronômetro",
+      "Treinar scanning (informação específica) em 10 textos com cronômetro",
+      "Anotar 15 colocações por semana",
+      "Criar 40 cartões de colocações e expressões",
+      "Fazer um teste de leitura do Cambridge B1 Preliminary",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "B1: Histórias e Livros Graduados",
+     "items": [
+      "Ler 4 livros graduados nível 3 ou 4",
+      "Ler 30 páginas por semana por 8 semanas",
+      "Ler contos curtos adaptados",
+      "Acompanhar o enredo e os personagens em um diário de leitura",
+      "Prever o que vai acontecer antes de virar a página",
+      "Reler os capítulos favoritos em voz alta",
+      "Resumir cada livro em 8 frases",
+      "Anotar 20 palavras e expressões por livro",
+      "Criar 40 cartões de vocabulário de histórias",
+      "Participar de um clube do livro ou de um grupo de leitura online",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "B2: Jornalismo e Artigos de Opinião",
+     "items": [
+      "Ler 30 artigos do BBC News, do The Guardian e do The Economist",
+      "Ler 15 artigos de opinião e identificar a tese e os argumentos",
+      "Ler 10 reportagens longas (1500 palavras) e resumir em 5 frases",
+      "Ler 10 artigos técnicos em blogs da sua área",
+      "Ler 10 cartas e e-mails formais",
+      "Treinar a inferência de opinião, atitude e tom do autor",
+      "Treinar as perguntas de múltipla escolha e de lacunas",
+      "Anotar 20 expressões por semana",
+      "Criar 50 cartões de colocações e vocabulário de notícias",
+      "Fazer um teste de leitura do Cambridge B2 First e do IELTS",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "B2: Livros e Ficção Autêntica",
+     "items": [
+      "Ler 2 livros graduados nível 5 ou 6",
+      "Ler 2 romances autênticos curtos (por exemplo, de Roald Dahl, Orwell ou Agatha Christie)",
+      "Ler 1 livro de não ficção de divulgação em inglês",
+      "Ler 30 páginas por semana por 12 semanas",
+      "Anotar o vocabulário mais frequente e criar cartões",
+      "Treinar a leitura sem parar para consultar o dicionário",
+      "Ler em voz alta 10 minutos por dia",
+      "Escrever uma resenha de 150 palavras por livro",
+      "Discutir um livro com um tutor ou em um clube de leitura",
+      "Criar 50 cartões de vocabulário e expressões",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "C1: Textos Acadêmicos, Técnicos e Especializados",
+     "items": [
+      "Ler 10 artigos científicos (abstract, introdução e discussão)",
+      "Ler 10 capítulos de livros acadêmicos ou técnicos",
+      "Ler 10 relatórios de organizações (OMS, Banco Mundial e McKinsey)",
+      "Ler 20 artigos de The Economist, The Atlantic e New Yorker",
+      "Estudar a estrutura dos artigos científicos (IMRaD) e os marcadores de discurso",
+      "Treinar a identificação de tese, métodos e conclusões",
+      "Treinar a leitura rápida com cronômetro (250 a 300 palavras por minuto)",
+      "Resumir cada artigo em 8 frases",
+      "Criar 50 cartões de colocações e vocabulário acadêmico",
+      "Fazer um teste de leitura do Cambridge C1 Advanced e do IELTS 7+",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "C1: Literatura e Não Ficção Densa",
+     "items": [
+      "Ler 3 romances literários (por exemplo, Ishiguro, Zadie Smith e Orwell)",
+      "Ler 2 livros de não ficção densos (história, filosofia ou ciência)",
+      "Ler 10 contos de autores consagrados",
+      "Ler 10 ensaios de autores como Orwell, Didion e Baldwin",
+      "Analisar o estilo, o ponto de vista e o tom em 3 trechos",
+      "Treinar a leitura de textos com ironia e subtexto",
+      "Ler em voz alta 15 minutos por dia durante 4 semanas",
+      "Escrever uma resenha crítica de 300 palavras por livro",
+      "Criar 50 cartões de expressões literárias",
+      "Participar de um clube do livro em inglês",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "C2: Textos Complexos, Jurídicos e Clássicos",
+     "items": [
+      "Ler 3 romances clássicos (por exemplo, Austen, Dickens e Woolf)",
+      "Ler 2 peças de Shakespeare com apoio de comentário",
+      "Ler 10 poemas e analisar a linguagem",
+      "Ler 5 contratos, normas ou decisões judiciais da sua área",
+      "Ler 10 artigos da London Review of Books e do The New York Review of Books",
+      "Ler 5 artigos científicos densos fora da sua área",
+      "Treinar a leitura de sintaxe longa e de períodos complexos",
+      "Resumir cada texto em 10 frases e uma crítica",
+      "Criar 60 cartões de vocabulário raro e arcaico",
+      "Fazer um teste de leitura do Cambridge C2 Proficiency e do IELTS 8+",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Estratégias: Skimming, Scanning e Inferência",
+     "items": [
+      "Aprender a técnica de skimming (título, subtítulos e primeiras frases)",
+      "Aprender a técnica de scanning (palavras-chave e números)",
+      "Aprender a prever o conteúdo a partir do título e das imagens",
+      "Aprender a identificar a ideia principal e as ideias de apoio",
+      "Aprender a inferir o sentido de palavras desconhecidas",
+      "Aprender a identificar a estrutura de um texto (problema e solução, causa e efeito)",
+      "Treinar com 20 textos cronometrados",
+      "Aprender a identificar a opinião e a atitude do autor",
+      "Aprender a ler as perguntas antes do texto em provas",
+      "Registrar as estratégias que funcionam melhor",
+      "Revisar as estratégias a cada mês"
+     ]
+    },
+    {
+     "name": "Vocabulário por Contexto e Morfologia",
+     "items": [
+      "Aprender os prefixos e os sufixos mais frequentes (un-, re-, dis-, -ment, -ness)",
+      "Aprender as raízes latinas e gregas mais frequentes (bio, graph, port, struct)",
+      "Aprender a deduzir classe e significado de palavras pelo contexto",
+      "Aprender as famílias de palavras (decide, decision, decisive)",
+      "Estudar a lista Oxford 3000 e 5000 e marcar as que já domina",
+      "Estudar o Academic Word List (Coxhead) em blocos de 60 palavras",
+      "Anotar as palavras que se repetem em 10 textos",
+      "Criar 60 cartões com a palavra, a frase e a imagem",
+      "Revisar os cartões por 15 minutos por dia",
+      "Medir a quantidade de palavras novas aprendidas por mês",
+      "Montar um glossário temático da sua área"
+     ]
+    },
+    {
+     "name": "Leitura em Voz Alta e Prosódia",
+     "items": [
+      "Aprender a ler em grupos de sentido (thought groups)",
+      "Praticar a leitura em voz alta de 5 minutos por dia",
+      "Praticar a pronúncia de palavras novas encontradas",
+      "Praticar a leitura de diálogos com duas vozes",
+      "Gravar a leitura de 3 textos e comparar com o áudio de um nativo",
+      "Praticar a entonação em perguntas, listas e ênfases",
+      "Ler contos infantis e poemas em voz alta",
+      "Ler trechos de livros e comparar com os audiolivros",
+      "Usar audiolivros para acompanhar a leitura (leitura e escuta ao mesmo tempo)",
+      "Registrar o tempo diário de leitura em voz alta",
+      "Medir a evolução da fluência a cada mês"
+     ]
+    },
+    {
+     "name": "Leitura Crítica: Argumento, Viés e Retórica",
+     "items": [
+      "Aprender a identificar tese, argumentos e evidências",
+      "Aprender a reconhecer falácias lógicas mais comuns",
+      "Aprender a identificar o viés e o enquadramento (framing)",
+      "Aprender a diferenciar fato, opinião e interpretação",
+      "Comparar a cobertura de um mesmo tema em 3 veículos",
+      "Analisar 5 editoriais e identificar a retórica",
+      "Verificar a fonte e as referências de 10 afirmações",
+      "Escrever 5 resenhas críticas de 200 palavras",
+      "Discutir 3 textos com um tutor ou grupo",
+      "Registrar as técnicas de persuasão mais comuns",
+      "Praticar a leitura crítica com um texto novo por semana"
+     ]
+    },
+    {
+     "name": "Leitura Técnica: Documentação, Código e Artigos Científicos",
+     "items": [
+      "Ler 10 páginas de documentação oficial da sua principal tecnologia",
+      "Ler 10 READMEs de projetos de código aberto",
+      "Ler 10 issues e pull requests de projetos de código aberto",
+      "Ler 3 RFCs ou propostas de design",
+      "Ler 5 artigos de engenharia de empresas (blogs técnicos)",
+      "Ler 5 artigos científicos da sua área (arXiv ou periódicos)",
+      "Aprender a ler um paper (título, abstract, figuras, conclusão e depois o resto)",
+      "Anotar o vocabulário técnico e criar um glossário",
+      "Resumir cada leitura em 5 frases",
+      "Comentar em um fórum ou em uma issue em inglês",
+      "Criar 50 cartões de termos técnicos"
+     ]
+    },
+    {
+     "name": "Leitura Rápida e Fluência de Leitura",
+     "items": [
+      "Medir a velocidade de leitura (palavras por minuto) com textos de nível confortável",
+      "Treinar a leitura em blocos (ler grupos de palavras, não palavra por palavra)",
+      "Evitar a subvocalização excessiva e a regressão",
+      "Treinar com leitura cronometrada de 5 minutos por dia",
+      "Treinar a leitura repetida (reler o mesmo texto 3 vezes)",
+      "Aumentar a velocidade em 20% em 8 semanas mantendo a compreensão",
+      "Ler 10 textos de 800 palavras e responder a perguntas",
+      "Usar um guia de leitura (dedo, cursor ou régua) por 2 semanas",
+      "Verificar a compreensão com resumos de 3 frases",
+      "Registrar a velocidade e a compreensão na planilha",
+      "Definir a meta de 200 palavras por minuto (B2) e 250 a 300 (C1)"
+     ]
+    },
+    {
+     "name": "Leitura na Web, Redes e Textos Informais",
+     "items": [
+      "Ler 20 threads de fóruns técnicos (Stack Overflow e Reddit)",
+      "Ler 20 posts de blogs e newsletters",
+      "Ler 20 comentários e discussões em inglês em redes sociais",
+      "Aprender as gírias, abreviações e emojis de textos informais (IMO, TL;DR, FWIW)",
+      "Entender o tom e a ironia em comentários",
+      "Ler 10 e-mails e mensagens de trabalho reais (ou exemplos públicos)",
+      "Ler 10 documentos colaborativos (Notion, Google Docs e wikis)",
+      "Ler 5 manuais de produtos em inglês",
+      "Criar 40 cartões de gírias e abreviações",
+      "Participar de discussões escritas em inglês em um fórum",
+      "Registrar as expressões novas"
+     ]
+    },
+    {
+     "name": "Anotação, Resumo e Registro de Leitura",
+     "items": [
+      "Aprender técnicas de anotação (sublinhar, margem e fichamento)",
+      "Praticar o resumo de textos em 1, 3 e 5 frases",
+      "Praticar o resumo de capítulos em um parágrafo",
+      "Criar um fichamento padrão (tese, argumentos, exemplos e citações)",
+      "Usar o Zettelkasten ou outro sistema de notas para ligar ideias",
+      "Escrever 10 comentários pessoais sobre textos lidos",
+      "Manter o diário de leitura em inglês por 30 dias",
+      "Revisar o diário a cada mês",
+      "Compartilhar uma resenha em um blog ou em uma rede social",
+      "Medir as palavras lidas por mês",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Reading para Exames",
+     "items": [
+      "Conhecer o formato de leitura do IELTS, do TOEFL iBT e do Cambridge",
+      "Fazer um simulado de leitura do exame escolhido e registrar a nota",
+      "Treinar as questões de múltipla escolha, verdadeiro/falso/não informado e lacunas",
+      "Treinar a técnica de ler as perguntas antes do texto",
+      "Treinar a gestão do tempo (20 minutos por texto)",
+      "Treinar a identificação de paráfrases entre o texto e as perguntas",
+      "Treinar os títulos de parágrafos e a associação de informações",
+      "Fazer 5 simulados completos de leitura",
+      "Analisar os erros por tipo de questão",
+      "Reforçar os tipos de questão com mais erros",
+      "Fazer um simulado final e comparar com o inicial"
+     ]
+    },
+    {
+     "name": "Revisão, Métricas e Checkpoint de Leitura",
+     "items": [
+      "Refazer o teste de leitura da linha de base e comparar",
+      "Calcular as palavras totais lidas no período",
+      "Medir a velocidade de leitura atual e comparar",
+      "Fazer um teste de leitura em condições reais do nível-alvo",
+      "Ler um texto novo de 1500 palavras e resumi-lo",
+      "Revisar os 50 cartões mais difíceis de leitura no Anki",
+      "Identificar as 3 maiores dificuldades atuais",
+      "Planejar as próximas 8 semanas de leitura",
+      "Registrar as conquistas na planilha",
+      "Definir a meta de leitura do próximo nível",
+      "Escolher 3 livros para o próximo trimestre"
+     ]
+    }
+   ]
+  }
+ ]
+}

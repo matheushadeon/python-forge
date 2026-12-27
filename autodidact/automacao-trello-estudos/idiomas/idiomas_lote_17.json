@@ -1,0 +1,1151 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "ITALIAN",
+   "name": "IT 04 · B2 Intermediário Avançado",
+   "desc": [
+    "## 📌 Resumo",
+    "Quarto nível do italiano, do usuário independente avançado. Cobre congiuntivo em todos os tempos e em orações complexas, periodo ipotetico dos três tipos, concordância dos tempos, voz passiva e formas impessoais avançadas, pronomes e partículas, nominalização, registros formal e informal, argumentação, textos acadêmicos e profissionais, compreensão de notícias, filmes e debates em ritmo real, dialetos e variedades regionais (noções) e preparo para CILS B2, CELI 3 e PLIDA B2.",
+    "",
+    "**Nível:** B2 (intermediário avançado) · **Carga estimada:** 180 a 250 horas guiadas, cerca de 5 a 8 meses com 1 hora por dia · **Pré-requisitos:** B1 concluído",
+    "",
+    "## 🎯 Por que estudar",
+    "- O B2 é o nível em que você discute, argumenta e trabalha em italiano com autonomia.",
+    "- É o nível mais pedido por universidades italianas e por empregadores. Confirme o requisito específico no site oficial.",
+    "- A distância entre B1 e B2 é grande: exige volume de input, produção e correção constantes.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- A Itália é uma das maiores economias da Europa, forte em moda, design, automotivo, alimentos, máquinas, turismo e arte. Confirme dados atuais em fontes oficiais.",
+    "- Um italiano avançado abre portas em universidades, empresas, cultura, gastronomia e carreiras ligadas a cidadania e relações Brasil–Itália.",
+    "- Horas e prazos são estimativas. Requisitos de exames, cidadania e visto mudam: confirme sempre nos sites oficiais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Argumentar e debater com clareza e nuance.",
+    "- Usar o congiuntivo e o periodo ipotetico com segurança.",
+    "- Entender notícias, séries, podcasts e debates em ritmo normal.",
+    "- Escrever relatórios, ensaios e e-mails formais bem organizados.",
+    "- Adaptar o registro ao contexto.",
+    "- Conversar com nativos sobre temas abstratos.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Cursos e livros (consulte as edições atuais)**",
+    "- *Nuovo Contatto B2* (Loescher), *Nuovo Espresso 4* e *Percorsi B2*.",
+    "- *Grammatica Avanzata della Lingua Italiana* (Dardano e Trifone) e *Italiano al lavoro*.",
+    "- Dicionários: Treccani, Garzanti, Sabatini Coletti e Zingarelli; sinônimos no Treccani.",
+    "",
+    "**Mídia**",
+    "- RaiNews, Rai Radio 3, Il Post, La Repubblica, Corriere della Sera, Internazionale e Il Sole 24 Ore.",
+    "- Podcast Italiano (nível avançado), Rai Play, séries e filmes italianos.",
+    "",
+    "**Prática**",
+    "- Anki, iTalki, Preply, Tandem, HelloTalk e grupos de conversação da Società Dante Alighieri.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- O congiuntivo é a marca do B2: erros aqui são muito notados, principalmente na escrita.",
+    "- Evite traduzir do português estruturas como 'ter que' e o uso de gerúndio.",
+    "- Amplie o léxico com colocações, não com palavras isoladas.",
+    "- Leia e escute com volume: textos e áudios reais, não só material didático.",
+    "- Peça correção constante: o erro fossilizado no B2 é difícil de remover.",
+    "- Treine o registro: o italiano formal difere muito do informal."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Plano do B2",
+     "items": [
+      "Revisar o checkpoint do B1",
+      "Fazer um teste de nível de B2",
+      "Listar as lacunas por habilidade",
+      "Definir a meta de 3 e de 6 meses",
+      "Montar o calendário semanal",
+      "Criar o baralho 'IT B2' no Anki",
+      "Escolher o curso principal e os materiais de apoio",
+      "Definir como vai medir o progresso",
+      "Definir os temas de maior interesse",
+      "Marcar a revisão após 4 semanas",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Congiuntivo Presente e Passato: Consolidação",
+     "items": [
+      "Revisar as formas regulares e irregulares",
+      "Estudar os gatilhos de opinião, dúvida e emoção",
+      "Estudar o congiuntivo em orações relativas (cerco qualcuno che)",
+      "Estudar o congiuntivo com superlativos e com il solo, l'unico e il primo",
+      "Estudar o congiuntivo com indefinidos (qualunque, chiunque e comunque)",
+      "Estudar o congiuntivo com conjunções (benché, sebbene, purché e a patto che)",
+      "Fazer 100 exercícios",
+      "Criar 60 cartões",
+      "Escrever um texto de opinião com 10 usos",
+      "Fazer um quiz",
+      "Revisar com um tutor"
+     ]
+    },
+    {
+     "name": "Congiuntivo Imperfetto e Trapassato",
+     "items": [
+      "Revisar a formação do congiuntivo imperfetto, regular e irregular",
+      "Estudar o congiuntivo trapassato (avessi mangiato e fossi andato)",
+      "Estudar o uso com credevo che e pensavo che",
+      "Estudar o uso em desejos irreais (magari, se solo e vorrei che)",
+      "Estudar a concordância dos tempos em frases longas",
+      "Estudar a escolha entre congiuntivo e indicativo em registros diferentes",
+      "Fazer 100 exercícios",
+      "Criar 50 cartões",
+      "Escrever 15 frases complexas",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Periodo Ipotetico dos Três Tipos",
+     "items": [
+      "Revisar o tipo da realidade (se + indicativo)",
+      "Revisar o tipo da possibilidade (se + congiuntivo imperfetto + condizionale)",
+      "Estudar o tipo da irrealidade no passado (se + congiuntivo trapassato + condizionale passato)",
+      "Estudar os tipos mistos (se avessi studiato, ora sarei medico)",
+      "Estudar as alternativas ao se (qualora, nel caso in cui e a condizione che)",
+      "Estudar o imperfetto no lugar do período ipotético no registro informal (se lo sapevo, venivo)",
+      "Fazer 100 exercícios",
+      "Criar 50 cartões",
+      "Escrever 15 frases",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Concordância dos Tempos e Discurso Indireto Avançado",
+     "items": [
+      "Revisar o discurso indireto básico",
+      "Estudar a concordância dos tempos em subordinadas",
+      "Estudar o relato de perguntas e de ordens com o congiuntivo",
+      "Estudar os verbos de relato (sostenere, dichiarare e ammettere)",
+      "Estudar o futuro no passado (disse che sarebbe venuto)",
+      "Estudar as mudanças de pronomes e de marcadores de tempo",
+      "Fazer 80 exercícios",
+      "Relatar uma conversa em 200 palavras",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Voz Passiva, Impessoalidade e Nominalização",
+     "items": [
+      "Revisar a voz passiva com essere, venire e andare",
+      "Estudar o si passivante e o si impersonale com tempos compostos",
+      "Estudar a nominalização (decidere → la decisione)",
+      "Estudar a passiva em textos formais e jornalísticos",
+      "Estudar as construções impessoais (si dice che e pare che)",
+      "Transformar 30 frases entre ativa, passiva e nominalização",
+      "Fazer 80 exercícios",
+      "Criar 50 cartões",
+      "Reescrever um texto em registro mais formal",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Pronomes, Partículas e Estruturas Difíceis",
+     "items": [
+      "Revisar os pronomes combinados e os reflexivos",
+      "Estudar ci e ne em usos avançados (farcela, andarsene)",
+      "Estudar a ordem dos pronomes em tempos compostos e infinitivos",
+      "Estudar a concordância do particípio com os pronomes",
+      "Estudar as partículas (mica, pure, mai, appunto e proprio)",
+      "Estudar a topicalização e a dislocação à esquerda e à direita (a Maria la vedo)",
+      "Fazer 100 exercícios",
+      "Criar 50 cartões",
+      "Escrever 15 frases",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Preposições, Regência e Locuções",
+     "items": [
+      "Revisar as preposições simples e articuladas",
+      "Estudar a regência verbal (pensare a, credere in e dipendere da)",
+      "Estudar a regência de adjetivos e de substantivos",
+      "Estudar as locuções prepositivas (a causa di, per via di e nonostante)",
+      "Estudar as diferenças em relação ao português",
+      "Estudar o uso de a, in e da com tempo e lugar",
+      "Fazer 100 exercícios",
+      "Criar 80 cartões",
+      "Escrever 20 frases",
+      "Fazer um quiz",
+      "Registrar os erros"
+     ]
+    },
+    {
+     "name": "Vocabulário Avançado e Colocações",
+     "items": [
+      "Aprender 400 palavras de nível B2 por tema",
+      "Aprender 100 colocações verbo + substantivo (prendere una decisione)",
+      "Aprender 60 verbos de comunicação e de opinião",
+      "Aprender 60 conectivos e marcadores do discurso",
+      "Aprender a derivação (sufixos e prefixos)",
+      "Aprender os pares de falsos amigos mais perigosos",
+      "Ler 10 textos e anotar as colocações",
+      "Criar 200 cartões com frases",
+      "Fazer um quiz",
+      "Usar 20 palavras novas por semana",
+      "Revisar com o Anki diariamente"
+     ]
+    },
+    {
+     "name": "Registro Formal e Informal",
+     "items": [
+      "Estudar o uso de tu, voi e Lei",
+      "Estudar as fórmulas de abertura e de fechamento de e-mails formais",
+      "Estudar o vocabulário formal e informal",
+      "Estudar o registro de redes sociais e de mensagens",
+      "Estudar o registro acadêmico e o profissional",
+      "Reescrever 5 textos em registros diferentes",
+      "Ouvir 10 diálogos e classificar o registro",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor",
+      "Registrar as diferenças"
+     ]
+    },
+    {
+     "name": "Escuta: Notícias, Podcasts e Debates",
+     "items": [
+      "Ouvir 30 horas de áudio em ritmo normal",
+      "Ouvir 20 boletins de notícias (RaiNews e Radio 24)",
+      "Ouvir 10 podcasts de temas diversos",
+      "Assistir a 10 debates e entrevistas (Rai Play)",
+      "Fazer ditado de trechos difíceis",
+      "Treinar a escuta de sotaques regionais (norte, centro e sul)",
+      "Fazer sentence mining de 10 frases por áudio",
+      "Resumir 10 áudios em 100 palavras",
+      "Fazer 3 simulados de escuta",
+      "Registrar o desempenho",
+      "Revisar os erros de escuta"
+     ]
+    },
+    {
+     "name": "Leitura: Imprensa, Ensaios e Literatura",
+     "items": [
+      "Ler 30 artigos de jornais e revistas",
+      "Ler 10 textos de opinião",
+      "Ler 3 contos de autores italianos",
+      "Ler 1 romance curto adaptado ou original",
+      "Praticar a leitura rápida (skimming e scanning)",
+      "Anotar o vocabulário em contexto",
+      "Resumir 10 textos em 120 palavras",
+      "Fazer 3 simulados de leitura",
+      "Criar 100 cartões",
+      "Discutir um texto com um tutor",
+      "Registrar o desempenho"
+     ]
+    },
+    {
+     "name": "Escrita: Ensaio de Opinião e Texto Argumentativo",
+     "items": [
+      "Estudar a estrutura (introdução, desenvolvimento e conclusão)",
+      "Estudar a tese, os argumentos e os contra-argumentos",
+      "Estudar os conectivos de argumentação",
+      "Escrever 6 ensaios de 250 a 300 palavras",
+      "Escrever 3 textos de opinião para um jornal",
+      "Revisar cada texto com uma lista de verificação",
+      "Pedir correção de 6 textos",
+      "Reescrever 2 textos após a correção",
+      "Criar 60 cartões de fórmulas",
+      "Registrar os erros recorrentes",
+      "Fazer um simulado de escrita"
+     ]
+    },
+    {
+     "name": "Escrita: E-mails, Relatórios e Textos Profissionais",
+     "items": [
+      "Estudar o e-mail formal (pedido, reclamação e resposta)",
+      "Estudar o relatório e a ata",
+      "Estudar a carta de apresentação e o currículo",
+      "Escrever 6 e-mails formais",
+      "Escrever 2 relatórios curtos",
+      "Escrever 1 carta de apresentação",
+      "Estudar as fórmulas de cortesia e de fechamento",
+      "Pedir correção de 5 textos",
+      "Criar 60 cartões de fórmulas",
+      "Registrar os modelos",
+      "Fazer um simulado"
+     ]
+    },
+    {
+     "name": "Fala: Debate, Apresentação e Entrevista",
+     "items": [
+      "Aprender as fórmulas para tomar a palavra, concordar e discordar",
+      "Preparar 5 apresentações de 3 minutos",
+      "Fazer 5 debates com um tutor",
+      "Fazer 2 simulações de entrevista de emprego",
+      "Gravar 10 áudios de 3 minutos",
+      "Praticar respostas rápidas",
+      "Praticar a paráfrase quando faltar uma palavra",
+      "Revisar as gravações",
+      "Registrar as expressões novas",
+      "Avaliar a fluência e a coerência",
+      "Definir os ajustes"
+     ]
+    },
+    {
+     "name": "Pronúncia, Entonação e Variedades Regionais",
+     "items": [
+      "Revisar as vogais abertas e fechadas (e e o)",
+      "Revisar as consoantes duplas e o raddoppiamento sintattico (noções)",
+      "Revisar a entonação em perguntas e em ênfases",
+      "Fazer shadowing de 15 minutos por semana",
+      "Ouvir 5 variedades regionais (romano, milanês, napolitano, siciliano e toscano)",
+      "Conhecer a diferença entre italiano padrão e dialetos",
+      "Gravar 3 minutos por semana e comparar",
+      "Pedir feedback de pronúncia",
+      "Registrar os 5 sons que mais precisam de ajuste",
+      "Fazer exercícios dirigidos",
+      "Avaliar a evolução"
+     ]
+    },
+    {
+     "name": "Cultura, Mídia e Cinema Italianos",
+     "items": [
+      "Assistir a 5 filmes italianos com legendas em italiano",
+      "Assistir a 20 episódios de séries italianas",
+      "Ouvir 10 músicas e ler as letras",
+      "Ler 3 obras de autores italianos (Calvino, Ginzburg, Ferrante e outros)",
+      "Estudar referências culturais comuns",
+      "Fazer sentence mining de 10 frases por episódio",
+      "Escrever 3 resenhas",
+      "Criar 100 cartões",
+      "Discutir um filme com um tutor",
+      "Registrar as expressões novas",
+      "Montar uma lista de obras"
+     ]
+    },
+    {
+     "name": "Temas de Sociedade, Economia e Tecnologia",
+     "items": [
+      "Aprender 150 palavras de economia, política e tecnologia",
+      "Ler 10 artigos sobre cada tema",
+      "Ouvir 5 podcasts sobre atualidades",
+      "Estudar como apresentar dados e tendências",
+      "Escrever 3 textos de 250 palavras",
+      "Debater 3 temas com um tutor",
+      "Criar 100 cartões",
+      "Fazer um quiz",
+      "Registrar as expressões novas",
+      "Revisar as opiniões",
+      "Montar um glossário"
+     ]
+    },
+    {
+     "name": "Expressões Idiomáticas, Provérbios e Humor",
+     "items": [
+      "Aprender 100 expressões idiomáticas",
+      "Aprender 50 provérbios",
+      "Estudar a ironia e o humor italiano",
+      "Ouvir 5 programas de humor e comédia",
+      "Estudar as gírias por faixa etária e por região",
+      "Estudar os falsos amigos e as interferências",
+      "Criar 100 cartões",
+      "Usar 15 expressões em conversas",
+      "Fazer um quiz",
+      "Registrar as expressões novas",
+      "Revisar as expressões a cada semana"
+     ]
+    },
+    {
+     "name": "Análise de Erros e Plano de Correção",
+     "items": [
+      "Reunir 10 textos escritos e 10 áudios gravados",
+      "Classificar os erros por tipo (congiuntivo, preposições, pronomes e léxico)",
+      "Identificar os 15 erros mais frequentes",
+      "Criar exercícios específicos para cada erro",
+      "Criar 80 cartões de erros",
+      "Pedir uma análise de um tutor",
+      "Fazer 3 rodadas de reescrita",
+      "Medir a taxa de erros por 100 palavras",
+      "Comparar com a linha de base",
+      "Atualizar o plano",
+      "Comemorar a redução de erros"
+     ]
+    },
+    {
+     "name": "Simulados Completos e Gestão de Tempo",
+     "items": [
+      "Fazer um simulado completo de B2",
+      "Medir o tempo de cada prova",
+      "Corrigir com os critérios oficiais",
+      "Classificar os erros por habilidade",
+      "Calcular a pontuação por prova",
+      "Comparar com a linha de base",
+      "Fazer 3 simulados completos",
+      "Treinar a gestão de tempo por tarefa",
+      "Pedir feedback a um tutor",
+      "Ajustar o plano",
+      "Registrar a evolução"
+     ]
+    },
+    {
+     "name": "Checkpoint B2 e Preparação para o Exame (CILS B2, CELI 3 e PLIDA B2)",
+     "items": [
+      "Fazer um simulado completo de B2",
+      "Comparar o resultado com a linha de base",
+      "Listar o que domina e o que falta",
+      "Revisar os cartões do Anki",
+      "Conhecer o formato dos exames de B2 no site oficial",
+      "Conferir datas, preços e locais no site oficial",
+      "Confirmar o nível exigido por universidades ou empregadores de interesse",
+      "Decidir se vai fazer o exame de B2 ou seguir para o C1",
+      "Montar o plano de revisão",
+      "Comemorar a conclusão",
+      "Planejar o início do C1"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "ITALIAN",
+   "name": "IT 05 · C1 Avançado",
+   "desc": [
+    "## 📌 Resumo",
+    "Quinto nível do italiano, do usuário proficiente. Cobre a compreensão de textos longos e exigentes, a expressão fluente e espontânea, o uso flexível da língua em contextos acadêmicos, profissionais e sociais, a estilística, o registro literário, o italiano jurídico, administrativo e científico (noções), a retórica, a mediação, as variedades regionais, a literatura e o jornalismo, e o preparo para CILS C1, CELI 4 e PLIDA C1.",
+    "",
+    "**Nível:** C1 (avançado) · **Carga estimada:** 200 a 300 horas guiadas, cerca de 6 a 10 meses com 1 hora por dia · **Pré-requisitos:** B2 concluído",
+    "",
+    "## 🎯 Por que estudar",
+    "- O C1 é o nível de trabalho e de estudo em italiano sem apoio constante.",
+    "- Quem chega ao C1 escreve, apresenta e negocia com naturalidade.",
+    "- A diferença entre B2 e C1 está na precisão, na nuance e na adequação de registro.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- A Itália é uma das maiores economias da Europa, forte em moda, design, automotivo, alimentos, máquinas, turismo e arte. Confirme dados atuais em fontes oficiais.",
+    "- Um italiano avançado abre portas em universidades, empresas, cultura, gastronomia e carreiras ligadas a cidadania e relações Brasil–Itália.",
+    "- Horas e prazos são estimativas. Requisitos de exames, cidadania e visto mudam: confirme sempre nos sites oficiais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Entender textos longos, complexos e implícitos.",
+    "- Falar de forma fluente e espontânea, sem buscar palavras com frequência.",
+    "- Escrever textos claros, bem estruturados e detalhados.",
+    "- Usar a língua de modo flexível em contextos acadêmicos e profissionais.",
+    "- Dominar a ironia, as alusões e as nuances.",
+    "- Mediar entre falantes de português e de italiano.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Cursos e livros (consulte as edições atuais)**",
+    "- *Nuovo Contatto C1* (Loescher), *Nuovo Espresso 5* e *Percorsi C1*.",
+    "- *La lingua italiana: storia e struttura* (Serianni) e *Grammatica Italiana* (Serianni).",
+    "- *Il linguaggio giuridico e amministrativo* e manuais de escrita profissional.",
+    "",
+    "**Mídia**",
+    "- Rai Radio 3, RaiNews, La Repubblica, Corriere della Sera, Il Foglio, Internazionale, Limes e Il Sole 24 Ore.",
+    "- Podcasts e programas de debate; Treccani e Accademia della Crusca (consulenza linguistica).",
+    "",
+    "**Prática**",
+    "- Tutores, grupos de leitura, Società Dante Alighieri, Istituti Italiani di Cultura e comunidades online.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Evite a 'zona de conforto' do B2: busque textos e conversas que desafiem.",
+    "- Aprenda a parafrasear e a reformular, não só a traduzir.",
+    "- Leia literatura e imprensa de qualidade: o estilo se aprende lendo.",
+    "- Estude o italiano especializado da sua área.",
+    "- Peça correção de estilo e de naturalidade, não só de gramática.",
+    "- Cuidado com o calque do português e com o italiano 'de livro'."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Plano do C1",
+     "items": [
+      "Revisar o checkpoint do B2",
+      "Fazer um teste de nível de C1",
+      "Mapear as lacunas por habilidade",
+      "Definir a meta de 3, 6 e 12 meses",
+      "Montar o calendário semanal",
+      "Criar o baralho 'IT C1' no Anki",
+      "Escolher os materiais e as fontes",
+      "Definir o foco (acadêmico, profissional ou literário)",
+      "Definir como vai medir o progresso",
+      "Marcar a revisão após 4 semanas",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Gramática Avançada: Sintaxe e Subordinação",
+     "items": [
+      "Revisar o congiuntivo em todos os tempos",
+      "Estudar as subordinadas complexas e encadeadas",
+      "Estudar as orações concessivas, condicionais e consecutivas",
+      "Estudar as orações com gerúndio, particípio e infinito",
+      "Estudar a ordem marcada das palavras e a ênfase",
+      "Estudar as estruturas apositivas e relativas longas",
+      "Fazer 100 exercícios",
+      "Reescrever 20 frases complexas",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Estilística, Coesão e Clareza",
+     "items": [
+      "Estudar a coesão e a coerência textual",
+      "Estudar os conectores avançados",
+      "Estudar a variação lexical e a eliminação de repetições",
+      "Estudar a ordem das informações e a ênfase",
+      "Estudar a pontuação avançada (ponto e vírgula, dois-pontos e travessão)",
+      "Reescrever 5 textos para ficarem mais claros",
+      "Comparar o seu estilo com o de bons autores",
+      "Criar 60 cartões",
+      "Pedir feedback de estilo",
+      "Fazer um quiz",
+      "Registrar as lições"
+     ]
+    },
+    {
+     "name": "Vocabulário Avançado: Nuances, Sinônimos e Registros",
+     "items": [
+      "Aprender 500 palavras de nível C1",
+      "Estudar sinônimos e a diferença de nuance",
+      "Estudar os registros (coloquial, formal, literário e técnico)",
+      "Estudar as colocações e as expressões fixas",
+      "Estudar os falsos amigos sutis do português",
+      "Estudar os prefixos, os sufixos e as famílias de palavras",
+      "Ler 20 textos e anotar o vocabulário",
+      "Criar 300 cartões com contexto",
+      "Usar 20 palavras novas por semana",
+      "Fazer um quiz",
+      "Revisar com o Anki diariamente"
+     ]
+    },
+    {
+     "name": "Leitura Avançada: Imprensa, Ensaio e Literatura",
+     "items": [
+      "Ler 3 jornais e revistas semanalmente",
+      "Ler 10 editoriais e ensaios",
+      "Ler 3 romances de autores diferentes",
+      "Ler 20 poemas e analisar",
+      "Ler 5 textos acadêmicos curtos",
+      "Praticar a leitura crítica (tese, argumentos e viés)",
+      "Resumir 10 textos em 150 palavras",
+      "Fazer 3 simulados de leitura",
+      "Discutir os textos com um tutor",
+      "Criar 150 cartões",
+      "Registrar o desempenho"
+     ]
+    },
+    {
+     "name": "Escuta Avançada: Debates, Conferências e Dialetos",
+     "items": [
+      "Ouvir 40 horas de áudio autêntico",
+      "Assistir a 10 conferências e aulas",
+      "Assistir a 10 debates políticos e programas de entrevistas",
+      "Ouvir rádio (Rai Radio 3 e Radio 24) semanalmente",
+      "Treinar a escuta de sotaques regionais e de falas rápidas",
+      "Treinar a escuta de ironia e de implícitos",
+      "Fazer ditado de trechos difíceis",
+      "Fazer 3 simulados de escuta",
+      "Resumir 10 áudios em 150 palavras",
+      "Criar 100 cartões",
+      "Registrar o desempenho"
+     ]
+    },
+    {
+     "name": "Fala Avançada: Fluência, Nuance e Espontaneidade",
+     "items": [
+      "Fazer 30 sessões de conversação",
+      "Falar sobre temas abstratos e controversos",
+      "Treinar o improviso com 20 temas aleatórios",
+      "Treinar a paráfrase e a reformulação",
+      "Treinar os marcadores de discurso e as pausas naturais",
+      "Gravar 10 áudios de 4 minutos",
+      "Fazer 3 debates em italiano",
+      "Revisar as gravações",
+      "Registrar as expressões novas",
+      "Avaliar a fluência e a naturalidade",
+      "Definir os ajustes"
+     ]
+    },
+    {
+     "name": "Escrita Acadêmica e Argumentativa",
+     "items": [
+      "Estudar a estrutura de ensaios e de artigos acadêmicos",
+      "Estudar a citação, a paráfrase e as referências",
+      "Estudar o vocabulário acadêmico",
+      "Escrever 4 ensaios de 400 a 500 palavras",
+      "Escrever 1 resenha crítica",
+      "Escrever 1 resumo de artigo",
+      "Pedir correção de 5 textos",
+      "Reescrever 2 textos após a correção",
+      "Criar 80 cartões de fórmulas",
+      "Registrar os erros recorrentes",
+      "Fazer um simulado de escrita"
+     ]
+    },
+    {
+     "name": "Escrita Profissional e Italiano Burocrático",
+     "items": [
+      "Estudar a escrita de relatórios, propostas e e-mails executivos",
+      "Estudar o italiano administrativo (PEC, domanda e modulistica)",
+      "Estudar o italiano jurídico (noções de contratos e leis)",
+      "Estudar a escrita de cartas formais e de reclamações",
+      "Estudar o currículo e a carta de apresentação em nível avançado",
+      "Escrever 6 textos profissionais",
+      "Ler 10 documentos reais (consulte fontes oficiais)",
+      "Criar 100 cartões",
+      "Pedir correção",
+      "Fazer um quiz",
+      "Registrar os modelos"
+     ]
+    },
+    {
+     "name": "Italiano Profissional na sua Área",
+     "items": [
+      "Definir a sua área (tecnologia, saúde, direito, negócios, moda, gastronomia ou outra)",
+      "Listar 200 termos técnicos da área em italiano",
+      "Ler 10 textos técnicos da área",
+      "Ouvir 5 conteúdos especializados",
+      "Escrever 3 textos técnicos",
+      "Preparar uma apresentação de 10 minutos na área",
+      "Conversar com 2 profissionais italianos",
+      "Criar 150 cartões",
+      "Fazer um quiz",
+      "Montar um glossário Português–Italiano",
+      "Revisar a cada semana"
+     ]
+    },
+    {
+     "name": "Retórica, Persuasão e Argumentação",
+     "items": [
+      "Estudar os recursos retóricos (ethos, pathos e logos)",
+      "Estudar as figuras de linguagem (metáfora, ironia e hipérbole)",
+      "Estudar a estrutura de discursos persuasivos",
+      "Analisar 5 discursos famosos",
+      "Preparar um discurso de 5 minutos",
+      "Fazer um debate com posições opostas",
+      "Estudar as falácias lógicas",
+      "Escrever um texto persuasivo",
+      "Criar 60 cartões",
+      "Pedir feedback",
+      "Registrar as lições"
+     ]
+    },
+    {
+     "name": "Ironia, Humor, Implícitos e Pragmática",
+     "items": [
+      "Estudar a ironia e o sarcasmo",
+      "Estudar o humor italiano (stand-up, sátira e programas de comédia)",
+      "Estudar os implícitos e os subentendidos",
+      "Estudar os atos de fala indiretos",
+      "Estudar a polidez e a atenuação",
+      "Assistir a 10 programas de humor",
+      "Analisar 20 trechos e explicar as nuances",
+      "Criar 80 cartões",
+      "Discutir o humor com um nativo",
+      "Fazer um quiz",
+      "Registrar as expressões"
+     ]
+    },
+    {
+     "name": "Variedades do Italiano: Regionais, Dialetos e Italiano Neo-standard",
+     "items": [
+      "Estudar o italiano padrão, o regional e o neo-standard",
+      "Estudar as principais variedades regionais",
+      "Conhecer os dialetos e as línguas minoritárias da Itália (noções)",
+      "Ouvir exemplos de cada região",
+      "Estudar as diferenças de vocabulário regional",
+      "Estudar a relação entre dialeto e identidade",
+      "Estudar o italiano de imigrantes e no Brasil (noções, como o talian)",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Discutir com um nativo",
+      "Registrar o que aprendeu"
+     ]
+    },
+    {
+     "name": "Literatura Italiana: Dos Clássicos aos Contemporâneos",
+     "items": [
+      "Conhecer a periodização (Duecento ao Novecento)",
+      "Ler trechos de Dante, Petrarca e Boccaccio (com notas)",
+      "Ler trechos de Manzoni, Leopardi e Verga",
+      "Ler contos de Pirandello, Calvino e Buzzati",
+      "Ler 1 romance do século XX (Svevo, Moravia ou Levi)",
+      "Ler 1 romance contemporâneo (Ferrante, Ginzburg ou outros)",
+      "Escrever 3 resenhas",
+      "Discutir as obras com um tutor",
+      "Criar 100 cartões",
+      "Fazer um quiz",
+      "Montar uma lista de leitura"
+     ]
+    },
+    {
+     "name": "Mídia, Política e Atualidades",
+     "items": [
+      "Acompanhar 3 jornais por semana",
+      "Estudar o sistema político italiano em linhas gerais",
+      "Estudar o vocabulário político e econômico",
+      "Ler 20 editoriais",
+      "Ouvir 10 debates e noticiários",
+      "Resumir 10 notícias com análise",
+      "Escrever 3 comentários de 250 palavras",
+      "Discutir atualidades com um nativo",
+      "Criar 100 cartões",
+      "Fazer um quiz",
+      "Registrar as expressões"
+     ]
+    },
+    {
+     "name": "Mediação e Tradução entre Português e Italiano",
+     "items": [
+      "Estudar a diferença entre tradução, mediação e interpretação",
+      "Traduzir 10 textos curtos de italiano para português",
+      "Traduzir 10 textos curtos de português para italiano",
+      "Estudar os falsos amigos e os calques",
+      "Estudar as estratégias de tradução (equivalência e adaptação)",
+      "Praticar a interpretação consecutiva simples",
+      "Pedir feedback de um tradutor",
+      "Criar 80 cartões",
+      "Registrar os problemas de tradução",
+      "Fazer um quiz",
+      "Avaliar o interesse em seguir na área"
+     ]
+    },
+    {
+     "name": "Pronúncia, Prosódia e Naturalidade",
+     "items": [
+      "Gravar 5 minutos de fala livre e analisar",
+      "Fazer 2 sessões de feedback de pronúncia",
+      "Estudar a prosódia e a entonação em frases longas",
+      "Fazer shadowing de 20 minutos por semana",
+      "Revisar as consoantes duplas e o raddoppiamento",
+      "Estudar o ritmo e as pausas de falantes nativos",
+      "Imitar 5 oradores",
+      "Registrar os 5 principais pontos de melhoria",
+      "Fazer exercícios dirigidos",
+      "Comparar gravações a cada mês",
+      "Avaliar a evolução"
+     ]
+    },
+    {
+     "name": "Análise de Erros e Refinamento",
+     "items": [
+      "Reunir 10 textos e 10 áudios",
+      "Classificar os erros por tipo",
+      "Identificar os 10 erros persistentes",
+      "Criar exercícios específicos",
+      "Criar 80 cartões de erros",
+      "Pedir feedback de naturalidade a um nativo",
+      "Fazer 3 rodadas de reescrita",
+      "Medir a taxa de erros por 100 palavras",
+      "Comparar com a linha de base",
+      "Atualizar o plano",
+      "Comemorar a redução dos erros"
+     ]
+    },
+    {
+     "name": "Simulados Completos e Estratégia de Prova",
+     "items": [
+      "Fazer um simulado completo de C1",
+      "Medir o tempo de cada prova",
+      "Corrigir com os critérios oficiais",
+      "Classificar os erros",
+      "Calcular a pontuação por prova",
+      "Comparar com a linha de base",
+      "Fazer 3 simulados completos",
+      "Treinar a gestão de tempo",
+      "Pedir feedback a um tutor",
+      "Ajustar o plano",
+      "Registrar a evolução"
+     ]
+    },
+    {
+     "name": "Checkpoint C1 e Preparação para o Exame (CILS C1, CELI 4 e PLIDA C1)",
+     "items": [
+      "Fazer um simulado completo de C1",
+      "Comparar o resultado com a linha de base",
+      "Listar o que domina e o que falta",
+      "Revisar os cartões do Anki",
+      "Conhecer o formato dos exames de C1 no site oficial",
+      "Conferir datas, preços e locais no site oficial",
+      "Confirmar o nível exigido por universidades ou empregadores",
+      "Decidir se vai fazer o exame de C1 ou seguir para o C2",
+      "Montar o plano de revisão",
+      "Comemorar a conclusão",
+      "Planejar o início do C2"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "ITALIAN",
+   "name": "IT 06 · C2 Maestria",
+   "desc": [
+    "## 📌 Resumo",
+    "Sexto e último nível do italiano, o de maestria. Cobre a compreensão de praticamente tudo o que se ouve ou lê, a expressão precisa, natural e estilisticamente rica, a nuance fina, o italiano literário, jurídico, acadêmico e científico, a retórica avançada, a tradução e a interpretação, a história da língua, os dialetos e as variedades, a filologia, a crítica e a escrita criativa. Prepara para CILS C2, CELI 5 e PLIDA C2 e para uma carreira em tradução, ensino, pesquisa, comunicação e cultura.",
+    "",
+    "**Nível:** C2 (maestria) · **Carga estimada:** 250 a 400 horas guiadas, cerca de 8 a 12 meses com 1 hora por dia · **Pré-requisitos:** C1 concluído",
+    "",
+    "## 🎯 Por que estudar",
+    "- O C2 é o nível de quase um nativo culto: diferenciar nuances, estilos e registros com naturalidade.",
+    "- É o nível exigido para ensino, tradução profissional, pesquisa e algumas carreiras na área cultural.",
+    "- Também é uma conquista pessoal: poucos aprendizes chegam aqui, e a manutenção é um desafio.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- A Itália é uma das maiores economias da Europa, forte em moda, design, automotivo, alimentos, máquinas, turismo e arte. Confirme dados atuais em fontes oficiais.",
+    "- Um italiano avançado abre portas em universidades, empresas, cultura, gastronomia e carreiras ligadas a cidadania e relações Brasil–Itália.",
+    "- Horas e prazos são estimativas. Requisitos de exames, cidadania e visto mudam: confirme sempre nos sites oficiais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Entender sem esforço praticamente tudo o que lê e ouve.",
+    "- Expressar-se com precisão, fluência e nuance em qualquer tema.",
+    "- Escrever textos estilisticamente refinados e adequados ao público.",
+    "- Mediar e traduzir entre português e italiano com qualidade.",
+    "- Analisar literatura, discurso e estilo.",
+    "- Usar a língua de forma criativa e idiomática.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Cursos e livros (consulte as edições atuais)**",
+    "- *Nuovo Contatto C2* (Loescher) e materiais de preparação para o CILS C2, o CELI 5 e o PLIDA C2.",
+    "- *Storia della lingua italiana* (Migliorini e Serianni), *Il Serianni* e *Grammatica Italiana* (Salvi e Vanelli).",
+    "- *Dizionario Treccani*, *GRADIT*, *Devoto-Oli*, *Zingarelli* e Accademia della Crusca.",
+    "",
+    "**Mídia**",
+    "- Rai Radio 3, La Lettura (Corriere), Il Foglio, Limes, Internazionale, L'Espresso e Doppiozero.",
+    "- Palestras e documentários (Rai Cultura e Treccani Channel).",
+    "",
+    "**Prática**",
+    "- Tutores especializados, clubes de leitura, círculos literários, Società Dante Alighieri e Istituti Italiani di Cultura.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- No C2, a evolução é lenta e exige leitura intensa e escrita com feedback de especialistas.",
+    "- Leia os clássicos e os contemporâneos: o estilo é absorvido, não decorado.",
+    "- Pratique a precisão: escolher a palavra certa é o que distingue o C2.",
+    "- Mantenha a prática diária: o C2 se perde com a falta de uso.",
+    "- Considere uma atividade profissional ou de estudo em italiano.",
+    "- Aceite a imperfeição: nativos também cometem erros e variam muito."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Plano do C2",
+     "items": [
+      "Revisar o checkpoint do C1",
+      "Fazer um teste de nível de C2",
+      "Mapear as lacunas finas por habilidade",
+      "Definir a meta de 6 e 12 meses",
+      "Montar o calendário semanal",
+      "Criar o baralho 'IT C2' no Anki",
+      "Escolher os materiais, as obras e os tutores",
+      "Definir o foco (literário, acadêmico, tradução ou profissional)",
+      "Definir como vai medir o progresso",
+      "Marcar a revisão após 4 semanas",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Gramática Descritiva e Normativa de Referência",
+     "items": [
+      "Consultar a gramática de Serianni ou de Salvi e Vanelli",
+      "Estudar os casos de dúvida normativa (Accademia della Crusca)",
+      "Estudar a variação e a norma (italiano neo-standard)",
+      "Estudar os usos raros e literários do congiuntivo",
+      "Estudar a sintaxe periódica e os períodos longos",
+      "Estudar os desvios estilísticos intencionais",
+      "Estudar a pontuação expressiva",
+      "Resolver 20 dúvidas reais de gramática",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Discutir os casos com um tutor"
+     ]
+    },
+    {
+     "name": "História da Língua Italiana",
+     "items": [
+      "Estudar a origem do italiano (do latim vulgar ao volgare)",
+      "Estudar a questione della lingua (Dante, Bembo e Manzoni)",
+      "Estudar a unificação linguística e a escolarização",
+      "Estudar a influência dos dialetos e de línguas estrangeiras",
+      "Estudar o italiano do século XX e a televisão",
+      "Estudar o italiano contemporâneo e a internet",
+      "Ler trechos de textos antigos com notas",
+      "Criar 60 cartões",
+      "Escrever um resumo de 300 palavras",
+      "Fazer um quiz",
+      "Discutir com um especialista"
+     ]
+    },
+    {
+     "name": "Léxico Refinado: Precisão, Raridade e Etimologia",
+     "items": [
+      "Aprender 600 palavras de nível C2",
+      "Estudar a etimologia e as famílias de palavras",
+      "Estudar os sinônimos e as nuances finas",
+      "Estudar os arcaísmos, os latinismos e os termos literários",
+      "Estudar os neologismos e os estrangeirismos",
+      "Estudar as expressões idiomáticas raras",
+      "Ler 20 textos e anotar o léxico",
+      "Criar 300 cartões",
+      "Usar 20 palavras novas por semana",
+      "Fazer um quiz",
+      "Revisar com o Anki diariamente"
+     ]
+    },
+    {
+     "name": "Leitura Literária Aprofundada",
+     "items": [
+      "Montar uma lista de 24 obras (clássicos e contemporâneos)",
+      "Ler 1 obra por mês",
+      "Analisar o estilo, a voz e a estrutura de cada obra",
+      "Ler 30 poemas e analisar a métrica e as figuras",
+      "Ler contos e novelas de vários períodos",
+      "Ler em voz alta 10 minutos por dia",
+      "Escrever uma resenha crítica de cada obra",
+      "Discutir as obras em um clube ou com um tutor",
+      "Criar 150 cartões",
+      "Registrar os trechos favoritos",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Leitura Acadêmica, Jurídica e Científica",
+     "items": [
+      "Ler 10 artigos acadêmicos em italiano da sua área",
+      "Ler 5 textos jurídicos ou normativos (consulte fontes oficiais)",
+      "Ler 5 textos científicos de divulgação e técnicos",
+      "Estudar a estrutura e o vocabulário de cada gênero",
+      "Resumir 10 textos em 200 palavras",
+      "Anotar o vocabulário técnico",
+      "Criar 150 cartões",
+      "Discutir os textos com um especialista",
+      "Fazer um quiz",
+      "Registrar o desempenho",
+      "Montar um glossário"
+     ]
+    },
+    {
+     "name": "Escuta Avançada: Cultura, Palestras e Falas Rápidas",
+     "items": [
+      "Ouvir 50 horas de áudio autêntico",
+      "Assistir a 20 conferências e debates",
+      "Ouvir rádio e podcasts de alto nível",
+      "Treinar a escuta de dialetos e de italiano regional",
+      "Treinar a escuta de gírias e de falas rápidas",
+      "Treinar a escuta de ironia e de implícitos",
+      "Fazer ditado de trechos difíceis",
+      "Fazer 3 simulados de escuta",
+      "Resumir 10 áudios em 200 palavras",
+      "Criar 100 cartões",
+      "Registrar o desempenho"
+     ]
+    },
+    {
+     "name": "Fala: Precisão, Elegância e Improviso",
+     "items": [
+      "Fazer 40 sessões de conversação",
+      "Falar sobre temas complexos sem preparação",
+      "Treinar o improviso com 30 temas",
+      "Treinar a eloquência e a clareza",
+      "Treinar os marcadores de discurso e o ritmo",
+      "Gravar 10 áudios de 5 minutos",
+      "Fazer 5 apresentações públicas",
+      "Revisar as gravações",
+      "Registrar as expressões novas",
+      "Avaliar a naturalidade",
+      "Definir os ajustes"
+     ]
+    },
+    {
+     "name": "Escrita: Estilo, Voz e Registro",
+     "items": [
+      "Estudar o estilo de 5 autores e imitar",
+      "Estudar a construção do parágrafo e do período",
+      "Estudar o ritmo e a musicalidade da prosa",
+      "Escrever 6 textos de 500 a 700 palavras em estilos diferentes",
+      "Escrever 3 textos para públicos diferentes",
+      "Revisar com uma lista de estilo",
+      "Pedir feedback de um revisor nativo",
+      "Reescrever 2 textos após o feedback",
+      "Criar 80 cartões",
+      "Registrar os padrões de estilo",
+      "Fazer um simulado de escrita"
+     ]
+    },
+    {
+     "name": "Escrita Criativa em Italiano",
+     "items": [
+      "Escolher um gênero (conto, crônica, poesia ou roteiro)",
+      "Estudar a técnica narrativa e a voz",
+      "Escrever 5 contos ou crônicas curtos",
+      "Escrever 10 poemas",
+      "Participar de um grupo de escrita ou de oficina",
+      "Receber feedback de 2 leitores nativos",
+      "Revisar e reescrever os melhores textos",
+      "Publicar em um blog ou em uma revista",
+      "Criar 60 cartões",
+      "Registrar o que aprendeu",
+      "Planejar um projeto maior"
+     ]
+    },
+    {
+     "name": "Retórica Avançada e Oratória",
+     "items": [
+      "Estudar a retórica clássica e a moderna",
+      "Estudar as figuras de pensamento e de linguagem",
+      "Analisar 10 discursos importantes da história italiana",
+      "Preparar 3 discursos de 8 minutos",
+      "Fazer 3 debates formais",
+      "Estudar a argumentação jurídica e a política",
+      "Estudar as estratégias de persuasão e as falácias",
+      "Pedir feedback",
+      "Criar 60 cartões",
+      "Registrar as lições",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Tradução Literária e Técnica",
+     "items": [
+      "Estudar as teorias de tradução (noções)",
+      "Traduzir 10 trechos literários de italiano para português",
+      "Traduzir 10 trechos de português para italiano",
+      "Traduzir 5 textos técnicos da sua área",
+      "Comparar com traduções publicadas",
+      "Estudar os problemas de tradução (ironia, jogos de palavras e cultura)",
+      "Pedir feedback de um tradutor profissional",
+      "Criar 80 cartões",
+      "Montar um portfólio de traduções",
+      "Registrar os desafios",
+      "Avaliar o interesse em seguir na área"
+     ]
+    },
+    {
+     "name": "Interpretação e Mediação Linguística",
+     "items": [
+      "Estudar os tipos de interpretação (consecutiva e simultânea)",
+      "Praticar a interpretação consecutiva com 10 textos",
+      "Praticar o shadowing e a paráfrase",
+      "Estudar as técnicas de anotação",
+      "Praticar a mediação cultural (explicar referências)",
+      "Gravar e analisar as interpretações",
+      "Pedir feedback de um intérprete",
+      "Criar 60 cartões",
+      "Registrar os desafios",
+      "Fazer um quiz",
+      "Avaliar o interesse em seguir na área"
+     ]
+    },
+    {
+     "name": "Dialetos, Línguas da Itália e Variação",
+     "items": [
+      "Estudar os grandes grupos dialetais (setentrionais, toscanos, centro-meridionais e meridionais)",
+      "Ouvir exemplos de cada grupo",
+      "Estudar as línguas minoritárias (sardo, friulano, ladino e outras)",
+      "Estudar a relação entre dialeto e italiano",
+      "Estudar o italiano falado no Brasil e nas colônias (talian, noções)",
+      "Ler textos em dialeto (Porta, Belli e Camilleri)",
+      "Conversar com falantes de dialetos",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar o que aprendeu",
+      "Discutir com um linguista, se possível"
+     ]
+    },
+    {
+     "name": "Cultura Italiana Aprofundada",
+     "items": [
+      "Estudar a história da Itália (do Risorgimento à atualidade)",
+      "Estudar a arte e a arquitetura (Renascimento ao século XX)",
+      "Estudar a música (ópera, canção e música contemporânea)",
+      "Estudar o cinema (neorrealismo ao cinema atual)",
+      "Estudar o pensamento (filosofia, política e economia)",
+      "Estudar a gastronomia e as regiões",
+      "Ler ou assistir a 20 obras de referência",
+      "Escrever 3 ensaios",
+      "Criar 100 cartões",
+      "Fazer um quiz",
+      "Discutir com um nativo"
+     ]
+    },
+    {
+     "name": "Pesquisa e Estudo em Italiano",
+     "items": [
+      "Escolher um tema de pesquisa",
+      "Ler 10 fontes em italiano sobre o tema",
+      "Fichar as fontes e as citações",
+      "Escrever um resumo e um esboço",
+      "Escrever um artigo de 1500 palavras",
+      "Receber feedback de um especialista",
+      "Apresentar em italiano (10 minutos)",
+      "Pesquisar bolsas e programas (consulte fontes oficiais)",
+      "Criar 60 cartões",
+      "Registrar as lições",
+      "Planejar o próximo projeto"
+     ]
+    },
+    {
+     "name": "Análise de Erros e Refinamento Final",
+     "items": [
+      "Reunir 10 textos e 10 áudios longos",
+      "Classificar os erros finos (colocações, naturalidade e registro)",
+      "Identificar os 10 erros persistentes",
+      "Criar exercícios específicos",
+      "Criar 80 cartões",
+      "Pedir uma análise de um nativo culto",
+      "Fazer 3 rodadas de reescrita",
+      "Medir a taxa de erros por 100 palavras",
+      "Comparar com a linha de base",
+      "Atualizar o plano",
+      "Comemorar a evolução"
+     ]
+    },
+    {
+     "name": "Vida e Carreira em Italiano: Uso Real do C2",
+     "items": [
+      "Listar onde o italiano pode ser usado na sua vida e carreira",
+      "Propor projetos, reuniões ou aulas em italiano",
+      "Participar de uma comunidade profissional ou cultural italiana",
+      "Atualizar o CV e o LinkedIn em italiano",
+      "Pesquisar oportunidades (tradução, ensino, pesquisa, cultura e negócios)",
+      "Fazer networking com profissionais italianos",
+      "Escrever um perfil profissional de 300 palavras em italiano",
+      "Planejar uma imersão (viagem, curso ou período de estudo)",
+      "Pesquisar a cidadania italiana e os requisitos de língua, se for o caso (site oficial)",
+      "Registrar as oportunidades",
+      "Definir o plano de uso para 12 meses"
+     ]
+    },
+    {
+     "name": "Simulados Completos e Estratégia de Prova",
+     "items": [
+      "Fazer um simulado completo de C2",
+      "Medir o tempo de cada prova",
+      "Corrigir com os critérios oficiais",
+      "Classificar os erros",
+      "Calcular a pontuação por prova",
+      "Comparar com a linha de base",
+      "Fazer 3 simulados completos",
+      "Treinar a gestão de tempo",
+      "Pedir feedback a um tutor",
+      "Ajustar o plano",
+      "Registrar a evolução"
+     ]
+    },
+    {
+     "name": "Checkpoint C2 e Preparação para o Exame (CILS C2, CELI 5 e PLIDA C2)",
+     "items": [
+      "Fazer um simulado completo de C2",
+      "Comparar o resultado com a linha de base",
+      "Listar o que domina e o que falta",
+      "Revisar os cartões do Anki",
+      "Conhecer o formato dos exames de C2 no site oficial",
+      "Conferir datas, preços e locais no site oficial",
+      "Confirmar o nível exigido por universidades ou empregadores",
+      "Decidir se vai fazer o exame de C2",
+      "Montar o plano de revisão",
+      "Comemorar a conclusão",
+      "Planejar a manutenção contínua (cartão IT 15)"
+     ]
+    }
+   ]
+  }
+ ]
+}

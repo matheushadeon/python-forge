@@ -1,0 +1,1375 @@
+{
+ "board": "ESTUDANDO PROGRAMAÇÃO",
+ "cards": [
+  {
+   "list": "🔴 FASE 4 | ESPECIALISTA (29–35)",
+   "name": "32 · MLOps e LLMOps",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão ensina a levar modelos de Machine Learning e aplicações com LLM do notebook à produção de forma confiável. Cobre o ciclo de vida de ML, versionamento de dados, código e modelos, rastreamento de experimentos, pipelines de treinamento, feature stores, registro de modelos, empacotamento e serviço de modelos (batch, online e streaming), CI/CD para ML, testes de modelos e de dados, monitoramento de qualidade, drift e custos, retreinamento, infraestrutura (Kubernetes, GPUs), LLMOps (prompts, evals, gateways, observabilidade e guardrails em produção), governança, segurança e ética. A prática usa MLflow, DVC, Airflow ou Prefect, FastAPI, BentoML, Docker, Kubernetes, Evidently, vLLM e Langfuse.",
+    "",
+    "**Fase:** 🔴 Especialista · **Pré-requisitos:** Cartões 22 (DevOps), 27 (Engenharia de Dados), 29 (ML) e 31 (LLMs). Útil: 23 (Cloud).",
+    "",
+    "## 🎯 Por que estudar",
+    "- A maior parte do esforço de um sistema de ML está fora do modelo: dados, infraestrutura, monitoramento e processos.",
+    "- Modelos degradam com o tempo (drift). Sem monitoramento e retreinamento, um modelo bom vira um modelo ruim sem ninguém perceber.",
+    "- Reprodutibilidade e governança são exigidas em setores regulados (finanças e saúde).",
+    "- Aplicações com LLM trazem desafios próprios de custo, latência, avaliação e segurança.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- MLOps Engineer, ML Platform Engineer e AI Engineer têm forte demanda, porque muitos projetos de IA falham na passagem para a produção.",
+    "- Ferramentas padrão: MLflow, Kubeflow, SageMaker, Vertex AI, Databricks, BentoML, KServe, vLLM e Langfuse.",
+    "- LLMOps virou subárea própria: gateways de modelos, avaliação contínua, controle de custos e observabilidade de agentes.",
+    "- Regulações (AI Act, LGPD e regras setoriais) exigem rastreabilidade de dados, modelos e decisões.",
+    "- Certificações: AWS ML Specialty, Google Professional ML Engineer e Azure AI Engineer.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Versionar dados, código e modelos e reproduzir qualquer experimento.",
+    "- Construir pipelines de treinamento e de inferência automatizados e orquestrados.",
+    "- Servir modelos em lote, em tempo real e em streaming, com contratos de API e testes.",
+    "- Configurar CI/CD para ML, com testes de dados, de modelos e portões de qualidade.",
+    "- Monitorar desempenho, qualidade de dados, drift e custo e acionar retreinamento.",
+    "- Operar aplicações com LLM com avaliação contínua, rastreamento e controle de custos.",
+    "- Aplicar governança, segurança e documentação (model cards e registros de risco).",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *Designing Machine Learning Systems*, de Chip Huyen.",
+    "- *AI Engineering*, de Chip Huyen.",
+    "- *Machine Learning Engineering*, de Andriy Burkov (a primeira parte é gratuita).",
+    "- *Machine Learning Design Patterns*, de Valliappan Lakshmanan, Sara Robinson e Michael Munn.",
+    "- *Building Machine Learning Powered Applications*, de Emmanuel Ameisen.",
+    "- *Reliable Machine Learning*, de Cathy Chen et al.",
+    "",
+    "**Artigos, cursos e documentação**",
+    "- \"Hidden Technical Debt in Machine Learning Systems\" (Google) e \"Rules of Machine Learning\" (Google).",
+    "- Made With ML, de Goku Mohandas (gratuito).",
+    "- MLOps Zoomcamp, da DataTalks.Club (gratuito).",
+    "- Stanford CS329S (Machine Learning Systems Design).",
+    "- Documentação do MLflow, DVC, BentoML, KServe, Evidently, vLLM e Langfuse.",
+    "- ml-ops.org e Google MLOps (níveis de maturidade).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Comece simples: um modelo servido por API, com versionamento e monitoramento básico, vale mais que uma plataforma complexa sem uso.",
+    "- Treino e serviço precisam usar o mesmo código de atributos. Divergência entre os dois (training-serving skew) é uma das causas mais comuns de falhas.",
+    "- Monitore os dados de entrada e as previsões, não apenas o desempenho. Rótulos reais costumam chegar tarde.",
+    "- Defina um modelo de referência e uma regra de reversão (rollback). Todo modelo novo deve poder ser desligado em minutos.",
+    "- Teste pipelines de dados e de treino como software: testes unitários, de integração e de contrato.",
+    "- Controle custos de GPU e de inferência desde o início, com limites e alertas.",
+    "- Documente o modelo (model card) e registre quem aprovou cada promoção para produção."
+   ],
+   "checklists": [
+    {
+     "name": "Fundamentos de MLOps e Ciclo de Vida de ML",
+     "items": [
+      "Entender por que a maioria dos projetos de ML não chega à produção",
+      "Ler 'Hidden Technical Debt in Machine Learning Systems'",
+      "Entender o ciclo de vida: dados, experimentação, treinamento, serviço e monitoramento",
+      "Entender os níveis de maturidade de MLOps (0, 1 e 2) do Google",
+      "Diferenciar DevOps, DataOps, MLOps e LLMOps",
+      "Conhecer os papéis: cientista de dados, engenheiro de ML, engenheiro de plataforma e SRE",
+      "Ler os capítulos iniciais de Designing Machine Learning Systems",
+      "Ler 'Rules of Machine Learning', do Google",
+      "Criar o repositório estudos-mlops",
+      "Escolher o modelo do Cartão 29 ou 31 que será levado à produção",
+      "Escrever os requisitos do sistema (latência, vazão, custo e disponibilidade)"
+     ]
+    },
+    {
+     "name": "Estrutura de Projeto e Reprodutibilidade",
+     "items": [
+      "Organizar o projeto de ML com uma estrutura padrão (Cookiecutter Data Science ou similar)",
+      "Separar o código dos notebooks e converter a lógica em módulos testáveis",
+      "Gerenciar as dependências com uv e arquivos de bloqueio",
+      "Containerizar o ambiente de treino com Docker",
+      "Fixar sementes aleatórias e documentar fontes de não determinismo",
+      "Gerenciar configurações com Hydra ou arquivos YAML tipados",
+      "Configurar pre-commit, ruff e mypy",
+      "Usar o nbstripout e o Jupytext para versionar notebooks",
+      "Escrever o README com instruções de reprodução",
+      "Reproduzir um experimento do zero em outra máquina",
+      "Documentar os passos de reprodução e os problemas encontrados"
+     ]
+    },
+    {
+     "name": "Versionamento de Dados e Modelos",
+     "items": [
+      "Entender por que versionar dados e modelos além do código",
+      "Usar o DVC para versionar dados e pipelines",
+      "Configurar um armazenamento remoto (S3 ou GCS) para o DVC",
+      "Conhecer o lakeFS, o Delta Lake e o Iceberg para versões de dados",
+      "Criar versões imutáveis de conjuntos de treino e de avaliação",
+      "Registrar a linhagem: qual dado e qual código geraram qual modelo",
+      "Entender os formatos de modelos (pickle, ONNX, safetensors e TorchScript) e seus riscos",
+      "Evitar a carga de modelos não confiáveis (riscos do pickle)",
+      "Versionar os conjuntos de dados de avaliação separadamente",
+      "Reverter para uma versão anterior de dados e reproduzir o resultado",
+      "Escrever a política de versionamento do projeto"
+     ]
+    },
+    {
+     "name": "Rastreamento de Experimentos e Registro de Modelos",
+     "items": [
+      "Instalar o MLflow e rodar o servidor de rastreamento",
+      "Registrar parâmetros, métricas, artefatos e tags",
+      "Usar o autolog do MLflow com scikit-learn e PyTorch",
+      "Comparar execuções na interface e por código",
+      "Usar o Optuna integrado ao MLflow",
+      "Conhecer o Weights & Biases e o Neptune",
+      "Usar o MLflow Model Registry com estágios e aliases",
+      "Definir critérios para promover um modelo a produção",
+      "Registrar o model card e o conjunto de dados de cada versão",
+      "Automatizar o registro dentro do pipeline de treino",
+      "Fazer uma retrospectiva dos experimentos do projeto"
+     ]
+    },
+    {
+     "name": "Pipelines de Treinamento e Orquestração",
+     "items": [
+      "Dividir o treinamento em etapas: ingestão, validação, atributos, treino, avaliação e registro",
+      "Construir um pipeline com o DVC ou com o scikit-learn Pipeline",
+      "Orquestrar com o Airflow, o Prefect ou o Dagster",
+      "Conhecer o Kubeflow Pipelines, o Metaflow e o ZenML",
+      "Parametrizar e agendar o treinamento",
+      "Garantir a idempotência e a retomada após falhas",
+      "Usar o treinamento em lote em nuvem (SageMaker, Vertex AI ou Kubernetes Jobs)",
+      "Usar instâncias Spot e tratar interrupções",
+      "Armazenar os artefatos intermediários com versões",
+      "Medir o tempo e o custo de cada etapa",
+      "Executar o pipeline completo de ponta a ponta de forma automatizada"
+     ]
+    },
+    {
+     "name": "Dados em ML: Validação, Atributos e Feature Stores",
+     "items": [
+      "Validar dados de entrada com Great Expectations, Pandera ou o TFDV",
+      "Definir esquemas e contratos de dados para o treino e para o serviço",
+      "Detectar a distorção entre treino e serviço (training-serving skew)",
+      "Entender feature stores e o problema que resolvem",
+      "Usar o Feast com armazenamento offline e online",
+      "Garantir a consistência pontual (point-in-time correctness) nos atributos",
+      "Evitar o vazamento de dados no cálculo de atributos",
+      "Calcular atributos em lote e em streaming",
+      "Versionar as definições de atributos",
+      "Testar as transformações de atributos com testes de unidade",
+      "Implementar a feature store do projeto"
+     ]
+    },
+    {
+     "name": "Testes de ML: Dados, Modelos e Pipelines",
+     "items": [
+      "Escrever testes de unidade para as funções de atributos e de pré-processamento",
+      "Escrever testes de dados (esquema, intervalos e proporções)",
+      "Escrever testes de comportamento do modelo (invariância e direcionalidade)",
+      "Usar o checklist de testes do 'ML Test Score'",
+      "Avaliar fatias (slices) dos dados e a justiça por subgrupos",
+      "Testar a robustez com perturbações e casos de borda",
+      "Fixar um conjunto de avaliação dourado e controlar seu uso",
+      "Escrever testes de integração do pipeline com amostras pequenas",
+      "Definir portões de qualidade (o modelo novo deve superar o atual)",
+      "Usar o DeepChecks ou o Giskard",
+      "Integrar os testes ao CI"
+     ]
+    },
+    {
+     "name": "Empacotamento e Serviço de Modelos",
+     "items": [
+      "Diferenciar a inferência em lote, em tempo real e em streaming",
+      "Empacotar o modelo com o formato do MLflow ou com o ONNX",
+      "Servir o modelo com o FastAPI e definir o contrato de entrada e saída",
+      "Usar o BentoML, o Ray Serve, o KServe ou o Triton Inference Server",
+      "Implementar o carregamento do modelo no início e health checks",
+      "Implementar o agrupamento de requisições (dynamic batching)",
+      "Otimizar a inferência (ONNX Runtime, quantização e compilação)",
+      "Medir a latência (p50, p95 e p99) e a vazão sob carga",
+      "Versionar a API de predição e os esquemas",
+      "Implementar a inferência em lote com agendamento",
+      "Containerizar o serviço e testá-lo com testes de carga"
+     ]
+    },
+    {
+     "name": "CI/CD para Machine Learning",
+     "items": [
+      "Separar o CI do código, o CI dos dados e o CT (treinamento contínuo)",
+      "Criar o CI com lint, testes e verificação de tipos",
+      "Executar o treinamento reduzido no CI para testar o pipeline",
+      "Usar o CML ou ações do GitHub para relatar as métricas em pull requests",
+      "Automatizar a construção e a publicação da imagem do serviço",
+      "Implementar a promoção entre ambientes com aprovação",
+      "Automatizar o registro e a implantação do modelo aprovado",
+      "Usar o GitOps para as implantações de serviço de modelos",
+      "Implementar o rollback automático do modelo",
+      "Medir as métricas DORA do pipeline de ML",
+      "Documentar o fluxo de promoção de modelos"
+     ]
+    },
+    {
+     "name": "Estratégias de Implantação e Experimentação",
+     "items": [
+      "Implementar a implantação em sombra (shadow) e comparar as previsões",
+      "Implementar a implantação canary para modelos",
+      "Implementar testes A/B de modelos com métricas de negócio",
+      "Usar bandits para a seleção de modelos",
+      "Implementar feature flags para modelos e comportamentos",
+      "Definir as métricas de guarda e os critérios de parada",
+      "Lidar com o ciclo de feedback e o viés de seleção",
+      "Implementar o rollback manual e treinar o procedimento",
+      "Registrar as decisões das previsões para auditoria",
+      "Analisar os resultados de um teste de modelo simulado",
+      "Escrever o procedimento de lançamento de um novo modelo"
+     ]
+    },
+    {
+     "name": "Monitoramento: Desempenho, Drift e Qualidade",
+     "items": [
+      "Diferenciar o monitoramento de sistema e o monitoramento de modelo",
+      "Monitorar a latência, a taxa de erro e a vazão do serviço",
+      "Entender os tipos de drift: de dados, de conceito e de rótulos",
+      "Detectar o drift com testes estatísticos (KS, PSI e Jensen-Shannon)",
+      "Usar o Evidently, o WhyLabs ou o NannyML para relatórios de monitoramento",
+      "Monitorar as distribuições das previsões e dos atributos",
+      "Estimar o desempenho sem rótulos (NannyML) e com rótulos atrasados",
+      "Configurar alertas acionáveis e donos de cada alerta",
+      "Criar painéis no Grafana ou na ferramenta escolhida",
+      "Simular um drift e verificar se os alertas disparam",
+      "Escrever o runbook de resposta a degradação do modelo"
+     ]
+    },
+    {
+     "name": "Retreinamento e Aprendizado Contínuo",
+     "items": [
+      "Definir a estratégia de retreinamento: periódica, por gatilho ou contínua",
+      "Definir os gatilhos com base em drift e desempenho",
+      "Automatizar o retreinamento com validação e portões de qualidade",
+      "Lidar com rótulos atrasados e a janela de dados de treino",
+      "Evitar o esquecimento catastrófico em atualizações incrementais",
+      "Implementar o aprendizado ativo e a fila de rotulagem",
+      "Usar o feedback dos usuários como dados de treino com cuidado",
+      "Controlar custos de retreinamentos frequentes",
+      "Comparar o modelo retreinado e o atual em um conjunto fixo",
+      "Registrar o histórico dos modelos e motivos de cada troca",
+      "Simular um ciclo completo de degradação e retreinamento"
+     ]
+    },
+    {
+     "name": "Infraestrutura: Kubernetes, GPUs e Custos",
+     "items": [
+      "Rodar o serviço de modelos em Kubernetes com requests e limits",
+      "Configurar o autoescalonamento (HPA e KEDA) pela carga de inferência",
+      "Entender GPUs: memória, compartilhamento (MIG e time-slicing) e escalonamento",
+      "Usar o NVIDIA Device Plugin e o GPU Operator",
+      "Escolher instâncias de nuvem para treino e inferência",
+      "Usar a computação sem servidor para inferência (SageMaker Serverless e Cloud Run)",
+      "Otimizar o custo: Spot, quantização, lotes e desligamento por ociosidade",
+      "Monitorar a utilização de GPU e o custo por previsão",
+      "Provisionar a infraestrutura com Terraform",
+      "Estimar o custo total de propriedade do sistema",
+      "Escrever um relatório de custos com propostas de redução"
+     ]
+    },
+    {
+     "name": "LLMOps: Prompts, Avaliação e Gateways",
+     "items": [
+      "Versionar prompts, modelos, índices e configurações como artefatos",
+      "Criar um registro de prompts com ambientes e aprovação",
+      "Montar conjuntos de avaliação (evals) e rodá-los em cada mudança",
+      "Usar o LLM como juiz e validá-lo com amostras humanas",
+      "Usar um gateway de modelos (LiteLLM ou similar) com fallback, limites e cache",
+      "Implementar o cache semântico e de prompts",
+      "Implementar o roteamento entre modelos por custo e dificuldade",
+      "Usar o Langfuse, o LangSmith ou o Phoenix para rastreamento",
+      "Controlar o orçamento por usuário, equipe e funcionalidade",
+      "Planejar as migrações entre versões de modelos com testes de regressão",
+      "Montar o pipeline de LLMOps do assistente do Cartão 31"
+     ]
+    },
+    {
+     "name": "LLMOps: Serviço de Modelos Abertos e Segurança em Produção",
+     "items": [
+      "Servir modelos abertos com vLLM, TGI ou SGLang",
+      "Entender o batching contínuo, o KV cache e o PagedAttention",
+      "Dimensionar a memória de GPU para um modelo e o contexto",
+      "Aplicar a quantização (AWQ, GPTQ e FP8) e medir o efeito na qualidade",
+      "Fazer testes de carga e medir o tempo até o primeiro token e a vazão",
+      "Implementar guardrails de entrada e de saída em produção",
+      "Registrar e proteger os dados sensíveis nos logs",
+      "Aplicar os controles do OWASP Top 10 para LLM em produção",
+      "Monitorar a qualidade das respostas com amostragem e avaliação contínua",
+      "Definir o plano de resposta a incidentes de IA",
+      "Escrever um ADR que compara a API hospedada e o modelo aberto em produção"
+     ]
+    },
+    {
+     "name": "Governança, Segurança e IA Responsável",
+     "items": [
+      "Criar um inventário de modelos com donos, finalidades e riscos",
+      "Escrever model cards e data cards",
+      "Aplicar o NIST AI RMF e a ISO/IEC 42001 de forma introdutória",
+      "Entender o EU AI Act e a classificação de risco",
+      "Entender o direito à explicação e as obrigações da LGPD em decisões automatizadas",
+      "Registrar a trilha de auditoria das decisões do modelo",
+      "Proteger o modelo e os dados (roubo de modelos, envenenamento e inversão)",
+      "Controlar acessos aos dados de treino e aos modelos",
+      "Fazer uma avaliação de impacto algorítmico simplificada",
+      "Definir o processo de aprovação de modelos em produção",
+      "Escrever a política de IA responsável do projeto"
+     ]
+    },
+    {
+     "name": "Projeto Final: Plataforma de ML e LLM em Produção",
+     "items": [
+      "Escolher o sistema: o modelo do Cartão 29 e o assistente do Cartão 31",
+      "Estruturar o repositório com ambiente reprodutível e pre-commit",
+      "Versionar dados e modelos com DVC e registrar experimentos no MLflow",
+      "Construir o pipeline de treinamento orquestrado com testes de dados e de modelos",
+      "Servir o modelo com BentoML ou FastAPI em contêiner e testar a carga",
+      "Configurar o CI/CD com portões de qualidade e promoção de modelos",
+      "Implantar em Kubernetes com autoescalonamento e GitOps",
+      "Implementar o monitoramento de drift com o Evidently e alertas",
+      "Implementar o LLMOps do assistente (evals no CI, rastreamento, gateway e custos)",
+      "Simular a degradação e executar o retreinamento automático",
+      "Escrever os model cards, o runbook e a análise de custos",
+      "Publicar no GitHub com diagrama da arquitetura e adicionar ao portfólio"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "🔴 FASE 4 | ESPECIALISTA (29–35)",
+   "name": "33 · Sistemas Distribuídos e System Design",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão ensina a projetar e entender sistemas distribuídos de grande escala e a conduzir entrevistas de System Design. Cobre os fundamentos (falhas parciais, relógios, tempo e ordenação, modelos de consistência), replicação, particionamento, consenso (Paxos, Raft), transações distribuídas, sistemas de armazenamento (bancos distribuídos, LSM-trees, Dynamo, Spanner), processamento em lote e em fluxo, mensageria, balanceamento, cache e CDN, limitação de taxa, geração de IDs, descoberta de serviços, resiliência, observabilidade e uma metodologia de design com estimativas de capacidade. Termina com o desenho e a implementação parcial de sistemas clássicos (encurtador de URL, feed, chat, armazenamento de arquivos, sistema de pagamentos, busca).",
+    "",
+    "**Fase:** 🔴 Especialista · **Pré-requisitos:** Cartões 09, 10, 11, 20, 21 e 25 (SO, redes, bancos, arquitetura, NoSQL e concorrência).",
+    "",
+    "## 🎯 Por que estudar",
+    "- Sistemas que atendem milhões de usuários precisam de decisões conscientes sobre falhas, consistência, latência e custo.",
+    "- Entender os princípios (e não só as ferramentas) permite projetar com Kafka, Cassandra, DynamoDB, Redis ou o que vier depois.",
+    "- System Design é a etapa central das entrevistas para vagas plenas, seniores e de arquitetura.",
+    "- É a base para atuação em plataformas, SRE e engenharia de infraestrutura.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Entrevistas de System Design fazem parte do processo de big techs, fintechs e startups de escala.",
+    "- Empresas brasileiras (Nubank, Mercado Livre, iFood e bancos) publicam suas arquiteturas distribuídas e contratam para elas.",
+    "- Sistemas de IA (inferência em escala, vetores, filas de GPUs e pipelines de dados) são sistemas distribuídos de alta complexidade.",
+    "- Custos de nuvem tornaram o dimensionamento e as estimativas de capacidade uma habilidade valorizada.",
+    "- Experiência em confiabilidade (SLOs, falhas em cascata e recuperação) é diferencial para cargos seniores.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Explicar os desafios fundamentais: falhas parciais, relógios, assincronia e consistência.",
+    "- Comparar modelos de consistência e escolher replicação, particionamento e consenso adequados.",
+    "- Projetar sistemas com estimativas de capacidade, APIs, modelo de dados, componentes e gargalos.",
+    "- Usar mensageria, cache, CDN, balanceadores e limitadores de taxa com critério.",
+    "- Raciocinar sobre falhas em cascata, tempo limite, tentativas, idempotência e degradação graciosa.",
+    "- Conduzir uma entrevista de System Design, comunicando trade-offs com clareza.",
+    "- Implementar protótipos de algoritmos distribuídos (Raft simplificado, hashing consistente).",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *Designing Data-Intensive Applications*, de Martin Kleppmann. É a referência principal.",
+    "- *Distributed Systems*, de Maarten van Steen e Andrew Tanenbaum (gratuito).",
+    "- *System Design Interview* (volumes 1 e 2), de Alex Xu.",
+    "- *Understanding Distributed Systems*, de Roberto Vitillo.",
+    "- *Database Internals*, de Alex Petrov.",
+    "- *Site Reliability Engineering* e *The Site Reliability Workbook* (gratuitos em sre.google).",
+    "",
+    "**Cursos e materiais**",
+    "- MIT 6.5840 (Distributed Systems), com laboratórios de MapReduce e Raft.",
+    "- Curso de Martin Kleppmann sobre sistemas distribuídos (Cambridge, no YouTube).",
+    "- Repositório e roteiro \"system-design-primer\", de Donne Martin.",
+    "- ByteByteGo, Hello Interview e High Scalability (estudos de caso).",
+    "- Artigos fundamentais: Dynamo, Bigtable, Spanner, MapReduce, GFS, Raft, Kafka, Paxos Made Simple e CAP Twelve Years Later.",
+    "- Blogs de engenharia: Netflix, Uber, Meta, Nubank e Mercado Livre.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Comece o design por requisitos, escala e restrições. Muita gente pula direto para a \"arquitetura bonita\".",
+    "- Faça estimativas (QPS, armazenamento e banda) no papel. Elas definem se você precisa de particionamento ou não.",
+    "- Não existe solução perfeita: explicite os trade-offs (consistência x disponibilidade, latência x custo).",
+    "- A rede falha, relógios divergem e processos travam. Projete assumindo falhas como normais.",
+    "- Prefira soluções simples e conhecidas. Complexidade distribuída tem custo operacional alto.",
+    "- Pratique em voz alta, com cronômetro e um desenho. Entrevistas de System Design são comunicação.",
+    "- Leia pelo menos um artigo clássico por semana e tente reproduzir as ideias principais."
+   ],
+   "checklists": [
+    {
+     "name": "Fundamentos e Desafios dos Sistemas Distribuídos",
+     "items": [
+      "Entender por que distribuir: escala, disponibilidade, latência e custo",
+      "Entender as falácias da computação distribuída",
+      "Entender falhas parciais e os tipos de falhas (parada, omissão e bizantina)",
+      "Entender o modelo de sistema: síncrono, assíncrono e parcialmente síncrono",
+      "Entender o problema dos Dois Generais",
+      "Ler os capítulos 1, 8 e 9 de Designing Data-Intensive Applications",
+      "Assistir às primeiras aulas do curso de Martin Kleppmann",
+      "Entender a diferença entre escalar na vertical e na horizontal",
+      "Entender o conceito de sistemas sem compartilhamento (shared-nothing)",
+      "Criar o repositório estudos-system-design",
+      "Montar um laboratório com vários contêineres para simular um cluster"
+     ]
+    },
+    {
+     "name": "Tempo, Relógios e Ordenação de Eventos",
+     "items": [
+      "Entender a deriva dos relógios físicos e o NTP",
+      "Entender a relação 'aconteceu antes' (happened-before)",
+      "Implementar relógios lógicos de Lamport",
+      "Implementar relógios vetoriais e detectar a concorrência",
+      "Entender os relógios híbridos (HLC)",
+      "Entender o TrueTime do Spanner e a espera de incerteza",
+      "Entender a ordenação total e a difusão atômica (total order broadcast)",
+      "Entender os IDs que respeitam o tempo (Snowflake e ULID)",
+      "Implementar um gerador de IDs distribuídos estilo Snowflake",
+      "Resolver os problemas de ordenação em um chat",
+      "Escrever os riscos de depender de relógios físicos"
+     ]
+    },
+    {
+     "name": "Modelos de Consistência",
+     "items": [
+      "Entender a linearizabilidade e a consistência sequencial",
+      "Entender a consistência causal e a consistência eventual",
+      "Entender as garantias de sessão (leitura das próprias escritas e leituras monotônicas)",
+      "Revisar o teorema CAP e o PACELC",
+      "Entender os níveis de isolamento de transações e as anomalias",
+      "Ler o artigo 'CAP Twelve Years Later'",
+      "Conhecer o Jepsen e os relatórios de testes de bancos",
+      "Escolher o nível de consistência por caso de uso",
+      "Entender CRDTs e a convergência sem coordenação",
+      "Implementar um contador CRDT (G-Counter e PN-Counter)",
+      "Escrever uma tabela que relaciona consistência, latência e disponibilidade"
+     ]
+    },
+    {
+     "name": "Replicação",
+     "items": [
+      "Entender a replicação com líder e seguidores (síncrona e assíncrona)",
+      "Entender o atraso de replicação e suas anomalias",
+      "Entender o failover e os problemas de cérebro dividido (split brain)",
+      "Entender a replicação multilíder e a resolução de conflitos",
+      "Entender a replicação sem líder: quóruns, leitura de reparo e anti-entropia",
+      "Entender os quóruns (W + R > N) e suas limitações",
+      "Entender o 'sloppy quorum' e o 'hinted handoff'",
+      "Ler o artigo do Dynamo",
+      "Configurar a replicação do PostgreSQL e observar o atraso",
+      "Simular a falha do líder e o failover",
+      "Escrever os trade-offs de cada estratégia de replicação"
+     ]
+    },
+    {
+     "name": "Particionamento (Sharding)",
+     "items": [
+      "Entender o particionamento por faixa, por hash e híbrido",
+      "Entender os pontos quentes (hot spots) e o desbalanceamento",
+      "Implementar o hashing consistente com nós virtuais",
+      "Entender o rebalanceamento e a redistribuição de partições",
+      "Entender os índices secundários locais e globais",
+      "Entender o roteamento de requisições (proxy e cliente)",
+      "Entender as consultas entre partições e as junções distribuídas",
+      "Estudar o particionamento do Cassandra, do DynamoDB e do Kafka",
+      "Escolher a chave de partição de um caso de uso e justificar",
+      "Simular a adição de um nó e medir a movimentação de dados",
+      "Escrever as armadilhas do particionamento"
+     ]
+    },
+    {
+     "name": "Consenso e Coordenação",
+     "items": [
+      "Entender o problema do consenso e o resultado FLP",
+      "Entender o Paxos de forma conceitual",
+      "Ler o artigo 'In Search of an Understandable Consensus Algorithm' (Raft)",
+      "Entender a eleição de líder, a replicação de log e a segurança do Raft",
+      "Assistir à visualização do Raft (raft.github.io)",
+      "Fazer os laboratórios 2 e 3 do MIT 6.5840 (Raft) ou implementar um Raft simplificado",
+      "Entender o ZooKeeper, o etcd e o Consul",
+      "Implementar um bloqueio distribuído com etcd e entender os 'fencing tokens'",
+      "Entender a eleição de líder em aplicações",
+      "Entender a participação e a detecção de falhas (gossip e phi accrual)",
+      "Escrever quando usar consenso e quando evitar"
+     ]
+    },
+    {
+     "name": "Transações Distribuídas",
+     "items": [
+      "Entender o 2PC (commit em duas fases) e seus problemas de bloqueio",
+      "Entender o 3PC e por que é pouco usado",
+      "Entender o padrão Saga e as ações compensatórias",
+      "Entender o padrão Outbox e o CDC (captura de mudança de dados)",
+      "Entender a idempotência e a entrega exatamente uma vez na prática",
+      "Entender as transações do Spanner e do CockroachDB",
+      "Entender o controle de concorrência otimista e o MVCC distribuído",
+      "Estudar as transações do Kafka",
+      "Implementar uma saga de pedido com pagamento e estoque",
+      "Injetar falhas e verificar a consistência final",
+      "Escrever um ADR de estratégia de transações para um sistema"
+     ]
+    },
+    {
+     "name": "Sistemas de Armazenamento Distribuído",
+     "items": [
+      "Entender as LSM-trees e as B-trees em contexto distribuído",
+      "Ler os artigos do Bigtable e do GFS",
+      "Ler o artigo do Spanner",
+      "Entender os sistemas de arquivos distribuídos (HDFS e Ceph)",
+      "Entender o armazenamento de objetos (S3) e a durabilidade por replicação e por codificação de apagamento",
+      "Entender os bancos NewSQL (CockroachDB e YugabyteDB)",
+      "Entender o armazenamento colunar distribuído (ClickHouse e Druid)",
+      "Entender os logs replicados e o armazenamento de eventos (Kafka)",
+      "Comparar as garantias do DynamoDB, do Cassandra, do Spanner e do PostgreSQL",
+      "Escolher o armazenamento para 5 cenários e justificar",
+      "Montar um quadro comparativo de sistemas de armazenamento"
+     ]
+    },
+    {
+     "name": "Mensageria e Logs Distribuídos",
+     "items": [
+      "Entender o log como estrutura central (o artigo de Jay Kreps)",
+      "Entender a arquitetura do Kafka: tópicos, partições, réplicas e consumidores",
+      "Entender as garantias de entrega e de ordem no Kafka",
+      "Ler o artigo do Kafka",
+      "Comparar filas (RabbitMQ e SQS) e logs (Kafka e Pulsar)",
+      "Entender grupos de consumidores, offsets e reprocessamento",
+      "Entender a contrapressão e as filas de mensagens mortas",
+      "Entender a compactação de log e o event sourcing",
+      "Construir um pipeline produtor e consumidor com falhas simuladas",
+      "Projetar um sistema de notificações com filas",
+      "Escrever as regras de escolha entre fila e log"
+     ]
+    },
+    {
+     "name": "Processamento em Lote e em Fluxo",
+     "items": [
+      "Ler o artigo do MapReduce",
+      "Implementar um MapReduce simples ou fazer o laboratório 1 do MIT 6.5840",
+      "Entender o Spark e os grafos de execução de dados",
+      "Entender o processamento em fluxo (Flink e Kafka Streams)",
+      "Entender janelas, marcas d'água e eventos atrasados",
+      "Entender as semânticas de entrega e o estado distribuído",
+      "Entender o ponto de verificação (checkpoint) e a recuperação",
+      "Entender as arquiteturas Lambda e Kappa",
+      "Projetar um sistema de contagem de eventos em tempo real",
+      "Comparar o custo e a latência das abordagens",
+      "Escrever os critérios para escolher lote ou fluxo"
+     ]
+    },
+    {
+     "name": "Rede, Balanceamento e Entrada de Tráfego",
+     "items": [
+      "Revisar o DNS, o TCP e o TLS do Cartão 10 sob a ótica de escala",
+      "Entender o balanceamento de carga nas camadas 4 e 7 e os algoritmos",
+      "Entender o hashing consistente em balanceadores",
+      "Entender o anycast, o GeoDNS e a distribuição global de tráfego",
+      "Entender as CDNs e o cache na borda",
+      "Entender os gateways de API e a limitação de taxa",
+      "Implementar um limitador de taxa (token bucket e sliding window) com Redis",
+      "Entender o descarte de carga (load shedding) e a contrapressão",
+      "Entender a descoberta de serviços e o service mesh",
+      "Entender a multi-região e o roteamento por latência",
+      "Projetar a camada de entrada de um serviço global"
+     ]
+    },
+    {
+     "name": "Cache e Desempenho em Escala",
+     "items": [
+      "Revisar as estratégias de cache do Cartão 21",
+      "Entender os caches distribuídos e o hashing consistente",
+      "Entender o 'thundering herd' e o cache stampede em escala",
+      "Entender a invalidação de cache em sistemas distribuídos",
+      "Entender o cache de várias camadas (cliente, CDN, aplicação e banco)",
+      "Entender as réplicas de leitura e a segregação de leitura e escrita",
+      "Entender as estruturas probabilísticas (Bloom filter, HyperLogLog e Count-Min Sketch)",
+      "Implementar um Bloom filter e medir a taxa de falsos positivos",
+      "Entender a latência de cauda e as requisições redundantes (hedged requests)",
+      "Ler 'The Tail at Scale'",
+      "Projetar o cache de um feed de notícias"
+     ]
+    },
+    {
+     "name": "Resiliência e Falhas em Cascata",
+     "items": [
+      "Entender as falhas em cascata e os ciclos de realimentação",
+      "Definir tempos limite, tentativas, backoff e jitter",
+      "Implementar o circuit breaker e o bulkhead",
+      "Entender o 'retry storm' e os orçamentos de tentativas",
+      "Entender a degradação graciosa e o modo seguro",
+      "Entender o isolamento por células (cell-based architecture)",
+      "Estudar a engenharia do caos (Chaos Monkey e Gremlin)",
+      "Ler os postmortems de incidentes públicos (AWS, Cloudflare e GitHub)",
+      "Injetar falhas de rede e de latência com o Toxiproxy ou o tc",
+      "Escrever o plano de resiliência de um serviço",
+      "Fazer um exercício de falhas em cascata simulado"
+     ]
+    },
+    {
+     "name": "Metodologia de System Design e Estimativas",
+     "items": [
+      "Aprender o roteiro: requisitos, estimativas, API, modelo de dados, arquitetura, aprofundamento e gargalos",
+      "Memorizar os números de latência e de capacidade que todo engenheiro deve conhecer",
+      "Fazer estimativas de QPS, armazenamento, banda e memória",
+      "Esclarecer requisitos funcionais e não funcionais com perguntas",
+      "Desenhar a API e o modelo de dados do sistema",
+      "Desenhar o diagrama de alto nível e justificar cada componente",
+      "Identificar os gargalos e os pontos únicos de falha",
+      "Discutir os trade-offs e as alternativas",
+      "Ler os capítulos introdutórios de System Design Interview, de Alex Xu",
+      "Praticar a comunicação com cronômetro (45 minutos)",
+      "Gravar um design completo em vídeo e revisá-lo"
+     ]
+    },
+    {
+     "name": "Estudos de Caso I: URLs, Feeds, Chat e Notificações",
+     "items": [
+      "Projetar um encurtador de URLs com geração de IDs e cache",
+      "Projetar um limitador de taxa distribuído",
+      "Projetar um feed de notícias (push, pull e híbrido)",
+      "Projetar um sistema de chat com WebSockets e entrega confiável",
+      "Projetar um sistema de notificações multicanal",
+      "Projetar um serviço de geração de IDs únicos",
+      "Projetar um sistema de comentários e curtidas em escala",
+      "Projetar um sistema de busca de autocompletar",
+      "Estimar a capacidade de cada sistema",
+      "Comparar o design com artigos de engenharia publicados",
+      "Implementar um protótipo funcional de um dos sistemas"
+     ]
+    },
+    {
+     "name": "Estudos de Caso II: Armazenamento, Vídeo, Pagamentos e Busca",
+     "items": [
+      "Projetar um serviço de armazenamento de arquivos (estilo Dropbox)",
+      "Projetar um serviço de vídeo sob demanda (estilo YouTube e Netflix)",
+      "Projetar um sistema de pagamentos com idempotência e conciliação",
+      "Projetar um sistema de carteira digital e um livro-razão",
+      "Projetar um mecanismo de busca e o índice invertido distribuído",
+      "Projetar um sistema de recomendação em tempo real",
+      "Projetar um serviço de mapas e localização próxima",
+      "Projetar uma plataforma de inferência de LLM em escala",
+      "Estimar a capacidade e o custo de cada sistema",
+      "Revisar os designs com um colega e coletar críticas",
+      "Escrever um documento de design completo de um dos sistemas"
+     ]
+    },
+    {
+     "name": "Projeto Final: Mini Banco de Dados Distribuído e Documento de Design",
+     "items": [
+      "Escolher o projeto: armazenamento chave-valor replicado com Raft ou um cache distribuído",
+      "Implementar o armazenamento local com log e compactação",
+      "Implementar a replicação com eleição de líder (Raft simplificado)",
+      "Implementar o particionamento com hashing consistente",
+      "Expor uma API de leitura e escrita com garantias definidas",
+      "Escrever testes de falhas (queda do líder e partição de rede)",
+      "Verificar a linearizabilidade com testes (por exemplo, o Porcupine)",
+      "Medir a latência e a vazão sob carga",
+      "Escrever o documento de design com requisitos, trade-offs e limitações",
+      "Gravar uma apresentação de 15 minutos explicando as decisões",
+      "Publicar no GitHub e adicionar ao portfólio"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "🔴 FASE 4 | ESPECIALISTA (29–35)",
+   "name": "34 · Performance, Observabilidade e SRE",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão forma a base de Engenharia de Confiabilidade de Sites (SRE), observabilidade e desempenho. Cobre os princípios de SRE (SLIs, SLOs e orçamento de erros), observabilidade moderna (logs, métricas, traces, eventos e perfis, OpenTelemetry, Prometheus, Grafana e Loki/Tempo), alertas e on-call, resposta a incidentes e postmortems, análise e otimização de desempenho (perfilamento, flame graphs, eBPF), planejamento de capacidade, testes de carga e de estresse, confiabilidade de bancos de dados e de filas, engenharia do caos, automação e redução de trabalho repetitivo (toil), gestão de mudanças e implantações seguras, FinOps e cultura de confiabilidade. A prática é feita em um serviço real instrumentado, com SLOs, painéis, alertas, testes de carga e exercícios de incidente.",
+    "",
+    "**Fase:** 🔴 Especialista · **Pré-requisitos:** Cartões 09 (SO), 13 (Backend), 22 (DevOps), 23 (Cloud) e 25 (Concorrência). Recomendado: 33 (Sistemas Distribuídos).",
+    "",
+    "## 🎯 Por que estudar",
+    "- Software só gera valor se estiver disponível, rápido e correto quando as pessoas precisam dele.",
+    "- Observabilidade transforma \"o sistema está lento\" em uma causa específica em minutos.",
+    "- SLOs e orçamento de erros equilibram a velocidade de entrega e a confiabilidade com dados.",
+    "- Saber diagnosticar problemas de desempenho é uma das habilidades mais valorizadas em engenharia sênior.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- SRE, Platform Engineer e Observability Engineer têm forte demanda e salários elevados.",
+    "- OpenTelemetry virou o padrão aberto de instrumentação, e Prometheus e Grafana são amplamente adotados.",
+    "- Incidentes públicos de grandes empresas aumentaram o foco de conselhos e clientes em resiliência e em acordos de nível de serviço.",
+    "- Aplicações com IA trouxeram novos desafios de observabilidade (custos de tokens, latência de modelos e qualidade).",
+    "- Certificações como Prometheus Certified Associate (PCA) e os cursos do Google SRE são reconhecidos.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Definir SLIs, SLOs e orçamentos de erros e usá-los para tomar decisões.",
+    "- Instrumentar aplicações com OpenTelemetry e montar painéis e alertas úteis com Prometheus e Grafana.",
+    "- Conduzir a resposta a incidentes e escrever postmortems sem culpados.",
+    "- Perfilar aplicações (CPU, memória, I/O e rede) e interpretar flame graphs.",
+    "- Planejar capacidade e executar testes de carga e de estresse.",
+    "- Aplicar engenharia do caos, implantações seguras e automação de toil.",
+    "- Comunicar riscos e resultados de confiabilidade para equipes técnicas e de negócio.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros (vários gratuitos)**",
+    "- *Site Reliability Engineering*, *The Site Reliability Workbook* e *Building Secure and Reliable Systems* (sre.google/books).",
+    "- *Observability Engineering*, de Charity Majors, Liz Fong-Jones e George Miranda.",
+    "- *Systems Performance* e *BPF Performance Tools*, de Brendan Gregg.",
+    "- *Implementing Service Level Objectives*, de Alex Hidalgo.",
+    "- *Seeking SRE*, organizado por David Blank-Edelman.",
+    "- *Database Reliability Engineering*, de Laine Campbell e Charity Majors.",
+    "- *Release It!*, de Michael Nygard.",
+    "",
+    "**Documentação, cursos e sites**",
+    "- Documentação do OpenTelemetry, Prometheus, Grafana, Loki, Tempo e Pyroscope.",
+    "- brendangregg.com (flame graphs, método USE e ferramentas).",
+    "- Google Cloud Skills Boost (SRE) e o curso gratuito \"Site Reliability Engineering\" no Coursera.",
+    "- Repositório \"awesome-sre\" e \"awesome-incident-response\".",
+    "- Coleção \"Learning from incidents\" e postmortems públicos (danluu/post-mortems).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Meça o que o usuário sente (SLIs de experiência) e não apenas o que o servidor reporta.",
+    "- Alerte em sintomas (usuário impactado), não em causas. Alertas demais viram ruído e são ignorados.",
+    "- Um SLO de 100% é errado e caro. Defina o nível certo e use o orçamento de erros.",
+    "- Postmortems servem para aprender e melhorar o sistema, não para culpar pessoas.",
+    "- Perfile antes de otimizar. A parte que você acha lenta raramente é a mais lenta.",
+    "- Cuidado com a cardinalidade de métricas: rótulos de alta cardinalidade derrubam o Prometheus e custam caro.",
+    "- Automatize o toil, mas só depois de entender o processo manual."
+   ],
+   "checklists": [
+    {
+     "name": "Princípios de SRE",
+     "items": [
+      "Ler os capítulos 1 a 4 do livro Site Reliability Engineering",
+      "Entender a diferença entre SRE, DevOps e engenharia de plataforma",
+      "Entender o orçamento de erros como mecanismo de equilíbrio",
+      "Entender o toil e o limite de 50% do tempo",
+      "Entender a eliminação do trabalho repetitivo por automação",
+      "Entender a abordagem de simplicidade e de mudanças graduais",
+      "Conhecer as práticas de equipes de SRE em empresas conhecidas",
+      "Entender as equipes de SRE embutidas, de consultoria e de plataforma",
+      "Criar o repositório estudos-sre",
+      "Escolher o serviço (API do Cartão 13 ou 22) que será observado e operado ao longo do cartão",
+      "Escrever os objetivos de confiabilidade do serviço"
+     ]
+    },
+    {
+     "name": "SLIs, SLOs e Orçamento de Erros",
+     "items": [
+      "Entender SLI, SLO e SLA e as diferenças",
+      "Escolher os SLIs de disponibilidade, latência, qualidade e frescor",
+      "Definir as janelas de tempo e os alvos dos SLOs",
+      "Calcular os 9s de disponibilidade e o tempo de indisponibilidade permitido",
+      "Calcular o orçamento de erros e a taxa de consumo (burn rate)",
+      "Implementar SLOs com o Sloth ou o Pyrra no Prometheus",
+      "Criar alertas de burn rate em várias janelas",
+      "Definir a política de orçamento de erros (o que acontece quando ele acaba)",
+      "Ler Implementing Service Level Objectives, de Alex Hidalgo",
+      "Reunir stakeholders para validar os SLOs",
+      "Documentar os SLOs do serviço"
+     ]
+    },
+    {
+     "name": "Fundamentos de Observabilidade",
+     "items": [
+      "Diferenciar monitoramento e observabilidade",
+      "Entender os pilares: logs, métricas, traces, eventos e perfis",
+      "Entender eventos amplos e estruturados e a alta dimensionalidade",
+      "Entender a cardinalidade e seus custos",
+      "Entender o método RED (taxa, erros e duração) e o método USE (utilização, saturação e erros)",
+      "Entender os quatro sinais dourados do Google",
+      "Ler os primeiros capítulos de Observability Engineering",
+      "Conhecer o ecossistema: Prometheus, Grafana, Loki, Tempo, Jaeger e OpenTelemetry",
+      "Comparar as soluções de código aberto e comerciais (Datadog, New Relic e Honeycomb)",
+      "Desenhar a arquitetura de observabilidade do serviço",
+      "Escrever os requisitos de observabilidade do serviço"
+     ]
+    },
+    {
+     "name": "Instrumentação com OpenTelemetry",
+     "items": [
+      "Entender os sinais e o modelo de dados do OpenTelemetry",
+      "Instrumentar a API com a instrumentação automática",
+      "Adicionar spans e atributos personalizados",
+      "Propagar o contexto entre serviços (W3C Trace Context)",
+      "Configurar o OpenTelemetry Collector com receivers, processors e exporters",
+      "Aplicar amostragem de traces (head e tail sampling)",
+      "Aplicar as convenções semânticas e a padronização de nomes",
+      "Correlacionar logs, métricas e traces por IDs",
+      "Instrumentar chamadas a banco, a cache e a filas",
+      "Instrumentar chamadas a LLMs com as convenções GenAI",
+      "Validar a instrumentação com um teste de ponta a ponta"
+     ]
+    },
+    {
+     "name": "Métricas com Prometheus e Grafana",
+     "items": [
+      "Subir o Prometheus e o Grafana com Docker Compose",
+      "Entender o modelo de dados: métricas, rótulos e tipos (counter, gauge e histogram)",
+      "Expor métricas da aplicação com a biblioteca cliente",
+      "Escrever consultas em PromQL (rate, increase, histogram_quantile e agregações)",
+      "Usar exporters (node_exporter, cAdvisor e postgres_exporter)",
+      "Criar painéis no Grafana com os sinais dourados",
+      "Usar regras de gravação e de alerta",
+      "Configurar o Alertmanager com agrupamento e silenciamento",
+      "Gerenciar a cardinalidade e evitar explosões de séries",
+      "Conhecer o Thanos, o Mimir e o VictoriaMetrics para escala",
+      "Montar o painel de SLOs do serviço"
+     ]
+    },
+    {
+     "name": "Logs e Traces: Loki, Tempo e Jaeger",
+     "items": [
+      "Implementar logs estruturados em JSON com IDs de correlação",
+      "Entender o custo e a retenção de logs",
+      "Subir o Grafana Loki e coletar logs com o Promtail ou o Alloy",
+      "Escrever consultas LogQL",
+      "Subir o Grafana Tempo ou o Jaeger e visualizar traces",
+      "Navegar de uma métrica para um trace e para os logs relacionados",
+      "Usar exemplares (exemplars) para ligar métricas e traces",
+      "Mascarar os dados sensíveis nos logs",
+      "Definir as políticas de retenção e de amostragem",
+      "Depurar uma lentidão simulada usando só a observabilidade",
+      "Comparar o Loki com o Elasticsearch e o OpenSearch para logs"
+     ]
+    },
+    {
+     "name": "Alertas e On-Call",
+     "items": [
+      "Entender os princípios de bons alertas (acionáveis, urgentes e baseados em sintomas)",
+      "Distinguir alertas, avisos e tickets",
+      "Reduzir o ruído e a fadiga de alertas",
+      "Escrever runbooks ligados a cada alerta",
+      "Configurar o PagerDuty, o Opsgenie ou o Grafana OnCall",
+      "Definir escalas de plantão sustentáveis e a rotação",
+      "Entender os níveis de severidade e as expectativas de resposta",
+      "Praticar a passagem de plantão (handoff)",
+      "Medir o MTTA, o MTTR e a carga de plantão",
+      "Revisar os alertas do serviço e eliminar os inúteis",
+      "Fazer um exercício de plantão simulado"
+     ]
+    },
+    {
+     "name": "Resposta a Incidentes",
+     "items": [
+      "Entender o ciclo do incidente: detecção, triagem, mitigação, resolução e aprendizado",
+      "Entender os papéis: comandante do incidente, comunicação e especialistas",
+      "Estudar o framework de resposta a incidentes (Google SRE e PagerDuty Incident Response)",
+      "Priorizar a mitigação antes da causa raiz",
+      "Comunicar o status internamente e para os clientes (página de status)",
+      "Usar um canal e uma linha do tempo de incidente",
+      "Realizar a depuração estruturada com hipóteses",
+      "Praticar um incidente simulado (game day) com falha injetada",
+      "Estudar 5 postmortems públicos e extrair lições",
+      "Criar o modelo de comunicação de incidentes",
+      "Escrever o plano de resposta a incidentes do serviço"
+     ]
+    },
+    {
+     "name": "Postmortems e Aprendizado Contínuo",
+     "items": [
+      "Entender a cultura de postmortem sem culpados",
+      "Escrever a linha do tempo e identificar os fatores contribuintes",
+      "Aplicar os 5 porquês e os diagramas de causa e efeito com cuidado",
+      "Entender que sistemas complexos têm várias causas (Ver 'How Complex Systems Fail')",
+      "Definir ações corretivas com dono, prazo e prioridade",
+      "Acompanhar as ações até a conclusão",
+      "Compartilhar os aprendizados e fazer revisões periódicas dos incidentes",
+      "Medir a recorrência de incidentes",
+      "Ler os materiais da comunidade Learning from Incidents",
+      "Escrever o postmortem do incidente simulado",
+      "Apresentar o postmortem para colegas e coletar feedback"
+     ]
+    },
+    {
+     "name": "Análise de Desempenho: Método e Ferramentas de SO",
+     "items": [
+      "Aplicar o método USE de Brendan Gregg a CPU, memória, disco e rede",
+      "Usar o top, o htop, o vmstat, o iostat, o sar e o pidstat",
+      "Usar o ss, o netstat e o tcpdump para diagnosticar a rede",
+      "Usar o strace e o ltrace para ver as chamadas de sistema",
+      "Entender a carga média (load average) e a saturação",
+      "Diagnosticar a pressão de memória, o swap e o OOM killer",
+      "Diagnosticar a latência de disco e o I/O wait",
+      "Entender as filas de execução e a contenção de CPU",
+      "Estudar a lista de ferramentas do 'Linux Performance' de Brendan Gregg",
+      "Diagnosticar três cenários de lentidão simulados com stress-ng",
+      "Escrever um roteiro de diagnóstico dos primeiros 60 segundos"
+     ]
+    },
+    {
+     "name": "Perfilamento, Flame Graphs e eBPF",
+     "items": [
+      "Entender o perfilamento por amostragem e por instrumentação",
+      "Gerar e interpretar flame graphs de CPU",
+      "Usar o perf, o py-spy, o async-profiler e o pprof",
+      "Fazer o perfilamento contínuo com o Pyroscope ou o Parca",
+      "Perfilar a alocação de memória e encontrar vazamentos",
+      "Entender o eBPF e suas aplicações em observabilidade",
+      "Usar o bpftrace e as ferramentas BCC básicas",
+      "Conhecer o Cilium, o Pixie e o Parca como ferramentas baseadas em eBPF",
+      "Encontrar e corrigir um gargalo de CPU no serviço",
+      "Medir o ganho antes e depois da otimização",
+      "Escrever um estudo de caso de otimização"
+     ]
+    },
+    {
+     "name": "Desempenho de Aplicação, Bancos e Filas",
+     "items": [
+      "Encontrar consultas lentas com o pg_stat_statements e o EXPLAIN ANALYZE",
+      "Identificar e corrigir o problema N+1",
+      "Dimensionar pools de conexão e de threads com a lei de Little",
+      "Identificar a contenção de locks na aplicação e no banco",
+      "Otimizar a serialização e o tamanho das respostas",
+      "Analisar a latência de cauda (p99) e suas causas",
+      "Implementar o cache onde o perfil indica ganho",
+      "Monitorar filas: profundidade, idade da mensagem mais antiga e taxa de processamento",
+      "Entender a coleta de lixo e seu impacto na latência",
+      "Aplicar três otimizações guiadas por medição",
+      "Documentar cada otimização com dados antes e depois"
+     ]
+    },
+    {
+     "name": "Testes de Carga, Estresse e Planejamento de Capacidade",
+     "items": [
+      "Entender os tipos de testes: carga, estresse, pico, resistência e capacidade",
+      "Definir os cenários realistas com base em tráfego de produção",
+      "Escrever os testes com k6, Locust ou Gatling",
+      "Evitar a omissão coordenada (coordinated omission) nas medições",
+      "Medir a latência e a vazão em diferentes níveis de carga",
+      "Identificar o ponto de saturação e o joelho da curva",
+      "Calcular a capacidade necessária e a margem de segurança",
+      "Entender a lei de Little e a teoria das filas (M/M/1) de forma introdutória",
+      "Planejar a capacidade para picos (Black Friday)",
+      "Integrar um teste de carga ao pipeline",
+      "Escrever o relatório de capacidade do serviço"
+     ]
+    },
+    {
+     "name": "Engenharia do Caos e Testes de Resiliência",
+     "items": [
+      "Entender os princípios da engenharia do caos",
+      "Definir a hipótese de estado estável e o raio de impacto",
+      "Injetar falhas de rede com o Toxiproxy e o tc",
+      "Injetar falhas em Kubernetes com o Chaos Mesh ou o Litmus",
+      "Testar a perda de um nó, de uma zona e de uma dependência",
+      "Testar a recuperação de bancos e de filas",
+      "Verificar o comportamento de timeouts, tentativas e circuit breakers",
+      "Fazer um game day com a equipe e registrar as descobertas",
+      "Conhecer o AWS Fault Injection Service e o Gremlin",
+      "Corrigir as fraquezas encontradas",
+      "Automatizar um experimento de caos como teste contínuo"
+     ]
+    },
+    {
+     "name": "Gestão de Mudanças, Implantações Seguras e Automação",
+     "items": [
+      "Entender que a maioria dos incidentes vem de mudanças",
+      "Implementar implantações progressivas (canary e blue-green) com análise automática",
+      "Usar feature flags e kill switches",
+      "Implementar o rollback rápido e testado",
+      "Definir janelas e regras de congelamento de mudanças",
+      "Revisar as mudanças de configuração como código",
+      "Identificar e medir o toil do serviço",
+      "Automatizar uma tarefa repetitiva (runbooks executáveis ou operadores)",
+      "Conhecer a automação de remediação (auto-remediação)",
+      "Medir as métricas DORA e a taxa de falha de mudanças",
+      "Escrever o processo de mudança do serviço"
+     ]
+    },
+    {
+     "name": "Confiabilidade de Dados, Custos e Cultura",
+     "items": [
+      "Planejar backups, restauração e exercícios de recuperação",
+      "Definir RTO e RPO e testá-los",
+      "Monitorar a replicação e a integridade dos dados",
+      "Entender a confiabilidade de pipelines de dados e de IA (frescor e qualidade)",
+      "Entender FinOps e a relação entre custo e confiabilidade",
+      "Calcular o custo de cada 9 adicional de disponibilidade",
+      "Medir o custo por requisição e por usuário",
+      "Construir uma cultura de confiabilidade na equipe (revisões de design e checklist de produção)",
+      "Escrever o checklist de prontidão para produção (production readiness review)",
+      "Ler 'Release It!' e extrair os padrões de estabilidade",
+      "Fazer uma revisão de prontidão do serviço"
+     ]
+    },
+    {
+     "name": "Projeto Final: Operando um Serviço com SRE",
+     "items": [
+      "Escolher o serviço: API do Cartão 13, 22 ou 33, com banco e cache",
+      "Definir os SLIs e os SLOs e implementar o orçamento de erros",
+      "Instrumentar o serviço com OpenTelemetry (métricas, logs e traces)",
+      "Montar o Prometheus, o Grafana, o Loki e o Tempo com painéis e alertas de burn rate",
+      "Escrever runbooks para os principais alertas",
+      "Executar testes de carga e identificar o ponto de saturação",
+      "Perfilar e otimizar o principal gargalo com flame graphs",
+      "Executar um game day com injeção de falhas e resposta a incidentes",
+      "Escrever o postmortem do incidente simulado",
+      "Executar a revisão de prontidão para produção",
+      "Escrever o relatório final de confiabilidade com custos",
+      "Publicar no GitHub com diagrama e adicionar ao portfólio"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "🔴 FASE 4 | ESPECIALISTA (29–35)",
+   "name": "35 · Teoria da Computação e Compiladores",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão aprofunda a base teórica da Ciência da Computação: linguagens formais, autômatos, computabilidade, complexidade computacional, e a construção de compiladores e interpretadores. Cobre expressões regulares, autômatos finitos, gramáticas livres de contexto, autômatos de pilha, máquinas de Turing, decidibilidade e o problema da parada, as classes P, NP e NP-completo, aproximação e algoritmos randomizados, e depois o pipeline de um compilador: análise léxica, sintática (LL e LR, descida recursiva), análise semântica, sistemas de tipos, representações intermediárias, otimizações, geração de código, LLVM, máquinas virtuais e coleta de lixo. Também introduz a teoria das linguagens de programação (cálculo lambda, semântica, inferência de tipos) e uma visão de verificação formal. A prática é feita implementando um interpretador e um compilador para uma linguagem própria.",
+    "",
+    "**Fase:** 🔴 Especialista · **Pré-requisitos:** Cartões 02 (matemática discreta), 05 (estruturas de dados e algoritmos), 09 (arquitetura e SO) e 06 (POO).",
+    "",
+    "## 🎯 Por que estudar",
+    "- Explica os limites do que computadores podem fazer e por que certos problemas são intratáveis.",
+    "- Compiladores e interpretadores estão por trás de toda linguagem, banco de dados, motor de busca, linter e ferramenta de build.",
+    "- Entender a análise sintática e a semântica melhora o uso de regex, parsers, DSLs e ferramentas de análise de código.",
+    "- É a base de pesquisa e de pós-graduação em Ciência da Computação, e do POSCOMP.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Engenheiros de compiladores e de linguagens trabalham em empresas como Google, Apple, NVIDIA, Meta, JetBrains e Microsoft, e há vagas para infraestrutura de IA (compiladores de ML como XLA, MLIR e Triton).",
+    "- Ferramentas de análise estática, de segurança e de refatoração dependem de parsers e de análise de programas.",
+    "- Criar DSLs e usar tipos avançados é prática comum em backend, dados e infraestrutura.",
+    "- Linguagens e runtimes modernos (Rust, Go, Zig, Kotlin e TypeScript) são frequentemente temas de vagas e de entrevistas de nível sênior.",
+    "- Em IA, conhecimento de complexidade e de otimização apoia a escolha de algoritmos e de arquiteturas.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Projetar autômatos finitos, expressões regulares e gramáticas livres de contexto e provar propriedades.",
+    "- Explicar máquinas de Turing, decidibilidade, o problema da parada e as reduções.",
+    "- Classificar problemas em P, NP, NP-completo e escolher estratégias (aproximação, heurística e parametrização).",
+    "- Implementar um analisador léxico e um analisador sintático (descida recursiva e Pratt).",
+    "- Projetar um sistema de tipos e implementar verificação e inferência de tipos básicas.",
+    "- Construir um interpretador e um compilador para uma linguagem pequena, gerando código para uma VM ou LLVM.",
+    "- Entender otimizações, alocação de registradores e coleta de lixo.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *Introdução à Teoria da Computação*, de Michael Sipser. É a referência principal.",
+    "- *Compiladores: Princípios, Técnicas e Ferramentas* (Livro do Dragão), de Aho, Lam, Sethi e Ullman.",
+    "- *Crafting Interpreters*, de Robert Nystrom (gratuito em craftinginterpreters.com).",
+    "- *Engineering a Compiler*, de Keith Cooper e Linda Torczon.",
+    "- *Types and Programming Languages*, de Benjamin Pierce.",
+    "- *Introdução à Teoria de Autômatos, Linguagens e Computação*, de Hopcroft, Motwani e Ullman.",
+    "- *Computational Complexity: A Modern Approach*, de Arora e Barak.",
+    "- *Writing An Interpreter In Go* e *Writing A Compiler In Go*, de Thorsten Ball.",
+    "- *Structure and Interpretation of Computer Programs* (SICP), de Abelson e Sussman.",
+    "",
+    "**Cursos**",
+    "- MIT 6.045 (Automata, Computability, and Complexity) e MIT 18.404.",
+    "- Stanford CS143 (Compilers) e o curso Compilers, de Alex Aiken (Coursera).",
+    "- Curso de Teoria da Computação e Compiladores da UFMG, da UNICAMP e do IME-USP (material gratuito).",
+    "- Nand2Tetris (parte 2, que constrói um compilador).",
+    "- Cursos do \"Computerphile\" e as séries sobre LLVM.",
+    "",
+    "**Prática**",
+    "- Projeto Lox (Crafting Interpreters), Rosalind e Advent of Code.",
+    "- LLVM Kaleidoscope Tutorial e Compiler Explorer (godbolt.org).",
+    "- \"Build Your Own Lisp\" e interpretadores de Brainfuck e Scheme.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Em teoria, desenhe os autômatos e execute os exemplos à mão. Leitura passiva não funciona.",
+    "- Provas pedem prática: resolva os exercícios de Sipser e aprenda a estrutura das reduções.",
+    "- NP-completo não significa \"impossível\": significa que é provável que não haja algoritmo eficiente geral. Existem aproximações, heurísticas e solucionadores SAT que resolvem muitos casos práticos.",
+    "- Em compiladores, comece pelo menor interpretador funcional (Lox) antes de pensar em otimizações.",
+    "- Escreva muitos testes para o parser e para o interpretador, incluindo erros de sintaxe e mensagens boas.",
+    "- Não use regex para analisar linguagens aninhadas (HTML, JSON ou código). Use um parser.",
+    "- Documente a gramática da sua linguagem e as decisões de design."
+   ],
+   "checklists": [
+    {
+     "name": "Fundamentos Matemáticos da Teoria da Computação",
+     "items": [
+      "Revisar conjuntos, relações, funções e grafos do Cartão 02",
+      "Revisar provas por indução, contradição e construção",
+      "Entender alfabetos, cadeias e linguagens",
+      "Entender operações sobre linguagens (união, concatenação e estrela de Kleene)",
+      "Entender o conceito de cardinalidade e o argumento da diagonalização de Cantor",
+      "Provar que existem mais linguagens do que programas",
+      "Entender o que é um problema de decisão",
+      "Ler o capítulo 0 de Introdução à Teoria da Computação, de Sipser",
+      "Criar o repositório estudos-teoria-computacao",
+      "Montar um caderno de exercícios resolvidos à mão",
+      "Resolver 10 exercícios do capítulo 0 de Sipser"
+     ]
+    },
+    {
+     "name": "Autômatos Finitos e Linguagens Regulares",
+     "items": [
+      "Desenhar autômatos finitos determinísticos (DFA) para linguagens simples",
+      "Entender os autômatos finitos não determinísticos (NFA) e o não determinismo",
+      "Converter um NFA em um DFA (construção de subconjuntos)",
+      "Entender os NFAs com transições epsilon",
+      "Implementar um simulador de DFA e de NFA em Python",
+      "Entender as propriedades de fechamento das linguagens regulares",
+      "Minimizar um DFA (algoritmo de partições)",
+      "Usar os autômatos como base de buscas de texto e de validação",
+      "Resolver 15 exercícios do capítulo 1 de Sipser",
+      "Usar o JFLAP para desenhar e testar autômatos",
+      "Implementar um validador de tokens simples com um DFA"
+     ]
+    },
+    {
+     "name": "Expressões Regulares e Limites das Linguagens Regulares",
+     "items": [
+      "Entender as expressões regulares formais",
+      "Converter uma expressão regular em um NFA (construção de Thompson)",
+      "Converter um DFA em uma expressão regular",
+      "Entender as diferenças entre as regex formais e as regex de bibliotecas (retrovisor e backreferences)",
+      "Entender o backtracking catastrófico e o ReDoS",
+      "Entender e aplicar o lema do bombeamento para linguagens regulares",
+      "Provar que {a^n b^n} não é regular",
+      "Implementar um motor de regex simples com NFA",
+      "Resolver os exercícios restantes do capítulo 1 de Sipser",
+      "Comparar o desempenho de um motor com backtracking e outro com autômato (RE2)",
+      "Escrever as armadilhas do uso de regex em produção"
+     ]
+    },
+    {
+     "name": "Gramáticas Livres de Contexto e Autômatos de Pilha",
+     "items": [
+      "Entender as gramáticas livres de contexto (GLC), as derivações e as árvores de análise",
+      "Entender a ambiguidade e como removê-la",
+      "Escrever GLCs para expressões aritméticas e linguagens aninhadas",
+      "Entender as formas normais de Chomsky e de Greibach",
+      "Entender os autômatos de pilha (PDA) e o seu poder",
+      "Converter uma GLC em um PDA",
+      "Entender o lema do bombeamento para linguagens livres de contexto",
+      "Entender o algoritmo CYK",
+      "Implementar o CYK em Python",
+      "Resolver 15 exercícios do capítulo 2 de Sipser",
+      "Escrever a GLC de uma linguagem de expressões e de comandos simples"
+     ]
+    },
+    {
+     "name": "Máquinas de Turing e Computabilidade",
+     "items": [
+      "Entender a máquina de Turing, suas variantes e a tese de Church-Turing",
+      "Projetar máquinas de Turing para linguagens simples",
+      "Implementar um simulador de máquina de Turing",
+      "Entender as máquinas de Turing universais e a ideia do computador de programa armazenado",
+      "Entender a diferença entre linguagens decidíveis e reconhecíveis",
+      "Entender a hierarquia de Chomsky",
+      "Entender o cálculo lambda como modelo alternativo",
+      "Comparar os modelos de computação (Turing, lambda e funções recursivas)",
+      "Resolver os exercícios do capítulo 3 de Sipser",
+      "Programar um interpretador de Brainfuck e explicar por que é Turing-completo",
+      "Escrever um resumo da tese de Church-Turing"
+     ]
+    },
+    {
+     "name": "Decidibilidade e Indecidibilidade",
+     "items": [
+      "Entender o problema da parada e sua prova por diagonalização",
+      "Entender o conceito de redução entre problemas",
+      "Usar reduções para provar a indecidibilidade",
+      "Estudar o Teorema de Rice e suas consequências",
+      "Entender por que a análise estática perfeita é impossível",
+      "Entender o problema de correspondência de Post",
+      "Entender os teoremas de incompletude de Gödel de forma conceitual",
+      "Entender o conceito de Kolmogorov e a compressão incompreensível",
+      "Resolver os exercícios dos capítulos 4 e 5 de Sipser",
+      "Discutir as implicações práticas: verificadores, antivírus e análise de programas",
+      "Escrever um texto explicando o problema da parada para não especialistas"
+     ]
+    },
+    {
+     "name": "Complexidade de Tempo: P, NP e NP-Completo",
+     "items": [
+      "Revisar a notação assintótica do Cartão 05",
+      "Entender a classe P e os problemas tratáveis",
+      "Entender a classe NP e a verificação em tempo polinomial",
+      "Entender o problema P versus NP e o seu significado",
+      "Entender as reduções em tempo polinomial",
+      "Entender NP-completude e o teorema de Cook-Levin",
+      "Provar a NP-completude de problemas por redução (3-SAT, clique, cobertura de vértices e subconjunto)",
+      "Reconhecer problemas NP-completos clássicos (caixeiro-viajante, mochila e coloração de grafos)",
+      "Resolver os exercícios do capítulo 7 de Sipser",
+      "Estudar a classe NP-difícil e a classe co-NP",
+      "Escrever uma lista dos problemas NP-completos que aparecem no seu dia a dia profissional"
+     ]
+    },
+    {
+     "name": "Lidando com Problemas Difíceis na Prática",
+     "items": [
+      "Entender algoritmos de aproximação e razões de aproximação",
+      "Implementar uma aproximação 2 para a cobertura de vértices",
+      "Entender a heurística do caixeiro-viajante (vizinho mais próximo e 2-opt)",
+      "Entender os algoritmos randomizados (Las Vegas e Monte Carlo)",
+      "Entender a complexidade parametrizada (FPT)",
+      "Usar solucionadores SAT e SMT (Z3) para resolver problemas reais",
+      "Modelar um problema de escalonamento com o OR-Tools",
+      "Entender as meta-heurísticas (recozimento simulado e algoritmos genéticos)",
+      "Entender a programação inteira e linear de forma introdutória",
+      "Resolver um sudoku e um problema de alocação com o Z3 ou o OR-Tools",
+      "Escrever um guia de decisão para problemas NP-difíceis"
+     ]
+    },
+    {
+     "name": "Complexidade de Espaço e Outras Classes",
+     "items": [
+      "Entender a complexidade de espaço e as classes L, NL, PSPACE e EXPTIME",
+      "Entender o teorema de Savitch",
+      "Entender a hierarquia de tempo e de espaço",
+      "Entender a classe BPP e a aleatoriedade em algoritmos",
+      "Entender a criptografia e as funções de mão única do ponto de vista da complexidade",
+      "Entender as provas interativas e de conhecimento zero de forma introdutória",
+      "Conhecer a computação quântica e a classe BQP de forma conceitual",
+      "Ler sobre o problema P versus NP e suas tentativas de solução",
+      "Resolver os exercícios dos capítulos 8 e 10 de Sipser",
+      "Estudar o 'Complexity Zoo' para ver o mapa das classes",
+      "Escrever um mapa visual das classes de complexidade"
+     ]
+    },
+    {
+     "name": "Introdução a Compiladores e Análise Léxica",
+     "items": [
+      "Entender as fases de um compilador e a diferença para interpretadores",
+      "Entender tokens, lexemas e padrões",
+      "Projetar os tokens de uma linguagem pequena (a sua linguagem)",
+      "Implementar um analisador léxico (lexer) manualmente",
+      "Tratar números, strings, comentários e espaços em branco",
+      "Reportar erros léxicos com linha e coluna",
+      "Entender como geradores de lexers (Lex e Flex) usam autômatos",
+      "Ler os primeiros capítulos de Crafting Interpreters",
+      "Escrever testes para o lexer com casos de borda",
+      "Escrever a especificação da sua linguagem (sintaxe e exemplos)",
+      "Criar o repositório do projeto da linguagem"
+     ]
+    },
+    {
+     "name": "Análise Sintática: Descida Recursiva e Pratt",
+     "items": [
+      "Entender a análise descendente e ascendente",
+      "Escrever a gramática da linguagem e eliminar a recursão à esquerda",
+      "Implementar um analisador de descida recursiva",
+      "Construir uma árvore sintática abstrata (AST)",
+      "Entender a precedência e a associatividade dos operadores",
+      "Implementar o parser de Pratt para expressões",
+      "Implementar a recuperação de erros e mensagens úteis",
+      "Imprimir e visualizar a AST",
+      "Escrever testes para o parser, incluindo erros de sintaxe",
+      "Ler os capítulos de parsing de Crafting Interpreters",
+      "Estender a linguagem com comandos, blocos e funções"
+     ]
+    },
+    {
+     "name": "Análise Sintática: LL, LR e Geradores de Parsers",
+     "items": [
+      "Calcular os conjuntos FIRST e FOLLOW",
+      "Construir a tabela de um parser LL(1)",
+      "Entender os conflitos e como resolvê-los",
+      "Entender o parsing LR, LALR e a construção de itens",
+      "Entender o parsing por precedência de operadores",
+      "Usar um gerador de parsers (ANTLR, Lark, PLY ou tree-sitter)",
+      "Reimplementar a gramática com um gerador e comparar com o parser manual",
+      "Entender o parsing PEG e as combinadoras de parsers",
+      "Entender o tree-sitter e o parsing incremental em editores",
+      "Conhecer o parsing de linguagens reais (o parser do Python e o do Go)",
+      "Escrever um comparativo dos métodos de parsing"
+     ]
+    },
+    {
+     "name": "Análise Semântica, Escopos e Sistemas de Tipos",
+     "items": [
+      "Entender tabelas de símbolos e escopos léxicos",
+      "Implementar a resolução de variáveis e a detecção de erros semânticos",
+      "Entender tipagem estática e dinâmica, forte e fraca",
+      "Implementar um verificador de tipos para a linguagem",
+      "Entender os tipos de dados algébricos (soma e produto) e o pattern matching",
+      "Entender o polimorfismo paramétrico, o de subtipos e o ad hoc",
+      "Entender a inferência de tipos de Hindley-Milner e o algoritmo W",
+      "Implementar a inferência de tipos simples",
+      "Entender o tipo nulo e os tipos opcionais",
+      "Ler partes de Types and Programming Languages (capítulos 1 a 9)",
+      "Adicionar tipos à linguagem do projeto e produzir bons erros de tipo"
+     ]
+    },
+    {
+     "name": "Interpretadores, Semântica e Cálculo Lambda",
+     "items": [
+      "Entender o cálculo lambda: abstração, aplicação e redução beta",
+      "Implementar um interpretador de cálculo lambda",
+      "Entender a codificação de Church de números e de booleanos",
+      "Entender os combinadores de ponto fixo e a recursão",
+      "Entender a semântica operacional (pequenos e grandes passos)",
+      "Entender ambientes, fechamentos (closures) e escopo léxico",
+      "Implementar um interpretador de AST (tree-walking) para a linguagem",
+      "Implementar funções, closures, classes ou registros",
+      "Ler os capítulos de avaliação de Crafting Interpreters e a parte 1 de SICP",
+      "Implementar um REPL com bom tratamento de erros",
+      "Escrever testes de conformidade da linguagem"
+     ]
+    },
+    {
+     "name": "Máquinas Virtuais e Bytecode",
+     "items": [
+      "Entender as máquinas virtuais de pilha e de registradores",
+      "Projetar um conjunto de instruções de bytecode",
+      "Implementar um compilador de AST para bytecode",
+      "Implementar a máquina virtual de pilha",
+      "Implementar as chamadas de função e os quadros de pilha",
+      "Implementar os closures e as variáveis capturadas (upvalues)",
+      "Entender as VMs reais: a JVM, o CPython, a BEAM e o V8",
+      "Entender a compilação JIT e a especialização",
+      "Ler a parte 3 de Crafting Interpreters (clox)",
+      "Medir o desempenho do interpretador de AST e o da VM",
+      "Comparar os resultados e escrever uma análise"
+     ]
+    },
+    {
+     "name": "Coleta de Lixo e Gerenciamento de Memória",
+     "items": [
+      "Entender a alocação de memória: pilha, heap e regiões",
+      "Entender a contagem de referências e seus problemas (ciclos)",
+      "Entender o mark-and-sweep e o algoritmo tricolor",
+      "Entender o mark-and-compact e a coleta por cópia (semi-espaços)",
+      "Entender a coleta geracional e as barreiras de escrita",
+      "Entender os coletores concorrentes e de baixa pausa (ZGC e G1)",
+      "Comparar com o modelo de propriedade de Rust e o ARC do Swift",
+      "Implementar um coletor mark-and-sweep na VM do projeto",
+      "Testar com programas que alocam muito e com ciclos",
+      "Medir as pausas e o consumo de memória",
+      "Escrever uma comparação das estratégias de gerenciamento de memória"
+     ]
+    },
+    {
+     "name": "Representações Intermediárias e Otimização",
+     "items": [
+      "Entender as representações intermediárias (IR): AST, três endereços e SSA",
+      "Construir o grafo de fluxo de controle (CFG)",
+      "Entender a forma SSA e as funções phi",
+      "Aplicar a análise de fluxo de dados (variáveis vivas e definições alcançáveis)",
+      "Implementar a propagação de constantes e a eliminação de código morto",
+      "Implementar a eliminação de subexpressões comuns",
+      "Entender otimizações de laços (invariantes e desenrolamento)",
+      "Entender a inline de funções",
+      "Observar as otimizações de compiladores reais com o Compiler Explorer",
+      "Implementar duas otimizações sobre a IR do projeto",
+      "Medir o efeito das otimizações com benchmarks"
+     ]
+    },
+    {
+     "name": "Geração de Código, LLVM e Alvos Reais",
+     "items": [
+      "Entender a geração de código e a seleção de instruções",
+      "Entender a alocação de registradores (coloração de grafos e linear scan)",
+      "Entender as convenções de chamada e o ABI",
+      "Fazer o tutorial Kaleidoscope do LLVM",
+      "Gerar LLVM IR para a linguagem do projeto",
+      "Compilar a IR para código nativo e executar",
+      "Usar as otimizações do LLVM (opt) e observar o efeito",
+      "Conhecer o MLIR, o Cranelift e o WebAssembly como alvos",
+      "Gerar WebAssembly a partir da linguagem e rodar no navegador",
+      "Conhecer os compiladores de ML (XLA, TVM e Triton) e o papel do MLIR",
+      "Escrever um guia comparando os alvos de geração de código"
+     ]
+    },
+    {
+     "name": "Projeto Final: Uma Linguagem de Programação Completa",
+     "items": [
+      "Definir o design da linguagem: público, sintaxe, tipos e recursos",
+      "Escrever a gramática formal e a especificação",
+      "Implementar o lexer e o parser com erros de qualidade",
+      "Implementar o verificador de tipos (com inferência básica)",
+      "Implementar o interpretador de AST e depois a VM com bytecode",
+      "Implementar a coleta de lixo",
+      "Implementar uma biblioteca padrão pequena (E/S, strings, listas e mapas)",
+      "Implementar duas otimizações e, opcionalmente, um backend LLVM ou WebAssembly",
+      "Escrever uma suíte de testes de conformidade e de erros",
+      "Criar um REPL, um formatador ou o suporte básico no VS Code (tree-sitter ou LSP)",
+      "Escrever a documentação, o tutorial e o artigo sobre as decisões de design",
+      "Publicar no GitHub e adicionar ao portfólio"
+     ]
+    }
+   ]
+  }
+ ]
+}

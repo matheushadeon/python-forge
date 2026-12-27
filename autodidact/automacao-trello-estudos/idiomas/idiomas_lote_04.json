@@ -1,0 +1,1239 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "ENGLISH",
+   "name": "EN 11 · Módulo: Writing (Escrita)",
+   "desc": [
+    "## 📌 Resumo",
+    "Este módulo transversal treina a escrita em inglês do A1 ao C2, de frases e formulários a ensaios, relatórios, artigos e documentação técnica. Combina escrita regular (diário e textos curtos), estrutura de parágrafos e de textos longos, coesão, registro e tom, ortografia e pontuação, escrita acadêmica, profissional, técnica e online, revisão e edição, e preparação para a parte escrita de exames. Cada faixa de nível propõe gêneros de texto adequados e um ciclo de escrever, receber feedback, reescrever e registrar os erros recorrentes.",
+    "",
+    "**Tipo:** módulo de habilidade · **Quando estudar:** do A1 ao C2, em paralelo aos cartões de nível · **Pré-requisitos:** nenhum.",
+    "",
+    "## 🎯 Por que estudar",
+    "- A escrita força a precisão: você descobre o que não sabe e fixa gramática e vocabulário.",
+    "- É a habilidade mais visível no trabalho: e-mails, relatórios, mensagens, documentação e publicações.",
+    "- Escrever bem em inglês abre portas em carreiras globais, no meio acadêmico e em comunidades técnicas.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Trabalho remoto e assíncrono aumentou o peso da escrita clara em inglês (Slack, e-mail, issues, pull requests e documentos).",
+    "- IELTS, TOEFL e Cambridge têm provas escritas com peso próprio, e é onde muitos candidatos perdem pontos.",
+    "- Ferramentas de IA ajudam a revisar, mas quem escreve com autonomia identifica e corrige o que a ferramenta erra ou distorce.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Escrever frases, mensagens e formulários corretos (A1 e A2).",
+    "- Escrever e-mails, relatos e textos de opinião coerentes (B1).",
+    "- Escrever ensaios, relatórios e propostas bem estruturados (B2).",
+    "- Escrever artigos e documentos profissionais com estilo e precisão (C1 e C2).",
+    "- Adaptar registro e tom ao leitor e ao objetivo.",
+    "- Revisar e editar o próprio texto e o de terceiros.",
+    "- Escrever documentação técnica, commits e pull requests claros.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros e guias de estilo**",
+    "- *The Elements of Style*, de Strunk e White.",
+    "- *On Writing Well*, de William Zinsser.",
+    "- *Style: Lessons in Clarity and Grace*, de Joseph Williams e Joseph Bizup.",
+    "- *The Sense of Style*, de Steven Pinker.",
+    "- *Oxford Guide to Plain English*, de Martin Cutts.",
+    "- *Practical English Usage*, de Michael Swan e *English Grammar in Use*, de Raymond Murphy (Cambridge).",
+    "",
+    "**Recursos gratuitos**",
+    "- Purdue OWL (owl.purdue.edu): guia de escrita, citação e gramática.",
+    "- Academic Phrasebank (Universidade de Manchester).",
+    "- British Council LearnEnglish: Writing (A1 a C1).",
+    "- Google Developer Documentation Style Guide e Microsoft Writing Style Guide.",
+    "- Write the Docs e o guia Conventional Commits.",
+    "- IELTS Writing: descritores públicos de bandas (ielts.org) e amostras Cambridge.",
+    "",
+    "**Prática e feedback**",
+    "- Tutores de escrita (italki e Preply), Journaly e HiNative (correção por nativos).",
+    "- LanguageTool, Grammarly e Hemingway Editor como apoio, não como substituto.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Escreva um pouco todos os dias. 10 minutos diários rendem mais que um texto longo por mês.",
+    "- Planeje antes de escrever (5 minutos) e revise depois com checklist.",
+    "- Reescreva o texto depois da correção. Só ler a correção não fixa o aprendizado.",
+    "- Não traduza literalmente do português: as estruturas de frase e as preposições costumam ser diferentes.",
+    "- Use ferramentas de IA para explicar erros, não para escrever por você. O objetivo é aprender.",
+    "- Guarde seus textos e compare versões ao longo dos meses para ver o progresso."
+   ],
+   "checklists": [
+    {
+     "name": "Fundamentos: Processo de Escrita e Diagnóstico",
+     "items": [
+      "Entender as etapas do processo de escrita (planejar, rascunhar, revisar e editar)",
+      "Entender a diferença entre fluência, precisão e complexidade na escrita",
+      "Escrever um texto de 100 palavras sobre você e guardar como linha de base",
+      "Pedir uma avaliação do texto de um tutor ou de um falante nativo",
+      "Fazer um teste de escrita (simulado Cambridge ou IELTS) como linha de base",
+      "Listar os 10 erros mais frequentes do seu texto de linha de base",
+      "Definir a meta de escrita por nível (textos por semana e extensão)",
+      "Montar a rotina: 10 minutos diários e 1 texto mais longo por semana",
+      "Criar a pasta 'Writing' com subpastas por nível e por data",
+      "Criar a planilha de textos escritos, palavras e feedback recebido",
+      "Definir um dia semanal para revisar os erros"
+     ]
+    },
+    {
+     "name": "Ferramentas, Rotina e Feedback",
+     "items": [
+      "Escolher um aplicativo de anotações para o diário em inglês",
+      "Instalar o LanguageTool e testar com um texto próprio",
+      "Criar uma conta no Journaly ou no HiNative para correção por nativos",
+      "Combinar com um tutor uma correção de texto por semana",
+      "Aprender a usar uma IA como revisora (pedir explicação do erro, não só a versão corrigida)",
+      "Configurar o corretor ortográfico do teclado para inglês",
+      "Aprender a usar o Cambridge Dictionary e o Oxford Collocations para checar o uso",
+      "Criar o caderno de erros escritos (erro, correção e regra)",
+      "Escolher o guia de estilo principal (Purdue OWL ou Williams)",
+      "Definir o fluxo: escrever, receber correção, reescrever e registrar",
+      "Registrar o fluxo na planilha"
+     ]
+    },
+    {
+     "name": "A1: Frases Simples e Dados Pessoais",
+     "items": [
+      "Escrever 20 frases com o verbo to be sobre você e sua família",
+      "Escrever 20 frases no presente simples sobre sua rotina",
+      "Escrever o seu nome, endereço, telefone e e-mail em inglês corretamente",
+      "Escrever os números, as datas e as horas por extenso",
+      "Escrever uma lista de compras com 20 itens e quantidades",
+      "Escrever uma apresentação pessoal de 40 palavras",
+      "Usar maiúsculas, ponto final e ponto de interrogação corretamente",
+      "Copiar e ditar 10 frases e conferir a ortografia",
+      "Escrever 10 descrições de imagens com 2 frases cada",
+      "Reescrever os textos depois da correção",
+      "Guardar os textos em 'Writing A1'"
+     ]
+    },
+    {
+     "name": "A1: Mensagens e Formulários",
+     "items": [
+      "Preencher 5 formulários em inglês (hotel, cadastro, aeroporto e matrícula)",
+      "Escrever 10 mensagens de texto de 15 a 20 palavras",
+      "Escrever 5 cartões de felicitações (aniversário e agradecimento)",
+      "Escrever 3 e-mails curtos de apresentação de 30 a 40 palavras",
+      "Escrever 5 bilhetes e recados de 20 palavras",
+      "Escrever o perfil para um aplicativo de intercâmbio em 5 frases",
+      "Aprender 20 abreviações comuns de mensagens (thx, pls, asap)",
+      "Revisar cada texto com o checklist A1 (sujeito, verbo e pontuação)",
+      "Reescrever os textos depois da correção",
+      "Guardar os textos em 'Writing A1'",
+      "Registrar os erros novos no caderno de erros"
+     ]
+    },
+    {
+     "name": "A2: E-mails, Cartões e Mensagens",
+     "items": [
+      "Escrever 5 e-mails informais de 60 a 80 palavras (convite, agradecimento e relato)",
+      "Escrever 3 e-mails formais curtos (reserva, pedido de informação e reclamação)",
+      "Escrever 3 cartões-postais de 40 palavras",
+      "Escrever 5 mensagens de resposta a um convite",
+      "Estudar a estrutura de um e-mail (saudação, corpo e despedida)",
+      "Aprender 20 fórmulas de abertura e de fechamento",
+      "Usar and, but, because e so em todos os textos",
+      "Revisar cada texto com o checklist A2",
+      "Reescrever os textos depois da correção",
+      "Guardar os textos em 'Writing A2'",
+      "Registrar os erros novos no caderno de erros"
+     ]
+    },
+    {
+     "name": "A2: Descrições e Narrativas Curtas",
+     "items": [
+      "Escrever 3 descrições de pessoas de 60 a 80 palavras",
+      "Escrever 3 descrições de lugares de 60 a 80 palavras",
+      "Escrever 3 narrativas no passado de 80 palavras",
+      "Escrever 3 relatos de fim de semana ou de viagem de 80 palavras",
+      "Escrever 3 textos sobre planos futuros de 60 a 80 palavras",
+      "Usar conectores de sequência (first, then, after that, finally)",
+      "Usar adjetivos variados e evitar repetir 'nice' e 'good'",
+      "Revisar cada texto com o checklist A2",
+      "Reescrever os textos depois da correção",
+      "Guardar os textos em 'Writing A2'",
+      "Registrar os erros novos no caderno de erros"
+     ]
+    },
+    {
+     "name": "B1: E-mails e Cartas Semiformais",
+     "items": [
+      "Escrever 5 e-mails formais de 100 a 140 palavras (pedido, reclamação e candidatura)",
+      "Escrever 3 cartas de apresentação de 120 palavras",
+      "Escrever 3 e-mails de agradecimento e de acompanhamento (follow-up)",
+      "Escrever 3 cartas de reclamação com tom educado e firme",
+      "Aprender 30 expressões formais e semiformais",
+      "Praticar pedir, recusar, oferecer e sugerir com educação",
+      "Estudar a diferença entre e-mail formal, semiformal e informal",
+      "Revisar cada texto com o checklist B1",
+      "Reescrever os textos depois da correção",
+      "Guardar os textos em 'Writing B1'",
+      "Registrar os erros novos no caderno de erros"
+     ]
+    },
+    {
+     "name": "B1: Relatos, Resenhas e Textos de Opinião",
+     "items": [
+      "Escrever 4 relatos de experiência de 120 a 150 palavras",
+      "Escrever 3 resenhas de filme, livro ou aplicativo de 120 a 150 palavras",
+      "Escrever 3 textos de opinião de 130 a 160 palavras",
+      "Escrever 2 histórias de 150 palavras com início, meio e fim",
+      "Estudar a estrutura de parágrafo (ideia principal, desenvolvimento e exemplo)",
+      "Usar conectores de contraste e de causa (however, although, because of)",
+      "Praticar a justificativa de opiniões com razão e exemplo",
+      "Revisar cada texto com o checklist B1",
+      "Reescrever os textos depois da correção",
+      "Guardar os textos em 'Writing B1'",
+      "Registrar os erros novos no caderno de erros"
+     ]
+    },
+    {
+     "name": "B2: Ensaios de Opinião e de Prós e Contras",
+     "items": [
+      "Estudar a estrutura de um ensaio (introdução, desenvolvimento e conclusão)",
+      "Escrever 4 ensaios de opinião de 180 a 220 palavras",
+      "Escrever 3 ensaios de prós e contras de 180 a 220 palavras",
+      "Treinar a tese e a frase de abertura de cada parágrafo",
+      "Treinar a conclusão que retoma a tese sem repeti-la",
+      "Usar conectores avançados (nevertheless, consequently, in contrast)",
+      "Planejar cada ensaio em 5 minutos com um esboço",
+      "Revisar cada texto com o checklist B2",
+      "Reescrever os textos depois da correção",
+      "Guardar os textos em 'Writing B2'",
+      "Registrar os erros novos no caderno de erros"
+     ]
+    },
+    {
+     "name": "B2: Relatórios, Propostas e Resenhas Formais",
+     "items": [
+      "Estudar a estrutura de um relatório (título, introdução, seções e recomendações)",
+      "Escrever 3 relatórios de 180 a 220 palavras",
+      "Estudar a estrutura de uma proposta",
+      "Escrever 3 propostas de 180 a 220 palavras",
+      "Escrever 2 resenhas formais de 180 palavras",
+      "Escrever 3 cartas formais de 150 a 180 palavras",
+      "Treinar títulos, subtítulos e listas em textos formais",
+      "Treinar o uso de linguagem impessoal e passiva",
+      "Revisar cada texto com o checklist B2",
+      "Reescrever os textos depois da correção",
+      "Guardar os textos em 'Writing B2'"
+     ]
+    },
+    {
+     "name": "C1: Artigos e Ensaios Avançados",
+     "items": [
+      "Escrever 4 ensaios argumentativos de 250 a 300 palavras",
+      "Escrever 3 artigos de opinião de 300 palavras",
+      "Escrever 2 textos de discussão sobre temas controversos de 300 palavras",
+      "Escrever 2 resenhas críticas de 250 a 300 palavras",
+      "Estudar a argumentação com refutação (counterargument e rebuttal)",
+      "Estudar a progressão temática e a coesão entre parágrafos",
+      "Usar hedging e boosters na argumentação",
+      "Treinar o planejamento e a revisão em 40 minutos",
+      "Revisar cada texto com o checklist C1",
+      "Reescrever os textos depois da correção",
+      "Publicar 2 textos em um blog ou plataforma"
+     ]
+    },
+    {
+     "name": "C1: Escrita Profissional e Executiva",
+     "items": [
+      "Escrever 3 resumos executivos de 250 a 300 palavras",
+      "Escrever 3 relatórios gerenciais de 300 palavras",
+      "Escrever 3 propostas comerciais de 300 a 400 palavras",
+      "Escrever 5 e-mails de nível executivo (decisões, riscos e pedidos)",
+      "Escrever 3 comunicados internos e externos",
+      "Escrever 3 cartas formais difíceis (demissão, recusa e recomendação)",
+      "Escrever o seu currículo e a carta de apresentação em nível avançado",
+      "Estudar a escrita persuasiva (problema, solução e chamada para ação)",
+      "Receber feedback de um profissional de comunicação",
+      "Reescrever os textos depois do feedback",
+      "Guardar os textos em 'Writing C1 Profissional'"
+     ]
+    },
+    {
+     "name": "C2: Estilo, Voz e Escrita Criativa",
+     "items": [
+      "Ler 'Style: Lessons in Clarity and Grace' e aplicar em 5 textos",
+      "Escrever 3 contos de 500 palavras",
+      "Escrever 5 cenas com diálogos naturais",
+      "Escrever 5 descrições sensoriais de 150 palavras",
+      "Escrever 2 crônicas ou ensaios pessoais de 600 palavras",
+      "Praticar variação de ritmo, extensão de frases e figuras de linguagem",
+      "Imitar o estilo de 3 autores admirados em parágrafos curtos",
+      "Escrever com voz própria e identificar as suas marcas de estilo",
+      "Participar de um grupo de escrita criativa em inglês",
+      "Receber feedback de 3 leitores nativos",
+      "Publicar 2 textos criativos em plataformas em inglês"
+     ]
+    },
+    {
+     "name": "Ortografia, Pontuação e Mecânica",
+     "items": [
+      "Estudar as regras de ortografia (ie/ei, dobrar consoante e plurais)",
+      "Estudar as diferenças entre a ortografia britânica e a americana",
+      "Estudar o uso de vírgulas, pontos e ponto e vírgula",
+      "Estudar o uso de dois pontos, travessões, hífens e parênteses",
+      "Estudar o uso do apóstrofo (possessivo e contrações)",
+      "Estudar o uso de maiúsculas e de numerais",
+      "Estudar as aspas, as citações e a pontuação dentro e fora delas",
+      "Fazer 40 exercícios de pontuação e conferir",
+      "Corrigir 10 textos sem pontuação",
+      "Escolher a variedade de ortografia (britânica ou americana) e ser consistente",
+      "Criar 40 cartões de palavras de ortografia difícil"
+     ]
+    },
+    {
+     "name": "Parágrafos e Estrutura de Texto",
+     "items": [
+      "Estudar a estrutura de parágrafo (frase-tópico, apoio e fechamento)",
+      "Estudar a unidade e a coerência dentro de um parágrafo",
+      "Estudar a progressão de ideias e de transições entre parágrafos",
+      "Estudar os padrões de organização (cronologia, causa e efeito, comparação e problema-solução)",
+      "Praticar a elaboração de esboços (outlines) antes de escrever",
+      "Praticar a reorganização de parágrafos embaralhados (10 exercícios)",
+      "Reescrever 5 textos longos para ter parágrafos de uma ideia cada",
+      "Analisar a estrutura de 5 textos de bons autores",
+      "Escrever 5 textos com 4 a 5 parágrafos bem encadeados",
+      "Receber feedback sobre a estrutura",
+      "Registrar os padrões que mais usa e os que evita"
+     ]
+    },
+    {
+     "name": "Coesão e Conectores",
+     "items": [
+      "Listar os 40 conectores mais úteis por função (adição, contraste, causa, resultado e exemplo)",
+      "Estudar a posição dos conectores na frase e a pontuação",
+      "Estudar os conectores formais e informais equivalentes",
+      "Estudar a referência (this, that, such) e a substituição para evitar repetições",
+      "Estudar a elipse e o paralelismo",
+      "Reescrever 5 textos com frases soltas usando conectores corretos",
+      "Cortar conectores em excesso em 3 textos",
+      "Analisar a coesão em 3 artigos de jornal",
+      "Criar 40 cartões de conectores com exemplos",
+      "Fazer 30 exercícios e conferir",
+      "Receber feedback sobre a coesão"
+     ]
+    },
+    {
+     "name": "Registro, Tom e Público",
+     "items": [
+      "Estudar a diferença entre registro formal, neutro e informal",
+      "Estudar o tom (assertivo, neutro, conciliador e entusiasmado)",
+      "Estudar a escolha de palavras para cada público",
+      "Reescrever 5 textos em registros diferentes",
+      "Estudar a escrita inclusiva e neutra",
+      "Estudar a escrita diplomática em críticas e em más notícias",
+      "Reescrever 5 mensagens duras em versões diplomáticas",
+      "Analisar 5 e-mails e identificar o tom",
+      "Receber feedback sobre o tom de um tutor",
+      "Criar 30 cartões de expressões por registro",
+      "Registrar os erros de registro mais comuns"
+     ]
+    },
+    {
+     "name": "Escrita Acadêmica, Citações e Integridade",
+     "items": [
+      "Estudar a estrutura de um artigo acadêmico (IMRaD)",
+      "Estudar os padrões de citação (APA, MLA e Chicago)",
+      "Estudar a diferença entre paráfrase, resumo e citação direta",
+      "Estudar o que é plágio e como evitá-lo",
+      "Usar o Academic Phrasebank para escrever 5 parágrafos acadêmicos",
+      "Escrever um abstract de 200 palavras",
+      "Escrever uma introdução de 500 palavras com lacuna de pesquisa",
+      "Escrever uma revisão crítica de um artigo de 600 palavras",
+      "Escrever uma carta de motivação e uma proposta de pesquisa",
+      "Usar um gerenciador de referências (Zotero ou Mendeley)",
+      "Receber feedback de um acadêmico ou do Writing Centre de uma universidade"
+     ]
+    },
+    {
+     "name": "Escrita Técnica: Documentação, README, Commits e Pull Requests",
+     "items": [
+      "Ler o Google Developer Documentation Style Guide",
+      "Escrever um README completo para um projeto (problema, instalação, uso e contribuição)",
+      "Escrever 10 mensagens de commit seguindo o Conventional Commits",
+      "Escrever 5 descrições de pull request claras (o quê, por quê e como testar)",
+      "Escrever 3 issues com descrição, passos para reproduzir e resultado esperado",
+      "Escrever 2 ADRs (registros de decisão de arquitetura) em inglês",
+      "Escrever um tutorial de 600 palavras para iniciantes",
+      "Escrever comentários de código claros e úteis",
+      "Escrever 5 mensagens de Slack ou de e-mail técnicas",
+      "Revisar um README de código aberto e propor melhorias",
+      "Contribuir com uma correção de documentação em um projeto de código aberto"
+     ]
+    },
+    {
+     "name": "Escrita Online: Posts, LinkedIn e Blog",
+     "items": [
+      "Escrever o seu perfil do LinkedIn em inglês (título, sobre e experiências)",
+      "Escrever 10 posts de LinkedIn de 80 a 150 palavras",
+      "Escrever 3 artigos de blog de 500 a 800 palavras",
+      "Escrever 10 comentários em publicações da sua área",
+      "Escrever 5 respostas em um fórum técnico (Stack Overflow ou Reddit)",
+      "Estudar o storytelling e os ganchos de abertura",
+      "Estudar o SEO básico para títulos e descrições",
+      "Publicar o seu primeiro artigo em uma plataforma (Dev.to ou Medium)",
+      "Responder a comentários em inglês",
+      "Analisar as métricas e o feedback dos textos publicados",
+      "Criar um calendário editorial de 12 semanas"
+     ]
+    },
+    {
+     "name": "Revisão, Edição e Feedback",
+     "items": [
+      "Estudar os níveis de revisão (conteúdo, estrutura, estilo e correção)",
+      "Criar o checklist pessoal de revisão com os 20 erros mais frequentes",
+      "Revisar 5 textos depois de 24 horas de pausa",
+      "Ler os textos em voz alta para checar o ritmo e a naturalidade",
+      "Cortar 20% do texto sem perder o sentido em 3 textos",
+      "Usar o LanguageTool e uma IA para identificar erros e conferir as explicações",
+      "Revisar 3 textos de colegas e justificar as mudanças",
+      "Receber feedback de um tutor e classificar os erros por tipo",
+      "Comparar a primeira e a última versão de 5 textos",
+      "Atualizar o checklist de revisão a cada mês",
+      "Medir a queda de erros por 100 palavras"
+     ]
+    },
+    {
+     "name": "Writing para Exames",
+     "items": [
+      "Conhecer o formato de writing do IELTS, do TOEFL iBT e do Cambridge",
+      "Estudar os descritores públicos de nota (tarefa, coesão, vocabulário e gramática)",
+      "Fazer um simulado de writing e registrar a nota",
+      "Treinar a descrição de gráficos e tabelas (IELTS Task 1)",
+      "Treinar o ensaio argumentativo em 40 minutos",
+      "Treinar a gestão do tempo e o planejamento de 5 minutos",
+      "Treinar a contagem de palavras sem ultrapassar nem ficar abaixo",
+      "Fazer 5 simulados completos",
+      "Analisar os erros por critério de avaliação",
+      "Reforçar os critérios mais fracos",
+      "Fazer um simulado final e comparar com o inicial"
+     ]
+    },
+    {
+     "name": "Portfólio de Escrita e Checkpoint",
+     "items": [
+      "Reescrever o texto da linha de base e comparar",
+      "Calcular o total de palavras escritas no período",
+      "Contar os erros por 100 palavras e comparar com a linha de base",
+      "Escrever um texto novo no nível-alvo em condições de prova",
+      "Pedir uma avaliação de um profissional",
+      "Escolher os 5 melhores textos para o portfólio",
+      "Publicar o portfólio em um blog ou em um repositório",
+      "Identificar as 3 maiores dificuldades atuais",
+      "Planejar as próximas 8 semanas de escrita",
+      "Registrar as conquistas na planilha",
+      "Definir a meta de escrita do próximo nível"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "ENGLISH",
+   "name": "EN 12 · Módulo: Vocabulário e Memorização",
+   "desc": [
+    "## 📌 Resumo",
+    "Este módulo transversal constrói o vocabulário do inglês de forma sistemática e sustentável, do A1 ao C2. Combina princípios científicos de aquisição de vocabulário (frequência, cobertura, o que significa 'conhecer' uma palavra), metas por nível, repetição espaçada com Anki, criação de cartões eficientes (frase, áudio, imagem e cloze), sentence mining, listas de frequência (NGSL, Oxford 3000 e 5000 e Academic Word List), colocações, phrasal verbs, idioms, chunks, morfologia, falsos cognatos, palavras confusas, vocabulário temático e profissional, gírias, ativação do vocabulário na fala e na escrita, e técnicas de memória.",
+    "",
+    "**Tipo:** módulo de habilidade · **Quando estudar:** do A1 ao C2, em paralelo aos cartões de nível · **Pré-requisitos:** nenhum.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O vocabulário é o maior preditor de compreensão de leitura e de escuta.",
+    "- Aprender palavras de forma aleatória e sem revisão leva ao esquecimento rápido. Um sistema de revisão espaçada resolve isso.",
+    "- Poucas palavras muito frequentes cobrem a maior parte do que se lê e ouve, então a ordem de estudo importa.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Vocabulário técnico e profissional é pré-requisito para ler documentação, participar de reuniões e escrever e-mails.",
+    "- Provas como IELTS, TOEFL e Cambridge medem vocabulário de modo direto e indireto.",
+    "- Com tradutores e IA, o diferencial passa a ser conhecer nuances, colocações e registro, e não apenas traduzir palavras.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Manter um sistema diário de revisão espaçada com cartões bem feitos.",
+    "- Priorizar o que aprender por frequência, utilidade e necessidade.",
+    "- Usar colocações, phrasal verbs e expressões fixas com naturalidade.",
+    "- Deduzir significados por morfologia e contexto.",
+    "- Evitar falsos cognatos e palavras confusas.",
+    "- Ativar o vocabulário na fala e na escrita.",
+    "- Medir o tamanho do vocabulário e acompanhar o progresso.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Teoria e método**",
+    "- *Learning Vocabulary in Another Language*, de Paul Nation (Cambridge University Press).",
+    "- *Vocabulary Myths*, de Keith Folse (University of Michigan Press).",
+    "- *Fluent Forever*, de Gabriel Wyner.",
+    "- Manual oficial do Anki (docs.ankiweb.net) e a documentação do FSRS.",
+    "",
+    "**Listas e dicionários**",
+    "- New General Service List (NGSL) e a lista Oxford 3000 e 5000.",
+    "- Academic Word List (Coxhead) e a New Academic Vocabulary List.",
+    "- Cambridge Dictionary, Oxford Learner's Dictionaries, Longman (LDOCE) e Collins COBUILD.",
+    "- Oxford Collocations Dictionary e Ozdic (dicionário de colocações online).",
+    "",
+    "**Livros por nível**",
+    "- *English Vocabulary in Use* (Elementary, Pre-intermediate, Intermediate, Upper-intermediate e Advanced), Cambridge.",
+    "- *English Collocations in Use*, *English Phrasal Verbs in Use* e *English Idioms in Use*, Cambridge.",
+    "",
+    "**Testes de tamanho**",
+    "- Vocabulary Size Test (Nation e Beglar) e o teste online TestYourVocab.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Revise todos os dias, mesmo 10 minutos. O Anki só funciona com constância.",
+    "- Aprenda palavras em frases e com colocações, não isoladas.",
+    "- Crie poucos cartões por dia (10 a 20 novos). Muitos cartões criam uma 'montanha' de revisões.",
+    "- Prefira cartões simples, com uma informação por cartão.",
+    "- Use as palavras assim que aprendê-las: em frases, na fala e na escrita.",
+    "- Cuidado com falsos cognatos (actually, push, pretend, library) e com traduções literais."
+   ],
+   "checklists": [
+    {
+     "name": "Fundamentos: Como Funciona o Vocabulário",
+     "items": [
+      "Entender o que significa 'conhecer uma palavra' (forma, sentido, uso, colocações e registro)",
+      "Entender a diferença entre vocabulário receptivo e produtivo",
+      "Entender a lei de Zipf e por que as palavras mais frequentes valem mais",
+      "Entender a cobertura de texto (98% para ler com conforto)",
+      "Estudar o conceito de 'carga de aprendizagem' (learning burden) de Nation",
+      "Fazer o Vocabulary Size Test e registrar o resultado",
+      "Fazer o teste do TestYourVocab e registrar o resultado",
+      "Definir a meta de vocabulário por nível (estimativas aproximadas)",
+      "Escolher as listas de base (NGSL, Oxford 3000 e 5000)",
+      "Criar a planilha de palavras aprendidas por semana",
+      "Definir a rotina diária de 20 a 30 minutos"
+     ]
+    },
+    {
+     "name": "Metas e Tamanho de Vocabulário por Nível",
+     "items": [
+      "Definir a meta aproximada do A1 (cerca de 500 a 800 palavras)",
+      "Definir a meta aproximada do A2 (cerca de 1500 palavras)",
+      "Definir a meta aproximada do B1 (cerca de 2500 a 3000 palavras)",
+      "Definir a meta aproximada do B2 (cerca de 4000 a 5000 palavras)",
+      "Definir a meta aproximada do C1 (cerca de 8000 palavras)",
+      "Definir a meta aproximada do C2 (mais de 10000 palavras)",
+      "Entender que as metas são estimativas e variam por fonte e por método de contagem",
+      "Dividir a meta em blocos de 100 palavras por semana",
+      "Medir o vocabulário a cada 3 meses com o Vocabulary Size Test",
+      "Ajustar a meta de acordo com o seu progresso",
+      "Registrar as medições na planilha"
+     ]
+    },
+    {
+     "name": "Anki: Instalação, Configuração e Boas Práticas",
+     "items": [
+      "Instalar o Anki no computador e no celular",
+      "Criar a conta do AnkiWeb e sincronizar os dispositivos",
+      "Entender o algoritmo de repetição espaçada (SM-2 e FSRS)",
+      "Ativar o FSRS e configurar a retenção desejada (por exemplo, 90%)",
+      "Configurar o número de cartões novos por dia (10 a 20)",
+      "Configurar o limite de revisões por dia e o plano de recuperação de atraso",
+      "Aprender a usar tags, decks e subdecks por nível e por tema",
+      "Aprender os tipos de nota (básica, cloze e invertida)",
+      "Instalar os complementos úteis (por exemplo, para áudio e imagens)",
+      "Fazer um backup periódico do Anki",
+      "Definir o horário diário fixo de revisão"
+     ]
+    },
+    {
+     "name": "Criação de Cartões Eficientes",
+     "items": [
+      "Aplicar a regra 'uma informação por cartão'",
+      "Criar cartões com a palavra na frase (e não isolada)",
+      "Criar cartões com áudio de nativo (Forvo ou Cambridge Dictionary)",
+      "Criar cartões com imagens para palavras concretas",
+      "Criar cartões cloze (lacuna) para colocações e gramática",
+      "Criar cartões de definição em inglês a partir do nível B1",
+      "Evitar cartões ambíguos e cartões com listas longas",
+      "Criar 50 cartões de teste e revisar a qualidade com os critérios acima",
+      "Corrigir ou apagar os cartões que você sempre erra ('leeches')",
+      "Padronizar o modelo de cartão com campos para frase, áudio, imagem e fonte",
+      "Registrar o seu modelo de cartão no caderno"
+     ]
+    },
+    {
+     "name": "Sentence Mining e Vocabulário de Conteúdo Real",
+     "items": [
+      "Aprender o método de sentence mining (extrair frases de conteúdo real)",
+      "Escolher 3 fontes de conteúdo de interesse (séries, podcasts e artigos)",
+      "Extrair 5 frases por dia de conteúdo real",
+      "Marcar apenas as palavras que aparecem repetidas ou que bloqueiam o sentido",
+      "Salvar o contexto (fonte, trecho e áudio) em cada cartão",
+      "Usar o Language Reactor ou o Readlang para capturar frases",
+      "Usar o Yomitan ou extensões de dicionário para capturar palavras de páginas",
+      "Revisar os cartões minerados toda semana",
+      "Comparar o vocabulário minerado com a lista de frequência",
+      "Medir quantas palavras do vocabulário minerado você reconhece depois de 30 dias",
+      "Registrar as fontes mais produtivas"
+     ]
+    },
+    {
+     "name": "Palavras de Alta Frequência (as 2000 Primeiras)",
+     "items": [
+      "Estudar as 500 primeiras palavras da NGSL",
+      "Estudar as palavras 501 a 1000 da NGSL",
+      "Estudar as palavras 1001 a 1500 da NGSL",
+      "Estudar as palavras 1501 a 2000 da NGSL",
+      "Aprender as palavras funcionais (artigos, preposições e conjunções) em frases",
+      "Aprender os verbos mais frequentes (be, have, do, say, get, make, go, know, take, see)",
+      "Aprender os significados múltiplos das 100 palavras mais polissêmicas",
+      "Fazer testes de reconhecimento das listas",
+      "Criar 100 cartões por semana, no máximo 15 novos por dia",
+      "Revisar com o Anki todos os dias",
+      "Medir o percentual de cobertura de textos reais"
+     ]
+    },
+    {
+     "name": "Oxford 3000 e 5000",
+     "items": [
+      "Baixar as listas Oxford 3000 e Oxford 5000 por nível (A1 a C1)",
+      "Marcar as palavras já conhecidas",
+      "Estudar as palavras do A1 e do A2 que faltam",
+      "Estudar as palavras do B1 que faltam",
+      "Estudar as palavras do B2 que faltam",
+      "Estudar as palavras do C1 que faltam",
+      "Criar cartões com frase de exemplo do Oxford Learner's Dictionaries",
+      "Aprender as palavras em grupos temáticos (família, trabalho, saúde)",
+      "Fazer um teste de vocabulário por bloco",
+      "Revisar as palavras mais difíceis a cada semana",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Academic Word List e Vocabulário Acadêmico",
+     "items": [
+      "Estudar a Academic Word List (Coxhead) em 10 blocos de 57 palavras",
+      "Estudar a New Academic Vocabulary List (NAVL) como complemento",
+      "Aprender as palavras em colocações acadêmicas (conduct research, draw a conclusion)",
+      "Ler 10 artigos acadêmicos e marcar as palavras da lista",
+      "Escrever 5 parágrafos usando 10 palavras da lista",
+      "Fazer um quiz por bloco",
+      "Criar cartões cloze para cada palavra",
+      "Aprender as famílias de palavras (analyse, analysis, analytical)",
+      "Aprender os verbos formais para substituir os informais",
+      "Revisar semanalmente",
+      "Registrar o progresso na planilha"
+     ]
+    },
+    {
+     "name": "Colocações",
+     "items": [
+      "Entender o que são colocações e por que são essenciais",
+      "Estudar as colocações com verbos de uso geral (make, do, take, have, get, give)",
+      "Estudar as colocações de substantivo e adjetivo (heavy rain, strong coffee)",
+      "Estudar as colocações de verbo e advérbio (strongly believe, deeply regret)",
+      "Estudar as colocações de preposição (depend on, interested in)",
+      "Usar o Oxford Collocations Dictionary e o Ozdic para checar 20 palavras por semana",
+      "Estudar o livro English Collocations in Use do seu nível",
+      "Criar 20 cartões cloze de colocações por semana",
+      "Revisar um texto seu e trocar 10 combinações estranhas por colocações naturais",
+      "Fazer quizzes de colocações do Cambridge",
+      "Montar uma lista de 100 colocações da sua área profissional"
+     ]
+    },
+    {
+     "name": "Phrasal Verbs",
+     "items": [
+      "Entender a estrutura dos phrasal verbs (separáveis e inseparáveis)",
+      "Aprender os 50 phrasal verbs mais frequentes",
+      "Aprender 50 phrasal verbs de nível B1",
+      "Aprender 50 phrasal verbs de nível B2",
+      "Aprender 40 phrasal verbs de nível C1",
+      "Aprender os padrões das partículas (up, down, out, off, over, back)",
+      "Aprender os phrasal verbs de trabalho e de tecnologia",
+      "Criar cartões cloze com 2 frases de exemplo cada",
+      "Reconhecer os phrasal verbs em séries e podcasts",
+      "Usar 5 phrasal verbs novos por semana em frases ou conversas",
+      "Fazer quizzes de phrasal verbs"
+     ]
+    },
+    {
+     "name": "Idioms, Provérbios e Expressões Fixas",
+     "items": [
+      "Aprender 50 idioms mais frequentes de nível B1 e B2",
+      "Aprender 40 idioms de nível C1",
+      "Aprender 30 provérbios comuns",
+      "Aprender 30 binômios (pros and cons, safe and sound)",
+      "Aprender 30 expressões do dia a dia que não se traduzem literalmente",
+      "Aprender a origem de 20 idioms",
+      "Evitar o uso excessivo de idioms em contextos formais",
+      "Criar cartões com contexto de uso e registro",
+      "Usar 3 idioms novos por semana em conversas",
+      "Fazer quizzes de idioms",
+      "Revisar semanalmente"
+     ]
+    },
+    {
+     "name": "Chunks e Linguagem Formulaica",
+     "items": [
+      "Entender o conceito de chunks (blocos de palavras que se aprendem juntos)",
+      "Aprender 100 chunks de conversação (I was wondering if…, What do you mean by…)",
+      "Aprender 100 chunks de escrita (It is widely believed that…, On the other hand…)",
+      "Aprender 50 chunks de e-mail e de reuniões",
+      "Aprender 50 chunks de opinião e de argumentação",
+      "Aprender 30 chunks de negociação e de cortesia",
+      "Criar cartões cloze de cada chunk",
+      "Usar 10 chunks por semana em conversas e textos",
+      "Extrair chunks de 5 textos e de 5 áudios",
+      "Fazer shadowing de frases com chunks",
+      "Montar uma lista de 300 chunks por tema"
+     ]
+    },
+    {
+     "name": "Morfologia: Prefixos, Sufixos e Famílias de Palavras",
+     "items": [
+      "Aprender os 30 prefixos mais frequentes (un-, re-, dis-, mis-, over-)",
+      "Aprender os 30 sufixos mais frequentes (-tion, -ment, -ness, -able, -ful)",
+      "Aprender as raízes latinas e gregas mais frequentes (bio, graph, port, struct, spec)",
+      "Aprender as famílias de 100 palavras (decide, decision, decisive)",
+      "Estudar a conversão de classe (noun → verb) e os adjetivos compostos",
+      "Estudar como os sufixos mudam a classe gramatical",
+      "Usar as raízes para deduzir o sentido de 50 palavras novas",
+      "Fazer 40 exercícios de formação de palavras (Use of English)",
+      "Criar cartões de família de palavras",
+      "Montar um mapa de raízes com exemplos",
+      "Revisar semanalmente"
+     ]
+    },
+    {
+     "name": "Cognatos, Falsos Cognatos e Interferência do Português",
+     "items": [
+      "Listar 100 cognatos verdadeiros do português para o inglês e reconhecer os padrões (-ção/-tion)",
+      "Aprender os padrões de conversão (-dade/-ty, -mente/-ly, -ivo/-ive)",
+      "Estudar os 60 falsos cognatos mais comuns (actually, pretend, push, library, parents, college)",
+      "Estudar os falsos cognatos de nível avançado (eventually, sensible, sympathetic, exquisite)",
+      "Estudar as interferências comuns (I have 20 years, I am agree)",
+      "Estudar as preposições que diferem do português",
+      "Estudar a ordem das palavras que difere do português",
+      "Criar 60 cartões de 'armadilhas' com errado e certo",
+      "Fazer um quiz de falsos cognatos",
+      "Corrigir os falsos cognatos nos seus textos antigos",
+      "Registrar as armadilhas que mais te pegam"
+     ]
+    },
+    {
+     "name": "Palavras Confusas, Homófonos e Parônimos",
+     "items": [
+      "Estudar os homófonos mais comuns (their/there/they're, to/too/two)",
+      "Estudar as palavras parecidas (affect/effect, accept/except, advice/advise)",
+      "Estudar as diferenças entre say/tell/speak/talk",
+      "Estudar as diferenças entre make/do, borrow/lend e bring/take",
+      "Estudar as diferenças entre look/see/watch e hear/listen",
+      "Estudar as diferenças entre for/since e during/while",
+      "Estudar as diferenças entre lose/loose e quite/quiet",
+      "Criar 60 cartões de pares de palavras confusas",
+      "Fazer 40 exercícios de escolha da palavra correta",
+      "Revisar os textos antigos e corrigir os usos errados",
+      "Registrar os pares que mais confunde"
+     ]
+    },
+    {
+     "name": "Vocabulário Temático: Vida Cotidiana e Viagens",
+     "items": [
+      "Aprender 100 palavras de casa, família e rotina",
+      "Aprender 100 palavras de comida, compras e restaurantes",
+      "Aprender 100 palavras de saúde e bem-estar",
+      "Aprender 100 palavras de viagens, transporte e hospedagem",
+      "Aprender 80 palavras de clima, natureza e meio ambiente",
+      "Aprender 80 palavras de lazer, esportes e entretenimento",
+      "Aprender 80 palavras de educação e estudos",
+      "Criar cartões por tema com imagens e áudio",
+      "Fazer quizzes por tema",
+      "Usar as palavras de cada tema em 3 textos",
+      "Registrar o progresso por tema"
+     ]
+    },
+    {
+     "name": "Vocabulário Profissional, Tecnologia e Negócios",
+     "items": [
+      "Aprender 150 palavras de tecnologia e de programação (deploy, bug, repository, scalability)",
+      "Aprender 100 palavras de negócios e de gestão (stakeholder, roadmap, revenue)",
+      "Aprender 100 palavras de finanças e de economia",
+      "Aprender 80 palavras de carreira e de recrutamento",
+      "Aprender 80 palavras de reuniões, de e-mail e de projetos",
+      "Aprender 60 palavras de marketing, vendas e atendimento",
+      "Aprender 60 palavras da sua área específica",
+      "Ler 20 textos técnicos e marcar o vocabulário",
+      "Criar 100 cartões com frases reais da sua área",
+      "Usar as palavras em e-mails e em reuniões simuladas",
+      "Montar um glossário profissional de 300 termos"
+     ]
+    },
+    {
+     "name": "Vocabulário de Notícias, Sociedade e Cultura",
+     "items": [
+      "Aprender 100 palavras de política e instituições",
+      "Aprender 100 palavras de economia e mercado",
+      "Aprender 100 palavras de sociedade, justiça e direitos",
+      "Aprender 80 palavras de ciência e tecnologia",
+      "Aprender 80 palavras de saúde pública e meio ambiente",
+      "Aprender 80 palavras de cultura, arte e mídia",
+      "Ler 30 notícias e marcar o vocabulário",
+      "Ouvir 20 podcasts de notícias e anotar as palavras novas",
+      "Criar 100 cartões com frases de notícias",
+      "Usar as palavras em resumos de notícias",
+      "Montar um glossário de 300 termos"
+     ]
+    },
+    {
+     "name": "Gírias, Linguagem Informal e Abreviações",
+     "items": [
+      "Aprender 100 gírias e expressões informais de uso comum",
+      "Aprender 50 abreviações de mensagens e de redes sociais",
+      "Aprender 30 expressões de internet e de games",
+      "Aprender as diferenças entre gírias britânicas e americanas",
+      "Aprender 30 expressões de humor e de ironia",
+      "Aprender quando a gíria é adequada e quando não é",
+      "Ouvir 10 episódios de séries e anotar as gírias",
+      "Criar 60 cartões com contexto e registro",
+      "Usar 5 gírias novas por semana em conversas informais",
+      "Evitar gírias ofensivas ou inadequadas",
+      "Revisar semanalmente"
+     ]
+    },
+    {
+     "name": "Ativação: do Vocabulário Passivo ao Ativo",
+     "items": [
+      "Identificar 100 palavras que você entende mas não usa",
+      "Escolher 10 palavras por semana para ativar",
+      "Escrever 3 frases com cada palavra",
+      "Usar as palavras em uma conversa de 15 minutos por semana",
+      "Usar as palavras em um texto de 150 palavras por semana",
+      "Praticar a técnica de 'retrieval' (lembrar sem olhar)",
+      "Praticar a descrição de palavras sem dizê-las (jogo de circunlocução)",
+      "Usar a técnica de 'spaced retrieval' em conversas",
+      "Registrar em quais situações usou cada palavra",
+      "Medir a quantidade de palavras ativadas por mês",
+      "Revisar as palavras que ainda não conseguiu usar"
+     ]
+    },
+    {
+     "name": "Técnicas de Memória e Aprendizagem Profunda",
+     "items": [
+      "Estudar o efeito de espaçamento e de recuperação ativa",
+      "Estudar a técnica de associação por imagens",
+      "Estudar o palácio da memória e a técnica da palavra-chave",
+      "Estudar a técnica de mnemônicos e de histórias",
+      "Estudar a importância do sono e da atividade física para a memória",
+      "Testar 3 técnicas com 30 palavras cada e comparar a retenção em 7 dias",
+      "Escolher as técnicas que funcionam melhor para você",
+      "Usar histórias ou imagens para as 50 palavras mais difíceis",
+      "Praticar a revisão antes de dormir por 15 minutos",
+      "Aplicar a técnica de Feynman (explicar a palavra com suas próprias palavras)",
+      "Registrar as técnicas na planilha"
+     ]
+    },
+    {
+     "name": "Revisão, Métricas e Checkpoint de Vocabulário",
+     "items": [
+      "Refazer o Vocabulary Size Test e comparar com a linha de base",
+      "Refazer o TestYourVocab e comparar",
+      "Calcular o total de palavras aprendidas no período",
+      "Medir a retenção dos cartões do Anki (taxa de acerto)",
+      "Revisar e limpar os cartões problemáticos (leeches)",
+      "Fazer um teste de vocabulário do nível-alvo",
+      "Ler um texto novo e medir o percentual de palavras conhecidas",
+      "Identificar as 3 áreas com mais lacunas",
+      "Planejar as próximas 8 semanas",
+      "Registrar as conquistas na planilha",
+      "Definir a meta de vocabulário do próximo nível"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "ENGLISH",
+   "name": "EN 13 · Módulo: Cultura e Imersão",
+   "desc": [
+    "## 📌 Resumo",
+    "Este módulo transversal ensina a criar e manter uma rotina de imersão em inglês sem sair do Brasil, e a entender as culturas de língua inglesa. Cobre a configuração do ambiente (dispositivos, redes e hábitos), a imersão por mídia (música, filmes e séries, podcasts, YouTube, livros, jogos e notícias), a participação em comunidades online, trocas de idiomas e eventos, o planejamento de viagens e intercâmbios, e o estudo das culturas dos EUA, do Reino Unido e de outros países anglófonos, incluindo etiqueta, humor, cultura de trabalho e o inglês como língua franca global.",
+    "",
+    "**Tipo:** módulo de habilidade · **Quando estudar:** do A1 ao C2, em paralelo aos cartões de nível · **Pré-requisitos:** nenhum.",
+    "",
+    "## 🎯 Por que estudar",
+    "- A exposição constante e prazerosa ao idioma acelera o aprendizado mais que qualquer curso isolado.",
+    "- Entender a cultura evita mal-entendidos e permite acompanhar humor, referências e subtexto.",
+    "- A imersão em casa é acessível, barata e sustentável quando integrada à rotina.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Competência intercultural é valorizada em equipes globais e em cargos de liderança.",
+    "- Referências culturais (negócios, política, esportes e mídia) aparecem em reuniões, entrevistas e networking.",
+    "- Experiência internacional (intercâmbio, trabalho remoto e viagens) é um diferencial no currículo.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Manter uma rotina diária de imersão em inglês adequada ao seu nível.",
+    "- Acompanhar filmes, séries, podcasts, notícias e conteúdo online com autonomia crescente.",
+    "- Participar de comunidades, trocas de idiomas e eventos em inglês.",
+    "- Entender as diferenças culturais e etiquetas dos principais países anglófonos.",
+    "- Entender humor, referências e normas sociais ao conversar com falantes de inglês.",
+    "- Planejar uma viagem ou intercâmbio com objetivos de aprendizado.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Cultura e comunicação intercultural**",
+    "- *Watching the English*, de Kate Fox (cultura britânica).",
+    "- *The Culture Map*, de Erin Meyer (comunicação intercultural em negócios).",
+    "- *Notes from a Small Island* e *Made in America*, de Bill Bryson.",
+    "- *Lonely Planet* e *Rough Guides* (guias de viagem culturais).",
+    "",
+    "**Mídia e jornalismo**",
+    "- BBC Culture, BBC Radio 4, NPR, PBS, The Guardian, The New York Times e Smithsonian Magazine.",
+    "- British Council LearnEnglish: Culture & Topics.",
+    "",
+    "**Imersão e comunidades**",
+    "- Language Reactor (Netflix e YouTube), Spotify, Audible e Libby.",
+    "- Reddit (r/EnglishLearning e r/languagelearning), Discord, HelloTalk, Tandem e Meetup.",
+    "- Toastmasters International e clubes de conversação.",
+    "",
+    "**Viagem e intercâmbio**",
+    "- Sites oficiais de consulados e de governos para vistos e estudo (consultar sempre a fonte oficial).",
+    "- Programas de intercâmbio e de bolsas reconhecidos (British Council, EducationUSA e consulados).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Torne o inglês parte da vida: mude o idioma do celular e consuma conteúdo que você realmente gosta.",
+    "- Escolha conteúdo em que você entenda de 70% a 90%. Muito difícil frustra e muito fácil não ensina.",
+    "- Não use legenda em português depois do nível B1. Passe para legenda em inglês e depois para nenhuma.",
+    "- Evite estereótipos. Cada país tem muitas regiões e subculturas.",
+    "- Antes de viajar ou fazer intercâmbio, confirme as exigências de visto e de seguro em fontes oficiais.",
+    "- Mantenha um diário de imersão para registrar o que viu, ouviu e aprendeu."
+   ],
+   "checklists": [
+    {
+     "name": "Fundamentos: Por Que e Como Fazer Imersão em Casa",
+     "items": [
+      "Entender o conceito de imersão e o papel do input compreensível",
+      "Estudar a diferença entre imersão passiva (de fundo) e ativa (com atenção)",
+      "Definir o objetivo da imersão por nível (A1 a C2)",
+      "Definir o tempo diário de imersão realista (30, 60 ou 120 minutos)",
+      "Listar os 10 tipos de conteúdo de inglês que você gosta",
+      "Fazer um diagnóstico do seu consumo atual de mídia",
+      "Escolher 3 hábitos para trocar para o inglês nesta semana",
+      "Criar o diário de imersão (data, conteúdo, tempo e o que aprendeu)",
+      "Criar a planilha de horas de imersão por semana",
+      "Definir uma meta de 500 horas de imersão em 12 meses",
+      "Registrar o plano no caderno"
+     ]
+    },
+    {
+     "name": "Configurar o Ambiente: Dispositivos, Redes e Hábitos",
+     "items": [
+      "Mudar o idioma do celular para inglês",
+      "Mudar o idioma do computador e dos aplicativos principais para inglês",
+      "Mudar o idioma das redes sociais para inglês",
+      "Seguir 20 contas e canais em inglês sobre os seus interesses",
+      "Deixar de seguir contas que ocupam o seu feed com conteúdo em português nos horários de estudo",
+      "Criar playlists de músicas, podcasts e vídeos em inglês",
+      "Configurar o assistente de voz para inglês",
+      "Colocar etiquetas em inglês nos objetos da casa por 30 dias",
+      "Montar um canto de estudo com livros e fones de ouvido",
+      "Definir 3 horários fixos do dia para imersão",
+      "Registrar os ajustes e como se sentiu depois de 2 semanas"
+     ]
+    },
+    {
+     "name": "Rotina de Imersão por Nível",
+     "items": [
+      "Definir a rotina A1: 30 minutos de áudio lento, vídeos simples e música",
+      "Definir a rotina A2: 45 minutos de podcasts lentos, vídeos e leitura graduada",
+      "Definir a rotina B1: 60 minutos de séries com legenda em inglês, podcasts e leitura",
+      "Definir a rotina B2: 90 minutos de conteúdo autêntico variado",
+      "Definir a rotina C1: 2 horas de conteúdo autêntico, inclusive técnico e literário",
+      "Definir a rotina C2: vida cotidiana majoritariamente em inglês",
+      "Equilibrar a imersão entre escuta, leitura, fala e escrita",
+      "Planejar uma semana típica com os blocos de imersão",
+      "Planejar um dia de 'imersão total' por mês",
+      "Revisar a rotina a cada mês",
+      "Registrar as horas na planilha"
+     ]
+    },
+    {
+     "name": "Música e Letras",
+     "items": [
+      "Escolher 10 artistas de inglês de gêneros e de sotaques variados",
+      "Criar uma playlist por nível (letras lentas e claras no A1 e A2)",
+      "Ler a letra enquanto ouve 20 músicas e marcar as palavras novas",
+      "Cantar junto 10 músicas para treinar ritmo e pronúncia",
+      "Fazer ditado de trechos de músicas (lacunas)",
+      "Aprender as expressões e os idioms em letras",
+      "Entender as figuras de linguagem e as referências nas letras",
+      "Aprender a diferença entre fala e canto (reduções e ligações)",
+      "Criar 30 cartões de frases de músicas",
+      "Ouvir 5 álbuns completos e anotar 20 expressões",
+      "Montar uma lista das 20 músicas favoritas para revisão"
+     ]
+    },
+    {
+     "name": "Filmes e Séries: Método",
+     "items": [
+      "Escolher 5 séries por nível (com vocabulário e velocidade adequados)",
+      "Aprender o método: legenda em português, depois em inglês, depois nenhuma",
+      "Aprender o método de assistir cenas curtas 2 a 3 vezes",
+      "Instalar o Language Reactor e usar as legendas duplas",
+      "Assistir a 10 episódios de uma série com legenda em inglês",
+      "Anotar 10 expressões por episódio e criar cartões",
+      "Fazer shadowing de 3 cenas por semana",
+      "Assistir a 5 filmes sem legenda e registrar o percentual de compreensão",
+      "Assistir a 3 séries de países e de sotaques diferentes",
+      "Discutir um episódio com um tutor ou parceiro",
+      "Registrar o progresso no diário de imersão"
+     ]
+    },
+    {
+     "name": "Podcasts, Rádio e Áudio",
+     "items": [
+      "Escolher 5 podcasts de níveis diferentes e assinar",
+      "Ouvir 20 episódios de um podcast de nível B1 ou B2",
+      "Ouvir BBC Radio 4 e NPR por 30 minutos por dia durante 2 semanas",
+      "Ouvir 5 audiolivros e acompanhar com o texto",
+      "Ouvir podcasts a 1.0x, 1.25x e 1.5x de velocidade",
+      "Resumir 10 episódios em 3 frases",
+      "Criar o hábito de ouvir no transporte e nas tarefas domésticas",
+      "Anotar 20 expressões novas por semana",
+      "Discutir um episódio com um parceiro",
+      "Criar 30 cartões de frases de podcasts",
+      "Registrar o progresso no diário de imersão"
+     ]
+    },
+    {
+     "name": "YouTube e Criadores de Conteúdo",
+     "items": [
+      "Escolher 20 canais em inglês sobre os seus interesses (tecnologia, ciência, esportes e jogos)",
+      "Escolher 5 canais de ensino de inglês de qualidade (Rachel's English, BBC Learning English, English with Lucy)",
+      "Assistir a 30 vídeos de 10 a 20 minutos com legenda em inglês",
+      "Assistir a 10 palestras longas (TED, Oxford Union e conferências técnicas)",
+      "Assistir a 5 entrevistas longas com pessoas que você admira",
+      "Usar o controle de velocidade e a legenda para trechos difíceis",
+      "Comentar em 5 vídeos em inglês",
+      "Anotar 20 expressões por semana",
+      "Criar 30 cartões de frases de vídeos",
+      "Evitar o consumo passivo sem atenção",
+      "Registrar o progresso no diário de imersão"
+     ]
+    },
+    {
+     "name": "Livros, Audiolivros e Leitura por Prazer",
+     "items": [
+      "Escolher 10 livros de gêneros que você gosta, de acordo com o seu nível",
+      "Começar por leitores graduados e avançar para livros autênticos",
+      "Ler 20 páginas por dia durante 4 semanas",
+      "Ler com o audiolivro em paralelo por 2 semanas",
+      "Participar de um clube do livro em inglês",
+      "Ler 3 livros do mesmo autor para se acostumar com o estilo",
+      "Ler ficção e não ficção alternadamente",
+      "Anotar 15 expressões por livro",
+      "Escrever um comentário curto sobre cada livro",
+      "Criar 30 cartões por livro",
+      "Registrar o progresso no diário de imersão"
+     ]
+    },
+    {
+     "name": "Jogos e Entretenimento Interativo",
+     "items": [
+      "Escolher 5 jogos com boa narrativa e diálogos em inglês",
+      "Mudar o idioma dos jogos para inglês",
+      "Jogar jogos de narrativa (RPGs e aventuras) com legenda em inglês",
+      "Jogar jogos online com chat de voz em inglês",
+      "Anotar o vocabulário de jogos e de comunidades de jogadores",
+      "Participar de comunidades e de fóruns de jogos em inglês",
+      "Assistir a streamers de jogos em inglês e interagir no chat",
+      "Aprender as gírias de jogos e de comunidades online",
+      "Criar 30 cartões de frases de jogos",
+      "Jogar jogos de tabuleiro em inglês com amigos ou com um grupo de conversação",
+      "Registrar o progresso no diário de imersão"
+     ]
+    },
+    {
+     "name": "Notícias e Mídia",
+     "items": [
+      "Escolher 5 fontes de notícias em inglês por nível (VOA Learning English, BBC, NPR, The Guardian e The Economist)",
+      "Ler ou ouvir 1 notícia por dia durante 30 dias",
+      "Assinar 3 newsletters em inglês",
+      "Comparar a cobertura de um mesmo evento em 3 veículos",
+      "Acompanhar um tema durante 4 semanas em inglês",
+      "Aprender o vocabulário de notícias e de manchetes",
+      "Resumir 10 notícias em 3 frases",
+      "Discutir uma notícia com um tutor ou parceiro",
+      "Aprender a identificar o viés e o enquadramento das notícias",
+      "Criar 30 cartões de frases de notícias",
+      "Registrar o progresso no diário de imersão"
+     ]
+    },
+    {
+     "name": "Comunidades Online",
+     "items": [
+      "Entrar em 5 comunidades de interesse em inglês (Reddit, Discord e fóruns)",
+      "Observar as regras e o tom de cada comunidade por 1 semana",
+      "Fazer 5 comentários em inglês por semana",
+      "Fazer 3 perguntas em inglês em fóruns técnicos ou de hobby",
+      "Responder a perguntas de outras pessoas em inglês",
+      "Participar de um servidor de conversação em inglês (por voz)",
+      "Participar de um projeto de código aberto ou de um grupo de interesse em inglês",
+      "Aprender a etiqueta das comunidades online (tom, citações e correções)",
+      "Registrar as expressões novas aprendidas nas comunidades",
+      "Manter a participação por 8 semanas",
+      "Registrar o progresso no diário de imersão"
+     ]
+    },
+    {
+     "name": "Troca de Idiomas e Amizades",
+     "items": [
+      "Criar o perfil no HelloTalk ou no Tandem com seus interesses",
+      "Fazer contato com 10 parceiros de troca de idiomas",
+      "Escolher 2 parceiros regulares e combinar um horário semanal",
+      "Combinar a estrutura de cada sessão (metade em inglês e metade em português)",
+      "Praticar conversas de 30 minutos por áudio ou vídeo",
+      "Aprender a pedir e a dar correções com educação",
+      "Preparar 5 temas de conversa por semana",
+      "Respeitar os limites e a privacidade dos parceiros",
+      "Manter pelo menos 3 amizades em inglês por 6 meses",
+      "Registrar os aprendizados de cada conversa",
+      "Registrar o progresso no diário de imersão"
+     ]
+    },
+    {
+     "name": "Eventos, Meetups e Clubes",
+     "items": [
+      "Pesquisar meetups e clubes de conversação em inglês na sua cidade e online",
+      "Participar de 3 eventos de conversação em inglês",
+      "Participar de 2 eventos da sua área em inglês (conferências e webinars)",
+      "Procurar um clube Toastmasters em inglês",
+      "Participar de 1 evento de networking em inglês",
+      "Preparar 5 perguntas e a sua apresentação pessoal para eventos",
+      "Aprender a se apresentar e a iniciar conversas em grupos",
+      "Aprender a conversar em eventos sociais e a sair com educação",
+      "Manter contato com 3 pessoas conhecidas nos eventos",
+      "Registrar o que aprendeu em cada evento",
+      "Registrar o progresso no diário de imersão"
+     ]
+    },
+    {
+     "name": "Viagem, Intercâmbio e Imersão Presencial",
+     "items": [
+      "Definir o objetivo da viagem ou do intercâmbio (estudo, trabalho ou turismo)",
+      "Pesquisar as opções: curso de idiomas, intercâmbio, trabalho e voluntariado (programas reconhecidos)",
+      "Pesquisar os custos, as bolsas e as formas de financiamento",
+      "Verificar as exigências de visto e de seguro nos sites oficiais dos consulados",
+      "Comparar os países e as cidades por custo, sotaque e oportunidades",
+      "Planejar o orçamento total e o cronograma",
+      "Preparar o vocabulário de viagem e de situações de emergência",
+      "Organizar acomodação, transporte e documentos",
+      "Planejar atividades de imersão (clubes, voluntariado e eventos) durante a estadia",
+      "Planejar o retorno e a manutenção do idioma depois",
+      "Escrever o plano de viagem ou de intercâmbio de uma página"
+     ]
+    },
+    {
+     "name": "Cultura dos Estados Unidos",
+     "items": [
+      "Estudar a história e as instituições dos EUA em linhas gerais",
+      "Estudar a diversidade regional (Costa Leste, Sul, Meio-Oeste e Costa Oeste)",
+      "Estudar os feriados e as tradições (Thanksgiving, Fourth of July e Halloween)",
+      "Estudar os esportes e a cultura popular (NFL, NBA, MLB e cinema)",
+      "Estudar a etiqueta social (gorjeta, cortesia e small talk)",
+      "Estudar a cultura de trabalho e as expectativas em entrevistas",
+      "Estudar a mídia e a política em visão geral e com neutralidade",
+      "Ler e assistir a 10 conteúdos sobre os EUA em veículos variados",
+      "Conversar com 3 americanos sobre o dia a dia",
+      "Criar 30 cartões de referências culturais",
+      "Registrar o progresso no diário de imersão"
+     ]
+    },
+    {
+     "name": "Cultura do Reino Unido e da Irlanda",
+     "items": [
+      "Estudar a história e as instituições do Reino Unido em linhas gerais",
+      "Estudar as diferenças entre Inglaterra, Escócia, País de Gales e Irlanda do Norte",
+      "Estudar a cultura da Irlanda e as relações com o Reino Unido",
+      "Estudar o humor britânico e o understatement",
+      "Estudar a etiqueta social (filas, pubs e cortesia indireta)",
+      "Estudar os feriados, as tradições e os esportes (futebol, rugby e críquete)",
+      "Ler 'Watching the English', de Kate Fox",
+      "Assistir a 10 conteúdos britânicos e irlandeses (séries, documentários e programas)",
+      "Conversar com 3 britânicos ou irlandeses",
+      "Criar 30 cartões de referências culturais",
+      "Registrar o progresso no diário de imersão"
+     ]
+    },
+    {
+     "name": "Outras Culturas Anglófonas e Inglês Global",
+     "items": [
+      "Estudar a cultura do Canadá (inglês e francês)",
+      "Estudar a cultura da Austrália e da Nova Zelândia",
+      "Estudar a cultura da Índia e o inglês indiano",
+      "Estudar a cultura da África do Sul, da Nigéria e de outros países africanos anglófonos",
+      "Estudar a cultura de Singapura, das Filipinas e de outros países asiáticos anglófonos",
+      "Estudar o inglês como língua franca (ELF) e a comunicação entre não nativos",
+      "Assistir a 10 conteúdos de países anglófonos diferentes",
+      "Ouvir 5 podcasts ou entrevistas de falantes não nativos fluentes",
+      "Conversar com falantes de 3 países diferentes",
+      "Criar 30 cartões de referências culturais",
+      "Registrar o progresso no diário de imersão"
+     ]
+    },
+    {
+     "name": "Comunicação Intercultural e Etiqueta",
+     "items": [
+      "Ler os capítulos principais de 'The Culture Map', de Erin Meyer",
+      "Estudar as dimensões culturais (comunicação direta e indireta, hierarquia e confiança)",
+      "Estudar as diferenças de feedback, de reuniões e de tomada de decisão",
+      "Estudar a etiqueta de e-mails e de mensagens em contextos internacionais",
+      "Estudar o uso de títulos, nomes e formas de tratamento",
+      "Estudar os temas sensíveis e os assuntos a evitar em conversas",
+      "Estudar a linguagem inclusiva e as normas de respeito",
+      "Praticar a comunicação clara com falantes não nativos (evitar gírias e frases longas demais)",
+      "Fazer 3 simulações de situações interculturais",
+      "Refletir sobre as próprias suposições culturais e anotar 10 exemplos",
+      "Registrar o progresso no diário de imersão"
+     ]
+    },
+    {
+     "name": "Humor, Referências e Cultura Popular",
+     "items": [
+      "Estudar os tipos de humor (britânico, americano e australiano)",
+      "Assistir a 5 especiais de stand-up com legenda em inglês",
+      "Assistir a 5 episódios de sitcoms e de comédias britânicas",
+      "Aprender as referências culturais mais comuns (filmes, séries, músicas e livros)",
+      "Aprender as expressões originadas na cultura popular (Catch-22, Big Brother, Pandora's box)",
+      "Aprender os memes e as piadas da internet em inglês",
+      "Entender o sarcasmo e a ironia em conversas",
+      "Anotar e explicar 30 piadas e referências",
+      "Contar uma piada ou uma anedota em inglês",
+      "Criar 30 cartões de referências culturais",
+      "Registrar o progresso no diário de imersão"
+     ]
+    },
+    {
+     "name": "Cultura de Trabalho nos Países Anglófonos",
+     "items": [
+      "Estudar a estrutura de entrevistas de emprego nos EUA, no Reino Unido e na Austrália",
+      "Estudar as normas de currículo (CV e resume) por país",
+      "Estudar a cultura de reuniões, de feedback e de hierarquia",
+      "Estudar o networking e a importância das referências",
+      "Estudar a cultura de trabalho remoto e assíncrono global",
+      "Estudar os direitos trabalhistas e os tipos de contrato em visão geral",
+      "Estudar as normas de e-mail e de comunicação em equipes internacionais",
+      "Praticar uma entrevista simulada com perguntas culturais",
+      "Conversar com 2 profissionais que trabalham em empresas anglófonas",
+      "Criar 30 cartões de expressões de cultura de trabalho",
+      "Registrar o progresso no diário de imersão"
+     ]
+    },
+    {
+     "name": "Diário de Imersão, Métricas e Checkpoint",
+     "items": [
+      "Revisar o diário de imersão e somar as horas por tipo de conteúdo",
+      "Avaliar quais conteúdos mais ajudaram a aprender",
+      "Medir o percentual de compreensão de um conteúdo novo sem legenda",
+      "Medir o tempo que consegue conversar em inglês sem trocar para o português",
+      "Identificar as 3 áreas de imersão menos exploradas",
+      "Ajustar a rotina de imersão para as próximas 8 semanas",
+      "Escolher 3 novos conteúdos e 1 nova comunidade para experimentar",
+      "Planejar um evento, uma viagem ou um encontro em inglês para os próximos 6 meses",
+      "Registrar as conquistas na planilha",
+      "Definir a meta de imersão do próximo nível",
+      "Escrever uma reflexão de 200 palavras em inglês sobre a sua jornada"
+     ]
+    }
+   ]
+  }
+ ]
+}

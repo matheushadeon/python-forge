@@ -1,0 +1,1122 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "MANDARIM | CHINESE",
+   "name": "ZH 04 · HSK 2 Básico",
+   "desc": [
+    "## 📌 Resumo",
+    "Segundo nível do mandarim, equivalente ao A2. Cobre o vocabulário e a gramática do HSK 2: o aspecto 了, 过 e 着 (noções), as ações em curso (在, 正在 e 呢), o futuro próximo (要…了 e 快…了), as comparações com 比, 跟…一样 e 没有, os advérbios (都, 也, 还, 就, 才, 再 e 又), 一点儿 e 有点儿, as conjunções simples (因为…所以, 虽然…但是 e 如果…就), as preposições (从, 到, 离, 对, 给, 跟 e 向), os complementos de grau com 得, os modais (可以, 能, 会, 应该 e 必须), 把 (introdução), 吧 e 啊, perguntas com 还是, os números maiores, as datas, o clima, a saúde, as viagens, as compras e o trabalho. Prepara para o exame HSK 2 e o HSKK iniciante.",
+    "",
+    "**Nível:** HSK 2 (A2 / básico) · **Carga estimada:** 100 a 150 horas guiadas, cerca de 3 a 4 meses com 1 hora por dia · **Pré-requisitos:** HSK 1 concluído",
+    "",
+    "## 🎯 Por que estudar",
+    "- O HSK 2 é o primeiro nível em que você narra o que fez, compara coisas e fala de planos.",
+    "- A diferença entre HSK 1 e HSK 2 é grande: aparecem 了, 过, 比, 得 e as conjunções.",
+    "- Consolida os tons e os caracteres e prepara o salto para o HSK 3.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- A China é um dos maiores parceiros comerciais do Brasil. Há demanda por mandarim em comércio exterior, tecnologia, indústria, agronegócio, logística, turismo, ensino e tradução. Confirme dados atuais em fontes oficiais.",
+    "- O HSK é aceito por universidades, bolsas (como as do governo chinês) e empresas. Os níveis exigidos variam por programa: confirme no edital ou com o empregador.",
+    "- O HSK está em transição para o padrão 3.0 (9 níveis). Listas de palavras e de caracteres, formato e preço variam por versão e por região. Confirme tudo no site oficial (chinesetest.cn) e no seu centro de provas.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Contar o que fez e o que está fazendo.",
+    "- Comparar pessoas, lugares e coisas.",
+    "- Falar de planos e de intenções.",
+    "- Usar preposições e conjunções simples.",
+    "- Entender e produzir textos curtos do cotidiano.",
+    "- Fazer o exame HSK 2 com segurança.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Cursos e livros (consulte as edições atuais)**",
+    "- *HSK Standard Course* (do nível correspondente), *Integrated Chinese*, *New Practical Chinese Reader*, *Boya Chinese* e *Chinese Made Easy*.",
+    "- Gramáticas: *Chinese: A Comprehensive Grammar* (Ross e Ma) e *Basic Chinese* (Ross e Sheng).",
+    "- Dicionários: Pleco, MDBG, Zdic e Baidu Hanyu.",
+    "",
+    "**Mídia**",
+    "- Chinese Pod, Mandarin Corner, Yoyo Chinese, Hello Chinese e canais de YouTube por nível.",
+    "- Notícias graduadas e podcasts para estudantes.",
+    "",
+    "**Prática**",
+    "- Anki, Pleco, iTalki, Preply, Tandem e HelloTalk.",
+    "- Site oficial do HSK: chinesetest.cn (formatos, listas e inscrição).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Não traduza 了 como 'passado': ele marca aspecto (completo) ou mudança de estado.",
+    "- A ordem das palavras importa: tempo e lugar antes do verbo.",
+    "- Cuidado com 不 e 没: 不 para hábito ou vontade e 没 para ações não realizadas.",
+    "- Aprenda os complementos de grau com 得 em frases completas (他说得很好).",
+    "- Revise os tons todos os dias: erros de tom se acumulam.",
+    "- Confirme a versão do HSK e a lista de palavras no site oficial."
+   ],
+   "checklists": [
+    {
+     "name": "Revisão do HSK 1, Diagnóstico e Metas do HSK 2",
+     "items": [
+      "Revisar o checkpoint do HSK 1",
+      "Fazer um teste de nível de HSK 2",
+      "Listar as lacunas (tons, caracteres e gramática)",
+      "Definir a meta de 3 meses (por exemplo, cerca de 300 palavras no padrão 2.0 ou mais no 3.0; confirme a lista oficial)",
+      "Montar o calendário semanal",
+      "Criar o baralho 'ZH HSK 2' no Anki",
+      "Escolher o curso principal e o material de apoio",
+      "Confirmar no site oficial a versão do HSK aplicada na sua região",
+      "Definir como vai medir o progresso",
+      "Marcar a revisão após 4 semanas",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Aspecto 了 (le): Ação Completa e Mudança de Estado",
+     "items": [
+      "Revisar o 了 do HSK 1",
+      "Estudar 了 após verbo com objeto quantificado (我买了三本书)",
+      "Estudar 了 no fim da frase para mudança de estado (他是大学生了)",
+      "Estudar a negação com 没(有) sem 了 (我没去)",
+      "Estudar a diferença entre 了 após verbo e no fim da frase",
+      "Estudar a pergunta com 了没有",
+      "Estudar os casos em que 了 não é usado (hábitos e estados)",
+      "Fazer 80 exercícios",
+      "Escrever 20 frases",
+      "Criar 50 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Experiência com 过 (guò) e Aspecto Durativo com 着 (zhe)",
+     "items": [
+      "Estudar 过 para experiências (我去过中国)",
+      "Estudar a negação (没去过) e a pergunta (去过吗)",
+      "Estudar a diferença entre 过 e 了",
+      "Estudar 着 para estado contínuo (门开着)",
+      "Estudar frases com 着 em descrições",
+      "Estudar a combinação de verbos (拿着… 去…)",
+      "Fazer 60 exercícios",
+      "Escrever 15 frases sobre experiências",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Ações em Curso: 在, 正在, 呢 e o Futuro Próximo: 要…了, 快…了",
+     "items": [
+      "Estudar 在 + verbo para ações em curso",
+      "Estudar 正在 e 正 e a partícula 呢",
+      "Estudar a negação (没在)",
+      "Estudar 要…了, 快要…了 e 就要…了 para futuro próximo",
+      "Estudar a diferença entre o presente contínuo e o futuro próximo",
+      "Estudar frases com 马上 e 一会儿",
+      "Fazer 60 exercícios",
+      "Escrever 15 frases",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Comparações: 比, 跟…一样, 没有 e 更",
+     "items": [
+      "Estudar a estrutura A 比 B + adjetivo (他比我高)",
+      "Estudar a quantidade da diferença (高一点儿 e 高多了)",
+      "Estudar 更 e 还 para reforçar a comparação",
+      "Estudar a negação com 没有 (我没有他高)",
+      "Estudar 跟…一样 e 和…不一样",
+      "Estudar o superlativo com 最",
+      "Fazer 80 exercícios",
+      "Comparar 10 pessoas, lugares ou coisas",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Advérbios: 都, 也, 还, 就, 才, 再 e 又",
+     "items": [
+      "Estudar 都 (todos) e 也 (também) e a sua posição",
+      "Estudar a combinação 也都 e 都不",
+      "Estudar 还 (ainda e além disso)",
+      "Estudar 就 e 才 (cedo e tarde)",
+      "Estudar 再 e 又 (repetição futura e passada)",
+      "Estudar 一直, 已经 e 常常",
+      "Fazer 80 exercícios",
+      "Escrever 20 frases",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "一点儿, 有点儿, 一下 e Quantidades Aproximadas",
+     "items": [
+      "Estudar 一点儿 (um pouco, após o adjetivo ou verbo)",
+      "Estudar 有点儿 (um pouco, geralmente negativo, antes do adjetivo)",
+      "Estudar a diferença entre 一点儿 e 有点儿",
+      "Estudar 一下 (suavizar o pedido)",
+      "Estudar a reduplicação do verbo (看看 e 听听)",
+      "Estudar números aproximados (几, 多 e 左右)",
+      "Fazer 60 exercícios",
+      "Escrever 15 frases",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Complementos de Grau com 得 (de)",
+     "items": [
+      "Estudar a estrutura verbo + 得 + adjetivo (他说得很好)",
+      "Estudar a repetição do verbo com objeto (他说汉语说得很好)",
+      "Estudar a negação (说得不好)",
+      "Estudar a pergunta (说得怎么样)",
+      "Estudar a diferença entre 得 (complemento), 的 (possessivo) e 地 (advérbio)",
+      "Fazer 80 exercícios",
+      "Escrever 20 frases descrevendo habilidades",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor",
+      "Registrar os erros"
+     ]
+    },
+    {
+     "name": "Verbos Modais: 可以, 能, 会, 应该, 必须 e 得 (děi)",
+     "items": [
+      "Revisar 想, 要, 会 e 能",
+      "Estudar 可以 (permissão) e 能 (capacidade e circunstância)",
+      "Estudar 会 (habilidade aprendida e probabilidade)",
+      "Estudar 应该 (dever) e 必须 e 得 (necessidade)",
+      "Estudar a negação (不能, 不可以, 不用 e 别)",
+      "Estudar a diferença entre 不能 e 不可以",
+      "Fazer 60 exercícios",
+      "Escrever 20 frases",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Preposições: 从, 到, 离, 对, 给, 跟 e 向",
+     "items": [
+      "Estudar 从…到… (de… até…)",
+      "Estudar 离 (distância)",
+      "Estudar 对 (para e em relação a)",
+      "Estudar 给 (para e dar) e 跟 (com e a)",
+      "Estudar 向 e 往 (em direção a)",
+      "Estudar a posição da preposição antes do verbo",
+      "Fazer 80 exercícios",
+      "Escrever 20 frases",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Conjunções e Frases Compostas Simples",
+     "items": [
+      "Estudar 因为…所以…",
+      "Estudar 虽然…但是…",
+      "Estudar 如果…就…",
+      "Estudar 先…然后… e 一边…一边…",
+      "Estudar 不但…而且… (introdução)",
+      "Estudar 或者 e 还是 (ou)",
+      "Estudar 但是, 可是 e 所以",
+      "Fazer 80 exercícios",
+      "Escrever 10 frases compostas",
+      "Criar 50 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Perguntas: 还是, 怎么, 为什么 e Perguntas Retóricas Simples",
+     "items": [
+      "Estudar a pergunta de escolha com 还是",
+      "Estudar 怎么 (como e por quê) e 怎么样",
+      "Estudar 为什么 e a resposta com 因为",
+      "Estudar 多 + adjetivo (多大, 多高 e 多远)",
+      "Estudar 是不是 e a pergunta de confirmação (对吗)",
+      "Estudar a pergunta com 吧",
+      "Fazer 10 mini-entrevistas",
+      "Fazer 60 exercícios",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Introdução à Estrutura 把 (bǎ)",
+     "items": [
+      "Entender o que 把 faz (levar o objeto para antes do verbo)",
+      "Estudar a estrutura A 把 B + verbo + complemento",
+      "Estudar frases simples (我把书放在桌子上)",
+      "Estudar quando usar e quando não usar",
+      "Estudar a negação (没把)",
+      "Comparar com frases sem 把",
+      "Fazer 60 exercícios",
+      "Escrever 10 frases",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Saúde, Corpo, Farmácia e Emergências",
+     "items": [
+      "Aprender 80 palavras de saúde e de corpo",
+      "Aprender a descrever sintomas (头疼, 发烧 e 咳嗽)",
+      "Aprender a marcar consulta e a ir à farmácia",
+      "Aprender a explicar alergias e condições",
+      "Aprender a pedir ajuda e os números de emergência",
+      "Aprender conselhos (多喝水 e 好好休息)",
+      "Fazer 3 role-plays",
+      "Criar 60 cartões",
+      "Escrever um diálogo",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Viagem, Transporte, Hotel e Turismo",
+     "items": [
+      "Aprender 100 palavras de viagem",
+      "Aprender a reservar hotel e a fazer check-in",
+      "Aprender a comprar passagens de trem de alta velocidade e de avião",
+      "Aprender a pedir informações turísticas",
+      "Aprender a usar mapas e aplicativos (地图 e 打车)",
+      "Aprender a resolver imprevistos (atraso e perda de bagagem)",
+      "Fazer 5 role-plays",
+      "Planejar uma viagem em mandarim",
+      "Criar 80 cartões",
+      "Escrever um relato curto",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Trabalho, Escola, Rotina e Pedidos Educados",
+     "items": [
+      "Aprender 100 palavras de trabalho e de escola",
+      "Aprender a falar da sua profissão e do seu horário",
+      "Aprender a pedir e a oferecer ajuda (能帮我…吗)",
+      "Aprender a marcar encontros e reuniões",
+      "Aprender a falar ao telefone e por mensagem (微信)",
+      "Aprender as fórmulas de cortesia",
+      "Fazer 3 role-plays",
+      "Criar 80 cartões",
+      "Escrever uma mensagem formal",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Compras, Aplicativos de Pagamento e Serviços",
+     "items": [
+      "Aprender 80 palavras de compras e de serviços",
+      "Aprender a usar WeChat Pay e Alipay (vocabulário e noções)",
+      "Aprender a pedir comida por aplicativos (外卖)",
+      "Aprender a trocar, a devolver e a reclamar de forma simples",
+      "Aprender a ler preços e promoções",
+      "Aprender a pedir recibo (发票)",
+      "Fazer 3 role-plays",
+      "Criar 60 cartões",
+      "Escrever um diálogo",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Escuta, Leitura e Escrita do HSK 2",
+     "items": [
+      "Ouvir 40 áudios de nível HSK 2",
+      "Ler 30 textos de nível HSK 2",
+      "Escrever 10 textos de 50 a 80 caracteres",
+      "Fazer ditados semanais",
+      "Fazer 3 simulados de leitura",
+      "Fazer 3 simulados de escuta",
+      "Pedir correção de 6 textos",
+      "Fazer 20 minutos de shadowing por semana",
+      "Registrar o desempenho",
+      "Criar cartões com os erros",
+      "Revisar o plano"
+     ]
+    },
+    {
+     "name": "Conversação do HSK 2 e Role-plays",
+     "items": [
+      "Fazer 15 sessões de conversação",
+      "Fazer role-plays de viagem, saúde e trabalho",
+      "Gravar 6 áudios de 2 minutos",
+      "Contar o que fez no fim de semana",
+      "Falar dos planos de futuro",
+      "Praticar pedidos educados e comparações",
+      "Registrar as expressões novas",
+      "Revisar as gravações",
+      "Avaliar a fluência e os tons",
+      "Corrigir os erros recorrentes",
+      "Definir as metas do HSK 3"
+     ]
+    },
+    {
+     "name": "Checkpoint HSK 2 e Preparação para o Exame (HSK 2 e HSKK Iniciante)",
+     "items": [
+      "Fazer um simulado completo de HSK 2",
+      "Comparar o resultado com a linha de base",
+      "Listar o que domina e o que falta",
+      "Revisar os cartões do Anki",
+      "Conhecer o formato do HSK 2 e do HSKK iniciante no site oficial",
+      "Confirmar a versão, o preço, as datas e os locais no site oficial",
+      "Decidir se vai fazer o exame de HSK 2 ou seguir para o HSK 3",
+      "Montar o plano de revisão",
+      "Registrar as conquistas",
+      "Comemorar a conclusão",
+      "Planejar o início do HSK 3"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "MANDARIM | CHINESE",
+   "name": "ZH 05 · HSK 3 Elementar-Intermediário",
+   "desc": [
+    "## 📌 Resumo",
+    "Terceiro nível do mandarim, entre o A2+ e o B1. Cobre o vocabulário e a gramática do HSK 3: 把 e 被 (voz passiva), os complementos de resultado (完, 好, 到 e 见), de direção (上来, 下去 e 回来), de grau e potenciais (得了 e 不了), 是…的, 越来越, 一…就, 除了…以外, 不但…而且, 只要…就, 只有…才, 虽然…但是, 即使…也, 连…也/都, a reduplicação, 刚 e 刚才, 已经, 正在, 了 em diferentes usos, 比 e as comparações avançadas, e a descrição de lugar e de movimento. Aborda os temas de escola, trabalho, saúde, tecnologia, compras online, viagem e vida social. Prepara para o exame HSK 3 e o HSKK elementar.",
+    "",
+    "**Nível:** HSK 3 (A2+ a B1 / elementar-intermediário) · **Carga estimada:** 150 a 220 horas guiadas, cerca de 4 a 6 meses com 1 hora por dia · **Pré-requisitos:** HSK 2 concluído",
+    "",
+    "## 🎯 Por que estudar",
+    "- No HSK 3 você começa a se comunicar de forma independente em situações do cotidiano.",
+    "- É o nível mínimo exigido por alguns programas de curso e de estágio. Confirme os requisitos de cada programa.",
+    "- Introduz as estruturas que mais confundem os estrangeiros (把, 被 e os complementos).",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- A China é um dos maiores parceiros comerciais do Brasil. Há demanda por mandarim em comércio exterior, tecnologia, indústria, agronegócio, logística, turismo, ensino e tradução. Confirme dados atuais em fontes oficiais.",
+    "- O HSK é aceito por universidades, bolsas (como as do governo chinês) e empresas. Os níveis exigidos variam por programa: confirme no edital ou com o empregador.",
+    "- O HSK está em transição para o padrão 3.0 (9 níveis). Listas de palavras e de caracteres, formato e preço variam por versão e por região. Confirme tudo no site oficial (chinesetest.cn) e no seu centro de provas.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Narrar eventos e descrever situações com mais detalhes.",
+    "- Usar 把 e 被 e os complementos mais comuns.",
+    "- Expressar condição, concessão e causa com conjunções.",
+    "- Entender conversas e textos curtos de temas conhecidos.",
+    "- Escrever textos curtos coesos (80 a 120 caracteres).",
+    "- Fazer o exame HSK 3 com segurança.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Cursos e livros (consulte as edições atuais)**",
+    "- *HSK Standard Course* (do nível correspondente), *Integrated Chinese*, *New Practical Chinese Reader*, *Boya Chinese* e *Chinese Made Easy*.",
+    "- Gramáticas: *Chinese: A Comprehensive Grammar* (Ross e Ma) e *Basic Chinese* (Ross e Sheng).",
+    "- Dicionários: Pleco, MDBG, Zdic e Baidu Hanyu.",
+    "",
+    "**Mídia**",
+    "- Chinese Pod, Mandarin Corner, Yoyo Chinese, Hello Chinese e canais de YouTube por nível.",
+    "- Notícias graduadas e podcasts para estudantes.",
+    "",
+    "**Prática**",
+    "- Anki, Pleco, iTalki, Preply, Tandem e HelloTalk.",
+    "- Site oficial do HSK: chinesetest.cn (formatos, listas e inscrição).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Aprenda os complementos em blocos de frases, não em regras isoladas.",
+    "- Evite usar 把 em excesso: use só quando o verbo traz resultado ou deslocamento.",
+    "- 被 é menos usado que a passiva em português: muitas vezes se usa a ordem normal.",
+    "- Aprenda 是…的 para dar ênfase a como, onde ou quando algo aconteceu.",
+    "- Aumente a leitura de textos reais simples para consolidar caracteres.",
+    "- Confirme a versão do HSK e o formato no site oficial."
+   ],
+   "checklists": [
+    {
+     "name": "Revisão do HSK 2, Diagnóstico e Metas do HSK 3",
+     "items": [
+      "Revisar o checkpoint do HSK 2",
+      "Fazer um teste de nível de HSK 3",
+      "Listar as lacunas (gramática, vocabulário e caracteres)",
+      "Definir a meta de 6 meses (confirme a lista oficial de palavras e de caracteres do HSK 3)",
+      "Montar o calendário semanal",
+      "Criar o baralho 'ZH HSK 3' no Anki",
+      "Escolher o curso principal e os materiais de apoio",
+      "Confirmar no site oficial a versão do HSK aplicada na sua região",
+      "Definir como vai medir o progresso",
+      "Marcar a revisão após 4 semanas",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Complementos de Resultado: 完, 好, 到, 见, 懂 e 错",
+     "items": [
+      "Entender o que é um complemento de resultado",
+      "Estudar 完 (terminar) e 好 (bem feito)",
+      "Estudar 到 (alcançar) e 见 (perceber)",
+      "Estudar 懂 e 错 e outros resultados comuns",
+      "Estudar a negação com 没 (没听懂)",
+      "Estudar a pergunta (听懂了吗)",
+      "Estudar o uso com 把",
+      "Fazer 80 exercícios",
+      "Escrever 20 frases",
+      "Criar 60 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Complementos de Direção: 来, 去, 上, 下, 进, 出, 回, 过 e 起",
+     "items": [
+      "Estudar os complementos simples (拿来 e 带去)",
+      "Estudar os complementos compostos (走进来, 跑出去 e 爬上来)",
+      "Estudar a posição do objeto (拿出一本书来)",
+      "Estudar os usos figurados (想起来 e 说下去)",
+      "Estudar a negação",
+      "Fazer 80 exercícios",
+      "Escrever 20 frases",
+      "Descrever uma cena com movimentos",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Complementos Potenciais: V得了, V不了, V得到 e V不到",
+     "items": [
+      "Entender o que é um complemento potencial (conseguir ou não conseguir)",
+      "Estudar a estrutura V + 得/不 + resultado ou direção (听得懂 e 听不懂)",
+      "Estudar 得了 e 不了 (conseguir fazer)",
+      "Estudar a diferença entre 不能 e 不了",
+      "Estudar a pergunta (看得见吗)",
+      "Estudar exemplos do dia a dia",
+      "Fazer 60 exercícios",
+      "Escrever 15 frases",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "A Estrutura 把 (bǎ): Uso Ampliado",
+     "items": [
+      "Revisar a estrutura básica",
+      "Estudar 把 + objeto + verbo + resultado (我把作业写完了)",
+      "Estudar 把 + objeto + verbo + 在/到/给 + lugar ou pessoa",
+      "Estudar 把 + objeto + verbo + 了 ou duplicado",
+      "Estudar quando NÃO usar 把",
+      "Estudar a posição de advérbios e de negações (没把 e 不把)",
+      "Estudar frases com 把 e modais",
+      "Fazer 100 exercícios",
+      "Escrever 20 frases",
+      "Criar 50 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "A Voz Passiva com 被 (bèi), 让 e 叫",
+     "items": [
+      "Entender o 被 e o uso em frases com resultado",
+      "Estudar a estrutura A 被 B + verbo + complemento",
+      "Estudar 让 e 叫 como passiva informal",
+      "Estudar 被 sem agente",
+      "Estudar a conotação (algo indesejado ou perda)",
+      "Estudar a negação (没被)",
+      "Estudar a diferença entre 被 e 把",
+      "Fazer 80 exercícios",
+      "Escrever 15 frases",
+      "Criar 40 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "A Estrutura 是…的 (shì…de)",
+     "items": [
+      "Entender o 是…的 para dar ênfase a tempo, lugar, modo ou agente de uma ação já realizada",
+      "Estudar a estrutura (你是什么时候来的)",
+      "Estudar a negação (不是…的)",
+      "Estudar a omissão de 是 em afirmações",
+      "Estudar a diferença com 了",
+      "Estudar o uso para descrever características (这本书是我的)",
+      "Fazer 60 exercícios",
+      "Escrever 15 frases",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Estruturas de Mudança e Sequência: 越来越, 一…就, 先…再, 刚 e 终于",
+     "items": [
+      "Estudar 越来越 + adjetivo (cada vez mais)",
+      "Estudar 越…越… (quanto mais… mais…)",
+      "Estudar 一…就… (assim que…)",
+      "Estudar 先…再…, 然后 e 最后",
+      "Estudar 刚, 刚才 e 终于",
+      "Estudar 一直, 一边 e 同时",
+      "Fazer 80 exercícios",
+      "Escrever 15 frases",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Conjunções Condicionais, Concessivas e de Causa",
+     "items": [
+      "Estudar 只要…就… (desde que…)",
+      "Estudar 只有…才… (somente se…)",
+      "Estudar 即使…也… e 就是…也…",
+      "Estudar 不管…都… e 无论…都…",
+      "Estudar 因为…所以… e 由于 (introdução)",
+      "Estudar 如果…就… e 要是…就…",
+      "Estudar 虽然…但是… e 尽管 (introdução)",
+      "Fazer 80 exercícios",
+      "Escrever 15 frases",
+      "Criar 50 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Estruturas de Adição, Exceção e Ênfase: 不但…而且, 除了…以外, 连…也 e 比如",
+     "items": [
+      "Estudar 不但…而且… e 不仅…还…",
+      "Estudar 除了…以外, 还/都 (além de e exceto)",
+      "Estudar 连…也/都… (até mesmo)",
+      "Estudar 比如, 例如 e 像…一样",
+      "Estudar 对…来说 e 关于",
+      "Estudar 是不是 e 难道 (introdução)",
+      "Fazer 80 exercícios",
+      "Escrever 15 frases",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Reduplicação, Advérbios e Partículas Modais",
+     "items": [
+      "Estudar a reduplicação de verbos (看看) e de adjetivos (高高兴兴)",
+      "Estudar a reduplicação de classificadores (个个 e 天天)",
+      "Estudar partículas modais (吧, 啊, 呢, 嘛 e 呀)",
+      "Estudar advérbios (其实, 当然, 一定, 可能 e 也许)",
+      "Estudar 一起, 一共 e 大概",
+      "Estudar 对了 e 好像",
+      "Fazer 60 exercícios",
+      "Escrever 15 frases",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Comparações Avançadas e Descrição de Lugar",
+     "items": [
+      "Revisar 比 e 没有",
+      "Estudar 比 + complemento de quantidade (大三岁)",
+      "Estudar 一 + 比 + 一 (一天比一天)",
+      "Estudar 越来越 e 更加",
+      "Estudar a descrição de lugar com 在, 有 e 是 (桌子上有一本书)",
+      "Estudar 旁边, 对面, 中间 e 附近",
+      "Fazer 60 exercícios",
+      "Descrever o seu quarto e o seu bairro",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Escola, Estudo e Tecnologia",
+     "items": [
+      "Aprender 120 palavras de escola e de estudo",
+      "Aprender 100 palavras de tecnologia e de internet",
+      "Aprender a falar de cursos, de notas e de provas",
+      "Aprender a usar aplicativos e redes (微信, 抖音 e 淘宝; noções)",
+      "Aprender a fazer pedidos online",
+      "Ler 5 textos curtos sobre o tema",
+      "Criar 100 cartões",
+      "Escrever um texto de 100 caracteres",
+      "Fazer um quiz",
+      "Praticar com um tutor",
+      "Registrar o vocabulário"
+     ]
+    },
+    {
+     "name": "Trabalho, Entrevistas e Vida Profissional",
+     "items": [
+      "Aprender 120 palavras de trabalho e de negócios",
+      "Aprender a se apresentar profissionalmente",
+      "Aprender a escrever um e-mail ou uma mensagem formal",
+      "Aprender a falar de horário, de salário e de tarefas",
+      "Aprender a falar ao telefone e a marcar reunião",
+      "Fazer 3 role-plays",
+      "Criar 100 cartões",
+      "Escrever um currículo simples",
+      "Fazer um quiz",
+      "Praticar com um tutor",
+      "Registrar as fórmulas"
+     ]
+    },
+    {
+     "name": "Saúde, Esportes e Estilo de Vida",
+     "items": [
+      "Aprender 100 palavras de saúde e de esportes",
+      "Aprender a falar de dieta, de exercício e de hábitos",
+      "Aprender a dar conselhos de saúde",
+      "Aprender a falar de hobbies e de tempo livre",
+      "Aprender a ler instruções e rótulos",
+      "Fazer 3 role-plays",
+      "Criar 80 cartões",
+      "Escrever um texto de 100 caracteres",
+      "Fazer um quiz",
+      "Praticar com um tutor",
+      "Registrar o vocabulário"
+     ]
+    },
+    {
+     "name": "Viagem, Cultura e Festas Chinesas",
+     "items": [
+      "Aprender 100 palavras de viagem e de cultura",
+      "Estudar as festas (春节, 中秋节, 端午节 e 元宵节)",
+      "Estudar os costumes (hongbao e presentes)",
+      "Estudar a gastronomia regional (川菜, 粤菜 e 北京烤鸭)",
+      "Estudar as cidades (北京, 上海, 成都 e 西安)",
+      "Ler 5 textos sobre cultura",
+      "Criar 100 cartões",
+      "Escrever um texto de 100 caracteres",
+      "Fazer um quiz",
+      "Praticar com um tutor",
+      "Registrar as expressões"
+     ]
+    },
+    {
+     "name": "Caracteres e Vocabulário do HSK 3: Plano de Memorização",
+     "items": [
+      "Obter a lista oficial de palavras e de caracteres do HSK 3 no site oficial",
+      "Marcar as palavras e os caracteres que já domina",
+      "Dividir a lista em blocos semanais",
+      "Aprender cada palavra com pinyin, tom, caractere e frase",
+      "Aprender as palavras compostas e as famílias de caracteres",
+      "Escrever os caracteres novos à mão 5 vezes",
+      "Revisar diariamente no Anki (FSRS)",
+      "Fazer um teste de vocabulário a cada 2 semanas",
+      "Registrar as palavras mais difíceis e criar mnemônicos",
+      "Ler textos graduados para ver o vocabulário em contexto",
+      "Ajustar o ritmo conforme a retenção"
+     ]
+    },
+    {
+     "name": "Escuta, Leitura e Escrita do HSK 3",
+     "items": [
+      "Ouvir 50 áudios de nível HSK 3",
+      "Ler 40 textos de nível HSK 3",
+      "Escrever 12 textos de 80 a 120 caracteres",
+      "Fazer ditados semanais",
+      "Fazer 3 simulados de leitura",
+      "Fazer 3 simulados de escuta",
+      "Fazer 3 simulados de escrita (organizar frases e completar)",
+      "Pedir correção de 8 textos",
+      "Criar cartões com os erros",
+      "Registrar o desempenho",
+      "Revisar o plano"
+     ]
+    },
+    {
+     "name": "Conversação do HSK 3 e Role-plays",
+     "items": [
+      "Fazer 20 sessões de conversação",
+      "Fazer role-plays de trabalho, viagem e saúde",
+      "Gravar 8 áudios de 3 minutos",
+      "Contar histórias e experiências",
+      "Falar de planos, hipóteses e opiniões simples",
+      "Praticar pedidos educados e esclarecimentos",
+      "Registrar as expressões novas",
+      "Revisar as gravações",
+      "Avaliar a fluência e os tons",
+      "Corrigir os erros recorrentes",
+      "Definir as metas do HSK 4"
+     ]
+    },
+    {
+     "name": "Checkpoint HSK 3 e Preparação para o Exame (HSK 3 e HSKK Elementar)",
+     "items": [
+      "Fazer um simulado completo de HSK 3",
+      "Comparar o resultado com a linha de base",
+      "Listar o que domina e o que falta",
+      "Revisar os cartões do Anki",
+      "Conhecer o formato do HSK 3 e do HSKK elementar no site oficial",
+      "Confirmar a versão, o preço, as datas e os locais no site oficial",
+      "Confirmar o nível exigido por programas de bolsa ou por empregadores de interesse",
+      "Decidir se vai fazer o exame de HSK 3 ou seguir para o HSK 4",
+      "Montar o plano de revisão",
+      "Comemorar a conclusão",
+      "Planejar o início do HSK 4"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "MANDARIM | CHINESE",
+   "name": "ZH 06 · HSK 4 Intermediário",
+   "desc": [
+    "## 📌 Resumo",
+    "Quarto nível do mandarim, equivalente ao B1. Cobre o vocabulário e a gramática do HSK 4: orações subordinadas e coordenadas mais longas, 把 e 被 em estruturas complexas, 使 e 让 causativos, conjunções (尽管, 否则, 与其…不如, 既…又, 无论, 之所以…是因为, 不仅…而且, 以免, 为了 e 要是), preposições formais (对于, 关于, 通过, 根据, 随着, 按照 e 作为), advérbios (反而, 竟然, 居然, 甚至, 难道 e 究竟), os complementos mais complexos, os classificadores variados, as expressões idiomáticas (成语) iniciais, a escrita de textos curtos organizados e a leitura de textos mais longos. Aborda temas como sociedade, ambiente, tecnologia, cultura, educação, trabalho e opinião. Prepara para o exame HSK 4 e o HSKK intermediário.",
+    "",
+    "**Nível:** HSK 4 (B1 / intermediário) · **Carga estimada:** 200 a 300 horas guiadas, cerca de 5 a 8 meses com 1 hora por dia · **Pré-requisitos:** HSK 3 concluído",
+    "",
+    "## 🎯 Por que estudar",
+    "- O HSK 4 é o nível em que o aprendiz conversa sobre temas variados com relativa autonomia.",
+    "- É o nível mais pedido para bolsas de graduação em cursos em chinês na China, em muitos programas. Confirme o requisito de cada programa.",
+    "- Marca a transição de 'aprender chinês' para 'usar chinês para aprender'.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- A China é um dos maiores parceiros comerciais do Brasil. Há demanda por mandarim em comércio exterior, tecnologia, indústria, agronegócio, logística, turismo, ensino e tradução. Confirme dados atuais em fontes oficiais.",
+    "- O HSK é aceito por universidades, bolsas (como as do governo chinês) e empresas. Os níveis exigidos variam por programa: confirme no edital ou com o empregador.",
+    "- O HSK está em transição para o padrão 3.0 (9 níveis). Listas de palavras e de caracteres, formato e preço variam por versão e por região. Confirme tudo no site oficial (chinesetest.cn) e no seu centro de provas.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Expressar opiniões, razões e hipóteses com estruturas variadas.",
+    "- Entender textos e áudios sobre temas gerais.",
+    "- Escrever textos coesos de 100 a 150 caracteres.",
+    "- Usar conjunções e preposições formais.",
+    "- Conhecer os primeiros chengyu e expressões fixas.",
+    "- Fazer o exame HSK 4 com segurança.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Cursos e livros (consulte as edições atuais)**",
+    "- *HSK Standard Course* (do nível correspondente), *Integrated Chinese*, *New Practical Chinese Reader*, *Boya Chinese* e *Chinese Made Easy*.",
+    "- Gramáticas: *Chinese: A Comprehensive Grammar* (Ross e Ma) e *Basic Chinese* (Ross e Sheng).",
+    "- Dicionários: Pleco, MDBG, Zdic e Baidu Hanyu.",
+    "",
+    "**Mídia**",
+    "- Chinese Pod, Mandarin Corner, Yoyo Chinese, Hello Chinese e canais de YouTube por nível.",
+    "- Notícias graduadas e podcasts para estudantes.",
+    "",
+    "**Prática**",
+    "- Anki, Pleco, iTalki, Preply, Tandem e HelloTalk.",
+    "- Site oficial do HSK: chinesetest.cn (formatos, listas e inscrição).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Aprenda conjunções em pares e em frases completas.",
+    "- Comece a ler textos autênticos simples (notícias graduadas e histórias).",
+    "- Aumente a escuta de conteúdo real (podcasts e vídeos com legenda em chinês).",
+    "- Aprenda chengyu em contexto, não como lista.",
+    "- Escreva com frequência e peça correção: o HSK 4 cobra produção escrita.",
+    "- Confirme a versão do HSK e o formato no site oficial."
+   ],
+   "checklists": [
+    {
+     "name": "Revisão do HSK 3, Diagnóstico e Metas do HSK 4",
+     "items": [
+      "Revisar o checkpoint do HSK 3",
+      "Fazer um teste de nível de HSK 4",
+      "Listar as lacunas (gramática, vocabulário, leitura e escrita)",
+      "Definir a meta de 6 meses (confirme a lista oficial de palavras e de caracteres do HSK 4)",
+      "Montar o calendário semanal",
+      "Criar o baralho 'ZH HSK 4' no Anki",
+      "Escolher o curso principal e os materiais de apoio",
+      "Confirmar no site oficial a versão do HSK aplicada na sua região",
+      "Definir como vai medir o progresso",
+      "Marcar a revisão após 4 semanas",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Estruturas com 把 e 被 em Contextos Complexos",
+     "items": [
+      "Revisar 把 e 被 do HSK 3",
+      "Estudar 把 com complementos de resultado e de direção compostos",
+      "Estudar 把 com verbos que levam dois objetos",
+      "Estudar 被 com agente e com resultado",
+      "Estudar a escolha entre 把, 被 e a ordem normal",
+      "Estudar a posição de advérbios e de modais",
+      "Fazer 100 exercícios",
+      "Reescrever 20 frases com 把 e 被",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Causativos e Frases com Dois Verbos: 使, 让, 叫 e 请",
+     "items": [
+      "Estudar 让 e 叫 como causativos",
+      "Estudar 使 (fazer com que) em textos formais",
+      "Estudar 请 + pessoa + verbo",
+      "Estudar frases com verbo em série (去…买…)",
+      "Estudar frases pivô (他让我去)",
+      "Estudar 有 + substantivo + verbo (我有一个朋友在中国)",
+      "Fazer 80 exercícios",
+      "Escrever 15 frases",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Conjunções de Contraste, de Concessão e de Alternativa",
+     "items": [
+      "Estudar 虽然…但是…, 尽管…还是… e 即使…也…",
+      "Estudar 然而, 不过 e 可是",
+      "Estudar 而 (contraste) e 却 (inesperado)",
+      "Estudar 否则 e 要不然 (caso contrário)",
+      "Estudar 与其…不如… e 宁可…也不…",
+      "Estudar 不是…而是… e 不是…就是…",
+      "Fazer 100 exercícios",
+      "Escrever 15 frases",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Conjunções de Causa, Finalidade e Resultado",
+     "items": [
+      "Estudar 因为…所以… e 之所以…是因为…",
+      "Estudar 由于…因此… e 既然…就…",
+      "Estudar 为了 (para) e 以便, 以免 e 免得",
+      "Estudar 结果, 于是 e 因此",
+      "Estudar 以…为… e 为…而…",
+      "Estudar 所以, 可见 e 看来",
+      "Fazer 100 exercícios",
+      "Escrever 15 frases",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Conjunções de Adição, Progressão e Condição",
+     "items": [
+      "Estudar 不仅…而且…, 不但…而且… e 不光…还…",
+      "Estudar 既…又… e 又…又…",
+      "Estudar 一方面…另一方面…",
+      "Estudar 甚至 e 何况",
+      "Estudar 只要…就… e 只有…才… (revisão)",
+      "Estudar 无论…都…, 不管…也… e 凡是…都…",
+      "Estudar 要是, 假如 e 万一",
+      "Fazer 100 exercícios",
+      "Escrever 15 frases",
+      "Criar 50 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Preposições e Locuções Formais: 对于, 关于, 通过, 根据, 随着, 按照 e 作为",
+     "items": [
+      "Estudar 对于 e 关于 (a respeito de)",
+      "Estudar 通过 (por meio de)",
+      "Estudar 根据 e 按照 (de acordo com)",
+      "Estudar 随着 (acompanhando)",
+      "Estudar 作为 e 以…为…",
+      "Estudar 除了…以外 e 在…看来",
+      "Fazer 100 exercícios",
+      "Escrever 15 frases",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Advérbios de Atitude e de Grau: 反而, 竟然, 居然, 难道, 究竟 e 毕竟",
+     "items": [
+      "Estudar 反而 (pelo contrário)",
+      "Estudar 竟然 e 居然 (surpresa)",
+      "Estudar 难道 (pergunta retórica)",
+      "Estudar 究竟 e 到底 (afinal)",
+      "Estudar 毕竟 e 终究",
+      "Estudar 简直, 几乎 e 差点儿",
+      "Estudar 尤其, 特别 e 十分",
+      "Fazer 80 exercícios",
+      "Escrever 15 frases",
+      "Criar 50 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Complementos Avançados e Estruturas Especiais",
+     "items": [
+      "Revisar os complementos de resultado, de direção e potenciais",
+      "Estudar complementos de duração e de frequência (等了三个小时 e 去过两次)",
+      "Estudar complementos de grau com 极了, 多了 e 得很",
+      "Estudar 起来, 下去 e 下来 em usos figurados",
+      "Estudar 得 + frase (累得走不动了)",
+      "Estudar 有的…有的… e 一些…另一些…",
+      "Fazer 80 exercícios",
+      "Escrever 15 frases",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Classificadores, Quantidade e Expressões Numéricas",
+     "items": [
+      "Revisar os classificadores do HSK 3",
+      "Aprender 40 classificadores novos (份, 位, 台, 种, 套 e 场)",
+      "Aprender os classificadores verbais (次, 遍, 趟 e 回)",
+      "Aprender expressões de quantidade (一些, 许多 e 大量)",
+      "Aprender frações, percentagens e números aproximados",
+      "Aprender a ler estatísticas simples",
+      "Fazer 60 exercícios",
+      "Criar 60 cartões",
+      "Escrever 15 frases",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Chengyu (成语) Iniciais e Expressões Fixas",
+     "items": [
+      "Entender o que são chengyu e a sua estrutura (quatro caracteres)",
+      "Aprender 30 chengyu comuns de nível HSK 4 (一举两得, 马马虎虎 e 画蛇添足)",
+      "Estudar a história por trás de cada chengyu",
+      "Aprender 20 expressões fixas e provérbios simples (谚语)",
+      "Estudar a posição do chengyu na frase",
+      "Usar 10 chengyu em frases próprias",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Ler 5 textos que usem chengyu",
+      "Registrar os favoritos",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Sociedade, Meio Ambiente e Tecnologia",
+     "items": [
+      "Aprender 150 palavras de sociedade, ambiente e tecnologia",
+      "Ler 10 textos graduados sobre o tema",
+      "Ouvir 5 podcasts ou vídeos graduados",
+      "Aprender a expressar opiniões sobre problemas e soluções",
+      "Aprender a descrever tendências (增加 e 减少)",
+      "Escrever 2 textos de 120 caracteres",
+      "Criar 120 cartões",
+      "Fazer um quiz",
+      "Discutir um tema com um tutor",
+      "Registrar o vocabulário",
+      "Revisar a cada semana"
+     ]
+    },
+    {
+     "name": "Educação, Trabalho e Carreira",
+     "items": [
+      "Aprender 150 palavras de educação e de trabalho",
+      "Aprender a falar de planos de carreira e de estudo",
+      "Aprender a escrever um e-mail profissional e uma carta de candidatura",
+      "Aprender a simular entrevistas",
+      "Aprender a falar de empresas e de produtos",
+      "Fazer 3 role-plays",
+      "Criar 120 cartões",
+      "Escrever um texto de 120 caracteres",
+      "Fazer um quiz",
+      "Praticar com um tutor",
+      "Registrar as fórmulas"
+     ]
+    },
+    {
+     "name": "Cultura, História e Tradições Chinesas",
+     "items": [
+      "Estudar a história chinesa em linhas gerais (dinastias e república)",
+      "Estudar o confucionismo, o taoismo e o budismo (noções)",
+      "Estudar a culinária, o chá e a medicina tradicional (noções)",
+      "Estudar a arte, a caligrafia e a ópera de Pequim",
+      "Estudar os feriados e os costumes",
+      "Ler 5 textos graduados sobre cultura",
+      "Criar 100 cartões",
+      "Escrever um texto de 120 caracteres",
+      "Fazer um quiz",
+      "Discutir com um tutor",
+      "Registrar as expressões"
+     ]
+    },
+    {
+     "name": "Caracteres e Vocabulário do HSK 4: Plano de Memorização",
+     "items": [
+      "Obter a lista oficial de palavras e de caracteres do HSK 4 no site oficial",
+      "Marcar as palavras e os caracteres que já domina",
+      "Dividir a lista em blocos semanais",
+      "Aprender cada palavra com pinyin, tom, caractere e frase",
+      "Aprender as colocações e os compostos mais comuns",
+      "Escrever os caracteres novos à mão 5 vezes",
+      "Revisar diariamente no Anki (FSRS)",
+      "Fazer um teste de vocabulário a cada 2 semanas",
+      "Registrar as palavras mais difíceis e criar mnemônicos",
+      "Ler textos autênticos simples para ver o vocabulário em contexto",
+      "Ajustar o ritmo conforme a retenção"
+     ]
+    },
+    {
+     "name": "Leitura: Textos Mais Longos e Estratégias do HSK 4",
+     "items": [
+      "Ler 30 textos de nível HSK 4",
+      "Praticar a leitura de textos de 200 a 400 caracteres",
+      "Treinar a inferência de palavras pelos caracteres",
+      "Treinar a identificação de ideia principal e de detalhes",
+      "Treinar a leitura rápida (skimming e scanning)",
+      "Treinar a ordenação de frases (排序)",
+      "Fazer 5 simulados de leitura cronometrados",
+      "Anotar o vocabulário novo",
+      "Criar 120 cartões",
+      "Registrar o desempenho",
+      "Revisar as estratégias"
+     ]
+    },
+    {
+     "name": "Escuta: Diálogos, Notícias e Gravações do HSK 4",
+     "items": [
+      "Ouvir 50 áudios de nível HSK 4",
+      "Treinar a leitura das perguntas antes do áudio",
+      "Treinar a escuta de números, de datas e de nomes",
+      "Treinar a escuta de diálogos mais longos",
+      "Treinar a escuta de notícias graduadas",
+      "Fazer ditados de trechos difíceis",
+      "Fazer 5 simulados de escuta",
+      "Fazer shadowing de 15 minutos por semana",
+      "Criar 80 cartões",
+      "Registrar o desempenho",
+      "Revisar os erros"
+     ]
+    },
+    {
+     "name": "Escrita: Organizar Frases e Redigir Textos Curtos",
+     "items": [
+      "Estudar o formato da escrita do HSK 4 no site oficial (ordenar palavras e escrever com palavras dadas)",
+      "Praticar a ordenação de palavras em frases",
+      "Praticar a escrita de uma frase com palavras dadas",
+      "Praticar a descrição de imagens (看图写话)",
+      "Escrever 12 textos de 100 a 150 caracteres",
+      "Revisar com uma lista de verificação",
+      "Pedir correção de 8 textos",
+      "Reescrever 3 textos após a correção",
+      "Criar 60 cartões de fórmulas",
+      "Registrar os erros recorrentes",
+      "Fazer um simulado de escrita"
+     ]
+    },
+    {
+     "name": "Conversação do HSK 4 e Fala Intermediária",
+     "items": [
+      "Fazer 20 sessões de conversação",
+      "Falar sobre temas de opinião (educação, ambiente e tecnologia)",
+      "Praticar a descrição de imagens e de experiências",
+      "Praticar respostas a perguntas abertas",
+      "Gravar 8 áudios de 3 minutos",
+      "Praticar a paráfrase quando faltar uma palavra",
+      "Registrar as expressões novas",
+      "Revisar as gravações",
+      "Avaliar a fluência, os tons e a naturalidade",
+      "Corrigir os erros recorrentes",
+      "Definir as metas do HSK 5"
+     ]
+    },
+    {
+     "name": "Checkpoint HSK 4 e Preparação para o Exame (HSK 4 e HSKK Intermediário)",
+     "items": [
+      "Fazer um simulado completo de HSK 4",
+      "Comparar o resultado com a linha de base",
+      "Listar o que domina e o que falta",
+      "Revisar os cartões do Anki",
+      "Conhecer o formato do HSK 4 e do HSKK intermediário no site oficial",
+      "Confirmar a versão, o preço, as datas e os locais no site oficial",
+      "Confirmar o nível exigido por bolsas, universidades ou empregadores de interesse",
+      "Decidir se vai fazer o exame de HSK 4 ou seguir para o HSK 5",
+      "Montar o plano de revisão",
+      "Comemorar a conclusão",
+      "Planejar o início do HSK 5"
+     ]
+    }
+   ]
+  }
+ ]
+}

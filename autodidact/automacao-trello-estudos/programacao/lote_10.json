@@ -1,0 +1,969 @@
+{
+ "board": "ESTUDANDO PROGRAMAÇÃO",
+ "cards": [
+  {
+   "list": "🔴 FASE 4 | ESPECIALISTA (29–35)",
+   "name": "29 · Machine Learning",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão ensina Machine Learning clássico, do problema à avaliação rigorosa. Cobre a formulação de problemas de ML, o fluxo de trabalho (dados, validação, métricas, ajuste), aprendizado supervisionado (regressão, classificação, árvores, ensembles, SVM, k-NN, Naive Bayes), não supervisionado (clusterização, redução de dimensionalidade, detecção de anomalias), engenharia de atributos, seleção e ajuste de modelos, desbalanceamento, interpretabilidade, justiça, séries temporais com ML, sistemas de recomendação e noções de aprendizado por reforço. A prática usa Python, scikit-learn, XGBoost/LightGBM e Optuna, com projetos em dados tabulares reais e competições do Kaggle.",
+    "",
+    "**Fase:** 🔴 Especialista · **Pré-requisitos:** Cartões 02 (álgebra linear, cálculo, probabilidade) e 28 (Estatística e Ciência de Dados). Útil: 27 (Engenharia de Dados).",
+    "",
+    "## 🎯 Por que estudar",
+    "- É a base de toda a IA moderna: deep learning e LLMs usam os mesmos conceitos de generalização, validação e métricas.",
+    "- Em dados tabulares (a maioria dos problemas de negócio), modelos clássicos como gradient boosting ainda costumam vencer redes neurais.",
+    "- Saber avaliar modelos com rigor evita ilusões de desempenho e decisões caras.",
+    "- Permite resolver problemas reais: previsão de demanda, risco de crédito, churn, fraude, recomendação.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Cientista de Dados e Engenheiro de ML seguem em alta, com ênfase crescente em produção e MLOps.",
+    "- Gradient boosting (XGBoost, LightGBM e CatBoost) domina soluções de dados tabulares em empresas e competições.",
+    "- Fintechs, varejo, seguros e saúde usam ML em decisões críticas, o que eleva a exigência de interpretabilidade e justiça.",
+    "- Vagas exigem scikit-learn, validação correta, métricas de negócio e capacidade de levar modelos à produção.",
+    "- Regulações (LGPD, AI Act e regras do Banco Central) pedem explicabilidade e governança de modelos.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Formular problemas como regressão, classificação, ranking, clusterização ou previsão, e escolher métricas coerentes com o negócio.",
+    "- Construir pipelines com scikit-learn sem vazamento de dados e validar com validação cruzada adequada.",
+    "- Treinar, ajustar e comparar modelos lineares, árvores, florestas aleatórias e gradient boosting.",
+    "- Tratar desbalanceamento, valores ausentes, variáveis categóricas e escalas.",
+    "- Interpretar modelos com importância de atributos, SHAP e gráficos de dependência parcial.",
+    "- Avaliar justiça e robustez e documentar o modelo (model cards).",
+    "- Implementar do zero os algoritmos centrais para entender como funcionam.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *Mãos à Obra: Aprendizado de Máquina com Scikit-Learn, Keras e TensorFlow*, de Aurélien Géron.",
+    "- *An Introduction to Statistical Learning* (ISLP, com Python), de James, Witten, Hastie e Tibshirani. É gratuito.",
+    "- *The Elements of Statistical Learning*, de Hastie, Tibshirani e Friedman. É gratuito.",
+    "- *Pattern Recognition and Machine Learning*, de Christopher Bishop.",
+    "- *Interpretable Machine Learning*, de Christoph Molnar. É gratuito.",
+    "- *Feature Engineering for Machine Learning*, de Alice Zheng e Amanda Casari.",
+    "- *Probabilistic Machine Learning: An Introduction*, de Kevin Murphy (gratuito).",
+    "",
+    "**Cursos**",
+    "- Machine Learning Specialization, de Andrew Ng (Coursera/DeepLearning.AI).",
+    "- Stanford CS229 (Machine Learning) e o Caltech \"Learning From Data\".",
+    "- Kaggle Learn (Intro to ML, Intermediate ML, Feature Engineering e Explainability).",
+    "- StatQuest com Josh Starmer (YouTube) e os cursos de ML da UNIVESP e do IME-USP.",
+    "",
+    "**Prática**",
+    "- Kaggle (competições Playground e Tabular), UCI Machine Learning Repository e OpenML.",
+    "- Documentação do scikit-learn (guia do usuário, incluindo a seção de validação).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Comece com um modelo de referência simples (média, regressão logística). Se um modelo complexo não o supera com folga, ele não vale o custo.",
+    "- Vazamento de dados é o erro número um: qualquer transformação ajustada deve ficar dentro do pipeline e da validação cruzada.",
+    "- Escolha a métrica antes de treinar e alinhe com o negócio. Acurácia engana em dados desbalanceados.",
+    "- Respeite o tempo: em dados temporais, valide com divisões temporais, nunca com embaralhamento aleatório.",
+    "- Ajuste de hiperparâmetros com um conjunto de teste final intocado. Olhar o teste várias vezes o contamina.",
+    "- Mais dados e melhores atributos costumam valer mais do que um algoritmo mais sofisticado.",
+    "- Documente o experimento (dados, código, semente, métricas) para ser reprodutível."
+   ],
+   "checklists": [
+    {
+     "name": "Fundamentos e Formulação de Problemas de ML",
+     "items": [
+      "Entender o que é aprender a partir de dados e a diferença entre IA, ML e deep learning",
+      "Diferenciar aprendizado supervisionado, não supervisionado, semissupervisionado e por reforço",
+      "Formular problemas como regressão, classificação, ranking, clusterização e previsão",
+      "Entender o viés, a variância e o compromisso entre eles",
+      "Entender o sobreajuste (overfitting) e o subajuste (underfitting)",
+      "Entender a função de perda e o risco empírico",
+      "Entender o teorema 'no free lunch'",
+      "Ler os capítulos 1 e 2 de ISLP e de Géron",
+      "Montar o ambiente (scikit-learn, pandas, Matplotlib, JupyterLab)",
+      "Criar o repositório estudos-ml",
+      "Escolher um conjunto de dados tabular para o projeto ao longo do cartão"
+     ]
+    },
+    {
+     "name": "Fluxo de Trabalho de ML e Validação",
+     "items": [
+      "Dividir os dados em treino, validação e teste",
+      "Entender o vazamento de dados (data leakage) e seus tipos",
+      "Usar a validação cruzada (k-fold, estratificada e por grupos)",
+      "Usar a validação temporal (TimeSeriesSplit) para dados no tempo",
+      "Criar um modelo de referência (baseline) com DummyClassifier e DummyRegressor",
+      "Construir pipelines com Pipeline e ColumnTransformer",
+      "Entender curvas de aprendizado e curvas de validação",
+      "Registrar experimentos com MLflow ou Weights & Biases",
+      "Fixar as sementes e garantir a reprodutibilidade",
+      "Escrever o protocolo de avaliação antes de treinar",
+      "Aplicar o fluxo completo a um conjunto de dados simples"
+     ]
+    },
+    {
+     "name": "Regressão Linear e Regularização",
+     "items": [
+      "Entender o modelo linear e os mínimos quadrados ordinários",
+      "Derivar a solução fechada (equação normal) e implementar com NumPy",
+      "Implementar a descida do gradiente do zero",
+      "Entender a taxa de aprendizado e a convergência",
+      "Entender a descida do gradiente estocástica e em minilotes",
+      "Aplicar a regularização Ridge, Lasso e Elastic Net",
+      "Entender a interpretação geométrica da regularização",
+      "Usar a regressão polinomial e entender o risco de sobreajuste",
+      "Avaliar com MAE, MSE, RMSE, R² e MAPE",
+      "Comparar a implementação própria com o scikit-learn",
+      "Prever preços de imóveis com um conjunto de dados real"
+     ]
+    },
+    {
+     "name": "Classificação: Regressão Logística e Métricas",
+     "items": [
+      "Entender a regressão logística e a função sigmoide",
+      "Entender a função de perda de entropia cruzada",
+      "Implementar a regressão logística do zero",
+      "Entender a fronteira de decisão e os limiares",
+      "Calcular a matriz de confusão, precisão, recall e F1",
+      "Entender a curva ROC, a AUC e a curva precisão-recall",
+      "Escolher a métrica conforme o custo dos erros de negócio",
+      "Calibrar probabilidades (Platt scaling e isotônica)",
+      "Estender para o caso multiclasse (softmax, um contra todos)",
+      "Otimizar o limiar de decisão com base em custo",
+      "Classificar diagnósticos ou crédito com um conjunto de dados real"
+     ]
+    },
+    {
+     "name": "Árvores de Decisão e Florestas Aleatórias",
+     "items": [
+      "Entender como uma árvore de decisão divide os dados (Gini e entropia)",
+      "Implementar uma árvore de decisão simples do zero",
+      "Controlar o sobreajuste com profundidade, poda e folhas mínimas",
+      "Entender o bagging e o bootstrap",
+      "Treinar florestas aleatórias (Random Forest) e Extra Trees",
+      "Usar o erro out-of-bag (OOB)",
+      "Interpretar a importância de atributos e suas limitações",
+      "Entender o viés da importância por impureza e usar a importância por permutação",
+      "Comparar árvores, florestas e modelos lineares nos mesmos dados",
+      "Visualizar uma árvore e interpretar suas regras",
+      "Aplicar florestas aleatórias ao conjunto de dados do projeto"
+     ]
+    },
+    {
+     "name": "Gradient Boosting e Ensembles",
+     "items": [
+      "Entender o boosting e a diferença para o bagging",
+      "Entender o AdaBoost e o gradient boosting",
+      "Treinar com XGBoost, LightGBM e CatBoost",
+      "Entender os hiperparâmetros principais (taxa de aprendizado, profundidade e número de árvores)",
+      "Usar a parada antecipada (early stopping)",
+      "Tratar variáveis categóricas com o CatBoost e com o LightGBM",
+      "Usar o empilhamento (stacking) e a mistura (blending)",
+      "Entender por que o boosting domina dados tabulares",
+      "Comparar as três bibliotecas em desempenho e tempo",
+      "Implementar um gradient boosting simples do zero",
+      "Participar de uma competição Playground do Kaggle com boosting"
+     ]
+    },
+    {
+     "name": "Outros Modelos Supervisionados: SVM, k-NN e Naive Bayes",
+     "items": [
+      "Entender o k-NN e a maldição da dimensionalidade",
+      "Entender as métricas de distância e a escala dos atributos",
+      "Entender o Naive Bayes e suas premissas",
+      "Usar o Naive Bayes para classificar textos",
+      "Entender as máquinas de vetores de suporte (SVM) e a margem",
+      "Entender o truque do núcleo (kernel trick)",
+      "Entender a dualidade e os vetores de suporte de forma introdutória",
+      "Entender processos gaussianos de forma introdutória",
+      "Comparar os modelos em desempenho, tempo e interpretabilidade",
+      "Escolher modelos conforme o tamanho e o tipo dos dados",
+      "Construir um classificador de spam com Naive Bayes"
+     ]
+    },
+    {
+     "name": "Engenharia e Seleção de Atributos",
+     "items": [
+      "Tratar variáveis categóricas (one-hot, ordinal, target encoding e hashing)",
+      "Evitar o vazamento no target encoding com validação cruzada interna",
+      "Escalar e normalizar atributos e saber quando é necessário",
+      "Tratar valores ausentes com imputadores",
+      "Transformar atributos (log, Box-Cox e Yeo-Johnson)",
+      "Criar atributos de data e de hora, de interação e agregados",
+      "Criar atributos de texto básicos (TF-IDF)",
+      "Usar a seleção de atributos (filtros, wrappers e embutidos)",
+      "Usar o feature-engine ou o category_encoders",
+      "Medir o impacto de cada atributo novo com validação cruzada",
+      "Documentar o dicionário de atributos do projeto"
+     ]
+    },
+    {
+     "name": "Ajuste de Hiperparâmetros e Seleção de Modelos",
+     "items": [
+      "Diferenciar parâmetros de hiperparâmetros",
+      "Usar GridSearchCV e RandomizedSearchCV",
+      "Usar a otimização bayesiana com o Optuna",
+      "Entender a validação cruzada aninhada",
+      "Evitar o sobreajuste ao conjunto de validação",
+      "Definir espaços de busca razoáveis",
+      "Usar a poda de tentativas (pruning) no Optuna",
+      "Comparar modelos com testes estatísticos apropriados",
+      "Controlar o orçamento computacional",
+      "Registrar todos os experimentos",
+      "Ajustar o melhor modelo do projeto e comparar com a referência"
+     ]
+    },
+    {
+     "name": "Desbalanceamento, Custos e Decisão",
+     "items": [
+      "Entender o desbalanceamento de classes e por que a acurácia engana",
+      "Usar pesos de classe (class_weight)",
+      "Usar a reamostragem (SMOTE e subamostragem) com cuidado",
+      "Aplicar a reamostragem somente dentro da validação cruzada",
+      "Usar métricas adequadas (PR-AUC, F-beta e custo esperado)",
+      "Modelar o custo dos erros e escolher o limiar ótimo",
+      "Entender a calibração das probabilidades",
+      "Conhecer a detecção de anomalias como alternativa",
+      "Conhecer a aprendizagem com custos (cost-sensitive learning)",
+      "Aplicar as técnicas a um problema de fraude ou de churn",
+      "Comparar as estratégias em uma tabela"
+     ]
+    },
+    {
+     "name": "Aprendizado Não Supervisionado: Clusterização",
+     "items": [
+      "Entender o objetivo da clusterização e suas limitações",
+      "Implementar o k-means do zero",
+      "Escolher k com o método do cotovelo e a silhueta",
+      "Usar a clusterização hierárquica e dendrogramas",
+      "Usar o DBSCAN e o HDBSCAN para clusters de forma arbitrária",
+      "Usar misturas gaussianas (GMM) e o algoritmo EM",
+      "Avaliar clusters com métricas internas e externas",
+      "Entender a estabilidade de clusters",
+      "Aplicar a clusterização à segmentação de clientes",
+      "Interpretar e nomear os segmentos para o negócio",
+      "Comparar os algoritmos nos mesmos dados"
+     ]
+    },
+    {
+     "name": "Redução de Dimensionalidade e Detecção de Anomalias",
+     "items": [
+      "Entender a maldição da dimensionalidade",
+      "Implementar a PCA usando a decomposição em valores singulares (SVD)",
+      "Interpretar a variância explicada e os componentes",
+      "Usar o t-SNE e o UMAP para visualização e entender suas armadilhas",
+      "Usar a análise discriminante linear (LDA)",
+      "Usar autoencoders de forma introdutória",
+      "Detectar anomalias com Isolation Forest e Local Outlier Factor",
+      "Detectar anomalias com One-Class SVM e métodos estatísticos",
+      "Avaliar a detecção de anomalias com poucos rótulos",
+      "Aplicar a PCA como etapa de pipeline e medir o efeito",
+      "Detectar transações atípicas em um conjunto de dados"
+     ]
+    },
+    {
+     "name": "Interpretabilidade, Justiça e Responsabilidade",
+     "items": [
+      "Diferenciar modelos interpretáveis e explicações post hoc",
+      "Usar a importância por permutação e os gráficos de dependência parcial (PDP e ICE)",
+      "Usar o SHAP para explicações globais e locais",
+      "Usar o LIME e entender suas limitações",
+      "Estudar as métricas de justiça (paridade demográfica e igualdade de oportunidades)",
+      "Medir o desempenho por subgrupos com o Fairlearn",
+      "Estudar casos de vieses em modelos (crédito, justiça e contratação)",
+      "Escrever um model card",
+      "Entender os requisitos de explicabilidade da LGPD e de reguladores",
+      "Ler o livro Interpretable Machine Learning",
+      "Explicar as previsões do modelo do projeto para uma pessoa de negócio"
+     ]
+    },
+    {
+     "name": "Séries Temporais com ML, Recomendação e Aprendizado por Reforço",
+     "items": [
+      "Transformar a previsão de séries temporais em problema supervisionado (lags e janelas)",
+      "Evitar o vazamento temporal na engenharia de atributos",
+      "Usar modelos de previsão com boosting e o statsforecast, o Darts ou o sktime",
+      "Entender a previsão probabilística e os intervalos",
+      "Entender os sistemas de recomendação: filtragem colaborativa e por conteúdo",
+      "Implementar a fatoração de matrizes para recomendação",
+      "Avaliar recomendação (precisão@k, recall@k e NDCG)",
+      "Entender o problema do início frio (cold start)",
+      "Entender o aprendizado por reforço (agente, ambiente, recompensa e política)",
+      "Implementar o Q-learning em um ambiente do Gymnasium",
+      "Construir um recomendador de filmes com o MovieLens"
+     ]
+    },
+    {
+     "name": "Projeto Final: Solução de ML de Ponta a Ponta",
+     "items": [
+      "Escolher o problema: churn, crédito, previsão de demanda, fraude ou preços",
+      "Definir a métrica de negócio, o baseline e o critério de sucesso",
+      "Coletar e preparar os dados com um pipeline reprodutível",
+      "Fazer a engenharia de atributos e a validação correta (sem vazamento)",
+      "Comparar pelo menos 4 famílias de modelos com validação cruzada",
+      "Ajustar o melhor modelo com o Optuna",
+      "Tratar o desbalanceamento e otimizar o limiar de decisão",
+      "Interpretar o modelo com o SHAP e avaliar a justiça por subgrupos",
+      "Escrever o model card e a documentação",
+      "Registrar os experimentos com o MLflow",
+      "Publicar o código e o relatório no GitHub e adicionar ao portfólio"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "🔴 FASE 4 | ESPECIALISTA (29–35)",
+   "name": "30 · Deep Learning",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão ensina Deep Learning, da matemática do backpropagation até as arquiteturas que sustentam a IA moderna. Cobre redes neurais densas, otimização (SGD, Adam), regularização, normalização, treinamento com PyTorch, redes convolucionais (visão computacional), modelos sequenciais (RNN, LSTM), o mecanismo de atenção e os Transformers, aprendizado por transferência e ajuste fino, modelos generativos (autoencoders variacionais, GANs e difusão), treinamento eficiente (GPU, precisão mista e treino distribuído), depuração de redes e boas práticas. A prática é feita em PyTorch, com projetos de visão e de texto e a implementação de um Transformer pequeno do zero.",
+    "",
+    "**Fase:** 🔴 Especialista · **Pré-requisitos:** Cartões 02 (álgebra linear, cálculo e probabilidade) e 29 (Machine Learning). Familiaridade com NumPy e Python.",
+    "",
+    "## 🎯 Por que estudar",
+    "- Deep Learning é a base de visão computacional, reconhecimento de voz, tradução automática e dos grandes modelos de linguagem.",
+    "- Entender backpropagation, otimização e arquiteturas permite depurar e adaptar modelos, e não apenas chamar APIs.",
+    "- É pré-requisito para o Cartão 31 (LLMs e IA Generativa) e para o 32 (MLOps e LLMOps).",
+    "- Dá a base para pesquisa aplicada e para funções de engenharia de ML mais avançadas.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Vagas de ML Engineer, AI Engineer e pesquisa exigem PyTorch, que domina a pesquisa e a maior parte da produção.",
+    "- Ajuste fino eficiente (LoRA e QLoRA), quantização e modelos abertos criaram uma demanda grande por quem entende treino e inferência.",
+    "- Visão computacional segue forte em indústria, saúde, agricultura e varejo.",
+    "- Custos de GPU tornaram valiosa a habilidade de treinar e servir modelos de forma eficiente.",
+    "- Certificações e cursos de DeepLearning.AI, NVIDIA e Hugging Face são bem reconhecidos.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Explicar e implementar do zero o backpropagation e uma rede densa.",
+    "- Treinar redes em PyTorch com boas práticas: inicialização, normalização, regularização, escalonamento da taxa de aprendizado e precisão mista.",
+    "- Construir e treinar CNNs para classificação, detecção e segmentação de imagens.",
+    "- Explicar a atenção e implementar um Transformer pequeno.",
+    "- Aplicar aprendizado por transferência e ajuste fino a modelos pré-treinados.",
+    "- Entender modelos generativos (VAE, GAN e difusão).",
+    "- Depurar o treinamento (perdas que não caem, gradientes explodindo) e medir desempenho em GPU.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *Deep Learning*, de Ian Goodfellow, Yoshua Bengio e Aaron Courville (gratuito).",
+    "- *Dive into Deep Learning* (d2l.ai), de Aston Zhang et al. É gratuito e interativo.",
+    "- *Understanding Deep Learning*, de Simon Prince (gratuito).",
+    "- *Deep Learning with PyTorch*, de Eli Stevens, Luca Antiga e Thomas Viehmann.",
+    "- *Neural Networks and Deep Learning*, de Michael Nielsen (gratuito online).",
+    "- *Mãos à Obra: Aprendizado de Máquina*, de Aurélien Géron (partes de deep learning).",
+    "",
+    "**Cursos**",
+    "- Deep Learning Specialization, de Andrew Ng (Coursera).",
+    "- \"Neural Networks: Zero to Hero\", de Andrej Karpathy (YouTube): construção de redes, GPT e tokenizadores do zero.",
+    "- Stanford CS231n (Visão Computacional) e CS224n (NLP com Deep Learning).",
+    "- fast.ai \"Practical Deep Learning for Coders\", de Jeremy Howard.",
+    "- 3Blue1Brown, a série de redes neurais.",
+    "",
+    "**Documentação e prática**",
+    "- Tutoriais oficiais do PyTorch (pytorch.org/tutorials) e do Hugging Face (Transformers e o curso de NLP).",
+    "- Papers With Code e o arXiv (artigos fundamentais: Attention Is All You Need, ResNet, Adam e BatchNorm).",
+    "- Kaggle e Google Colab (GPU gratuita).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Implemente o backpropagation uma vez do zero. Depois você depura qualquer framework com muito mais segurança.",
+    "- Antes de treinar em tudo, tente sobreajustar um lote pequeno. Se não consegue, há um bug.",
+    "- Acompanhe sempre perda de treino e de validação, taxa de aprendizado e normas de gradientes.",
+    "- Comece com modelos pré-treinados e ajuste fino. Treinar do zero raramente compensa.",
+    "- Fixe sementes e registre experimentos. Treinos de redes são ruidosos e difíceis de reproduzir.",
+    "- Cuidado com vazamento entre treino e validação (imagens duplicadas, mesmo paciente).",
+    "- Leia artigos com método: abstract, figuras, método e experimentos, e só então os detalhes."
+   ],
+   "checklists": [
+    {
+     "name": "Fundamentos de Redes Neurais",
+     "items": [
+      "Entender o neurônio artificial e o perceptron",
+      "Entender funções de ativação (sigmoide, tanh, ReLU, GELU e Swish)",
+      "Entender o teorema da aproximação universal",
+      "Entender a rede de múltiplas camadas (MLP) e o passe direto (forward pass)",
+      "Entender funções de perda (MSE, entropia cruzada e perdas robustas)",
+      "Assistir à série de redes neurais do 3Blue1Brown",
+      "Ler o livro de Michael Nielsen (capítulos 1 a 4)",
+      "Resolver o problema XOR com uma rede pequena",
+      "Montar o ambiente (PyTorch, CUDA ou Colab)",
+      "Criar o repositório estudos-deep-learning",
+      "Resolver o 'playground' do TensorFlow para ganhar intuição"
+     ]
+    },
+    {
+     "name": "Backpropagation e Autodiff",
+     "items": [
+      "Revisar a regra da cadeia e os grafos computacionais",
+      "Derivar o backpropagation de uma rede de duas camadas à mão",
+      "Entender a diferenciação automática (modo reverso)",
+      "Assistir ao 'The spelled-out intro to neural networks and backpropagation', de Karpathy",
+      "Implementar o micrograd (um motor de autodiff mínimo)",
+      "Implementar uma MLP com NumPy puro e treiná-la no MNIST",
+      "Verificar os gradientes com diferenças finitas (gradient checking)",
+      "Entender gradientes que somem e explodem",
+      "Entender a inicialização de pesos (Xavier e He)",
+      "Comparar a implementação própria com o PyTorch",
+      "Escrever com suas palavras como o backpropagation funciona"
+     ]
+    },
+    {
+     "name": "PyTorch: Tensores, Autograd e Treinamento",
+     "items": [
+      "Fazer o tutorial 'Learn the Basics' do PyTorch",
+      "Criar e manipular tensores, entender dispositivos (CPU e GPU) e tipos",
+      "Usar o autograd e entender requires_grad e backward",
+      "Criar modelos com nn.Module",
+      "Usar Dataset e DataLoader",
+      "Escrever o laço de treinamento completo (forward, perda, backward e otimizador)",
+      "Escrever o laço de validação com torch.no_grad e model.eval",
+      "Salvar e carregar modelos e checkpoints",
+      "Usar o TensorBoard ou o Weights & Biases",
+      "Treinar uma MLP no Fashion-MNIST",
+      "Conhecer o JAX e o Keras 3 e compará-los com o PyTorch"
+     ]
+    },
+    {
+     "name": "Otimização do Treinamento",
+     "items": [
+      "Entender o SGD, o momentum e o Nesterov",
+      "Entender o RMSProp e o Adam/AdamW",
+      "Entender o decaimento do peso (weight decay) e a diferença no AdamW",
+      "Usar escalonadores de taxa de aprendizado (cosseno, passo e one-cycle)",
+      "Usar o aquecimento (warmup) da taxa de aprendizado",
+      "Encontrar a taxa de aprendizado com o LR finder",
+      "Usar o recorte de gradientes (gradient clipping)",
+      "Entender o tamanho do lote e seu efeito",
+      "Entender o ruído do SGD e os mínimos planos",
+      "Comparar otimizadores no mesmo problema e plotar as curvas",
+      "Escrever um guia de depuração das curvas de treinamento"
+     ]
+    },
+    {
+     "name": "Regularização e Normalização",
+     "items": [
+      "Entender o sobreajuste em redes neurais",
+      "Usar o dropout e entender seu comportamento no treino e na inferência",
+      "Usar o weight decay e a regularização L1 e L2",
+      "Usar o aumento de dados (data augmentation)",
+      "Usar a parada antecipada (early stopping)",
+      "Entender a normalização em lote (batch norm)",
+      "Entender a normalização por camada (layer norm) e RMSNorm",
+      "Entender o label smoothing e o mixup",
+      "Comparar o efeito de cada técnica em um experimento controlado",
+      "Fazer um estudo de ablação",
+      "Reduzir o sobreajuste de um modelo e documentar os ganhos"
+     ]
+    },
+    {
+     "name": "Redes Convolucionais (CNN)",
+     "items": [
+      "Entender a convolução, os filtros, o passo (stride) e o preenchimento (padding)",
+      "Entender o pooling e o campo receptivo",
+      "Implementar uma convolução 2D com NumPy",
+      "Construir uma CNN no CIFAR-10",
+      "Estudar as arquiteturas LeNet, AlexNet, VGG e ResNet",
+      "Entender as conexões residuais e por que elas ajudam",
+      "Estudar EfficientNet, MobileNet e ConvNeXt",
+      "Usar o aprendizado por transferência com modelos pré-treinados do torchvision ou timm",
+      "Visualizar os filtros e os mapas de ativação",
+      "Usar o Grad-CAM para explicar previsões",
+      "Treinar um classificador de imagens do seu domínio"
+     ]
+    },
+    {
+     "name": "Visão Computacional Avançada",
+     "items": [
+      "Entender a detecção de objetos (R-CNN, YOLO e DETR)",
+      "Treinar ou ajustar um YOLO em um conjunto de dados próprio",
+      "Entender a segmentação semântica e de instâncias (U-Net e Mask R-CNN)",
+      "Entender os Vision Transformers (ViT)",
+      "Entender o aprendizado auto-supervisionado (SimCLR e DINO)",
+      "Entender o CLIP e o aprendizado multimodal",
+      "Usar o Segment Anything (SAM)",
+      "Entender o OCR e a análise de documentos",
+      "Medir com IoU, mAP e métricas de segmentação",
+      "Anotar dados com Label Studio ou CVAT",
+      "Construir um detector de objetos para um problema real"
+     ]
+    },
+    {
+     "name": "Modelos Sequenciais: RNN, LSTM e GRU",
+     "items": [
+      "Entender dados sequenciais e as RNNs",
+      "Entender a retropropagação no tempo (BPTT)",
+      "Entender o problema do gradiente que some em sequências longas",
+      "Entender o LSTM e o GRU e seus portões",
+      "Implementar uma RNN simples do zero",
+      "Treinar um modelo de linguagem em nível de caractere",
+      "Entender o sequence-to-sequence e o codificador-decodificador",
+      "Entender o 'teacher forcing' e a busca em feixe (beam search)",
+      "Usar RNNs para séries temporais e comparar com modelos de boosting",
+      "Entender as limitações das RNNs que levaram aos Transformers",
+      "Construir um classificador de sentimento com LSTM"
+     ]
+    },
+    {
+     "name": "Embeddings e Representações de Texto",
+     "items": [
+      "Entender a representação de palavras e a hipótese distribucional",
+      "Entender o Word2Vec (skip-gram e CBOW) e o GloVe",
+      "Treinar embeddings do zero em um corpus pequeno",
+      "Visualizar embeddings com PCA e UMAP",
+      "Entender a tokenização (BPE, WordPiece e SentencePiece)",
+      "Assistir 'Let's build the GPT Tokenizer', de Karpathy",
+      "Entender embeddings contextuais",
+      "Usar os sentence-transformers para similaridade de texto",
+      "Entender a avaliação de embeddings (MTEB)",
+      "Criar um buscador semântico de documentos",
+      "Escrever as limitações dos embeddings estáticos"
+     ]
+    },
+    {
+     "name": "Atenção e a Arquitetura Transformer",
+     "items": [
+      "Entender o mecanismo de atenção (consulta, chave e valor)",
+      "Implementar a atenção de produto escalar escalonado",
+      "Entender a atenção multi-cabeça",
+      "Entender os embeddings posicionais (sinusoidais, RoPE e ALiBi)",
+      "Ler o artigo 'Attention Is All You Need'",
+      "Entender a estrutura do bloco Transformer (atenção, MLP, residuais e normalização)",
+      "Entender as máscaras causais e o decodificador",
+      "Comparar as arquiteturas só codificador (BERT), só decodificador (GPT) e codificador-decodificador (T5)",
+      "Ler 'The Illustrated Transformer', de Jay Alammar",
+      "Entender a complexidade quadrática da atenção",
+      "Escrever uma explicação do Transformer para um iniciante"
+     ]
+    },
+    {
+     "name": "Construindo um Transformer do Zero",
+     "items": [
+      "Assistir 'Let's build GPT', de Andrej Karpathy",
+      "Implementar uma cabeça de atenção causal",
+      "Implementar o bloco Transformer completo",
+      "Implementar o laço de treinamento do modelo de linguagem",
+      "Treinar um GPT pequeno em um corpus (Shakespeare ou texto em português)",
+      "Implementar a geração com temperatura, top-k e top-p",
+      "Implementar o cache de chave e valor (KV cache)",
+      "Medir a perplexidade e a perda ao longo do treino",
+      "Fazer experimentos de escala (tamanho do modelo e dados)",
+      "Ler sobre as leis de escala (Kaplan e Chinchilla)",
+      "Publicar o código como um repositório claro e documentado"
+     ]
+    },
+    {
+     "name": "Aprendizado por Transferência e Ajuste Fino",
+     "items": [
+      "Entender o pré-treinamento e o ajuste fino",
+      "Usar a biblioteca Hugging Face Transformers e Datasets",
+      "Ajustar o BERT para classificação de texto",
+      "Entender o ajuste fino eficiente em parâmetros (PEFT)",
+      "Aplicar o LoRA e o QLoRA com a biblioteca peft",
+      "Entender a quantização (int8, int4 e NF4)",
+      "Evitar o esquecimento catastrófico",
+      "Avaliar o modelo ajustado contra o original",
+      "Ajustar um modelo de visão (ViT) em um conjunto de dados próprio",
+      "Registrar os experimentos e os custos de GPU",
+      "Publicar o modelo no Hugging Face Hub com um model card"
+     ]
+    },
+    {
+     "name": "Modelos Generativos: VAE, GAN e Difusão",
+     "items": [
+      "Entender os modelos generativos e a diferença para os discriminativos",
+      "Implementar um autoencoder e um autoencoder variacional (VAE)",
+      "Entender a perda ELBO e o truque da reparametrização",
+      "Entender as GANs, o gerador e o discriminador",
+      "Entender os problemas de treinamento das GANs",
+      "Entender os modelos de difusão e o processo de remoção de ruído",
+      "Implementar uma difusão simples no MNIST",
+      "Usar o Stable Diffusion com a biblioteca diffusers",
+      "Entender a orientação sem classificador (classifier-free guidance)",
+      "Entender os riscos éticos: deepfakes, direitos autorais e vieses",
+      "Gerar imagens com condicionamento por texto e documentar os resultados"
+     ]
+    },
+    {
+     "name": "Treinamento Eficiente e em Escala",
+     "items": [
+      "Entender a arquitetura de GPUs e a hierarquia de memória",
+      "Usar a precisão mista (fp16 e bf16) e o torch.autocast",
+      "Usar o torch.compile e medir o ganho",
+      "Usar o acúmulo de gradientes",
+      "Usar o checkpoint de ativações (gradient checkpointing)",
+      "Entender o paralelismo de dados, de tensores e de pipeline",
+      "Usar o DistributedDataParallel (DDP) e o FSDP",
+      "Conhecer o DeepSpeed e o Accelerate",
+      "Fazer o perfil do treinamento com o PyTorch Profiler",
+      "Estimar o custo e o tempo de treino de um modelo",
+      "Treinar o mesmo modelo com e sem otimizações e comparar"
+     ]
+    },
+    {
+     "name": "Depuração, Reprodutibilidade e Boas Práticas",
+     "items": [
+      "Ler 'A Recipe for Training Neural Networks', de Karpathy",
+      "Sobreajustar um único lote como teste de sanidade",
+      "Verificar o pipeline de dados visualizando exemplos",
+      "Monitorar normas de gradientes, ativações e atualizações de pesos",
+      "Diagnosticar perdas NaN e divergências",
+      "Garantir a reprodutibilidade (sementes, determinismo e versões)",
+      "Estruturar o código de pesquisa (configurações, registro e checkpoints)",
+      "Usar o PyTorch Lightning ou o Hydra e entender os trade-offs",
+      "Evitar os vazamentos entre treino e validação",
+      "Escrever testes para o pipeline de dados e os modelos",
+      "Criar um checklist de depuração de redes neurais"
+     ]
+    },
+    {
+     "name": "Projeto Final: Sistema de Deep Learning Aplicado",
+     "items": [
+      "Escolher o problema: classificação de imagens, detecção, texto ou geração",
+      "Definir as métricas, o baseline e o critério de sucesso",
+      "Coletar e preparar um conjunto de dados com divisão correta e sem vazamento",
+      "Treinar um baseline simples e depois um modelo com transferência",
+      "Aplicar o ajuste fino eficiente (LoRA) ou o aprendizado por transferência",
+      "Usar a precisão mista, o registro de experimentos e os escalonadores",
+      "Fazer uma análise de erros e uma ablação",
+      "Explicar as previsões (Grad-CAM ou atribuição)",
+      "Publicar o modelo no Hugging Face Hub com o model card",
+      "Criar uma demonstração com Gradio ou Streamlit",
+      "Escrever o relatório com resultados, custos e limitações",
+      "Publicar no GitHub e adicionar ao portfólio"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "🔴 FASE 4 | ESPECIALISTA (29–35)",
+   "name": "31 · LLMs e IA Generativa",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão ensina a construir aplicações com Modelos de Linguagem de Grande Porte (LLMs) e IA Generativa com qualidade de produção. Cobre como os LLMs funcionam (pré-treinamento, alinhamento, inferência e limitações), engenharia de prompts e saídas estruturadas, uso de APIs e modelos abertos, embeddings e busca semântica, RAG (Retrieval-Augmented Generation) em profundidade, chamada de ferramentas, agentes e fluxos de trabalho, contexto e memória, avaliação (evals), segurança e guardrails, ajuste fino, modelos multimodais, custo, latência e desempenho, UX de produtos com IA e ética e governança. A prática usa Python, APIs de modelos (incluindo a API da Anthropic), modelos abertos, bancos vetoriais e frameworks, culminando em um assistente com RAG e agentes avaliado e observável.",
+    "",
+    "**Fase:** 🔴 Especialista · **Pré-requisitos:** Cartões 13 (Backend), 21 (bancos vetoriais), 29 e 30 (ML e Deep Learning). Recomendado: 25 (assíncrono) e 14 (testes).",
+    "",
+    "## 🎯 Por que estudar",
+    "- LLMs mudaram o desenvolvimento de software: novos produtos, novas interfaces e novas formas de programar.",
+    "- A diferença entre uma demonstração e um produto confiável está em avaliação, segurança, custo e arquitetura.",
+    "- Conhecer os fundamentos permite escolher modelos, evitar armadilhas e depurar comportamentos estranhos.",
+    "- É a habilidade mais procurada em vagas de IA aplicada e AI Engineering.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- AI Engineer tornou-se uma função própria: integrar modelos a produtos, com RAG, agentes, avaliação e observabilidade.",
+    "- Empresas de todos os setores têm projetos de assistentes, automação de atendimento, análise de documentos e copilotos de código.",
+    "- Agentes e o uso de ferramentas (incluindo o Model Context Protocol, MCP) viraram padrão de integração.",
+    "- Avaliação sistemática (evals), segurança e controle de custos são os maiores gargalos para levar projetos à produção.",
+    "- Há demanda por modelos abertos executados localmente ou em nuvem privada por questões de privacidade, custo e soberania de dados.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Explicar como os LLMs são treinados, alinhados e como geram texto, com suas limitações (alucinações, janela de contexto, não determinismo).",
+    "- Projetar prompts, saídas estruturadas e chamadas de ferramentas confiáveis.",
+    "- Construir pipelines de RAG com ingestão, divisão em trechos, embeddings, recuperação híbrida, reranqueamento e citação de fontes.",
+    "- Construir agentes com ferramentas, planejamento, memória e limites de segurança, e integrar servidores MCP.",
+    "- Avaliar sistemas com conjuntos de evals, métricas e avaliação por LLM, e monitorar em produção.",
+    "- Proteger aplicações contra injeção de prompt e vazamento de dados.",
+    "- Controlar custos e latência (cache de prompts, modelos menores, streaming, lotes).",
+    "- Decidir entre prompting, RAG e ajuste fino e entre modelos hospedados e abertos.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Documentação oficial e guias**",
+    "- Documentação e guias da Anthropic (docs.claude.com), incluindo prompt engineering, tool use, caching e o artigo \"Building Effective Agents\".",
+    "- Documentação da OpenAI, do Google (Gemini) e da Hugging Face.",
+    "- Model Context Protocol (modelcontextprotocol.io).",
+    "- OWASP Top 10 for LLM Applications.",
+    "",
+    "**Livros**",
+    "- *AI Engineering*, de Chip Huyen.",
+    "- *Build a Large Language Model (From Scratch)*, de Sebastian Raschka.",
+    "- *Hands-On Large Language Models*, de Jay Alammar e Maarten Grootendorst.",
+    "- *Designing Machine Learning Systems*, de Chip Huyen.",
+    "- *Natural Language Processing with Transformers*, de Lewis Tunstall, Leandro von Werra e Thomas Wolf.",
+    "",
+    "**Cursos e vídeos**",
+    "- LLM Bootcamp (Full Stack Deep Learning) e os cursos curtos do DeepLearning.AI.",
+    "- \"Intro to Large Language Models\" e \"Deep Dive into LLMs like ChatGPT\", de Andrej Karpathy.",
+    "- Curso de LLMs e de agentes da Hugging Face (gratuito).",
+    "- Stanford CS336 (Language Modeling from Scratch) e CS224n.",
+    "",
+    "**Ferramentas**",
+    "- SDKs dos provedores, LangChain, LlamaIndex, LangGraph, DSPy, Pydantic AI, Ollama, vLLM, llama.cpp, Langfuse, Promptfoo e Ragas.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Comece pela avaliação. Sem um conjunto de testes, você não sabe se uma mudança melhorou ou piorou o sistema.",
+    "- Prefira a solução mais simples: um bom prompt e uma chamada de API resolvem muitos casos. Adicione RAG e agentes só quando necessário.",
+    "- Em RAG, a qualidade da recuperação (divisão em trechos, metadados, busca híbrida) pesa mais do que o modelo.",
+    "- Trate a saída do modelo como entrada não confiável: valide, limite permissões e nunca execute código sem isolamento.",
+    "- Registre prompts, respostas, custos e latências (observabilidade) desde o primeiro dia.",
+    "- Evite frameworks demais. Entenda o que acontece por baixo antes de adotar abstrações.",
+    "- Planeje para mudança: modelos novos aparecem toda hora, então desacople seu código do fornecedor e rode evals a cada troca."
+   ],
+   "checklists": [
+    {
+     "name": "Como os LLMs Funcionam",
+     "items": [
+      "Assistir 'Intro to Large Language Models', de Andrej Karpathy",
+      "Entender tokens, vocabulário e a tokenização na prática (tiktoken)",
+      "Entender o pré-treinamento como previsão do próximo token",
+      "Entender o ajuste por instruções (SFT) e o alinhamento (RLHF, DPO e RLAIF)",
+      "Entender a janela de contexto e o custo do contexto longo",
+      "Entender a amostragem: temperatura, top-p e top-k",
+      "Entender as alucinações e por que acontecem",
+      "Entender os modelos de raciocínio e o 'pensamento estendido'",
+      "Ler a introdução de AI Engineering, de Chip Huyen",
+      "Criar o repositório estudos-llm",
+      "Escrever um resumo de uma página sobre como um LLM gera uma resposta"
+     ]
+    },
+    {
+     "name": "Cenário de Modelos e Provedores",
+     "items": [
+      "Conhecer as famílias de modelos hospedados (Claude, GPT, Gemini e outros)",
+      "Conhecer os modelos abertos (Llama, Mistral, Qwen, Gemma e DeepSeek)",
+      "Entender os tamanhos de modelos e o compromisso entre qualidade, custo e latência",
+      "Entender as licenças de uso dos modelos abertos",
+      "Consultar rankings e benchmarks com senso crítico (LMArena e HELM)",
+      "Entender a contaminação de benchmarks",
+      "Comparar modelos em tarefas do seu domínio com um pequeno conjunto próprio",
+      "Entender preços por token e estimar o custo de um caso de uso",
+      "Entender as políticas de uso e de privacidade dos dados",
+      "Criar contas e chaves de API em pelo menos dois provedores",
+      "Montar uma tabela de decisão para escolher modelos"
+     ]
+    },
+    {
+     "name": "Primeiros Passos com APIs de LLM",
+     "items": [
+      "Ler o guia de início rápido da API da Anthropic",
+      "Fazer uma chamada simples de mensagens em Python",
+      "Entender os papéis (sistema, usuário e assistente) e o histórico de conversa",
+      "Controlar os parâmetros (max_tokens, temperatura e sequências de parada)",
+      "Implementar o streaming de respostas",
+      "Tratar erros, limites de taxa e novas tentativas com backoff",
+      "Usar chamadas assíncronas para paralelismo",
+      "Guardar as chaves com segurança (variáveis de ambiente e cofres)",
+      "Registrar o uso de tokens e o custo por chamada",
+      "Construir um cliente de linha de comando de chat",
+      "Isolar o provedor atrás de uma interface própria para trocar de modelo"
+     ]
+    },
+    {
+     "name": "Engenharia de Prompts",
+     "items": [
+      "Ler o guia de engenharia de prompts da Anthropic",
+      "Escrever instruções claras, diretas e com contexto",
+      "Usar exemplos (few-shot) e escolher bons exemplos",
+      "Usar tags XML ou delimitadores para estruturar entradas",
+      "Atribuir papéis e definir o formato e o tom da resposta",
+      "Usar o encadeamento de prompts (prompt chaining)",
+      "Pedir raciocínio passo a passo quando apropriado e usar o pensamento estendido",
+      "Pré-preencher a resposta e controlar o formato",
+      "Versionar prompts como código e testá-los",
+      "Iterar com base em erros observados (análise de falhas)",
+      "Reescrever um prompt ruim em 5 versões e medir a melhoria"
+     ]
+    },
+    {
+     "name": "Saídas Estruturadas e Chamada de Ferramentas",
+     "items": [
+      "Obter JSON confiável com esquemas e validação (Pydantic)",
+      "Usar saídas estruturadas e restrições de formato da API",
+      "Entender a chamada de ferramentas (tool use) e o ciclo de execução",
+      "Definir ferramentas com esquemas JSON e boas descrições",
+      "Implementar o laço: modelo pede ferramenta, o código executa e devolve o resultado",
+      "Tratar erros de ferramentas e argumentos inválidos",
+      "Executar ferramentas em paralelo",
+      "Aplicar permissões mínimas e confirmação humana para ações sensíveis",
+      "Usar a execução de código em ambiente isolado (sandbox)",
+      "Extrair dados de documentos com saídas estruturadas",
+      "Construir um assistente que consulta uma API e um banco por ferramentas"
+     ]
+    },
+    {
+     "name": "Embeddings e Busca Semântica",
+     "items": [
+      "Revisar embeddings e vetores do Cartão 30",
+      "Gerar embeddings com APIs e com modelos abertos (sentence-transformers)",
+      "Entender distâncias e a normalização",
+      "Escolher modelos de embeddings (MTEB) e as dimensões",
+      "Armazenar e buscar vetores com pgvector, Qdrant ou Chroma",
+      "Entender os índices HNSW e IVF e o compromisso entre precisão e velocidade",
+      "Combinar a busca por palavras-chave (BM25) e a busca vetorial",
+      "Usar filtros por metadados",
+      "Avaliar a recuperação (recall@k e MRR)",
+      "Construir um buscador semântico sobre um conjunto de documentos",
+      "Comparar a busca vetorial, a lexical e a híbrida em exemplos"
+     ]
+    },
+    {
+     "name": "RAG: Ingestão e Recuperação",
+     "items": [
+      "Entender a arquitetura de RAG e quando ele é a solução certa",
+      "Extrair texto de PDFs, HTML e planilhas, incluindo tabelas e OCR",
+      "Dividir os documentos em trechos (chunking) com diferentes estratégias",
+      "Enriquecer os trechos com metadados e contexto (contextual retrieval)",
+      "Gerar e armazenar embeddings de forma incremental",
+      "Implementar a recuperação híbrida com fusão de resultados (RRF)",
+      "Usar o reranqueamento com modelos cross-encoder",
+      "Reescrever consultas e usar a expansão de consultas",
+      "Lidar com permissões por documento e por usuário",
+      "Medir a qualidade da recuperação separadamente da geração",
+      "Construir o pipeline de ingestão de um conjunto de documentos reais"
+     ]
+    },
+    {
+     "name": "RAG: Geração, Citações e Padrões Avançados",
+     "items": [
+      "Montar o prompt com o contexto recuperado e instruções de fundamentação",
+      "Fazer o modelo citar as fontes e recusar quando não houver evidência",
+      "Reduzir as alucinações com verificação de fundamentação (groundedness)",
+      "Usar o cache de prompts para contextos grandes",
+      "Entender o contexto longo versus RAG e quando usar cada um",
+      "Conhecer o RAG agêntico e a recuperação em vários passos",
+      "Conhecer o GraphRAG e a recuperação em grafos de conhecimento",
+      "Tratar perguntas que envolvem várias fontes e tabelas",
+      "Atualizar o índice quando os documentos mudam",
+      "Avaliar a resposta final com métricas de fundamentação e relevância",
+      "Construir um assistente de perguntas e respostas com citações"
+     ]
+    },
+    {
+     "name": "Agentes e Fluxos de Trabalho",
+     "items": [
+      "Ler 'Building Effective Agents', da Anthropic",
+      "Diferenciar fluxos de trabalho (workflows) e agentes",
+      "Implementar padrões: encadeamento, roteamento, paralelização, orquestrador e avaliador-otimizador",
+      "Implementar um agente com o laço ferramenta-observação",
+      "Gerenciar o contexto e o resumo de conversas longas",
+      "Implementar memória de curto e de longo prazo",
+      "Definir condições de parada, limites de passos e orçamento",
+      "Usar o human-in-the-loop para decisões críticas",
+      "Conhecer frameworks (LangGraph, Pydantic AI, Agent SDK) e quando evitá-los",
+      "Depurar agentes com traces e reproduzir falhas",
+      "Construir um agente de pesquisa com busca na web e relatórios"
+     ]
+    },
+    {
+     "name": "Model Context Protocol (MCP) e Integrações",
+     "items": [
+      "Entender o que é o MCP e o problema que ele resolve",
+      "Entender servidores, clientes, ferramentas, recursos e prompts do MCP",
+      "Usar servidores MCP existentes em um cliente",
+      "Criar um servidor MCP simples com o SDK em Python",
+      "Expor uma ferramenta e um recurso por MCP",
+      "Entender a autenticação e a autorização em servidores MCP",
+      "Avaliar os riscos de segurança de servidores de terceiros",
+      "Testar o servidor com o MCP Inspector",
+      "Conectar o servidor a um agente seu",
+      "Publicar o servidor e documentar o uso",
+      "Comparar o MCP com a integração direta por ferramentas"
+     ]
+    },
+    {
+     "name": "Contexto, Memória e Engenharia de Contexto",
+     "items": [
+      "Entender o orçamento de contexto e o seu custo",
+      "Organizar o contexto: instruções, exemplos, histórico e dados recuperados",
+      "Resumir e comprimir o histórico de conversas",
+      "Implementar a memória persistente por usuário com controle de privacidade",
+      "Usar o cache de prompts e medir a economia",
+      "Entender o 'lost in the middle' e a posição das informações",
+      "Evitar a poluição de contexto com dados irrelevantes",
+      "Usar subagentes para isolar o contexto de tarefas",
+      "Medir o efeito do tamanho e da ordem do contexto",
+      "Escrever um guia de engenharia de contexto para seu projeto",
+      "Aplicar as técnicas ao agente do projeto"
+     ]
+    },
+    {
+     "name": "Avaliação (Evals) de Sistemas com LLM",
+     "items": [
+      "Entender por que avaliar sistemas não determinísticos é difícil",
+      "Criar um conjunto de avaliação a partir de casos reais e de casos de borda",
+      "Definir os critérios de sucesso e as métricas",
+      "Usar métricas exatas, baseadas em regras e por similaridade",
+      "Usar o LLM como juiz e validá-lo contra anotações humanas",
+      "Avaliar o RAG com Ragas ou métricas próprias",
+      "Avaliar agentes: sucesso da tarefa, passos e custo",
+      "Usar o Promptfoo, o DeepEval ou o Inspect AI",
+      "Rodar os evals no CI a cada mudança de prompt ou de modelo",
+      "Criar testes de regressão com falhas reais encontradas",
+      "Montar um painel que compara as versões do sistema"
+     ]
+    },
+    {
+     "name": "Segurança, Guardrails e Governança",
+     "items": [
+      "Estudar o OWASP Top 10 para aplicações com LLM",
+      "Entender a injeção de prompt direta e indireta e o risco de ferramentas",
+      "Evitar o vazamento de dados sensíveis e de prompts de sistema",
+      "Aplicar o menor privilégio e a confirmação humana nas ações dos agentes",
+      "Validar e filtrar as entradas e saídas (guardrails)",
+      "Usar a moderação de conteúdo e os classificadores de segurança",
+      "Isolar a execução de código gerado",
+      "Tratar dados pessoais conforme a LGPD, incluindo a minimização e a retenção",
+      "Conhecer o NIST AI RMF, o EU AI Act e o debate regulatório no Brasil",
+      "Fazer um exercício de red teaming no seu assistente",
+      "Documentar os riscos e as mitigações"
+     ]
+    },
+    {
+     "name": "Custo, Latência, Modelos Abertos e Ajuste Fino",
+     "items": [
+      "Medir o tempo até o primeiro token, a latência total e a vazão",
+      "Reduzir custos com o cache de prompts, modelos menores e a API em lote (batch)",
+      "Usar o roteamento de modelos por dificuldade da tarefa",
+      "Executar modelos abertos localmente com Ollama ou llama.cpp",
+      "Servir modelos com vLLM e entender o batching contínuo e o PagedAttention",
+      "Entender a quantização e o impacto na qualidade",
+      "Decidir entre prompting, RAG e ajuste fino com base em evidências",
+      "Fazer o ajuste fino com LoRA em um modelo aberto para uma tarefa específica",
+      "Destilar um modelo grande em um menor com dados gerados",
+      "Comparar o custo total de um modelo hospedado e de um modelo aberto",
+      "Escrever o ADR da escolha de modelos do projeto"
+     ]
+    },
+    {
+     "name": "Multimodalidade, Voz e UX de Produtos com IA",
+     "items": [
+      "Usar modelos com entrada de imagem e de documentos (PDF)",
+      "Extrair dados de imagens e de documentos escaneados",
+      "Usar a transcrição de voz (Whisper) e a síntese de voz",
+      "Conhecer os assistentes de voz em tempo real e suas latências",
+      "Conhecer a geração de imagens e de vídeos e suas licenças",
+      "Projetar a interface de chat com streaming, interrupção e regeneração",
+      "Mostrar fontes, incerteza e controles ao usuário",
+      "Projetar o tratamento de erros e a escalada para humanos",
+      "Estudar os guias People + AI Guidebook e HAX Toolkit",
+      "Construir a interface do assistente com React ou Streamlit",
+      "Testar a usabilidade com 5 pessoas"
+     ]
+    },
+    {
+     "name": "Observabilidade e Operação de Aplicações com LLM",
+     "items": [
+      "Registrar prompts, respostas, ferramentas, custos e latências",
+      "Usar o Langfuse, o LangSmith, o Arize Phoenix ou o OpenTelemetry com convenções GenAI",
+      "Montar traces de agentes e de RAG ponta a ponta",
+      "Coletar o feedback dos usuários (polegar e correções)",
+      "Criar conjuntos de dados de avaliação a partir da produção",
+      "Detectar a deriva de qualidade e as regressões após mudanças de modelo",
+      "Definir alertas de custo, de latência e de taxa de erro",
+      "Controlar versões de prompts, de modelos e de índices",
+      "Planejar as migrações entre versões de modelos",
+      "Escrever um runbook de incidentes de IA",
+      "Anotar temas para o Cartão 32 (MLOps e LLMOps)"
+     ]
+    },
+    {
+     "name": "Projeto Final: Assistente com RAG e Agentes em Produção",
+     "items": [
+      "Escolher o domínio: suporte, base de conhecimento, jurídico, finanças pessoais ou estudos",
+      "Definir os requisitos, as métricas de sucesso e os riscos",
+      "Construir o conjunto de evals (pelo menos 50 casos) antes de implementar",
+      "Implementar a ingestão e o RAG híbrido com reranqueamento e citações",
+      "Implementar ferramentas, o agente e pelo menos um servidor MCP",
+      "Implementar guardrails, permissões e confirmação humana",
+      "Implementar a interface com streaming (web)",
+      "Implementar a observabilidade e a coleta de feedback",
+      "Rodar os evals no CI e melhorar o sistema iterativamente",
+      "Medir o custo por conversa e otimizar",
+      "Escrever o README com arquitetura, resultados dos evals e limitações",
+      "Publicar no GitHub e adicionar ao portfólio"
+     ]
+    }
+   ]
+  }
+ ]
+}

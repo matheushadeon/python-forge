@@ -1,0 +1,1160 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "FRENCH",
+   "name": "FR 10 · Módulo: Reading (Leitura)",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de leitura em francês, do A1 ao C2. Organizado por faixas de nível, cobre leitura intensiva e extensiva, estratégias (skimming, scanning, inferência e leitura crítica), textos graduados, notícias, artigos de opinião, textos acadêmicos, literatura (contos, romances, poesia e teatro), leitura profissional (e-mails, relatórios e contratos), leitura de redes sociais e conteúdo digital, vocabulário em contexto, sentence mining, falsos amigos de leitura e preparação para a prova de compreensão da escrita do DELF, do DALF, do TCF e do TEF. Aproveita a vantagem do português (muito vocabulário reconhecível, sobretudo em textos formais e técnicos), com atenção aos falsos amigos e à relação entre grafia e som.",
+    "",
+    "**Nível:** transversal (A1 a C2) · **Carga estimada:** 30 a 60 minutos por dia, o ano todo · **Pré-requisitos:** nenhum, pode começar no A1.",
+    "",
+    "## 🎯 Por que estudar",
+    "- A leitura é a habilidade em que o brasileiro avança mais rápido no francês, e também onde mais cai em armadilhas: 'entende por alto' e perde o sentido exato.",
+    "- Ler muito é a forma mais eficiente de ampliar vocabulário, colocações e estruturas.",
+    "- Dá acesso direto à literatura, imprensa, ciência e direito em francês.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Ler contratos, relatórios, e-mails e documentos técnicos em francês é requisito em diplomacia, organizações internacionais, comércio exterior, direito, finanças, luxo e ensino.",
+    "- A seção de leitura do DELF, do DALF, do TCF e do TEF pesa muito no resultado. Confirme o formato atual nos sites oficiais.",
+    "- Boa parte do conteúdo científico, jornalístico e cultural em francês não é traduzida.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Ler com fluência textos do seu nível, com compreensão geral e de detalhes.",
+    "- Aplicar skimming, scanning e inferência de vocabulário.",
+    "- Ler notícias, artigos de opinião, relatórios e literatura em francês.",
+    "- Identificar tese, argumentos, tom e intenção do autor.",
+    "- Aprender vocabulário em contexto e transformá-lo em cartões.",
+    "- Atingir a pontuação-alvo na seção de leitura do DELF, do DALF, do TCF ou do TEF.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Textos graduados**",
+    "- Coleções de leituras graduadas por nível (por exemplo, Hachette FLE, CLE International, Didier e Larousse; consulte as edições atuais).",
+    "- Textos dos modelos de prova do DELF e do DALF (France Éducation international) para cada nível.",
+    "",
+    "**Imprensa e conteúdo autêntico**",
+    "- 1jour1actu e Le Petit Quotidien (textos curtos), RFI Savoirs e TV5Monde (por nível).",
+    "- Le Monde, Le Figaro, Libération, Courrier International, Le Devoir, La Presse, Le Soir e Jeune Afrique.",
+    "- Sciences et Avenir, Science & Vie e Le Monde diplomatique (a partir do C1).",
+    "",
+    "**Literatura**",
+    "- Gallica (BnF) e Wikisource en français (domínio público).",
+    "- Contos e romances de autores francófonos (Maupassant, Camus, Saint-Exupéry, Duras, Ernaux, Modiano, Gaël Faye, Leïla Slimani e outros).",
+    "",
+    "**Ferramentas**",
+    "- Language Reactor, LingQ e Readlang (leitura com dicionário).",
+    "- Anki para sentence mining, e Le Robert, Larousse, Wiktionnaire, CNRTL e Linguee para consulta.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Cuidado com os falsos amigos de leitura (actuellement, rester, attendre, librairie, rire, sensible).",
+    "- Não traduza tudo: tente inferir pelo contexto antes de consultar o dicionário.",
+    "- Leia em voz alta alguns trechos e confira a pronúncia: ler só com os olhos fixa a pronúncia errada.",
+    "- Leia o que lhe interessa. A motivação sustenta o volume.",
+    "- Mantenha um registro de leitura (título, data, palavras novas e resumo)."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Rotina de Leitura",
+     "items": [
+      "Fazer um teste de leitura em francês e registrar o resultado",
+      "Definir o nível atual de leitura (A1 a C2) e a meta de 6 meses",
+      "Definir a meta de volume (palavras ou páginas por semana)",
+      "Escolher 3 fontes principais de leitura para o seu nível",
+      "Criar a planilha de registro de leitura (título, data, tempo e palavras novas)",
+      "Criar o baralho de sentence mining no Anki",
+      "Instalar o Language Reactor, Readlang ou LingQ",
+      "Definir os horários fixos de leitura",
+      "Salvar 10 sites e revistas em uma lista",
+      "Fazer uma leitura de linha de base e medir a velocidade (palavras por minuto)",
+      "Registrar o seu percentual de compreensão na leitura de linha de base"
+     ]
+    },
+    {
+     "name": "Princípios: Leitura Intensiva e Extensiva",
+     "items": [
+      "Estudar a diferença entre leitura intensiva e extensiva",
+      "Estudar o conceito de 98% de cobertura lexical para leitura confortável",
+      "Estudar o papel do prazer na leitura extensiva",
+      "Definir as proporções (70% extensiva e 30% intensiva)",
+      "Estudar o papel do dicionário (quando consultar e quando inferir)",
+      "Montar um protocolo de leitura intensiva de 5 passos",
+      "Montar um protocolo de leitura extensiva",
+      "Aplicar os protocolos em 3 textos",
+      "Estudar a ilusão de compreensão do falante de português",
+      "Registrar o que funcionou melhor",
+      "Revisar o protocolo a cada 4 semanas"
+     ]
+    },
+    {
+     "name": "Leitura A1: Palavras, Frases e Textos Muito Curtos",
+     "items": [
+      "Ler 30 textos de nível A1 (avisos, cardápios, mensagens e cartões)",
+      "Ler 10 diálogos curtos e responder a perguntas",
+      "Ler 10 anúncios e placas de rua",
+      "Ler 5 textos de apresentação pessoal",
+      "Ler um livro graduado de nível A1",
+      "Ler em voz alta 5 minutos por dia",
+      "Anotar 10 palavras novas por texto",
+      "Criar 30 cartões de sentence mining",
+      "Fazer um teste de leitura do DELF A1",
+      "Registrar o que leu",
+      "Reler os textos após uma semana"
+     ]
+    },
+    {
+     "name": "Leitura A2: Mensagens, E-mails e Textos Simples",
+     "items": [
+      "Ler 40 textos de nível A2",
+      "Ler 10 e-mails e mensagens reais e responder a perguntas",
+      "Ler 5 notícias simples (1jour1actu e RFI Savoirs) e resumir em 3 frases",
+      "Ler 3 anúncios de emprego e de aluguel",
+      "Ler 3 horários, mapas e cardápios",
+      "Ler um livro graduado de nível A2",
+      "Anotar 10 palavras novas por texto",
+      "Criar 50 cartões",
+      "Fazer um teste de leitura do DELF A2",
+      "Registrar o que leu",
+      "Ler em voz alta 5 minutos por dia"
+     ]
+    },
+    {
+     "name": "Leitura B1: Notícias, Relatos e Textos de Opinião Curtos",
+     "items": [
+      "Ler 50 textos de nível B1",
+      "Ler 20 notícias do RFI Savoirs, TV5Monde e 1jour1actu e resumir",
+      "Ler 5 textos de opinião curtos e identificar a opinião do autor",
+      "Ler um livro graduado ou um conto de nível B1",
+      "Ler 5 e-mails e relatórios de trabalho",
+      "Treinar o skimming e o scanning",
+      "Anotar 10 palavras novas por texto",
+      "Criar 80 cartões",
+      "Fazer um teste de leitura do DELF B1",
+      "Registrar o que leu",
+      "Ler em voz alta 10 minutos por dia"
+     ]
+    },
+    {
+     "name": "Leitura B2: Imprensa, Ensaios Curtos e Romance Curto",
+     "items": [
+      "Ler 60 textos de nível B2",
+      "Ler 30 artigos de Le Monde, Courrier International e Radio-Canada e resumir em 4 frases",
+      "Ler 5 editoriais e identificar a tese e os argumentos",
+      "Ler um romance curto em francês",
+      "Ler 5 textos técnicos ou profissionais da sua área",
+      "Treinar a leitura com limite de tempo",
+      "Anotar 10 palavras novas por texto",
+      "Criar 100 cartões",
+      "Fazer um teste de leitura do DELF B2",
+      "Registrar o que leu",
+      "Escrever um resumo de 100 palavras por semana"
+     ]
+    },
+    {
+     "name": "Leitura C1: Ensaios, Literatura e Textos Complexos",
+     "items": [
+      "Ler 3 romances ou coletâneas de contos em francês",
+      "Ler 30 artigos de opinião e análises de diferentes países",
+      "Ler 5 artigos acadêmicos curtos",
+      "Ler 5 poemas e analisar",
+      "Treinar a leitura crítica e a identificação de implícitos",
+      "Treinar a identificação de ironia e de tom",
+      "Anotar 10 palavras novas por texto",
+      "Criar 100 cartões",
+      "Fazer um teste de leitura do DALF C1",
+      "Registrar o que leu",
+      "Escrever um resumo crítico de 150 palavras por semana"
+     ]
+    },
+    {
+     "name": "Leitura C2: Textos Densos, Clássicos e Linguagem Especializada",
+     "items": [
+      "Ler 5 textos densos por semana (ensaios, filosofia e crítica)",
+      "Ler 3 obras de épocas diferentes (incluindo um clássico do século XVII ou XIX)",
+      "Ler textos jurídicos e acadêmicos longos",
+      "Ler 5 poemas de autores diferentes",
+      "Resumir textos de 1.500 palavras em 200 palavras",
+      "Identificar a tese, os argumentos e as falhas lógicas",
+      "Anotar o vocabulário desconhecido sem recorrer ao dicionário primeiro",
+      "Criar 80 cartões",
+      "Fazer um teste de leitura do DALF C2",
+      "Comparar a leitura de um texto em português e em francês",
+      "Registrar o que leu"
+     ]
+    },
+    {
+     "name": "Skimming e Scanning",
+     "items": [
+      "Estudar a técnica de skimming (ler títulos, primeiras frases e conclusões)",
+      "Estudar a técnica de scanning (buscar datas, nomes e números)",
+      "Praticar o skimming em 20 textos com tempo de 2 minutos",
+      "Praticar o scanning em 20 textos com perguntas",
+      "Treinar a leitura de horários, tabelas e anúncios",
+      "Treinar a leitura de índices e de resumos",
+      "Treinar a identificação da ideia principal",
+      "Medir o tempo antes e depois",
+      "Registrar as estratégias que funcionaram",
+      "Fazer 10 exercícios de provas",
+      "Praticar em textos do seu nível"
+     ]
+    },
+    {
+     "name": "Inferência de Vocabulário e Cognatos",
+     "items": [
+      "Estudar as estratégias de inferência (contexto, morfologia e cognatos)",
+      "Estudar os prefixos e sufixos mais comuns (in-, dé-, re-, -ment, -tion, -té)",
+      "Estudar as correspondências regulares entre português e francês (-ção/-tion, -dade/-té, -mente/-ment)",
+      "Estudar as correspondências históricas (ô/ô, -ável/-able, -ário/-aire, -ê/-é, c/ç)",
+      "Estudar os cognatos 'seguros' e os falsos amigos",
+      "Praticar a inferência em 20 trechos",
+      "Praticar a inferência de palavras novas por contexto antes de consultar",
+      "Criar uma lista de 60 cognatos úteis",
+      "Criar uma lista de 40 falsos amigos de leitura",
+      "Criar 80 cartões",
+      "Aplicar em 5 textos novos"
+     ]
+    },
+    {
+     "name": "Sentence Mining e Vocabulário em Contexto",
+     "items": [
+      "Estudar o método de sentence mining",
+      "Montar o modelo de cartão (frase, palavra-alvo, tradução e áudio)",
+      "Minerar 10 frases por texto",
+      "Minerar 20 colocações dos textos lidos",
+      "Revisar os cartões por 15 minutos por dia",
+      "Usar o Language Reactor ou o Readlang para criar cartões",
+      "Evitar cartões com palavras isoladas e sem contexto",
+      "Registrar as palavras mais frequentes dos textos",
+      "Fazer um quiz mensal dos cartões",
+      "Reescrever 10 frases com as palavras novas",
+      "Ajustar o método a cada 4 semanas"
+     ]
+    },
+    {
+     "name": "Notícias e Imprensa",
+     "items": [
+      "Escolher 5 jornais de países diferentes",
+      "Ler 3 notícias por dia por 4 semanas",
+      "Aprender o vocabulário de manchetes (grève, scrutin, sommet, bilan)",
+      "Aprender o estilo das manchetes (omissão de artigos e uso do présent)",
+      "Resumir 20 notícias em 3 frases",
+      "Acompanhar uma notícia em 3 fontes e comparar",
+      "Estudar a estrutura da notícia (attaque, corps e chute)",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Registrar as fontes preferidas",
+      "Escrever um comentário de 100 palavras por semana"
+     ]
+    },
+    {
+     "name": "Artigos de Opinião, Ensaios e Argumentação",
+     "items": [
+      "Ler 20 artigos de opinião de diferentes países",
+      "Identificar a tese, os argumentos e os exemplos em cada texto",
+      "Identificar os conectores e a estrutura",
+      "Identificar o tom (formal, irônico e engajado)",
+      "Identificar as falhas lógicas e as generalizações",
+      "Resumir 10 artigos em 5 frases",
+      "Escrever 5 respostas curtas aos artigos",
+      "Criar 60 cartões de expressões argumentativas",
+      "Fazer um quiz",
+      "Debater um artigo com um tutor",
+      "Registrar as técnicas que quer imitar"
+     ]
+    },
+    {
+     "name": "Literatura: Contos, Romances, Poesia e Teatro",
+     "items": [
+      "Escolher 5 contos de autores diferentes",
+      "Ler 2 romances curtos",
+      "Ler 10 poemas e identificar métrica e figuras (alexandrin, rime)",
+      "Ler uma peça de teatro curta (Molière, Ionesco ou Beckett, com notas)",
+      "Ler com edição bilíngue ou com notas, quando houver",
+      "Anotar as expressões literárias e as imagens",
+      "Escrever um resumo de cada obra",
+      "Discutir um conto com um tutor",
+      "Ler um trecho em voz alta por semana",
+      "Criar 60 cartões",
+      "Montar uma lista de leitura de 12 obras"
+     ]
+    },
+    {
+     "name": "Leitura Acadêmica, Técnica e Profissional",
+     "items": [
+      "Ler 5 artigos acadêmicos na sua área em francês",
+      "Ler 5 relatórios e documentos de trabalho",
+      "Ler 3 contratos ou documentos oficiais",
+      "Aprender o vocabulário técnico da sua área (100 palavras)",
+      "Identificar a estrutura de cada gênero",
+      "Resumir cada texto em 150 palavras",
+      "Criar um glossário da sua área",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Praticar a leitura de e-mails complexos",
+      "Pedir feedback de um profissional francófono"
+     ]
+    },
+    {
+     "name": "Leitura Digital: Redes Sociais, Blogs e Fóruns",
+     "items": [
+      "Seguir 10 contas e canais em francês de interesse",
+      "Ler 10 posts e comentários por dia",
+      "Ler 5 threads de fóruns (Reddit en français e fóruns temáticos)",
+      "Aprender 60 gírias e abreviações de internet (mdr, ptdr, slt, bcp, jsp, tkt)",
+      "Aprender os modismos de cada região",
+      "Ler e entender memes e humor",
+      "Participar de 3 discussões com comentários curtos",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar as diferenças entre escrita formal e informal",
+      "Revisar os comentários antes de postar"
+     ]
+    },
+    {
+     "name": "Falsos Amigos e Armadilhas da Leitura para Brasileiros",
+     "items": [
+      "Listar os falsos amigos mais comuns (actuellement, rester, attendre, librairie, rire, sensible)",
+      "Estudar os falsos amigos de verbos (passer, rester, regarder, demander, assister)",
+      "Estudar os falsos amigos de substantivos (journée, pain, lecture, location, pièce)",
+      "Estudar os falsos amigos de adjetivos (sale, rude, large, sympathique)",
+      "Estudar as palavras com gênero diferente do português",
+      "Ler 20 frases e escrever o significado real",
+      "Criar 80 cartões de armadilhas",
+      "Fazer um quiz",
+      "Registrar os 15 falsos amigos em que mais cai",
+      "Reforçar por 2 semanas",
+      "Aplicar em 5 textos novos"
+     ]
+    },
+    {
+     "name": "Leitura Crítica, Implícitos e Intenção do Autor",
+     "items": [
+      "Estudar a diferença entre o que o texto diz e o que sugere",
+      "Estudar a ironia, o sarcasmo e o duplo sentido",
+      "Estudar o tom e o ponto de vista do autor",
+      "Identificar vieses e argumentos frágeis em 10 textos",
+      "Comparar 3 textos sobre o mesmo tema",
+      "Responder a perguntas de inferência em 20 textos",
+      "Escrever uma crítica de 150 palavras",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Debater um texto com um tutor",
+      "Registrar as técnicas que funcionaram"
+     ]
+    },
+    {
+     "name": "Preparação para a Prova de Leitura: DELF, DALF, TCF e TEF",
+     "items": [
+      "Estudar o formato da prova de compreensão da escrita do seu nível no site oficial",
+      "Estudar os tipos de tarefa (múltipla escolha, correspondência e perguntas abertas)",
+      "Fazer 3 provas de leitura cronometradas",
+      "Estudar as estratégias (ler as perguntas antes, marcar palavras-chave e gerenciar o tempo)",
+      "Treinar a leitura com limite de tempo",
+      "Corrigir os simulados e classificar os erros",
+      "Fazer um simulado completo",
+      "Revisar os distratores mais comuns",
+      "Registrar o seu percentual de acerto",
+      "Corrigir os pontos fracos",
+      "Consultar as datas e a inscrição no site oficial"
+     ]
+    },
+    {
+     "name": "Manutenção, Métricas e Checkpoint",
+     "items": [
+      "Medir a velocidade de leitura e comparar com a linha de base",
+      "Calcular o total de palavras lidas",
+      "Calcular o percentual de compreensão em textos novos",
+      "Revisar o registro de leitura",
+      "Revisar os cartões de sentence mining",
+      "Escolher os 5 gargalos principais",
+      "Montar um plano de manutenção (30 minutos por dia)",
+      "Montar uma lista de leitura dos próximos 6 meses",
+      "Definir uma checagem trimestral",
+      "Registrar as conquistas",
+      "Planejar a integração com Writing e Vocabulário"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "FRENCH",
+   "name": "FR 11 · Módulo: Writing (Escrita)",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de escrita em francês, do A1 ao C2. Organizado por faixas de nível, cobre ortografia e acentuação (inclusive a ortografia reformada de 1990), concordâncias (gênero, número e particípios), pontuação e tipografia francesa, mensagens, e-mails informais e formais, descrições, narrações, resenhas, textos de opinião, ensaios argumentativos, síntese de documentos, relatórios, lettres formelles (carta de reclamação, de apresentação e de motivação), CV, textos acadêmicos e profissionais, escrita criativa, coesão e coerência, registro, revisão e reescrita, ferramentas (Le Robert, Antidote, LanguageTool e IA com cautela), erros típicos do brasileiro e preparação para a produção escrita do DELF, do DALF, do TCF e do TEF.",
+    "",
+    "**Nível:** transversal (A1 a C2) · **Carga estimada:** 3 a 5 horas semanais de produção escrita e revisão · **Pré-requisitos:** nenhum, pode começar no A1.",
+    "",
+    "## 🎯 Por que estudar",
+    "- A escrita francesa é cheia de regras e de exceções (acordos, acentos, homófonos). Ela expõe os erros que a fala esconde.",
+    "- É a habilidade mais cobrada em trabalho, estudo e provas, e a que mais exige revisão.",
+    "- Para brasileiros, a proximidade lexical engana: muitas palavras 'parecem iguais', mas têm grafia, gênero ou acento diferentes.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- E-mails, propostas, relatórios e atas em francês são rotina em diplomacia, organizações internacionais, luxo, comércio exterior, tecnologia e ensino.",
+    "- A produção escrita do DELF, do DALF, do TCF e do TEF pesa muito. Confirme o formato nos sites oficiais.",
+    "- Escrever bem em francês é um diferencial raro e muito visível em candidaturas, em lettres de motivation e em contratos.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Escrever com ortografia, acentuação, concordâncias e pontuação corretas.",
+    "- Produzir textos adequados ao gênero, ao registro e ao leitor.",
+    "- Estruturar textos com introdução, desenvolvimento e conclusão e usar conectores variados.",
+    "- Revisar e reescrever com critério, usando checklists.",
+    "- Escrever com precisão em contextos profissionais e acadêmicos.",
+    "- Atingir a pontuação-alvo na prova escrita do DELF, do DALF, do TCF ou do TEF.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências oficiais**",
+    "- Académie française (dictionnaire e 'Dire, ne pas dire'), CNRTL, Le Robert, Larousse e Wiktionnaire.",
+    "- Banque de dépannage linguistique (OQLF) e Projet Voltaire (ortografia).",
+    "- France Éducation international: modelos de prova (produção escrita).",
+    "",
+    "**Manuais e livros**",
+    "- *Le bon usage* (Grevisse e Goosse) e *Grammaire méthodique du français* (Riegel, Pellat e Rioul).",
+    "- *Bescherelle: l'orthographe pour tous* e *Bescherelle: la conjugaison pour tous*.",
+    "- *Écrire en français* e manuais de expressão escrita por nível (CLE International e Hachette FLE; consulte as edições atuais).",
+    "",
+    "**Ferramentas**",
+    "- Antidote (corretor pago), LanguageTool (verifique cada sugestão), Reverso Context e Linguee.",
+    "- Projet Voltaire, Bescherelle e Wiktionnaire para dúvidas pontuais.",
+    "- Tutores nativos por texto (iTalki, Preply) e comunidades de correção (consulte as disponíveis).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Escreva um pouco todos os dias. Textos curtos e frequentes valem mais que um texto longo por mês.",
+    "- Sempre revise com checklist (tempos, acordos, particípios, acentos e pontuação).",
+    "- Cuidado com a tipografia francesa (espaço antes de : ; ? ! e aspas « »).",
+    "- Não deixe a IA escrever por você. Use-a para feedback e sempre confira em Le Robert ou no CNRTL.",
+    "- Guarde um 'caderno de erros' e releia a cada duas semanas."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Rotina de Escrita",
+     "items": [
+      "Escrever um texto de linha de base (150 palavras sobre um tema livre)",
+      "Definir o nível atual de escrita (A1 a C2) e a meta de 6 meses",
+      "Definir a meta de volume (palavras por semana)",
+      "Escolher o formato (caderno, documento ou blog) e o local do portfólio",
+      "Escolher um tutor ou parceiro para correções",
+      "Criar o caderno de erros com categorias (ortografia, gramática, léxico e coesão)",
+      "Criar o checklist de revisão",
+      "Definir os horários fixos de escrita",
+      "Instalar o LanguageTool ou equivalente",
+      "Criar um baralho de erros no Anki",
+      "Registrar o seu perfil de erros inicial"
+     ]
+    },
+    {
+     "name": "Ortografia: Acentos, Cedilha e Armadilhas",
+     "items": [
+      "Estudar os acentos (aigu, grave, circonflexe, tréma e cédille) e as suas regras",
+      "Estudar o uso do circunflexo e a sua relação com um 's' antigo (forêt, hôpital)",
+      "Estudar a ortografia rectifiée de 1990 e as formas aceitas",
+      "Estudar o uso de 'œ' e das ligaduras",
+      "Estudar as consoantes duplas e simples (appeler/appelle, jeter/jette)",
+      "Estudar os plurais e os femininos irregulares",
+      "Estudar o uso do hífen em palavras compostas e em números",
+      "Fazer 5 ditados e corrigir",
+      "Criar 60 cartões de ortografia",
+      "Fazer um quiz",
+      "Consultar o Robert ou o CNRTL para 30 dúvidas"
+     ]
+    },
+    {
+     "name": "Homófonos e Confusões Frequentes",
+     "items": [
+      "Estudar os homófonos gramaticais (a/à, ou/où, ce/se, ces/ses/c'est/s'est, son/sont)",
+      "Estudar os homófonos verbais (parlé/parler/parlez, mangé/manger/mangez)",
+      "Estudar 'quel que/quelque', 'quand/quant/qu'en', 'ni/n'y', 'on/ont', 'leur/leurs'",
+      "Estudar 'tout/tous/toute/toutes' e 'même/mêmes'",
+      "Estudar 'plutôt/plus tôt' e 'si tôt/sitôt'",
+      "Fazer 80 exercícios de homófonos",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Corrigir 15 frases com erros",
+      "Escrever 20 frases com homófonos difíceis",
+      "Registrar os homófonos em que mais erra"
+     ]
+    },
+    {
+     "name": "Pontuação e Tipografia Francesa",
+     "items": [
+      "Estudar o uso da vírgula e as diferenças em relação ao português",
+      "Estudar o ponto, o ponto e vírgula e os dois-pontos",
+      "Estudar os espaços antes de : ; ? ! e dentro das aspas « »",
+      "Estudar o travessão em diálogos e incisos",
+      "Estudar as reticências e os parênteses",
+      "Estudar o uso de maiúsculas (meses, dias e línguas em minúscula; nomes próprios e títulos)",
+      "Estudar a escrita de números, datas, horas e abreviações",
+      "Corrigir 10 textos sem pontuação",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Registrar os erros de pontuação"
+     ]
+    },
+    {
+     "name": "Escrita A1: Frases, Mensagens e Formulários",
+     "items": [
+      "Escrever 20 frases sobre você, a família e a rotina",
+      "Preencher 5 formulários com dados pessoais",
+      "Escrever 10 mensagens de texto de 15 a 20 palavras",
+      "Escrever 3 e-mails curtos de apresentação (40 palavras)",
+      "Escrever um cartão-postal e uma mensagem de aniversário",
+      "Escrever um parágrafo de 60 palavras sobre a rotina",
+      "Revisar cada texto com o checklist",
+      "Reescrever depois da correção",
+      "Guardar os textos no portfólio",
+      "Criar 30 cartões",
+      "Fazer a simulação da produção escrita do DELF A1"
+     ]
+    },
+    {
+     "name": "Escrita A2: E-mails Informais, Descrições e Relatos Curtos",
+     "items": [
+      "Escrever 4 e-mails informais de 60 a 80 palavras",
+      "Escrever 2 e-mails formais curtos (reserva e pedido de informação)",
+      "Escrever uma descrição de pessoa, de lugar e de evento (60 a 80 palavras)",
+      "Escrever uma narrativa curta no passado (80 palavras)",
+      "Escrever um convite e uma resposta a convite",
+      "Escrever uma mensagem de agradecimento e de desculpas",
+      "Revisar cada texto com o checklist",
+      "Reescrever depois da correção",
+      "Guardar os textos no portfólio",
+      "Criar 40 cartões",
+      "Fazer a simulação da produção escrita do DELF A2"
+     ]
+    },
+    {
+     "name": "Escrita B1: E-mails Formais, Relatos e Opiniões",
+     "items": [
+      "Escrever 4 e-mails formais e semiformais de 100 a 140 palavras",
+      "Escrever 3 relatos de experiência de 120 a 150 palavras",
+      "Escrever 3 textos de opinião de 130 a 160 palavras (essai argumenté)",
+      "Escrever 2 críticas de 120 palavras",
+      "Escrever 2 histórias de 150 palavras com início, meio e fim",
+      "Usar subjonctif e conectores em cada texto",
+      "Revisar cada texto com o checklist",
+      "Reescrever depois da correção",
+      "Guardar os textos no portfólio",
+      "Criar 50 cartões",
+      "Fazer a simulação da produção escrita do DELF B1"
+     ]
+    },
+    {
+     "name": "Escrita B2: Artigos de Opinião, Relatórios e Cartas Formais",
+     "items": [
+      "Escrever 4 e-mails formais de 150 a 180 palavras",
+      "Escrever 2 lettres formelles (reclamação e solicitação)",
+      "Escrever 3 textos argumentativos de 200 a 250 palavras",
+      "Escrever 2 relatórios curtos com introdução, dados e recomendações",
+      "Escrever 2 críticas de filme ou de livro",
+      "Usar subjonctif, conectores e colocações em cada texto",
+      "Revisar cada texto com o checklist",
+      "Reescrever depois da correção",
+      "Guardar os textos no portfólio",
+      "Criar 60 cartões",
+      "Fazer a simulação da produção escrita do DELF B2"
+     ]
+    },
+    {
+     "name": "Escrita C1: Síntese, Ensaios e Textos Profissionais Complexos",
+     "items": [
+      "Escrever 3 sínteses de 2 a 3 documentos de 250 a 300 palavras",
+      "Escrever 3 ensaios argumentativos de 300 a 350 palavras",
+      "Escrever 2 relatórios de 300 palavras",
+      "Escrever 1 proposta de 250 palavras",
+      "Escrever 3 e-mails difíceis (reclamação, recusa e negociação)",
+      "Usar marcadores do discurso e registro adequado",
+      "Revisar cada texto com o checklist",
+      "Reescrever depois da correção",
+      "Guardar os textos no portfólio",
+      "Criar 60 cartões",
+      "Fazer a simulação da produção escrita do DALF C1"
+     ]
+    },
+    {
+     "name": "Escrita C2: Maestria, Estilo e Precisão",
+     "items": [
+      "Escrever 4 ensaios de 400 a 500 palavras",
+      "Escrever 3 crônicas ou artigos de opinião de 400 palavras",
+      "Escrever 2 relatórios profissionais de 500 palavras",
+      "Escrever 1 carta formal complexa",
+      "Cortar 20% de cada texto para ganhar concisão",
+      "Revisar o estilo, a coesão e o léxico",
+      "Pedir a correção de dois leitores nativos",
+      "Reescrever depois da correção",
+      "Guardar os textos no portfólio",
+      "Criar 40 cartões",
+      "Fazer a simulação da produção escrita do DALF C2"
+     ]
+    },
+    {
+     "name": "Coesão, Coerência e Estrutura de Parágrafo",
+     "items": [
+      "Estudar a estrutura do parágrafo (ideia principal, desenvolvimento e fecho)",
+      "Estudar a progressão temática",
+      "Estudar a referência e a substituição (ceci, ce qui précède, cela dit)",
+      "Listar 60 conectores por função",
+      "Reescrever 5 textos curtos com melhor coesão",
+      "Analisar 3 artigos de opinião e anotar a estrutura",
+      "Escrever 3 parágrafos com conectores variados",
+      "Corrigir a repetição de 'mais', 'et' e 'donc'",
+      "Fazer 40 exercícios",
+      "Criar 40 cartões",
+      "Receber feedback sobre a coesão"
+     ]
+    },
+    {
+     "name": "Registro: Formal, Neutro e Informal",
+     "items": [
+      "Estudar as diferenças de registro em vocabulário e gramática",
+      "Estudar as fórmulas formais de e-mail (Madame, Monsieur, Veuillez agréer…)",
+      "Estudar as fórmulas informais (Salut, Bises, À bientôt)",
+      "Estudar o uso de tu e vous por escrito",
+      "Reescrever 5 textos informais em registro formal",
+      "Reescrever 5 textos formais em registro informal",
+      "Estudar a polidez e a atenuação",
+      "Fazer 40 exercícios",
+      "Criar 40 cartões",
+      "Receber feedback sobre o registro",
+      "Registrar as fórmulas preferidas"
+     ]
+    },
+    {
+     "name": "E-mails e Cartas Profissionais",
+     "items": [
+      "Estudar a estrutura de e-mail profissional (saudação, motivo, desenvolvimento e despedida)",
+      "Escrever 5 e-mails de solicitação",
+      "Escrever 5 e-mails de resposta e de acompanhamento",
+      "Escrever 3 e-mails de reclamação",
+      "Escrever 3 e-mails de recusa e de negociação",
+      "Escrever 2 cartas de apresentação",
+      "Aprender 80 fórmulas de abertura e de encerramento",
+      "Revisar cada texto com o checklist",
+      "Criar 60 cartões",
+      "Pedir feedback de um profissional francófono",
+      "Guardar os textos como modelo"
+     ]
+    },
+    {
+     "name": "CV, Lettre de Motivation e Candidaturas",
+     "items": [
+      "Estudar o formato de CV francês por país (França, Quebec e Bélgica)",
+      "Escrever o seu CV em francês",
+      "Escrever uma lettre de motivation (estrutura em 3 partes)",
+      "Escrever um perfil profissional de 100 palavras",
+      "Escrever respostas a 10 perguntas de entrevista",
+      "Aprender 60 verbos de ação para o CV",
+      "Revisar com um tutor ou profissional francófono",
+      "Adaptar o CV para 3 vagas",
+      "Criar 40 cartões",
+      "Guardar os modelos",
+      "Atualizar a cada 3 meses"
+     ]
+    },
+    {
+     "name": "Síntese, Resumos, Críticas e Textos Acadêmicos",
+     "items": [
+      "Estudar a estrutura de resumo, de síntese e de compte rendu",
+      "Estudar a estrutura de artigo acadêmico",
+      "Estudar a paráfrase e a citação",
+      "Escrever 5 resumos de 100 a 150 palavras",
+      "Escrever 3 críticas de 200 palavras",
+      "Escrever um résumé (abstract) de 150 palavras",
+      "Escrever um ensaio acadêmico de 500 palavras",
+      "Aprender 80 marcadores acadêmicos",
+      "Criar 60 cartões",
+      "Revisar com um tutor",
+      "Montar um glossário da sua área"
+     ]
+    },
+    {
+     "name": "Narração, Descrição e Escrita Criativa",
+     "items": [
+      "Estudar a estrutura de narração e de descrição",
+      "Escrever 5 narrações de 150 a 250 palavras",
+      "Escrever 5 descrições de 100 a 150 palavras",
+      "Escrever 2 contos curtos de 400 palavras",
+      "Escrever 1 crônica de 300 palavras",
+      "Escrever 3 diálogos com travessão",
+      "Aprender 60 verbos de movimento e de percepção",
+      "Imitar o estilo de um autor em um texto",
+      "Criar 40 cartões",
+      "Revisar com um tutor",
+      "Compartilhar um texto com uma comunidade"
+     ]
+    },
+    {
+     "name": "Ferramentas: Dicionários, Corretores e IA com Cautela",
+     "items": [
+      "Aprender a consultar o Robert, o CNRTL e o Dictionnaire de l'Académie",
+      "Aprender a consultar a Banque de dépannage linguistique e o Projet Voltaire",
+      "Aprender a usar o Reverso Context e o Linguee para colocações",
+      "Usar o LanguageTool ou o Antidote e verificar cada sugestão",
+      "Usar uma IA para feedback, sem copiar o texto corrigido",
+      "Comparar 3 correções e anotar as diferenças",
+      "Registrar os erros que a IA não detectou",
+      "Montar um fluxo de revisão (escrever, autocorrigir, ferramenta, tutor)",
+      "Criar 40 cartões",
+      "Revisar o fluxo a cada 4 semanas",
+      "Registrar o que funcionou melhor"
+     ]
+    },
+    {
+     "name": "Revisão, Reescrita e Autocorreção",
+     "items": [
+      "Montar um checklist de revisão (tempos, acordos, particípios, acentos e pontuação)",
+      "Fazer a revisão em 3 passes (conteúdo, estrutura e língua)",
+      "Ler o texto em voz alta para detectar erros",
+      "Revisar um texto após 24 horas",
+      "Reescrever 5 textos depois da correção",
+      "Comparar a versão inicial e a final",
+      "Registrar os erros em categorias",
+      "Calcular a taxa de erros por 100 palavras",
+      "Reduzir a taxa de erros a cada mês",
+      "Criar exercícios dos erros recorrentes",
+      "Compartilhar a evolução com o tutor"
+     ]
+    },
+    {
+     "name": "Falsos Amigos, Erros Típicos do Brasileiro e Interferências",
+     "items": [
+      "Listar os erros ortográficos mais comuns (acentos, consoantes duplas e terminações)",
+      "Estudar os falsos amigos de escrita (actuellement, rester, attendre, librairie)",
+      "Estudar os erros de gênero (le sang, la dent, le lait, la fleur)",
+      "Estudar os erros de preposição por influência do português",
+      "Estudar os erros de artigo e de partitivo (je mange du pain, j'aime le café)",
+      "Estudar os erros de pronomes (y, en, lui, leur) e de clíticos",
+      "Estudar os erros de pontuação e de maiúsculas",
+      "Criar 80 cartões de armadilhas",
+      "Revisar 10 textos antigos e corrigir os recorrentes",
+      "Fazer um quiz",
+      "Praticar 10 frases por dia evitando misturar português e francês"
+     ]
+    },
+    {
+     "name": "Preparação para a Produção Escrita: DELF, DALF, TCF e TEF",
+     "items": [
+      "Estudar o formato da produção escrita do seu nível no site oficial",
+      "Estudar os critérios de avaliação (adequação, coerência, correção e alcance)",
+      "Fazer 3 provas escritas cronometradas",
+      "Treinar o planejamento em 5 minutos",
+      "Treinar a contagem de palavras",
+      "Treinar os gêneros cobrados (lettre, essai, article e synthèse)",
+      "Corrigir os simulados com os critérios oficiais",
+      "Pedir correção de um tutor",
+      "Fazer um simulado completo",
+      "Registrar o seu desempenho",
+      "Consultar as datas e a inscrição no site oficial"
+     ]
+    },
+    {
+     "name": "Manutenção, Métricas e Checkpoint",
+     "items": [
+      "Escrever um texto novo de 200 palavras e comparar com a linha de base",
+      "Calcular o total de palavras escritas",
+      "Calcular a taxa de erros por 100 palavras",
+      "Revisar o caderno de erros",
+      "Revisar o portfólio e escolher os 3 melhores textos",
+      "Escolher os 5 gargalos principais",
+      "Montar um plano de manutenção (2 textos por semana)",
+      "Definir uma checagem trimestral",
+      "Registrar as conquistas",
+      "Pedir feedback final a um nativo",
+      "Planejar a integração com Reading, Vocabulário e Cultura"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "FRENCH",
+   "name": "FR 12 · Módulo: Vocabulário e Memorização",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo transversal de vocabulário e memorização do francês. Cobre a ciência da memória (repetição espaçada, recuperação ativa e codificação), Anki com FSRS, cartões de qualidade (frases, chunks, imagens e áudio), listas de frequência (as 1.000, 2.000, 3.000 e 5.000 palavras mais frequentes), famílias de palavras, prefixos e sufixos, cognatos e falsos amigos, colocações, verbos pronominais e expressões idiomáticas, vocabulário por temas e profissões, variação regional (França, Quebec, Bélgica, Suíça e África), vocabulário passivo e ativo, mnemônicos e palácio da memória, e métricas (tamanho de vocabulário). Aproveita a vantagem do português (uma grande base de cognatos de origem latina) e cuida dos falsos amigos e do gênero dos substantivos.",
+    "",
+    "**Nível:** transversal (A1 a C2) · **Carga estimada:** 15 a 30 minutos por dia de revisão, mais 30 minutos de criação por semana · **Pré-requisitos:** nenhum, pode começar no A1.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O vocabulário é o maior preditor de compreensão e de expressão. Sem palavras, a gramática não funciona.",
+    "- Para brasileiros, o francês tem uma grande base de cognatos, mas a pronúncia e o gênero escondem armadilhas.",
+    "- A memorização sem método é lenta e frágil. Com método, o vocabulário cresce de forma previsível.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Vocabulário profissional (jurídico, financeiro, luxo, tecnologia e saúde) é o que diferencia o nível 'geral' do nível 'trabalhável'.",
+    "- As provas DELF, DALF, TCF e TEF exigem alcance lexical crescente por nível. Confirme os critérios nos sites oficiais.",
+    "- Conhecer as diferenças entre a França, o Quebec e a África evita mal-entendidos em negócios e em viagens.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Usar o Anki com FSRS de forma sustentável, sem acumular revisões.",
+    "- Criar cartões de qualidade e aprender palavras em contexto, sempre com o artigo (gênero).",
+    "- Conhecer cerca de 2.000 palavras ativas no B1 e 5.000 ou mais no C1, de acordo com a sua meta.",
+    "- Dominar colocações, expressões e derivação.",
+    "- Distinguir falsos amigos e variantes regionais.",
+    "- Medir o seu vocabulário e ajustar o plano.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Listas e dicionários**",
+    "- Le Robert, Larousse, Dictionnaire de l'Académie française, CNRTL/TLFi e Wiktionnaire.",
+    "- *Dictionnaire de fréquence* e listas de frequência do francês (como a *Dictionnaire fréquentiel du français* e *A Frequency Dictionary of French*; consulte as edições atuais).",
+    "- Listas por nível do referencial do DELF (por exemplo, *Référentiels pour le français*, de acordo com o nível).",
+    "",
+    "**Livros e cursos**",
+    "- *Vocabulaire progressif du français* (CLE International), níveis iniciante, intermediário e avançado.",
+    "- *Les 1000 mots les plus fréquents* e livros de vocabulário temático (consulte as edições atuais).",
+    "- Trabalhos de I.S.P. Nation sobre aquisição de vocabulário.",
+    "",
+    "**Ferramentas**",
+    "- Anki com FSRS, Memrise e Quizlet (para listas rápidas).",
+    "- Language Reactor, LingQ e Readlang para vocabulário em contexto.",
+    "- Forvo (áudio), Reverso Context, Linguee e Wiktionnaire.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Revise todos os dias. Pular revisões cria uma avalanche de cartões.",
+    "- Aprenda cada substantivo com o artigo (le, la, un, une), porque o gênero é difícil de adivinhar.",
+    "- Aprenda palavras em frases e com colocações, não isoladas.",
+    "- Cognatos são um bônus, mas cada um pode esconder um falso amigo. Cheque no dicionário.",
+    "- Cartões novos por dia: 10 a 20 é o suficiente. Mais que isso vira dívida.",
+    "- Use as palavras: escreva e fale com o vocabulário novo na mesma semana."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Linha de Base de Vocabulário",
+     "items": [
+      "Fazer um teste de vocabulário de francês (testes de tamanho de vocabulário gratuitos) e registrar",
+      "Definir a meta de vocabulário por prazo (por exemplo, 2.000 palavras em 6 meses)",
+      "Definir o foco (geral, profissional ou acadêmico)",
+      "Escolher a variedade-alvo (França, Quebec ou neutra)",
+      "Criar a planilha de acompanhamento (palavras novas, revisões e retenção)",
+      "Criar o baralho principal no Anki",
+      "Ativar o FSRS no Anki (se disponível) e calibrar",
+      "Definir o limite diário de cartões novos (10 a 20)",
+      "Definir o horário fixo de revisão",
+      "Baixar uma lista de frequência de 5.000 palavras",
+      "Registrar a sua linha de base"
+     ]
+    },
+    {
+     "name": "Ciência da Memória: Esquecimento, Espaçamento e Recuperação",
+     "items": [
+      "Estudar a curva do esquecimento (Ebbinghaus)",
+      "Estudar a repetição espaçada e por que funciona",
+      "Estudar a recuperação ativa (testing effect)",
+      "Estudar a codificação (profundidade de processamento)",
+      "Estudar o papel do sono na consolidação",
+      "Estudar o efeito do contexto e das emoções",
+      "Estudar os erros comuns (releitura passiva e cramming)",
+      "Montar o seu protocolo de memorização",
+      "Aplicar o protocolo por 2 semanas",
+      "Registrar o que funcionou",
+      "Ajustar o protocolo"
+     ]
+    },
+    {
+     "name": "Anki: Instalação, Configuração e FSRS",
+     "items": [
+      "Instalar o Anki no computador e no celular e sincronizar",
+      "Configurar os parâmetros (novos por dia, revisões e etapas)",
+      "Ativar e treinar o algoritmo FSRS e definir a retenção-alvo (cerca de 90%)",
+      "Criar os tipos de nota (frase, cloze e áudio)",
+      "Instalar os add-ons úteis (consulte o ecossistema atual)",
+      "Configurar os atalhos e o modo escuro",
+      "Fazer backup e sincronização",
+      "Definir o fluxo de criação de cartões",
+      "Testar o fluxo com 20 cartões",
+      "Aprender a usar tags e baralhos filtrados",
+      "Revisar a configuração a cada 4 semanas"
+     ]
+    },
+    {
+     "name": "Cartões de Qualidade: Frase, Cloze, Imagem e Áudio",
+     "items": [
+      "Estudar os princípios dos cartões (mínima informação e uma ideia por cartão)",
+      "Criar 30 cartões com frase e tradução",
+      "Criar 30 cartões cloze (lacuna)",
+      "Criar 30 cartões com imagem",
+      "Criar 30 cartões com áudio (Forvo ou TTS)",
+      "Evitar cartões com listas longas e ambíguas",
+      "Adicionar a colocação e a frase exemplo em cada cartão",
+      "Adicionar o artigo e o gênero em todos os substantivos (le, la, un, une)",
+      "Revisar e melhorar 30 cartões fracos",
+      "Registrar o seu modelo de cartão ideal",
+      "Fazer um quiz de qualidade de cartões"
+     ]
+    },
+    {
+     "name": "Gênero dos Substantivos: Padrões e Mnemônicos",
+     "items": [
+      "Estudar as terminações tipicamente masculinas (-ment, -age, -isme, -eau, -oir)",
+      "Estudar as terminações tipicamente femininas (-tion, -sion, -té, -ure, -ette, -ence)",
+      "Estudar os gêneros que diferem do português (le lait, la fleur, le sang, la dent, le pont)",
+      "Estudar as palavras com gênero variável de significado (le/la livre, le/la tour, le/la mode)",
+      "Estudar as exceções mais frequentes",
+      "Criar mnemônicos para 40 substantivos difíceis",
+      "Praticar 100 substantivos com o artigo em voz alta",
+      "Criar 80 cartões de gênero",
+      "Fazer um quiz de gênero",
+      "Registrar os 20 substantivos em que mais erra",
+      "Reforçar por 2 semanas"
+     ]
+    },
+    {
+     "name": "Listas de Frequência: 1.000, 2.000, 3.000 e 5.000 Palavras",
+     "items": [
+      "Estudar o conceito de cobertura lexical por frequência",
+      "Aprender as 500 palavras mais frequentes",
+      "Aprender as 1.000 palavras mais frequentes",
+      "Aprender as 2.000 palavras mais frequentes",
+      "Aprender as 3.000 palavras mais frequentes",
+      "Aprender as 4.000 a 5.000 palavras mais frequentes",
+      "Cruzar a lista com o seu vocabulário e marcar as lacunas",
+      "Priorizar as palavras da sua área",
+      "Medir o seu tamanho de vocabulário a cada trimestre",
+      "Registrar o seu progresso",
+      "Ajustar a meta"
+     ]
+    },
+    {
+     "name": "Vocabulário A1: Os Primeiros 500",
+     "items": [
+      "Aprender 100 palavras de cumprimentos, família e pessoas",
+      "Aprender 100 palavras de casa, comida e rotina",
+      "Aprender 100 palavras de números, tempo e lugares",
+      "Aprender 100 verbos mais comuns",
+      "Aprender 50 adjetivos mais comuns",
+      "Aprender 50 palavras gramaticais (preposições, conjunções e pronomes)",
+      "Criar os cartões de cada grupo",
+      "Revisar diariamente",
+      "Fazer um quiz por grupo",
+      "Usar cada grupo em 5 frases",
+      "Medir o vocabulário ao fim do A1"
+     ]
+    },
+    {
+     "name": "Vocabulário A2 e B1: De 500 a 2.000 Palavras",
+     "items": [
+      "Aprender 300 palavras de temas cotidianos",
+      "Aprender 300 palavras de viagens, saúde e trabalho",
+      "Aprender 300 verbos e expressões",
+      "Aprender 200 adjetivos e advérbios",
+      "Aprender 200 conectores e marcadores",
+      "Aprender 100 palavras de tecnologia e mídia",
+      "Criar os cartões de cada grupo",
+      "Revisar diariamente",
+      "Fazer um quiz por grupo",
+      "Usar cada grupo em 5 frases",
+      "Medir o vocabulário ao fim do B1"
+     ]
+    },
+    {
+     "name": "Vocabulário B2: De 2.000 a 4.000 Palavras",
+     "items": [
+      "Aprender 400 palavras de economia, política e sociedade",
+      "Aprender 300 palavras de ciência, tecnologia e meio ambiente",
+      "Aprender 300 palavras de cultura e artes",
+      "Aprender 300 colocações verbo + substantivo",
+      "Aprender 200 expressões idiomáticas",
+      "Aprender 200 conectores avançados",
+      "Criar os cartões de cada grupo",
+      "Revisar diariamente",
+      "Fazer um quiz por grupo",
+      "Usar cada grupo em um texto de 150 palavras",
+      "Medir o vocabulário ao fim do B2"
+     ]
+    },
+    {
+     "name": "Vocabulário C1 e C2: Acima de 5.000 Palavras e Raro",
+     "items": [
+      "Aprender 500 palavras de registro culto e acadêmico",
+      "Aprender 300 palavras de registro literário e jurídico",
+      "Aprender 300 palavras de gírias, argot e coloquialismos regionais",
+      "Aprender 200 locuções e fraseologia",
+      "Aprender 100 arcaísmos e cultismos",
+      "Aprender 100 neologismos e estrangeirismos",
+      "Criar os cartões de cada grupo",
+      "Revisar diariamente",
+      "Fazer um quiz por grupo",
+      "Usar cada grupo em um ensaio ou apresentação",
+      "Medir o vocabulário ao fim do C1"
+     ]
+    },
+    {
+     "name": "Famílias de Palavras, Prefixos e Sufixos",
+     "items": [
+      "Estudar os prefixos mais comuns (in-, dé-, re-, sur-, contre-, inter-)",
+      "Estudar os sufixos mais comuns (-tion, -té, -ment, -eur, -eux, -able)",
+      "Estudar as raízes latinas e gregas",
+      "Estudar a formação de diminutivos e de pejorativos (-ette, -eau, -âtre)",
+      "Estudar a formação de substantivos a partir de verbos",
+      "Estudar a formação de adjetivos a partir de substantivos",
+      "Montar 60 famílias de palavras",
+      "Fazer 40 exercícios",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Aplicar em 5 textos"
+     ]
+    },
+    {
+     "name": "Cognatos Seguros e Falsos Amigos",
+     "items": [
+      "Listar 200 cognatos seguros entre português e francês",
+      "Listar as correspondências regulares (-ção/-tion, -dade/-té, -mente/-ment)",
+      "Listar 100 falsos amigos comuns (actuellement, rester, attendre, librairie, rire)",
+      "Estudar os falsos amigos parciais (uma acepção igual e outra diferente)",
+      "Estudar os falsos amigos de gênero (le sang, la dent, le lait)",
+      "Criar 100 cartões de falsos amigos com erro e acerto",
+      "Fazer 40 exercícios",
+      "Fazer um quiz",
+      "Registrar os 20 em que mais cai",
+      "Reforçar por 2 semanas",
+      "Verificar sempre no dicionário quando houver dúvida"
+     ]
+    },
+    {
+     "name": "Colocações e Chunks",
+     "items": [
+      "Estudar o conceito de colocação e de chunk",
+      "Aprender 100 colocações verbo + substantivo (prendre une décision, poser une question)",
+      "Aprender 80 colocações adjetivo + substantivo",
+      "Aprender 60 colocações substantivo + preposição",
+      "Aprender 60 verbos com preposição fixa (penser à, parler de, se souvenir de)",
+      "Aprender 60 chunks de conversa (du coup, en fait, il se peut que)",
+      "Consultar o Reverso Context e o Linguee para 40 colocações",
+      "Criar 120 cartões",
+      "Fazer um quiz",
+      "Usar 20 colocações em um texto",
+      "Registrar as colocações por tema"
+     ]
+    },
+    {
+     "name": "Verbos Pronominais e Expressões Idiomáticas",
+     "items": [
+      "Estudar os verbos pronominais (se lever, se souvenir, s'en aller, se rendre compte)",
+      "Estudar os verbos com mudança de sentido (passer, tenir, prendre)",
+      "Aprender 60 verbos pronominais comuns",
+      "Aprender 40 expressões com 'faire', 'avoir', 'mettre' e 'prendre'",
+      "Aprender 60 expressões idiomáticas (avoir le cafard, poser un lapin)",
+      "Aprender 40 provérbios",
+      "Criar 100 cartões",
+      "Fazer um quiz",
+      "Usar 15 expressões em uma conversa",
+      "Registrar o que mais usa",
+      "Comparar com equivalentes em português"
+     ]
+    },
+    {
+     "name": "Vocabulário Temático: Vida Cotidiana",
+     "items": [
+      "Aprender 100 palavras de casa e utensílios",
+      "Aprender 100 palavras de comida e restaurantes",
+      "Aprender 100 palavras de compras, roupas e dinheiro",
+      "Aprender 100 palavras de saúde e corpo",
+      "Aprender 100 palavras de transporte e cidade",
+      "Aprender 100 palavras de família e relações",
+      "Criar os cartões por tema",
+      "Fazer um quiz por tema",
+      "Usar cada tema em um role-play",
+      "Registrar o vocabulário por tema em um glossário",
+      "Revisar mensalmente"
+     ]
+    },
+    {
+     "name": "Vocabulário Temático: Trabalho, Negócios e Tecnologia",
+     "items": [
+      "Aprender 100 palavras de escritório e carreira",
+      "Aprender 100 palavras de finanças e negócios",
+      "Aprender 100 palavras de marketing e vendas",
+      "Aprender 100 palavras de tecnologia, dados e inteligência artificial",
+      "Aprender 100 palavras de recursos humanos e direito do trabalho",
+      "Aprender 60 expressões de reunião e de e-mail",
+      "Criar os cartões por tema",
+      "Fazer um quiz por tema",
+      "Usar cada tema em um e-mail ou em uma apresentação",
+      "Montar um glossário da sua área",
+      "Revisar mensalmente"
+     ]
+    },
+    {
+     "name": "Vocabulário Temático: Sociedade, Ciência e Cultura",
+     "items": [
+      "Aprender 100 palavras de política e instituições",
+      "Aprender 100 palavras de meio ambiente e energia",
+      "Aprender 100 palavras de ciência e pesquisa",
+      "Aprender 100 palavras de educação",
+      "Aprender 100 palavras de arte, literatura e cinema",
+      "Aprender 100 palavras de história e geografia",
+      "Criar os cartões por tema",
+      "Fazer um quiz por tema",
+      "Usar cada tema em um texto de opinião",
+      "Montar um glossário por tema",
+      "Revisar mensalmente"
+     ]
+    },
+    {
+     "name": "Variação Regional do Léxico: França, Quebec, Bélgica, Suíça e África",
+     "items": [
+      "Listar 100 palavras que mudam entre França e Quebec (déjeuner/dîner/souper, voiture/char, week-end/fin de semaine)",
+      "Listar os belgicismos e helvétismes (septante, nonante, huitante, nonante)",
+      "Listar as diferenças de vocabulário na África francófona",
+      "Estudar o impacto do inglês no francês de cada região (empréstimos e calcos)",
+      "Estudar a feminização de nomes de profissões por região (la ministre, la docteure)",
+      "Estudar a gíria de cada região com cuidado",
+      "Criar 100 cartões com a marca da região",
+      "Fazer um quiz",
+      "Ouvir 3 áudios e identificar as variantes",
+      "Registrar a sua variedade de produção",
+      "Revisar mensalmente"
+     ]
+    },
+    {
+     "name": "Mnemônicos, Imagens e Palácio da Memória",
+     "items": [
+      "Estudar as técnicas de mnemônico (associação, imagem e história)",
+      "Estudar o método do palácio da memória",
+      "Criar 30 mnemônicos para palavras difíceis",
+      "Criar 20 mnemônicos para gêneros de substantivos",
+      "Criar 20 mnemônicos para falsos amigos",
+      "Montar um palácio da memória com 30 pontos",
+      "Usar a técnica por 4 semanas",
+      "Comparar a retenção com e sem mnemônicos",
+      "Fazer um quiz",
+      "Registrar o que funcionou",
+      "Compartilhar os mnemônicos com colegas"
+     ]
+    },
+    {
+     "name": "Uso Ativo: Do Cartão para a Fala e a Escrita",
+     "items": [
+      "Selecionar 20 palavras novas por semana para uso ativo",
+      "Escrever 3 frases com cada palavra",
+      "Usar as palavras em um texto semanal",
+      "Usar as palavras em uma conversa com um tutor",
+      "Fazer um diário de palavras novas",
+      "Fazer o 'jeu des mots interdits' com um parceiro",
+      "Gravar um áudio de 2 minutos com 15 palavras novas",
+      "Registrar a palavra que mais usou",
+      "Passar do vocabulário passivo ao ativo (reclassificar os cartões)",
+      "Fazer um quiz mensal",
+      "Pedir feedback sobre a naturalidade"
+     ]
+    },
+    {
+     "name": "Métricas, Manutenção e Checkpoint",
+     "items": [
+      "Refazer o teste de vocabulário e comparar com a linha de base",
+      "Calcular a retenção do Anki (meta de 85 a 90%)",
+      "Calcular o total de cartões maduros",
+      "Revisar os cartões problemáticos (leeches) e reescrevê-los",
+      "Revisar os baralhos e arquivar o que não é mais útil",
+      "Escolher os 5 gargalos principais",
+      "Montar um plano de manutenção (15 minutos por dia)",
+      "Definir uma checagem trimestral",
+      "Registrar as conquistas",
+      "Planejar a integração com Reading, Writing e Cultura",
+      "Compartilhar o plano com o tutor"
+     ]
+    }
+   ]
+  }
+ ]
+}

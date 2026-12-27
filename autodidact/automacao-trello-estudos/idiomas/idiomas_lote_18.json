@@ -1,0 +1,1198 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "ITALIAN",
+   "name": "IT 07 · Módulo: Pronúncia e Fonética",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de pronúncia e fonética do italiano para brasileiros. Cobre as vogais (incluindo e e o abertas e fechadas), as consoantes, as consoantes duplas (geminadas) e o raddoppiamento sintattico, c e g, gn, gli, sc, z, s sonoro e surdo, o r vibrante, o acento tônico e gráfico, o ritmo, a entonação, a sílaba e o hiato, a ligação entre palavras, as diferenças regionais, a transcrição fonética (IPA), pares mínimos, shadowing, gravação, feedback, correção de interferências do português e treino para provas orais. Evita o 'sotaque brasileiro' que atrapalha a compreensão e mantém o objetivo realista: ser claro e natural, não imitar um nativo perfeito.",
+    "",
+    "**Nível:** Transversal (A1 a C2) · **Carga estimada:** 20 a 40 horas de treino dirigido, mais prática diária de 10 a 15 minutos · **Pré-requisitos:** nenhum, pode começar no A1",
+    "",
+    "## 🎯 Por que estudar",
+    "- A pronúncia afeta a compreensão e a primeira impressão. Muitos erros do brasileiro vêm de transferir os sons do português.",
+    "- As consoantes duplas mudam o significado (pena/penna, nono/nonno), e o português não tem esse contraste.",
+    "- Ouvir bem e produzir bem andam juntos: treinar a pronúncia melhora a escuta.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Clareza oral e boa compreensão pesam em entrevistas, reuniões, atendimento, turismo, gastronomia, moda e design com a Itália.",
+    "- Exames como CILS, CELI e PLIDA avaliam escuta e fala. Confirme formatos e critérios atuais nos sites oficiais.",
+    "- Horas e prazos são estimativas. Confirme requisitos de exames e de cidadania nos sites oficiais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Pronunciar vogais e consoantes italianas com clareza.",
+    "- Distinguir e produzir consoantes simples e duplas.",
+    "- Acentuar corretamente e usar entonação natural.",
+    "- Ler o IPA básico e usar dicionários com pronúncia.",
+    "- Autocorrigir-se com gravações.",
+    "- Reduzir a interferência do português.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências**",
+    "- DOP (Dizionario d'ortografia e di pronunzia, Rai) e Treccani (pronúncia e acento).",
+    "- Forvo (pronúncia de nativos), Wiktionary (IPA) e YouGlish (frases reais).",
+    "- Accademia della Crusca (dúvidas de pronúncia e de acento).",
+    "",
+    "**Materiais (consulte as edições atuais)**",
+    "- *Corso di fonetica e pronuncia italiana* (Alma Edizioni) e *Pronuncia Italiana* (Loescher).",
+    "- *Fonetica italiana per stranieri* e materiais de pares mínimos.",
+    "",
+    "**Prática**",
+    "- Canais de pronúncia (Italiano con Alberto e Learn Italian with Lucrezia), shadowing com Rai Play e tutores de pronúncia (iTalki e Preply).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Consoantes duplas: demore a consoante e feche a sílaba anterior (nonno ≠ nono).",
+    "- Não transforme 'ti', 'di' em 'tchi', 'dji', e não nasalize a vogal antes de n e m.",
+    "- O 'r' é vibrante simples: evite o 'r' gutural e o 'h' do português do Rio.",
+    "- As vogais átonas não se reduzem em italiano: pronuncie-as inteiras.",
+    "- O 's' entre vogais varia por região (sonoro no norte, surdo no sul): aceite as duas formas.",
+    "- Grave-se com frequência e compare com nativos."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico Fonético e Plano de Treino",
+     "items": [
+      "Gravar um texto de 100 palavras lido em voz alta",
+      "Gravar 1 minuto de fala livre",
+      "Comparar com um áudio nativo e anotar as diferenças",
+      "Listar os 10 sons que mais te desafiam",
+      "Pedir um diagnóstico de um tutor ou nativo",
+      "Definir as metas de pronúncia de 3 e de 6 meses",
+      "Criar a pasta de gravações datadas",
+      "Criar o baralho 'IT Pronúncia' no Anki com áudio",
+      "Definir a rotina de 10 a 15 minutos por dia",
+      "Marcar a reavaliação a cada 4 semanas",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Ouvido Fonético: Perceber Antes de Produzir",
+     "items": [
+      "Aprender a diferença entre som e letra",
+      "Ouvir 20 pares mínimos por dia",
+      "Fazer testes de discriminação auditiva (igual ou diferente)",
+      "Treinar a escuta de consoantes duplas",
+      "Treinar a escuta de e e o abertas e fechadas",
+      "Treinar a escuta do acento tônico",
+      "Ouvir 10 minutos de italiano e anotar os sons difíceis",
+      "Fazer ditados de palavras isoladas",
+      "Criar 60 cartões de pares mínimos",
+      "Registrar a taxa de acerto",
+      "Repetir os testes a cada 4 semanas"
+     ]
+    },
+    {
+     "name": "Alfabeto, Soletração e Nomes das Letras",
+     "items": [
+      "Aprender o nome das 21 letras do italiano",
+      "Aprender os nomes das letras estrangeiras (j, k, w, x, y)",
+      "Aprender a soletrar com cidades (A come Ancona, B come Bologna)",
+      "Soletrar o seu nome e o seu e-mail",
+      "Soletrar 20 palavras ditadas",
+      "Praticar a soletração ao telefone",
+      "Estudar a relação entre letra e som em italiano (ortografia quase fonética)",
+      "Criar 40 cartões",
+      "Gravar a soletração de 10 nomes",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Vogais: A, I, U e as Vogais Átonas",
+     "items": [
+      "Estudar a articulação de a, i e u",
+      "Comparar com o português (vogais átonas reduzidas no Brasil)",
+      "Praticar a vogal átona final inteira (casa, pane e ragazzo)",
+      "Praticar a vogal átona inicial e medial",
+      "Evitar a redução do 'e' final para 'i' (como em 'leite')",
+      "Evitar o ditongo indevido (estai, e não 'estaiz')",
+      "Ler 50 palavras em voz alta",
+      "Gravar e comparar",
+      "Criar 50 cartões com áudio",
+      "Fazer shadowing de 5 frases",
+      "Corrigir com um tutor"
+     ]
+    },
+    {
+     "name": "Vogais E e O: Abertas e Fechadas",
+     "items": [
+      "Estudar a diferença entre /e/ e /ɛ/ e entre /o/ e /ɔ/",
+      "Ouvir 20 pares (pesca/pèsca, botte/bòtte, e/è)",
+      "Aprender as regras gerais e as exceções (consulte o DOP)",
+      "Entender que a distinção varia por região",
+      "Praticar 30 palavras com e aberta e fechada",
+      "Praticar 30 palavras com o aberta e fechada",
+      "Fazer discriminação auditiva",
+      "Gravar e comparar",
+      "Criar 60 cartões com IPA e áudio",
+      "Fazer um quiz",
+      "Registrar as dúvidas"
+     ]
+    },
+    {
+     "name": "Consoantes Simples: P, T, C, B, D, G, F, V, L, M, N",
+     "items": [
+      "Estudar as consoantes oclusivas p, t, c (sem aspiração forte)",
+      "Estudar as consoantes sonoras b, d e g",
+      "Estudar as fricativas f e v",
+      "Estudar o l (sempre claro, diferente do 'l' vocalizado do português)",
+      "Estudar m e n e evitar a nasalização da vogal anterior",
+      "Praticar 60 palavras com cada grupo",
+      "Evitar a palatalização de t e d antes de i",
+      "Gravar e comparar",
+      "Criar 60 cartões",
+      "Fazer shadowing",
+      "Corrigir com um tutor"
+     ]
+    },
+    {
+     "name": "C e G: Ce, Ci, Ge, Gi, Che, Chi, Ghe, Ghi",
+     "items": [
+      "Estudar c antes de a, o, u (som /k/)",
+      "Estudar c antes de e, i (som /tʃ/ como em 'tchau')",
+      "Estudar ch antes de e, i (som /k/)",
+      "Estudar g antes de a, o, u (som /g/)",
+      "Estudar g antes de e, i (som /dʒ/)",
+      "Estudar gh antes de e, i (som /g/)",
+      "Estudar cia, cio, giu, gia (o i mudo)",
+      "Ler 60 palavras de cada padrão",
+      "Fazer um quiz de ortografia e som",
+      "Criar 60 cartões",
+      "Gravar e comparar"
+     ]
+    },
+    {
+     "name": "GN, GLI, SC e o Som de Z",
+     "items": [
+      "Estudar gn (/ɲ/ como em 'ganhar'): gnocchi, bagno",
+      "Estudar gli (/ʎ/ como em 'filho'): famiglia, figlio",
+      "Estudar a exceção glia / glie / glio e as palavras com gli /gl/ (glicine, anglicano)",
+      "Estudar sc antes de e, i (/ʃ/ como em 'xícara'): scena, pesce",
+      "Estudar sch antes de e, i (/sk/): schema, scherzo",
+      "Estudar o z (/ts/ e /dz/): pizza, zero",
+      "Ler 80 palavras com esses sons",
+      "Fazer um quiz",
+      "Criar 60 cartões",
+      "Gravar e comparar",
+      "Corrigir com um tutor"
+     ]
+    },
+    {
+     "name": "O Som do S: Sonoro, Surdo e Variações Regionais",
+     "items": [
+      "Estudar s inicial (surdo: sole, sera)",
+      "Estudar s entre vogais (sonoro ou surdo conforme a região: casa, rosa)",
+      "Estudar s antes de consoantes sonoras (sbagliare, sdraiare)",
+      "Estudar ss (sempre surdo): rosso",
+      "Entender a variação norte e sul",
+      "Evitar o 's' chiado do português do Rio",
+      "Ler 60 palavras com s",
+      "Gravar e comparar",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Corrigir com um tutor"
+     ]
+    },
+    {
+     "name": "O R Italiano: Vibrante Simples e Múltipla",
+     "items": [
+      "Estudar o r vibrante (como em 'caro', mas mais firme)",
+      "Estudar o rr (vibrante múltiplo): carro",
+      "Evitar o r gutural ou 'h' do português do Brasil",
+      "Praticar o r com exercícios de língua (tra-tra-tra e dra-dra)",
+      "Praticar o r em final de palavra e antes de consoante",
+      "Treinar trava-línguas (trentatré trentini)",
+      "Praticar 60 palavras com r e rr",
+      "Gravar e comparar",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Corrigir com um tutor"
+     ]
+    },
+    {
+     "name": "Consoantes Duplas: O Contraste Mais Importante",
+     "items": [
+      "Entender o que são consoantes duplas (geminadas)",
+      "Ouvir 30 pares mínimos (pala/palla, caro/carro, nono/nonno)",
+      "Treinar a duração da consoante dupla (segurar o som)",
+      "Treinar a sílaba anterior mais curta antes de dupla",
+      "Treinar as duplas oclusivas (tt, pp, cc, dd, bb e gg)",
+      "Treinar as duplas fricativas, nasais e líquidas (ff, vv, mm, nn, ll e rr)",
+      "Treinar as duplas africadas (zz, cch e ggi)",
+      "Fazer 60 exercícios de produção",
+      "Criar 80 cartões de pares mínimos com áudio",
+      "Gravar e comparar",
+      "Corrigir com um tutor"
+     ]
+    },
+    {
+     "name": "Raddoppiamento Sintattico",
+     "items": [
+      "Entender o raddoppiamento sintattico (a casa, e vero)",
+      "Estudar as palavras que o provocam (a, e, ho, da, tre, dove, come e outras)",
+      "Estudar o fenômeno por região (mais forte no centro e no sul)",
+      "Ouvir 20 exemplos",
+      "Praticar 40 frases com raddoppiamento",
+      "Entender que não aparece na escrita (exceto em palavras compostas)",
+      "Perceber a diferença entre a fala escolar e a regional",
+      "Gravar e comparar",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Corrigir com um tutor"
+     ]
+    },
+    {
+     "name": "Acento Tônico e Acento Gráfico",
+     "items": [
+      "Estudar a regra geral (palavras paroxítonas)",
+      "Estudar o acento gráfico em palavras oxítonas (città e caffè)",
+      "Estudar os monossílabos com acento (è, dà, sì e là)",
+      "Estudar as palavras proparoxítonas (tavolo e medico)",
+      "Estudar as palavras bisdrúxulas (dicendomelo)",
+      "Estudar os pares por acento (principi/prìncipi e àncora/ancòra)",
+      "Consultar o DOP para dúvidas de acento",
+      "Fazer 80 exercícios de acentuação",
+      "Criar 60 cartões",
+      "Gravar e comparar",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Sílabas, Ditongos, Hiatos e Divisão Silábica",
+     "items": [
+      "Estudar a divisão silábica em italiano",
+      "Estudar os ditongos (ia, ie, io, uo e ui)",
+      "Estudar os hiatos (paese, mio e due)",
+      "Estudar os trítongos (miei e suoi)",
+      "Estudar a relação entre ditongo e acento",
+      "Praticar 60 palavras",
+      "Treinar a leitura de palavras longas",
+      "Gravar e comparar",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Corrigir com um tutor"
+     ]
+    },
+    {
+     "name": "Ritmo, Ligação e Elisão",
+     "items": [
+      "Estudar o ritmo silábico do italiano",
+      "Estudar a elisão (l'amico, un'amica e dell'anno)",
+      "Estudar o troncamento (un po', bel, buon e signor)",
+      "Estudar a ligação entre palavras (sono andato → sonoandato)",
+      "Estudar a vogal de apoio e a letra d eufônica (ed, ad)",
+      "Praticar 40 frases ligadas",
+      "Fazer shadowing de 10 diálogos",
+      "Gravar e comparar",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Corrigir com um tutor"
+     ]
+    },
+    {
+     "name": "Entonação: Afirmação, Pergunta, Exclamação e Ênfase",
+     "items": [
+      "Estudar a entonação de frases afirmativas",
+      "Estudar a entonação de perguntas (sim ou não e perguntas abertas)",
+      "Estudar a entonação de exclamações e de surpresa",
+      "Estudar a entonação de listas e de enumerações",
+      "Estudar a ênfase e o foco",
+      "Estudar a entonação regional (por exemplo, a napolitana e a milanesa)",
+      "Fazer shadowing de 10 diálogos",
+      "Gravar e comparar",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Corrigir com um tutor"
+     ]
+    },
+    {
+     "name": "Estrangeirismos, Nomes Próprios e Siglas",
+     "items": [
+      "Estudar a pronúncia de estrangeirismos (weekend, computer e sport)",
+      "Estudar a pronúncia de nomes italianos (cidades e sobrenomes)",
+      "Estudar a pronúncia de siglas (Rai, FIAT e UE)",
+      "Estudar a pronúncia dos números e das datas",
+      "Estudar a pronúncia de abreviações e de e-mails",
+      "Ler 40 nomes de lugares em voz alta",
+      "Pesquisar no Forvo e no DOP as dúvidas",
+      "Gravar e comparar",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Corrigir com um tutor"
+     ]
+    },
+    {
+     "name": "Variedades Regionais e Pronúncia Padrão",
+     "items": [
+      "Estudar o que é o italiano padrão e o neo-standard",
+      "Ouvir exemplos do norte (Milão e Turim)",
+      "Ouvir exemplos do centro (Roma e Florença)",
+      "Ouvir exemplos do sul (Nápoles e Palermo)",
+      "Ouvir exemplos da Sardenha e do Vêneto",
+      "Estudar as diferenças de vogais, s, z e raddoppiamento",
+      "Decidir qual variedade usar como modelo (normalmente o padrão neutro)",
+      "Fazer 5 exercícios de escuta comparada",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Registrar as diferenças"
+     ]
+    },
+    {
+     "name": "Transcrição Fonética e Uso do IPA",
+     "items": [
+      "Aprender os símbolos IPA do italiano (cerca de 30)",
+      "Aprender a ler a transcrição em dicionários",
+      "Aprender a transcrever 30 palavras simples",
+      "Praticar a transcrição de frases",
+      "Usar o Wiktionary e o DOP para checar o IPA",
+      "Fazer 60 exercícios de leitura de IPA",
+      "Criar 60 cartões com IPA",
+      "Gravar e comparar com a transcrição",
+      "Fazer um quiz",
+      "Registrar as dúvidas",
+      "Revisar a cada 4 semanas"
+     ]
+    },
+    {
+     "name": "Shadowing, Leitura em Voz Alta e Dicção",
+     "items": [
+      "Definir o roteiro de shadowing por nível",
+      "Fazer shadowing de 10 minutos por dia",
+      "Ler em voz alta 10 minutos por dia",
+      "Gravar o shadowing e comparar",
+      "Treinar a dicção com trava-línguas",
+      "Treinar a respiração e a projeção da voz",
+      "Aumentar a velocidade gradualmente",
+      "Treinar com poemas e com trechos de livros",
+      "Registrar os trechos mais difíceis",
+      "Criar 40 cartões",
+      "Avaliar a evolução a cada 4 semanas"
+     ]
+    },
+    {
+     "name": "Interferências do Português e Correção de Erros Comuns",
+     "items": [
+      "Listar os erros típicos de brasileiros (ti/di palatalizados, vogais reduzidas e r gutural)",
+      "Listar as confusões de duplas e simples",
+      "Listar os falsos amigos fonéticos",
+      "Estudar a pronúncia de cada erro com exemplos",
+      "Criar exercícios dirigidos para cada erro",
+      "Pedir correção a um nativo",
+      "Gravar 10 frases com os erros e reler",
+      "Criar 80 cartões de correção",
+      "Praticar 10 minutos por dia",
+      "Registrar os 10 erros mais frequentes",
+      "Reavaliar a cada 4 semanas"
+     ]
+    },
+    {
+     "name": "Feedback, Ferramentas e Tecnologia",
+     "items": [
+      "Escolher um tutor de pronúncia (iTalki ou Preply)",
+      "Fazer 4 sessões de feedback ao longo de 8 semanas",
+      "Usar aplicativos de reconhecimento de voz com critério",
+      "Usar espectrogramas e gráficos (por exemplo, no Praat) em nível básico",
+      "Usar o Forvo e o YouGlish para comparar",
+      "Pedir feedback a 2 nativos",
+      "Registrar as sugestões",
+      "Aplicar as sugestões nos treinos",
+      "Avaliar a eficácia de cada ferramenta",
+      "Descartar as que não ajudam",
+      "Manter um ciclo mensal de feedback"
+     ]
+    },
+    {
+     "name": "Pronúncia para Exames Orais e Apresentações",
+     "items": [
+      "Estudar os critérios de pronúncia dos exames (CILS, CELI e PLIDA, no site oficial)",
+      "Praticar a leitura de um texto de 1 minuto",
+      "Praticar a apresentação oral de 3 minutos",
+      "Gravar simulações de prova oral",
+      "Treinar a pausa, o ritmo e a ênfase",
+      "Treinar a clareza em ambiente com nervosismo",
+      "Pedir feedback de um tutor",
+      "Ajustar os pontos fracos",
+      "Criar 40 cartões",
+      "Fazer um simulado oral",
+      "Registrar o desempenho"
+     ]
+    },
+    {
+     "name": "Checkpoint de Pronúncia e Plano de Manutenção",
+     "items": [
+      "Gravar de novo o texto e a fala livre da linha de base",
+      "Comparar com a gravação inicial",
+      "Revisar os 10 sons mais difíceis",
+      "Pedir uma avaliação final de um tutor ou nativo",
+      "Listar o que melhorou e o que falta",
+      "Definir os 3 sons prioritários",
+      "Definir a rotina de manutenção de 10 minutos por dia",
+      "Planejar uma reavaliação a cada 3 meses",
+      "Atualizar o baralho do Anki",
+      "Registrar as conquistas",
+      "Comemorar a conclusão"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "ITALIAN",
+   "name": "IT 08 · Módulo: Listening",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de compreensão oral (listening) do italiano para brasileiros. Cobre o ouvido fonético, a escuta intensiva e extensiva, o shadowing, o ditado, o sentence mining, as estratégias por nível (A1 a C2), os diferentes gêneros (diálogos, notícias, podcasts, filmes, séries, música, palestras, rádio e telefone), os sotaques e os dialetos, a fala rápida e a conectada, as expressões idiomáticas, os números e os nomes, a escuta para exames (CILS, CELI e PLIDA), a escuta em reuniões e no trabalho, ferramentas e rotinas, e o uso de IA com critério.",
+    "",
+    "**Nível:** Transversal (A1 a C2) · **Carga estimada:** 3 a 5 horas semanais de escuta ativa e passiva · **Pré-requisitos:** nenhum, pode começar no A1",
+    "",
+    "## 🎯 Por que estudar",
+    "- O italiano falado é mais rápido e mais conectado do que o dos áudios didáticos. Treinar a escuta real evita o choque na Itália.",
+    "- A escuta é a base do falar: o que não se ouve, não se produz com naturalidade.",
+    "- A compreensão oral costuma ser a habilidade mais difícil nos exames.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Clareza oral e boa compreensão pesam em entrevistas, reuniões, atendimento, turismo, gastronomia, moda e design com a Itália.",
+    "- Exames como CILS, CELI e PLIDA avaliam escuta e fala. Confirme formatos e critérios atuais nos sites oficiais.",
+    "- Horas e prazos são estimativas. Confirme requisitos de exames e de cidadania nos sites oficiais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Entender o italiano falado em diferentes velocidades e sotaques.",
+    "- Usar estratégias de escuta ativa e de inferência.",
+    "- Entender notícias, filmes, séries, podcasts e palestras.",
+    "- Entender conversas ao telefone e em reuniões.",
+    "- Treinar para as provas de escuta.",
+    "- Construir uma rotina sustentável de escuta.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Material graduado**",
+    "- Rai Scuola, Rai Play, Italiano con Alberto, Learn Italian with Lucrezia e ItalianPod101.",
+    "- Podcast Italiano (de iniciante a avançado), Coffee Break Italian e Learn Italian Podcast.",
+    "",
+    "**Material autêntico**",
+    "- RaiNews, Rai Radio 1 e Radio 3, Radio 24, Il Post (podcasts), Internazionale e canais do YouTube italianos.",
+    "- Séries e filmes italianos com legendas em italiano (consulte a disponibilidade).",
+    "",
+    "**Ferramentas**",
+    "- YouGlish, Language Reactor, Anki, aplicativos de ditado e de transcrição (use com critério).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Comece pelo que você entende (80 a 90%) e aumente a dificuldade aos poucos.",
+    "- Não dependa de legendas em português: use legendas em italiano e depois sem legendas.",
+    "- Escute ativamente: pare, repita e anote. Escutar passivamente ajuda, mas não basta.",
+    "- O italiano real tem elisões, ligações e dialetos: treine com fontes autênticas.",
+    "- Exponha-se a sotaques de várias regiões.",
+    "- Faça sentence mining: transforme o que ouve em cartões."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Plano de Escuta",
+     "items": [
+      "Fazer um teste de escuta de nível (A1 a C2)",
+      "Registrar a percentagem de compreensão em 3 áudios",
+      "Listar as situações em que mais tem dificuldade",
+      "Definir as metas de 3 e de 6 meses",
+      "Definir as horas semanais de escuta",
+      "Escolher 5 fontes de áudio principais",
+      "Criar a planilha de escuta (data, fonte, nível e percentual)",
+      "Criar o baralho 'IT Listening' no Anki",
+      "Definir a rotina diária",
+      "Marcar a reavaliação a cada 4 semanas",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Como Funciona a Escuta: Percepção, Segmentação e Sentido",
+     "items": [
+      "Entender as etapas (percepção, segmentação, reconhecimento e interpretação)",
+      "Entender a diferença entre escuta de baixo nível e de alto nível",
+      "Entender o papel do vocabulário e do contexto",
+      "Entender por que o italiano falado parece rápido",
+      "Estudar o papel da memória de trabalho",
+      "Estudar as estratégias de predição",
+      "Identificar o seu ponto de falha principal",
+      "Escolher estratégias para cada falha",
+      "Criar 30 cartões",
+      "Registrar as lições",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Ouvido Fonético e Percepção de Sons Difíceis",
+     "items": [
+      "Treinar a percepção de consoantes duplas",
+      "Treinar a percepção de e e o abertas e fechadas",
+      "Treinar a percepção de gli, gn e sc",
+      "Treinar a percepção do acento tônico",
+      "Fazer 20 pares mínimos por dia",
+      "Fazer ditados de palavras",
+      "Treinar a percepção de números",
+      "Treinar a percepção de nomes e de soletração",
+      "Criar 60 cartões",
+      "Registrar a taxa de acerto",
+      "Repetir a cada 4 semanas"
+     ]
+    },
+    {
+     "name": "Escuta Intensiva: Ouvir, Parar, Repetir e Anotar",
+     "items": [
+      "Escolher 5 áudios curtos de 1 a 3 minutos",
+      "Ouvir uma primeira vez sem ler",
+      "Anotar o que entendeu",
+      "Ouvir segmentos de 10 a 20 segundos repetidamente",
+      "Transcrever o que ouviu",
+      "Comparar com a transcrição oficial",
+      "Marcar as palavras e os sons que falhou",
+      "Criar cartões com as frases",
+      "Repetir o áudio sem a transcrição",
+      "Registrar o progresso",
+      "Fazer 3 áudios por semana"
+     ]
+    },
+    {
+     "name": "Escuta Extensiva: Volume, Constância e Prazer",
+     "items": [
+      "Definir 30 a 60 minutos por dia de escuta extensiva",
+      "Escolher conteúdos de que gosta",
+      "Escolher conteúdos de nível 'i+1' (quase tudo compreensível)",
+      "Escutar durante deslocamentos e tarefas",
+      "Não parar para consultar o dicionário a todo momento",
+      "Anotar só as palavras que se repetem",
+      "Variar os gêneros e os falantes",
+      "Registrar as horas",
+      "Avaliar a compreensão a cada semana",
+      "Aumentar a dificuldade a cada mês",
+      "Manter a constância por 90 dias"
+     ]
+    },
+    {
+     "name": "Ditado e Transcrição",
+     "items": [
+      "Escolher 10 áudios curtos de nível adequado",
+      "Fazer ditado de palavras e de frases",
+      "Fazer ditado de trechos de 1 minuto",
+      "Comparar com a transcrição e marcar os erros",
+      "Classificar os erros (som, vocabulário e gramática)",
+      "Criar cartões com os erros",
+      "Repetir o ditado após 1 semana",
+      "Usar um corretor de ortografia com critério",
+      "Registrar a taxa de acerto",
+      "Fazer 3 ditados por semana",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Shadowing Aplicado à Escuta",
+     "items": [
+      "Escolher 10 áudios de 1 a 2 minutos",
+      "Fazer shadowing com a transcrição",
+      "Fazer shadowing sem a transcrição",
+      "Imitar o ritmo e a entonação",
+      "Aumentar a velocidade gradualmente",
+      "Gravar o shadowing e comparar",
+      "Fazer 10 minutos por dia",
+      "Criar cartões com as frases mais difíceis",
+      "Registrar a evolução",
+      "Trocar os áudios a cada 2 semanas",
+      "Avaliar a eficácia"
+     ]
+    },
+    {
+     "name": "Sentence Mining e Anki para Escuta",
+     "items": [
+      "Escolher o formato do cartão (áudio, frase e tradução)",
+      "Extrair 10 frases por semana de fontes reais",
+      "Criar cartões com áudio",
+      "Criar cartões de cloze com áudio",
+      "Criar cartões de escuta (ouvir e escrever)",
+      "Revisar diariamente os cartões",
+      "Adicionar o contexto e a fonte",
+      "Remover os cartões ruins",
+      "Ajustar as configurações do FSRS",
+      "Registrar a retenção",
+      "Revisar o método a cada mês"
+     ]
+    },
+    {
+     "name": "Estratégias de Escuta por Nível: A1 e A2",
+     "items": [
+      "Ouvir 30 áudios de nível A1 (diálogos curtos)",
+      "Ouvir 30 áudios de nível A2",
+      "Praticar a escuta de números, horas e preços",
+      "Praticar a escuta de instruções e de direções",
+      "Praticar a escuta de avisos de estação e de aeroporto",
+      "Usar o contexto e as palavras-chave",
+      "Fazer 3 simulados de A1 e A2",
+      "Anotar as palavras novas",
+      "Criar 80 cartões",
+      "Registrar o desempenho",
+      "Subir de nível quando a compreensão passar de 85%"
+     ]
+    },
+    {
+     "name": "Estratégias de Escuta por Nível: B1 e B2",
+     "items": [
+      "Ouvir 30 áudios de nível B1",
+      "Ouvir 30 áudios de nível B2",
+      "Praticar a escuta de notícias curtas",
+      "Praticar a escuta de entrevistas e de debates",
+      "Praticar a escuta de narrativas no passado",
+      "Treinar a inferência de vocabulário",
+      "Fazer 3 simulados de B1 e B2",
+      "Anotar as expressões novas",
+      "Criar 80 cartões",
+      "Registrar o desempenho",
+      "Subir de nível quando a compreensão passar de 85%"
+     ]
+    },
+    {
+     "name": "Estratégias de Escuta por Nível: C1 e C2",
+     "items": [
+      "Ouvir 30 áudios de nível C1",
+      "Ouvir 30 áudios de nível C2",
+      "Praticar a escuta de conferências e de aulas",
+      "Praticar a escuta de debates políticos",
+      "Praticar a escuta de ironia e de implícitos",
+      "Praticar a escuta de fala rápida e de sobreposição de vozes",
+      "Fazer 3 simulados de C1 e C2",
+      "Anotar as nuances",
+      "Criar 80 cartões",
+      "Registrar o desempenho",
+      "Manter a escuta diária"
+     ]
+    },
+    {
+     "name": "Notícias e Rádio",
+     "items": [
+      "Escolher 3 fontes (RaiNews, Radio 24 e Il Post)",
+      "Ouvir 10 minutos de notícias por dia",
+      "Ler a transcrição, quando existir",
+      "Aprender o vocabulário de notícias",
+      "Resumir uma notícia por dia em 2 frases",
+      "Acompanhar um tema por 2 semanas",
+      "Ouvir a mesma notícia em duas fontes",
+      "Criar 60 cartões",
+      "Registrar a compreensão",
+      "Discutir uma notícia com um tutor",
+      "Manter a rotina por 8 semanas"
+     ]
+    },
+    {
+     "name": "Podcasts e Palestras",
+     "items": [
+      "Escolher 5 podcasts de interesse e de nível adequado",
+      "Ouvir 3 episódios por semana",
+      "Anotar o vocabulário e as ideias principais",
+      "Fazer um resumo de cada episódio em 100 palavras",
+      "Assistir a 5 palestras (TEDx Italia e universidades)",
+      "Praticar a velocidade 1,0 e depois 1,25",
+      "Treinar a escuta sem pausas",
+      "Criar 60 cartões",
+      "Registrar a compreensão",
+      "Discutir um episódio com um tutor",
+      "Manter a rotina"
+     ]
+    },
+    {
+     "name": "Filmes, Séries e Vídeos",
+     "items": [
+      "Escolher 3 séries e 5 filmes italianos",
+      "Assistir com legendas em italiano",
+      "Assistir sem legendas depois de 2 vezes",
+      "Fazer sentence mining de 10 frases por episódio",
+      "Anotar as expressões coloquiais",
+      "Estudar os gestos e os implícitos",
+      "Assistir a 20 episódios",
+      "Criar 100 cartões",
+      "Registrar a compreensão",
+      "Discutir uma série com um tutor",
+      "Manter a rotina"
+     ]
+    },
+    {
+     "name": "Música, Humor e Cultura Popular",
+     "items": [
+      "Escolher 20 músicas italianas de estilos variados",
+      "Ler a letra e ouvir 5 vezes",
+      "Cantar 5 músicas em voz alta",
+      "Assistir a 5 programas de humor",
+      "Ouvir 5 podcasts de cultura pop",
+      "Estudar as gírias e as expressões",
+      "Criar 80 cartões",
+      "Registrar a compreensão",
+      "Discutir uma música com um nativo",
+      "Montar uma playlist por nível",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Sotaques, Dialetos e Variedades Regionais",
+     "items": [
+      "Ouvir 5 amostras de cada região (norte, centro e sul)",
+      "Ouvir amostras da Sardenha e da Sicília",
+      "Identificar as diferenças de vogais e de entonação",
+      "Estudar o vocabulário regional comum",
+      "Ouvir 10 minutos de dialeto (noções)",
+      "Ouvir falantes estrangeiros de italiano",
+      "Criar 60 cartões",
+      "Registrar a compreensão",
+      "Discutir as diferenças com um nativo",
+      "Fazer um quiz de variedades",
+      "Manter a exposição"
+     ]
+    },
+    {
+     "name": "Fala Rápida, Conectada e Reduzida",
+     "items": [
+      "Estudar as reduções comuns (po', 'sto, vabbè e boh)",
+      "Estudar as elisões e as ligações",
+      "Ouvir 20 trechos de fala rápida",
+      "Fazer ditado de trechos reduzidos",
+      "Praticar a escuta em velocidade 1,25",
+      "Treinar a escuta de marcadores de discurso",
+      "Fazer shadowing de fala rápida",
+      "Criar 60 cartões",
+      "Registrar a compreensão",
+      "Discutir os trechos com um nativo",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Telefone, Reuniões e Escuta Profissional",
+     "items": [
+      "Praticar a escuta de chamadas gravadas",
+      "Praticar a escuta de reuniões e de apresentações",
+      "Aprender as fórmulas de telefone e de reunião",
+      "Treinar a anotação enquanto escuta",
+      "Treinar a confirmação de dados (números e nomes)",
+      "Treinar a solicitação de repetição e de esclarecimento",
+      "Fazer 5 simulações com um tutor",
+      "Criar 60 cartões",
+      "Registrar o desempenho",
+      "Revisar as fórmulas",
+      "Manter a prática"
+     ]
+    },
+    {
+     "name": "Escuta para Exames (CILS, CELI e PLIDA)",
+     "items": [
+      "Estudar o formato da prova de escuta no site oficial",
+      "Treinar a leitura das perguntas antes do áudio",
+      "Treinar a marcação de palavras-chave",
+      "Treinar a gestão do tempo e das repetições",
+      "Fazer 5 provas de escuta de anos anteriores",
+      "Corrigir e classificar os erros",
+      "Treinar a escuta com ruído",
+      "Fazer um simulado completo",
+      "Criar 60 cartões",
+      "Registrar o desempenho",
+      "Ajustar o plano"
+     ]
+    },
+    {
+     "name": "Ferramentas, IA e Recursos",
+     "items": [
+      "Testar o YouGlish e o Language Reactor",
+      "Usar a transcrição automática para conferir",
+      "Usar a IA para gerar áudios de treino (com critério)",
+      "Usar a IA para criar perguntas de compreensão",
+      "Não confiar apenas em transcrições automáticas",
+      "Conferir tudo com fontes oficiais",
+      "Escolher as ferramentas que realmente ajudam",
+      "Descartar as que não ajudam",
+      "Registrar o que funcionou",
+      "Revisar a cada mês",
+      "Manter sempre o contato com nativos"
+     ]
+    },
+    {
+     "name": "Checkpoint de Escuta e Plano de Manutenção",
+     "items": [
+      "Refazer o teste de escuta da linha de base",
+      "Comparar o percentual de compreensão",
+      "Revisar os cartões do Anki",
+      "Listar o que melhorou e o que falta",
+      "Definir os gêneros prioritários",
+      "Definir a rotina de manutenção",
+      "Planejar uma reavaliação a cada 3 meses",
+      "Atualizar a lista de fontes",
+      "Registrar as conquistas",
+      "Compartilhar o progresso com um tutor",
+      "Comemorar a conclusão"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "ITALIAN",
+   "name": "IT 09 · Módulo: Speaking",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de expressão oral (speaking) do italiano para brasileiros. Cobre a quebra do bloqueio de fala, o uso de fórmulas e blocos prontos, a fala solo (monólogo e diário em áudio), a conversação com tutor e parceiros de intercâmbio, o role-play de situações reais, a gestão de tempo e de pausas, a paráfrase quando falta uma palavra, o registro formal e informal, a fala profissional (reuniões, entrevistas e apresentações), o debate, o storytelling, a fala em exames (CILS, CELI e PLIDA), a correção de erros recorrentes, a pronúncia aplicada, a fluência e a manutenção.",
+    "",
+    "**Nível:** Transversal (A1 a C2) · **Carga estimada:** 3 a 5 horas semanais de fala ativa (tutor, parceiro e solo) · **Pré-requisitos:** nenhum, pode começar no A1",
+    "",
+    "## 🎯 Por que estudar",
+    "- Falar é o que mais trava o aprendiz: o medo de errar bloqueia mais do que a gramática.",
+    "- Em italiano, a proximidade com o português gera confiança falsa e erros de interferência. Treinar a fala com feedback corrige isso.",
+    "- A fala é avaliada em todos os exames e em entrevistas de trabalho.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Clareza oral e boa compreensão pesam em entrevistas, reuniões, atendimento, turismo, gastronomia, moda e design com a Itália.",
+    "- Exames como CILS, CELI e PLIDA avaliam escuta e fala. Confirme formatos e critérios atuais nos sites oficiais.",
+    "- Horas e prazos são estimativas. Confirme requisitos de exames e de cidadania nos sites oficiais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Manter uma conversa em italiano com fluência crescente.",
+    "- Usar blocos prontos e paráfrase para não travar.",
+    "- Falar em contextos formais e informais.",
+    "- Apresentar, argumentar e contar histórias.",
+    "- Corrigir os próprios erros recorrentes.",
+    "- Fazer provas orais com segurança.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Prática com pessoas**",
+    "- iTalki, Preply, Tandem, HelloTalk, Meetup e grupos da Società Dante Alighieri.",
+    "- Aulas de conversação em escolas de idiomas e em institutos italianos de cultura.",
+    "",
+    "**Prática solo**",
+    "- Diário em áudio, shadowing, leitura em voz alta, gravações e comparação.",
+    "- Aplicativos de gravação e de transcrição para autoanálise.",
+    "",
+    "**Materiais (consulte as edições atuais)**",
+    "- *Conversazione Italiana* (Loescher), *Parliamo Italiano* e *Dialoghi Italiani*.",
+    "- Roteiros de role-play, listas de perguntas e cartões de conversação.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Fale desde o primeiro dia, mesmo com poucas palavras. A fluência vem da prática.",
+    "- Não espere falar perfeito: priorize a comunicação e depois a precisão.",
+    "- Evite falar 'portuliano' (português com terminação italiana): confirme as palavras.",
+    "- Aceite a correção: peça ao tutor que anote os erros e revise depois.",
+    "- Grave-se e ouça. A autoanálise acelera o progresso.",
+    "- Use a paráfrase quando faltar uma palavra, em vez de calar ou de trocar para o português."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Plano de Fala",
+     "items": [
+      "Gravar 2 minutos de fala livre e analisar",
+      "Fazer uma conversa de 10 minutos com um tutor e pedir um diagnóstico",
+      "Listar as situações em que mais trava",
+      "Definir as metas de 3 e de 6 meses (por exemplo, 30 minutos de conversa sem travar)",
+      "Definir as horas semanais de fala",
+      "Escolher o tutor e os parceiros",
+      "Criar a planilha de fala (data, tema e erros)",
+      "Criar o baralho 'IT Speaking' no Anki",
+      "Definir a rotina diária de 10 a 15 minutos",
+      "Marcar a reavaliação a cada 4 semanas",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Superar o Bloqueio e o Medo de Errar",
+     "items": [
+      "Identificar as crenças que travam (perfeccionismo e vergonha)",
+      "Estudar a diferença entre erro e comunicação",
+      "Praticar a fala em ambiente seguro (sozinho e com tutor)",
+      "Começar com frases curtas e aumentar aos poucos",
+      "Praticar a respiração e a postura antes de falar",
+      "Aceitar a pausa e o 'ehm' como naturais",
+      "Definir a regra de 'falar primeiro, corrigir depois'",
+      "Comemorar cada conversa concluída",
+      "Registrar o que o bloqueia",
+      "Reavaliar a cada 4 semanas",
+      "Pedir apoio ao tutor"
+     ]
+    },
+    {
+     "name": "Blocos Prontos e Fórmulas de Conversação",
+     "items": [
+      "Criar uma lista de 100 blocos úteis (non lo so, mi sa che e secondo me)",
+      "Aprender as fórmulas de abertura e de fechamento",
+      "Aprender as fórmulas para ganhar tempo (allora, dunque e vediamo)",
+      "Aprender as fórmulas para pedir repetição e esclarecimento",
+      "Aprender as fórmulas para concordar e discordar",
+      "Aprender as fórmulas para corrigir-se (cioè e voglio dire)",
+      "Criar 100 cartões",
+      "Usar 10 fórmulas novas por semana",
+      "Fazer 5 role-plays",
+      "Registrar as fórmulas mais úteis",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Paráfrase e Estratégias de Compensação",
+     "items": [
+      "Estudar a paráfrase (descrever a palavra que falta)",
+      "Estudar os hiperônimos e as palavras de reserva (cosa, roba e coso)",
+      "Estudar como pedir a palavra ao interlocutor",
+      "Treinar a descrição de 30 objetos sem dizer o nome",
+      "Treinar a explicação de 10 conceitos de forma simples",
+      "Evitar trocar para o português",
+      "Praticar com um tutor",
+      "Criar 60 cartões",
+      "Fazer um jogo de adivinhação",
+      "Registrar as estratégias",
+      "Avaliar a evolução"
+     ]
+    },
+    {
+     "name": "Fala Solo: Diário em Áudio e Monólogo",
+     "items": [
+      "Gravar 3 minutos por dia falando do seu dia",
+      "Descrever o que vê pela janela ou na rua",
+      "Narrar uma rotina em voz alta",
+      "Falar sobre um tema aleatório por 2 minutos",
+      "Falar sozinho enquanto cozinha ou caminha",
+      "Ouvir as gravações e anotar os erros",
+      "Regravar com as correções",
+      "Aumentar a duração gradualmente",
+      "Registrar o progresso",
+      "Criar 40 cartões com as frases",
+      "Manter a prática por 8 semanas"
+     ]
+    },
+    {
+     "name": "Conversação com Tutor: Estrutura da Aula",
+     "items": [
+      "Escolher um tutor com foco em conversação",
+      "Definir os objetivos da aula",
+      "Combinar o formato (conversa livre e temática)",
+      "Pedir que o tutor anote os erros e as palavras novas",
+      "Revisar as anotações após a aula",
+      "Criar cartões com as correções",
+      "Preparar 3 temas por aula",
+      "Fazer 2 aulas por semana",
+      "Avaliar o tutor a cada 4 aulas",
+      "Registrar o progresso",
+      "Ajustar o plano"
+     ]
+    },
+    {
+     "name": "Parceiros de Intercâmbio e Comunidades de Fala",
+     "items": [
+      "Escolher 2 plataformas (Tandem, HelloTalk ou Meetup)",
+      "Montar um perfil e encontrar 3 parceiros",
+      "Definir o formato (50% italiano e 50% português)",
+      "Preparar perguntas e temas",
+      "Fazer 2 sessões por semana",
+      "Pedir correção gentil",
+      "Participar de 1 grupo de conversação",
+      "Registrar as palavras novas",
+      "Criar cartões",
+      "Avaliar os parceiros a cada mês",
+      "Manter a constância"
+     ]
+    },
+    {
+     "name": "Apresentações Pessoais e Conversa Social",
+     "items": [
+      "Preparar uma apresentação de 1 minuto",
+      "Preparar uma apresentação de 3 minutos",
+      "Preparar respostas para 30 perguntas pessoais",
+      "Aprender a puxar assunto e a manter a conversa",
+      "Aprender a falar de família, de trabalho e de hobbies",
+      "Aprender a elogiar, a agradecer e a se desculpar",
+      "Aprender a encerrar a conversa com educação",
+      "Fazer 5 role-plays",
+      "Criar 60 cartões",
+      "Gravar e analisar",
+      "Praticar com um nativo"
+     ]
+    },
+    {
+     "name": "Role-plays: Viagem, Restaurante, Compras e Serviços",
+     "items": [
+      "Fazer um role-play de aeroporto e hotel",
+      "Fazer um role-play de restaurante e bar",
+      "Fazer um role-play de compras e feiras",
+      "Fazer um role-play de transporte e de direções",
+      "Fazer um role-play de banco, correio e serviços",
+      "Fazer um role-play de saúde e farmácia",
+      "Fazer um role-play de imprevistos e reclamações",
+      "Gravar e analisar",
+      "Criar 80 cartões",
+      "Avaliar o desempenho",
+      "Repetir os mais difíceis"
+     ]
+    },
+    {
+     "name": "Contar Histórias e Experiências (Passato e Imperfetto)",
+     "items": [
+      "Estruturar uma história (cenário, evento e conclusão)",
+      "Praticar o contraste entre passato prossimo e imperfetto",
+      "Praticar os marcadores de narração (poi, intanto e all'improvviso)",
+      "Contar 10 histórias pessoais de 2 minutos",
+      "Contar 5 histórias engraçadas",
+      "Reformular histórias de filmes e de livros",
+      "Gravar e analisar",
+      "Criar 60 cartões",
+      "Pedir feedback",
+      "Registrar os erros",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Opinião, Argumentação e Debate",
+     "items": [
+      "Aprender as fórmulas para opinar e argumentar",
+      "Estruturar uma opinião (posição, razão e exemplo)",
+      "Praticar a concessão e o contra-argumento",
+      "Escolher 10 temas de debate",
+      "Fazer 5 debates com um tutor",
+      "Treinar o uso do congiuntivo na fala",
+      "Gravar e analisar",
+      "Criar 60 cartões",
+      "Pedir feedback",
+      "Registrar os erros",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Registro Formal e Informal na Fala",
+     "items": [
+      "Estudar o uso de tu, voi e Lei na fala",
+      "Estudar o vocabulário formal e informal",
+      "Estudar as fórmulas de cortesia",
+      "Estudar a fala em ambientes de trabalho",
+      "Estudar a fala entre amigos e a gíria",
+      "Fazer role-plays formais e informais",
+      "Gravar e analisar",
+      "Criar 60 cartões",
+      "Pedir feedback",
+      "Registrar as diferenças",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Fala Profissional: Reuniões, Entrevistas e Apresentações",
+     "items": [
+      "Aprender o vocabulário de reunião e de projeto",
+      "Preparar uma apresentação de 5 minutos",
+      "Preparar respostas para 20 perguntas de entrevista",
+      "Treinar a fala sobre a sua experiência e as suas conquistas",
+      "Treinar a gestão de perguntas após a apresentação",
+      "Fazer 3 simulações de entrevista",
+      "Fazer 3 simulações de reunião",
+      "Gravar e analisar",
+      "Criar 80 cartões",
+      "Pedir feedback",
+      "Registrar os modelos"
+     ]
+    },
+    {
+     "name": "Fluência: Ritmo, Pausas e Marcadores do Discurso",
+     "items": [
+      "Estudar os marcadores do discurso (allora, cioè e insomma)",
+      "Estudar as pausas naturais e o ritmo",
+      "Treinar a fala sem travar por 3 e depois por 5 minutos",
+      "Treinar a respiração e a projeção da voz",
+      "Treinar a velocidade e a clareza",
+      "Eliminar os 'ehm' em excesso",
+      "Praticar com temporizador",
+      "Gravar e analisar",
+      "Criar 40 cartões",
+      "Registrar a evolução",
+      "Avaliar a fluência"
+     ]
+    },
+    {
+     "name": "Pronúncia Aplicada à Fala",
+     "items": [
+      "Revisar os 5 sons que mais precisam de ajuste",
+      "Revisar as consoantes duplas na fala espontânea",
+      "Revisar o acento tônico em palavras novas",
+      "Revisar a entonação em frases longas",
+      "Fazer shadowing de 10 minutos por dia",
+      "Gravar e comparar com nativos",
+      "Pedir feedback de pronúncia",
+      "Corrigir as palavras mais erradas",
+      "Criar 60 cartões",
+      "Registrar a evolução",
+      "Avaliar a clareza"
+     ]
+    },
+    {
+     "name": "Gramática na Fala: Verbos, Pronomes e Preposições",
+     "items": [
+      "Listar os 15 erros gramaticais mais frequentes na sua fala",
+      "Treinar o presente e o passato prossimo em voz alta",
+      "Treinar os pronomes diretos e indiretos na fala",
+      "Treinar as preposições mais problemáticas",
+      "Treinar o congiuntivo mais usado (credo che, penso che)",
+      "Fazer 60 exercícios orais de substituição",
+      "Gravar e analisar",
+      "Criar 80 cartões",
+      "Pedir correção",
+      "Registrar a evolução",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Interferência do Português: Portuliano e Falsos Amigos",
+     "items": [
+      "Listar as palavras que você 'italianiza' do português",
+      "Listar os falsos amigos mais perigosos (burro, camera, cena e caldo)",
+      "Estudar as diferenças de preposição e de regência",
+      "Estudar as diferenças de gênero",
+      "Estudar as diferenças de pronomes e de ordem das palavras",
+      "Criar 80 cartões de pares português–italiano",
+      "Pedir a um nativo que aponte os calques",
+      "Praticar a verificação de dúvidas em dicionário",
+      "Gravar e analisar",
+      "Registrar os erros",
+      "Reavaliar a cada 4 semanas"
+     ]
+    },
+    {
+     "name": "Fala em Exames: CILS, CELI e PLIDA",
+     "items": [
+      "Estudar o formato da prova oral no site oficial",
+      "Estudar os critérios (fluência, correção, alcance e interação)",
+      "Treinar as tarefas típicas (apresentação, descrição e diálogo)",
+      "Fazer 5 simulações com um tutor",
+      "Treinar a gestão do tempo de fala",
+      "Treinar a interação com o examinador",
+      "Gravar e analisar as simulações",
+      "Criar 60 cartões de fórmulas",
+      "Registrar o desempenho",
+      "Fazer um simulado final",
+      "Ajustar o plano"
+     ]
+    },
+    {
+     "name": "Fala Criativa: Humor, Ironia e Linguagem Natural",
+     "items": [
+      "Aprender 50 expressões idiomáticas de uso comum",
+      "Aprender 30 gírias e interjeições (boh, dai e magari)",
+      "Treinar o uso natural de marcadores informais",
+      "Treinar a ironia e o humor leve",
+      "Contar 5 piadas curtas",
+      "Imitar o estilo de falantes nativos",
+      "Gravar e analisar",
+      "Criar 60 cartões",
+      "Pedir feedback de um nativo",
+      "Registrar as expressões novas",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Checkpoint de Fala e Plano de Manutenção",
+     "items": [
+      "Regravar os 2 minutos de fala livre da linha de base",
+      "Fazer uma nova conversa de 10 minutos com o tutor",
+      "Comparar a fluência, a correção e o alcance",
+      "Revisar os cartões do Anki",
+      "Listar o que melhorou e o que falta",
+      "Definir os 3 pontos prioritários",
+      "Definir a rotina de manutenção (2 sessões por semana)",
+      "Planejar uma reavaliação a cada 3 meses",
+      "Registrar as conquistas",
+      "Compartilhar o progresso com o tutor",
+      "Comemorar a conclusão"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,963 @@
+{
+ "board": "ESTUDANDO PROGRAMAÇÃO",
+ "cards": [
+  {
+   "list": "🟠 FASE 3 | AVANÇADO (19–28)",
+   "name": "19 · Design Patterns e Princípios SOLID",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão aprofunda o design de software orientado a objetos. Revisita os princípios SOLID com exemplos reais de violação e correção, estuda o catálogo completo de padrões do GoF (criacionais, estruturais e comportamentais), padrões de arquitetura de aplicação (Repository, Unit of Work, Service Layer, DTO, CQRS em nível de código), padrões de concorrência e resiliência, injeção de dependências e inversão de controle, e antipadrões. Ensina também a decidir quando NÃO usar um padrão. A prática é feita em Python, com comparações em TypeScript e Java.",
+    "",
+    "**Fase:** 🟠 Avançado · **Pré-requisitos:** Cartões 06 (POO), 14 (Testes) e 15 (Clean Code e Refatoração).",
+    "",
+    "## 🎯 Por que estudar",
+    "- Padrões são um vocabulário comum: dizer \"isso é um Strategy\" comunica um design inteiro em segundos.",
+    "- SOLID e padrões são a base de frameworks como Spring, NestJS, Django e .NET, e entendê-los torna esses frameworks previsíveis.",
+    "- Bom design reduz o custo de mudança, que é o maior custo de um software ao longo da vida.",
+    "- É a ponte entre código limpo (Cartão 15) e arquitetura (Cartão 20).",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Entrevistas de pleno e sênior incluem design orientado a objetos e perguntas sobre padrões e SOLID.",
+    "- Code reviews em empresas maduras discutem acoplamento, coesão e padrões com frequência.",
+    "- Com IA gerando código, cresce o valor de quem consegue julgar a qualidade do design proposto e orientar a IA com o vocabulário correto.",
+    "- Sistemas legados corporativos (Java, C#) usam muitos desses padrões, e modernizá-los exige conhecê-los.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Identificar violações de cada princípio SOLID e refatorá-las com segurança.",
+    "- Implementar e reconhecer os 23 padrões do GoF, e explicar quando cada um se aplica.",
+    "- Aplicar padrões de aplicação (Repository, Unit of Work, Service Layer, Specification) em um backend.",
+    "- Usar injeção de dependências e inversão de controle com e sem framework.",
+    "- Reconhecer antipadrões e evitar sobreengenharia.",
+    "- Combinar padrões em um design coeso e testável.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *Padrões de Projeto: Soluções Reutilizáveis de Software Orientado a Objetos* (GoF), de Gamma, Helm, Johnson e Vlissides.",
+    "- *Use a Cabeça! Padrões de Projetos*, de Eric Freeman e Elisabeth Robson.",
+    "- *Padrões de Arquitetura de Aplicações Corporativas*, de Martin Fowler.",
+    "- *Architecture Patterns with Python* (Cosmic Python), de Harry Percival e Bob Gregory. É gratuito.",
+    "- *Agile Software Development: Principles, Patterns, and Practices*, de Robert C. Martin.",
+    "- *Dive Into Design Patterns*, de Alexander Shvets.",
+    "",
+    "**Referências online**",
+    "- Refactoring Guru (refactoring.guru), com padrões e antipadrões em português.",
+    "- python-patterns (github.com/faif/python-patterns).",
+    "- Catálogo de padrões de Martin Fowler (martinfowler.com/eaaCatalog).",
+    "",
+    "**Prática**",
+    "- Katas de design: Parking Lot, Elevator, Vending Machine e Library.",
+    "- Reimplementar partes de frameworks populares para entender os padrões internos.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Padrão é solução para um problema recorrente. Se você não tem o problema, não use o padrão.",
+    "- Comece pelo código simples e refatore para o padrão quando a dor aparecer.",
+    "- Em Python e JavaScript, funções de primeira classe substituem muitos padrões clássicos (Strategy, Command, Template Method).",
+    "- Cuidado com o Singleton e o Service Locator: escondem dependências e dificultam testes.",
+    "- Não decore diagramas UML. Entenda a motivação, as consequências e as alternativas de cada padrão.",
+    "- Nomeie as classes pelo domínio, não pelo padrão (evite AbstractFactoryManagerImpl)."
+   ],
+   "checklists": [
+    {
+     "name": "Fundamentos de Design de Software",
+     "items": [
+      "Revisar acoplamento, coesão e encapsulamento do Cartão 06",
+      "Ler o prefácio e o capítulo 1 do livro do GoF",
+      "Entender os conceitos de padrão, contexto, problema, solução e consequências",
+      "Entender os princípios 'programe para interfaces' e 'prefira composição a herança'",
+      "Entender o conceito de variação protegida e pontos de extensão",
+      "Aprender a ler diagramas UML de padrões",
+      "Conhecer a classificação do GoF: criacionais, estruturais e comportamentais",
+      "Conhecer a história dos padrões (Christopher Alexander e o GoF)",
+      "Criar o repositório estudos-patterns",
+      "Escolher um projeto próprio (Cartão 06 ou 13) para aplicar os padrões",
+      "Anotar os pontos de dor atuais desse projeto"
+     ]
+    },
+    {
+     "name": "SOLID: SRP e OCP",
+     "items": [
+      "Estudar o Princípio da Responsabilidade Única como 'um motivo para mudar'",
+      "Identificar uma classe com várias responsabilidades no seu código",
+      "Refatorar a classe separando responsabilidades",
+      "Entender a diferença entre coesão e SRP",
+      "Estudar o Princípio Aberto-Fechado",
+      "Identificar cadeias de if/elif que violam o OCP",
+      "Refatorar para extensão por polimorfismo ou por registro de estratégias",
+      "Entender os riscos de abrir demais o código para extensão",
+      "Escrever testes que provam que adicionar um caso não altera o código existente",
+      "Ler os artigos originais de Robert Martin sobre SRP e OCP",
+      "Documentar um exemplo antes e depois de cada princípio"
+     ]
+    },
+    {
+     "name": "SOLID: LSP, ISP e DIP",
+     "items": [
+      "Estudar o Princípio de Substituição de Liskov e o conceito de contrato",
+      "Analisar o exemplo clássico Quadrado e Retângulo",
+      "Identificar violações de LSP (exceções inesperadas, pré-condições mais fortes)",
+      "Estudar o Princípio de Segregação de Interfaces",
+      "Dividir uma interface grande em interfaces coesas",
+      "Estudar o Princípio de Inversão de Dependência",
+      "Distinguir inversão de dependência de injeção de dependências",
+      "Inverter uma dependência de infraestrutura (banco ou e-mail) em um projeto seu",
+      "Escrever testes com dublês aproveitando a inversão",
+      "Fazer um checklist de revisão SOLID para code reviews",
+      "Revisar o projeto escolhido e corrigir 3 violações"
+     ]
+    },
+    {
+     "name": "Padrões Criacionais: Factory Method e Abstract Factory",
+     "items": [
+      "Entender o problema de acoplar o código à criação de objetos concretos",
+      "Implementar o Simple Factory (não é do GoF, mas é muito usado)",
+      "Implementar o Factory Method",
+      "Implementar o Abstract Factory para famílias de objetos",
+      "Comparar as três abordagens e seus custos",
+      "Usar funções fábrica e dicionários de registro em Python",
+      "Reconhecer fábricas na biblioteca padrão e em frameworks",
+      "Criar uma fábrica de exportadores de relatório (PDF, CSV, JSON)",
+      "Testar a fábrica com testes parametrizados",
+      "Estudar o padrão no Refactoring Guru",
+      "Escrever quando NÃO usar fábricas"
+     ]
+    },
+    {
+     "name": "Padrões Criacionais: Builder, Prototype e Singleton",
+     "items": [
+      "Entender o problema dos construtores com muitos parâmetros",
+      "Implementar o Builder com interface fluente",
+      "Comparar o Builder com dataclasses e argumentos nomeados",
+      "Implementar o Prototype com copy e deepcopy",
+      "Implementar o Singleton e listar seus problemas (estado global, testes)",
+      "Substituir um Singleton por injeção de dependências",
+      "Conhecer a alternativa de módulos como singletons em Python",
+      "Criar um construtor de consultas SQL com Builder",
+      "Criar um Prototype para clonar configurações",
+      "Testar a imutabilidade dos objetos criados",
+      "Registrar os trade-offs dos três padrões"
+     ]
+    },
+    {
+     "name": "Padrões Estruturais: Adapter, Facade e Proxy",
+     "items": [
+      "Entender o problema de integrar interfaces incompatíveis",
+      "Implementar o Adapter para uma API de pagamento externa",
+      "Implementar o Facade para simplificar um subsistema complexo",
+      "Implementar o Proxy (de acesso, virtual e de cache)",
+      "Comparar Adapter, Facade e Proxy",
+      "Criar um cliente de API com Proxy de cache e de limitação de requisições",
+      "Aplicar o Adapter para isolar uma biblioteca de terceiros",
+      "Testar usando um adaptador falso",
+      "Reconhecer os padrões em bibliotecas conhecidas (requests, SQLAlchemy)",
+      "Estudar os padrões no Refactoring Guru",
+      "Escrever um exemplo de cada padrão em TypeScript"
+     ]
+    },
+    {
+     "name": "Padrões Estruturais: Decorator, Composite, Bridge e Flyweight",
+     "items": [
+      "Implementar o Decorator para adicionar comportamento dinamicamente",
+      "Comparar o padrão Decorator com os decoradores de função do Python",
+      "Implementar o Composite para estruturas em árvore (menus, arquivos, pedidos)",
+      "Implementar o Bridge para separar abstração e implementação",
+      "Implementar o Flyweight para compartilhar estado",
+      "Medir a economia de memória do Flyweight",
+      "Criar um sistema de descontos combináveis com Decorator",
+      "Criar um sistema de pastas e arquivos com Composite",
+      "Identificar o Composite em estruturas de interface (DOM, componentes React)",
+      "Testar todos os padrões com testes de unidade",
+      "Registrar a relação desses padrões com SOLID"
+     ]
+    },
+    {
+     "name": "Padrões Comportamentais: Strategy, State e Template Method",
+     "items": [
+      "Implementar o Strategy para algoritmos intercambiáveis",
+      "Substituir o Strategy por funções de primeira classe",
+      "Implementar o State para objetos com comportamento por estado",
+      "Modelar o ciclo de vida de um pedido com State",
+      "Comparar State e Strategy",
+      "Implementar o Template Method",
+      "Comparar herança (Template Method) e composição (Strategy)",
+      "Criar um calculador de frete com Strategy e um fluxo de aprovação com State",
+      "Testar cada estado e cada estratégia isoladamente",
+      "Reconhecer os padrões em frameworks (middlewares, ciclos de vida)",
+      "Estudar os três padrões no Refactoring Guru"
+     ]
+    },
+    {
+     "name": "Padrões Comportamentais: Observer, Command, Mediator e Chain of Responsibility",
+     "items": [
+      "Implementar o Observer (publicador e assinantes)",
+      "Relacionar o Observer com eventos, sinais e programação reativa",
+      "Implementar o Command com suporte a desfazer e refazer",
+      "Implementar o Mediator para reduzir acoplamento entre componentes",
+      "Implementar a Chain of Responsibility para validações e middlewares",
+      "Comparar Observer, Mediator e um barramento de eventos",
+      "Criar um editor de texto com histórico de comandos",
+      "Criar uma cadeia de validação de pedidos",
+      "Criar um sistema de notificações com Observer",
+      "Testar a ordem e a interrupção da cadeia",
+      "Registrar os riscos de cada padrão (vazamento de assinantes, cadeias confusas)"
+     ]
+    },
+    {
+     "name": "Padrões Comportamentais: Iterator, Visitor, Memento e Interpreter",
+     "items": [
+      "Implementar o Iterator e relacioná-lo com geradores",
+      "Implementar o Visitor e entender o double dispatch",
+      "Comparar o Visitor com pattern matching",
+      "Implementar o Memento para salvar e restaurar estado",
+      "Implementar um Interpreter simples para expressões aritméticas",
+      "Entender o padrão Null Object e o Special Case",
+      "Criar um visitante que exporta uma árvore de documentos em formatos diferentes",
+      "Criar um sistema de snapshots com Memento",
+      "Testar o interpretador com expressões variadas",
+      "Reconhecer esses padrões em compiladores, editores e frameworks",
+      "Fazer um quadro-resumo dos 23 padrões do GoF"
+     ]
+    },
+    {
+     "name": "Padrões de Aplicação: Repository, Unit of Work e Service Layer",
+     "items": [
+      "Ler os capítulos de padrões de persistência em Padrões de Arquitetura de Aplicações Corporativas",
+      "Implementar o Repository com interface e implementação em memória",
+      "Implementar o Repository com SQLAlchemy",
+      "Implementar o Unit of Work para controlar transações",
+      "Implementar a Service Layer (casos de uso)",
+      "Implementar DTOs e mapeadores entre camadas",
+      "Implementar o Specification para consultas combináveis",
+      "Entender o Data Mapper e o Active Record e compará-los",
+      "Testar os serviços usando o repositório em memória",
+      "Ler os primeiros capítulos de Cosmic Python",
+      "Aplicar os padrões na API do Cartão 13"
+     ]
+    },
+    {
+     "name": "Injeção de Dependências e Inversão de Controle",
+     "items": [
+      "Entender inversão de controle e o Princípio de Hollywood",
+      "Praticar injeção por construtor, por método e por propriedade",
+      "Montar o grafo de objetos em uma raiz de composição",
+      "Implementar um contêiner de DI simples em Python",
+      "Usar o sistema de dependências do FastAPI como DI",
+      "Conhecer contêineres de DI (dependency-injector, Spring, NestJS, .NET)",
+      "Entender escopos de ciclo de vida: singleton, por requisição e transitório",
+      "Evitar o Service Locator e dependências ocultas",
+      "Evitar dependências circulares",
+      "Testar trocando dependências por dublês",
+      "Refatorar um projeto seu para usar uma raiz de composição"
+     ]
+    },
+    {
+     "name": "Padrões de Concorrência, Mensageria e Resiliência no Código",
+     "items": [
+      "Implementar o padrão Producer-Consumer com filas",
+      "Implementar um pool de threads ou de workers",
+      "Implementar o Circuit Breaker",
+      "Implementar Retry com backoff exponencial e jitter",
+      "Implementar o Bulkhead (isolamento de recursos)",
+      "Implementar o padrão Idempotent Receiver",
+      "Implementar o Outbox transacional em nível de código",
+      "Conhecer o padrão Saga de forma introdutória",
+      "Conhecer a biblioteca tenacity e equivalentes",
+      "Testar cada padrão com falhas simuladas",
+      "Anotar temas para os Cartões 25 e 33"
+     ]
+    },
+    {
+     "name": "Padrões Funcionais, Reativos e de Domínio",
+     "items": [
+      "Entender os padrões funcionais: Option, Result e pipeline",
+      "Implementar o padrão Result para erros de domínio",
+      "Entender o padrão Event Sourcing de forma introdutória",
+      "Entender o CQRS em nível de código (comandos e consultas separados)",
+      "Implementar um barramento de eventos de domínio em memória",
+      "Estudar o padrão Aggregate do DDD tático",
+      "Estudar Entity, Value Object e Domain Service",
+      "Estudar Factory e Repository no contexto do DDD",
+      "Modelar um agregado Pedido com invariantes protegidas",
+      "Testar os invariantes do agregado",
+      "Anotar temas para o Cartão 20"
+     ]
+    },
+    {
+     "name": "Antipadrões e Sobreengenharia",
+     "items": [
+      "Estudar os antipadrões God Object, Spaghetti Code e Lava Flow",
+      "Estudar Golden Hammer, Copy and Paste Programming e Magic Numbers",
+      "Estudar Anemic Domain Model e Service Locator",
+      "Estudar Singleton abusado e herança profunda",
+      "Identificar sobreengenharia: abstrações sem dois usos reais",
+      "Estudar a regra de três antes de abstrair",
+      "Estudar o conceito de 'duplicação é melhor que a abstração errada'",
+      "Estudar o livro AntiPatterns, de William Brown et al.",
+      "Fazer um inventário de antipadrões no seu código",
+      "Corrigir 3 antipadrões com refatorações pequenas",
+      "Escrever um guia de 'quando NÃO usar padrões'"
+     ]
+    },
+    {
+     "name": "Projeto Final: Sistema Projetado com Padrões",
+     "items": [
+      "Escolher o sistema: estacionamento, e-commerce, reservas ou jogo de cartas",
+      "Escrever os requisitos e as regras principais",
+      "Desenhar o diagrama de classes com os padrões planejados",
+      "Implementar ao menos 8 padrões onde eles resolvem problemas reais",
+      "Aplicar SOLID e fazer a revisão com o checklist",
+      "Aplicar Repository, Unit of Work e Service Layer",
+      "Usar injeção de dependências com raiz de composição",
+      "Escrever testes de unidade e de integração com cobertura de 85% ou mais",
+      "Documentar cada padrão usado com o problema que resolveu",
+      "Documentar o que foi simplificado por não precisar de padrão",
+      "Publicar no GitHub e adicionar ao portfólio"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "🟠 FASE 3 | AVANÇADO (19–28)",
+   "name": "20 · Arquitetura de Software",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão ensina a projetar a estrutura de sistemas de software e a tomar decisões arquiteturais com consciência de trade-offs. Cobre atributos de qualidade, estilos arquiteturais (camadas, hexagonal, limpa, orientada a eventos, microsserviços, monólito modular, serverless), DDD tático e estratégico, CQRS e Event Sourcing, comunicação entre serviços, gestão de dados em sistemas distribuídos (sagas, consistência), padrões de integração, evolução e migração de arquiteturas, documentação com C4 e ADRs, avaliação de arquiteturas e o papel do arquiteto. A prática é um sistema projetado, implementado e evoluído de monólito modular para serviços.",
+    "",
+    "**Fase:** 🟠 Avançado · **Pré-requisitos:** Cartões 13 (Backend), 16 (Modelagem), 19 (Padrões) e 11 (SQL).",
+    "",
+    "## 🎯 Por que estudar",
+    "- Decisões de arquitetura são as mais caras de reverter e definem como o sistema evolui por anos.",
+    "- Escolher entre monólito e microsserviços (e quando dividir) evita custos enormes de complexidade.",
+    "- Arquitetura é a forma de equilibrar qualidades concorrentes: desempenho, segurança, custo, simplicidade e agilidade da equipe.",
+    "- É a base da carreira de arquiteto de software, tech lead e engenheiro sênior.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Muitas empresas revisaram a adoção de microsserviços e voltaram a monólitos modulares por custo e complexidade, o que torna o discernimento arquitetural valioso.",
+    "- Arquitetura orientada a eventos, filas e streaming (Kafka) é padrão em fintechs e e-commerces.",
+    "- Sistemas com IA adicionaram padrões novos: RAG, agentes, gateways de modelos e controle de custos.",
+    "- Entrevistas sênior exigem design de sistemas e justificativas de trade-offs, não só conhecimento de tecnologias.",
+    "- Documentação arquitetural (C4, ADRs, RFCs) é cobrada em empresas com engenharia madura.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Elicitar atributos de qualidade e traduzi-los em decisões arquiteturais verificáveis.",
+    "- Aplicar arquitetura em camadas, hexagonal e limpa e proteger o domínio de detalhes de infraestrutura.",
+    "- Aplicar DDD tático e estratégico para dividir sistemas em contextos delimitados.",
+    "- Projetar sistemas orientados a eventos, com CQRS, Event Sourcing e sagas quando fizerem sentido.",
+    "- Decidir entre monólito modular, microsserviços e serverless com critérios claros.",
+    "- Documentar decisões com ADRs e diagramas C4 e avaliar arquiteturas com ATAM e fitness functions.",
+    "- Planejar a evolução e a migração de sistemas legados.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *Fundamentos da Arquitetura de Software*, de Mark Richards e Neal Ford.",
+    "- *Software Architecture: The Hard Parts*, de Neal Ford et al.",
+    "- *Arquitetura Limpa*, de Robert C. Martin.",
+    "- *Domain-Driven Design*, de Eric Evans, e *Implementing Domain-Driven Design*, de Vaughn Vernon.",
+    "- *Building Microservices*, de Sam Newman (2ª edição) e *Monolith to Microservices*, do mesmo autor.",
+    "- *Software Architecture in Practice*, de Bass, Clements e Kazman.",
+    "- *Designing Data-Intensive Applications*, de Martin Kleppmann.",
+    "- *Building Evolutionary Architectures*, de Neal Ford, Rebecca Parsons e Patrick Kua.",
+    "- *Microservices Patterns*, de Chris Richardson.",
+    "",
+    "**Referências online**",
+    "- microservices.io (catálogo de padrões), c4model.com e adr.github.io.",
+    "- AWS Well-Architected Framework, Azure Architecture Center e Google Cloud Architecture Framework.",
+    "- ThoughtWorks Technology Radar.",
+    "- Blogs de engenharia: Netflix, Uber, Nubank e Mercado Livre.",
+    "",
+    "**Cursos**",
+    "- Cursos de arquitetura da Full Cycle e da Alura (em português).",
+    "- Curso de arquitetura limpa de Robert Martin (Clean Coders).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Não comece por microsserviços. Comece por um monólito modular bem desenhado e extraia serviços quando houver motivo real.",
+    "- Toda decisão é um trade-off. Registre o contexto, as alternativas e as consequências em um ADR.",
+    "- Arquitetura serve a requisitos de qualidade. Sem requisitos mensuráveis, vira gosto pessoal.",
+    "- Evite o \"monólito distribuído\": serviços que precisam ser implantados juntos têm o pior dos dois mundos.",
+    "- A Lei de Conway é real: a arquitetura reflete a estrutura das equipes.",
+    "- Prefira decisões reversíveis e adie as irreversíveis até ter mais informação.",
+    "- Valide a arquitetura com protótipos e testes de carga antes de se comprometer."
+   ],
+   "checklists": [
+    {
+     "name": "O que é Arquitetura de Software",
+     "items": [
+      "Estudar as definições de arquitetura (Bass, Fowler, Richards e Ford)",
+      "Entender a diferença entre arquitetura, design e implementação",
+      "Entender as responsabilidades do arquiteto e do tech lead",
+      "Ler os capítulos iniciais de Fundamentos da Arquitetura de Software",
+      "Entender decisões arquiteturais e o seu custo de reversão",
+      "Entender as três leis da arquitetura de Richards e Ford",
+      "Entender a Lei de Conway e a manobra Conway inversa",
+      "Entender o ciclo de vida de uma arquitetura",
+      "Analisar a arquitetura de um sistema open source conhecido",
+      "Criar o repositório estudos-arquitetura",
+      "Escolher o sistema que será projetado ao longo do cartão"
+     ]
+    },
+    {
+     "name": "Atributos de Qualidade e Requisitos Arquiteturalmente Significativos",
+     "items": [
+      "Revisar a ISO/IEC 25010",
+      "Estudar atributos: desempenho, escalabilidade, disponibilidade, resiliência, segurança e custo",
+      "Estudar atributos: manutenibilidade, testabilidade, implantabilidade e observabilidade",
+      "Escrever cenários de qualidade (origem, estímulo, ambiente, resposta e medida)",
+      "Identificar os atributos prioritários do sistema escolhido",
+      "Entender SLI, SLO e SLA",
+      "Calcular disponibilidade e orçamento de erros (9s)",
+      "Analisar conflitos entre atributos (por exemplo, desempenho e segurança)",
+      "Construir uma árvore de utilidade dos atributos de qualidade",
+      "Definir as restrições do projeto (equipe, prazo, orçamento, tecnologia)",
+      "Registrar os requisitos arquiteturalmente significativos"
+     ]
+    },
+    {
+     "name": "Estilo em Camadas, Monólito Modular e Arquitetura Hexagonal",
+     "items": [
+      "Estudar a arquitetura em camadas e suas limitações",
+      "Estudar o monólito modular e as regras de dependência entre módulos",
+      "Estudar a arquitetura hexagonal (Portas e Adaptadores)",
+      "Identificar portas de entrada e de saída do sistema",
+      "Implementar um adaptador de entrada HTTP e outro de linha de comando",
+      "Implementar adaptadores de saída para banco e para serviço externo",
+      "Proteger o domínio contra dependências de infraestrutura",
+      "Verificar as regras de dependência com ferramentas (import-linter ou ArchUnit)",
+      "Testar o domínio sem banco e sem rede",
+      "Comparar camadas e hexagonal em um exemplo",
+      "Implementar o sistema escolhido como um monólito modular hexagonal"
+     ]
+    },
+    {
+     "name": "Arquitetura Limpa, Onion e Vertical Slice",
+     "items": [
+      "Ler Arquitetura Limpa, de Robert Martin",
+      "Entender a Regra de Dependência e os círculos concêntricos",
+      "Entender casos de uso, entidades, adaptadores de interface e frameworks",
+      "Comparar Clean, Onion e Hexagonal e identificar as semelhanças",
+      "Estudar a Vertical Slice Architecture",
+      "Comparar organização por camada e por funcionalidade",
+      "Entender o limite de fronteira e as 'linhas de plug-in'",
+      "Aplicar uma arquitetura limpa a um caso de uso do sistema",
+      "Identificar o custo e o excesso de cerimônia dessa abordagem",
+      "Definir quando usar cada estilo",
+      "Escrever um ADR justificando o estilo escolhido"
+     ]
+    },
+    {
+     "name": "DDD Estratégico",
+     "items": [
+      "Revisar domínio, subdomínio e linguagem ubíqua do Cartão 16",
+      "Identificar subdomínios principal, de suporte e genérico",
+      "Definir contextos delimitados e suas fronteiras",
+      "Criar um mapa de contextos",
+      "Estudar os padrões: Shared Kernel, Customer/Supplier, Conformist e Anti-Corruption Layer",
+      "Estudar Open Host Service e Published Language",
+      "Fazer um Event Storming do sistema escolhido",
+      "Ligar contextos delimitados a módulos e equipes",
+      "Ler Learning Domain-Driven Design, de Vlad Khononov",
+      "Aplicar uma Anti-Corruption Layer a um sistema legado fictício",
+      "Registrar as decisões de divisão em ADRs"
+     ]
+    },
+    {
+     "name": "DDD Tático",
+     "items": [
+      "Implementar Entities e Value Objects",
+      "Implementar Aggregates e protegê-los como fronteiras de consistência",
+      "Definir regras para o tamanho dos agregados",
+      "Implementar Domain Events",
+      "Implementar Domain Services",
+      "Implementar Repositories por agregado",
+      "Implementar Factories de agregados",
+      "Implementar Specifications",
+      "Comparar um modelo rico com um modelo anêmico",
+      "Testar o domínio com testes de unidade rápidos",
+      "Ler Implementing Domain-Driven Design, de Vaughn Vernon"
+     ]
+    },
+    {
+     "name": "Arquitetura Orientada a Eventos",
+     "items": [
+      "Entender eventos, comandos e consultas",
+      "Comparar notificação de evento, transferência de estado e Event Sourcing",
+      "Entender coreografia e orquestração",
+      "Subir um broker (RabbitMQ ou Kafka) com Docker",
+      "Publicar e consumir eventos entre módulos do sistema",
+      "Garantir idempotência no consumo",
+      "Implementar o padrão Outbox Transacional",
+      "Entender entrega at-least-once, at-most-once e exactly-once",
+      "Definir contratos de eventos e versionamento de esquemas",
+      "Usar um registro de esquemas (Avro, Protobuf ou JSON Schema)",
+      "Documentar os eventos com AsyncAPI"
+     ]
+    },
+    {
+     "name": "CQRS e Event Sourcing",
+     "items": [
+      "Entender a separação entre comandos e consultas (CQS e CQRS)",
+      "Implementar CQRS simples com um único banco",
+      "Implementar modelos de leitura separados (projeções)",
+      "Entender a consistência eventual nas projeções",
+      "Entender o Event Sourcing e o log de eventos como fonte da verdade",
+      "Implementar um agregado com Event Sourcing e snapshots",
+      "Entender a evolução de eventos e a correção de erros",
+      "Entender os riscos: complexidade, consultas e LGPD (direito ao esquecimento)",
+      "Conhecer EventStoreDB e implementações em PostgreSQL",
+      "Decidir quando CQRS e Event Sourcing realmente se justificam",
+      "Escrever um ADR sobre o uso (ou não) de Event Sourcing no projeto"
+     ]
+    },
+    {
+     "name": "Microsserviços",
+     "items": [
+      "Estudar as características e os benefícios dos microsserviços",
+      "Estudar os custos: complexidade operacional, consistência e testes",
+      "Ler Building Microservices, de Sam Newman",
+      "Definir fronteiras de serviço a partir dos contextos delimitados",
+      "Evitar o monólito distribuído",
+      "Estudar a autonomia de dados: um banco por serviço",
+      "Implementar dois serviços que se comunicam por HTTP e por eventos",
+      "Usar o catálogo de padrões do microservices.io",
+      "Conhecer API Gateway, BFF e service mesh",
+      "Conhecer o padrão Strangler Fig para migração",
+      "Escrever os critérios para extrair um serviço de um monólito"
+     ]
+    },
+    {
+     "name": "Comunicação e Integração entre Serviços",
+     "items": [
+      "Comparar comunicação síncrona e assíncrona",
+      "Escolher entre REST, gRPC e mensageria",
+      "Implementar timeouts, retentativas e circuit breaker nas chamadas",
+      "Implementar o padrão Backend for Frontend",
+      "Implementar um API Gateway com Kong, Traefik ou o do provedor de nuvem",
+      "Estudar a descoberta de serviços",
+      "Conhecer o padrão de agregação de APIs (API Composition)",
+      "Versionar APIs e eventos sem quebrar consumidores",
+      "Usar testes de contrato entre serviços (Pact)",
+      "Medir latência e falhas entre serviços",
+      "Documentar os contratos de integração"
+     ]
+    },
+    {
+     "name": "Dados em Sistemas Distribuídos: Consistência e Sagas",
+     "items": [
+      "Revisar o teorema CAP e o PACELC",
+      "Entender consistência forte, eventual e causal",
+      "Entender por que transações distribuídas (2PC) são evitadas",
+      "Estudar o padrão Saga (coreografia e orquestração)",
+      "Implementar uma Saga de pedido com pagamento e estoque",
+      "Implementar ações compensatórias",
+      "Tratar falhas parciais e estados intermediários",
+      "Usar um motor de workflow (Temporal, Camunda ou Step Functions)",
+      "Implementar dados replicados e visões materializadas entre serviços",
+      "Testar a saga com falhas injetadas",
+      "Escrever um ADR sobre a estratégia de consistência"
+     ]
+    },
+    {
+     "name": "Serverless, Arquiteturas Orientadas a Nuvem e Edge",
+     "items": [
+      "Entender funções como serviço (FaaS) e backend como serviço (BaaS)",
+      "Estudar os limites do serverless: partida a frio, tempo máximo e estado",
+      "Projetar uma API com funções e API Gateway",
+      "Projetar arquiteturas orientadas a eventos com filas e funções",
+      "Conhecer arquiteturas de data lake e de streaming de forma introdutória",
+      "Estudar o AWS Well-Architected Framework (pilares)",
+      "Estudar a computação de borda (edge) e CDNs",
+      "Estimar o custo de uma arquitetura em nuvem",
+      "Comparar custo de serverless, contêineres e máquinas virtuais",
+      "Conhecer a arquitetura multi-região e multi-tenant",
+      "Anotar temas para o Cartão 23 (Cloud)"
+     ]
+    },
+    {
+     "name": "Arquitetura de Sistemas com IA",
+     "items": [
+      "Estudar os componentes de uma aplicação com LLM (prompts, ferramentas, memória e RAG)",
+      "Projetar uma arquitetura de RAG (ingestão, indexação, recuperação e geração)",
+      "Projetar um gateway de modelos com limites, cache e fallback",
+      "Projetar arquiteturas de agentes e orquestração de ferramentas",
+      "Definir fronteiras de segurança para agentes (permissões e isolamento)",
+      "Projetar observabilidade e controle de custos para LLMs",
+      "Projetar o pipeline de avaliação contínua (evals)",
+      "Comparar modelos hospedados e modelos locais",
+      "Estudar os padrões do blog 'Building Effective Agents' e guias equivalentes",
+      "Desenhar a arquitetura C4 de um assistente com RAG",
+      "Anotar temas para os Cartões 31 e 32"
+     ]
+    },
+    {
+     "name": "Documentação, Decisões e Avaliação de Arquiteturas",
+     "items": [
+      "Documentar a arquitetura com C4 (contexto, contêineres e componentes)",
+      "Escrever ADRs com contexto, decisão, alternativas e consequências",
+      "Usar o template arc42",
+      "Escrever RFCs e conduzir uma revisão de arquitetura",
+      "Aplicar o ATAM de forma simplificada",
+      "Definir fitness functions para atributos de qualidade",
+      "Automatizar a verificação da arquitetura no CI",
+      "Rastrear a dívida arquitetural",
+      "Fazer um architecture review de um projeto open source",
+      "Aprender a comunicar a arquitetura para públicos técnicos e de negócio",
+      "Ler Building Evolutionary Architectures"
+     ]
+    },
+    {
+     "name": "Evolução, Migração e Modernização",
+     "items": [
+      "Planejar a migração de um monólito para serviços com o padrão Strangler Fig",
+      "Usar branch by abstraction e feature flags nas migrações",
+      "Migrar dados com dupla escrita e verificação",
+      "Planejar migrações para a nuvem (rehost, replatform, refactor)",
+      "Estudar os 6 Rs de migração",
+      "Fazer uma análise de acoplamento no código legado",
+      "Identificar os cortes naturais com análise de dependências",
+      "Fazer um estudo de caso de uma migração real (Amazon Prime Video, Shopify, Segment)",
+      "Escrever um plano de modernização de um sistema legado fictício",
+      "Definir métricas de sucesso e de rollback",
+      "Anotar os riscos principais e as mitigações"
+     ]
+    },
+    {
+     "name": "Projeto Final: Arquitetura de um Sistema Completo",
+     "items": [
+      "Escolher o sistema: marketplace, plataforma de pagamentos, sistema de reservas ou plataforma de cursos",
+      "Escrever os requisitos arquiteturalmente significativos e os cenários de qualidade",
+      "Fazer um Event Storming e definir os contextos delimitados",
+      "Implementar o monólito modular hexagonal com DDD tático",
+      "Implementar a comunicação por eventos com Outbox",
+      "Extrair um módulo para um serviço independente",
+      "Implementar uma Saga entre dois serviços",
+      "Documentar com C4, ADRs e arc42",
+      "Definir fitness functions e rodá-las no CI",
+      "Escrever os testes de unidade, de integração e de contrato",
+      "Fazer um teste de carga e analisar os gargalos",
+      "Escrever uma revisão final com trade-offs e próximos passos",
+      "Publicar no GitHub e adicionar ao portfólio"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "🟠 FASE 3 | AVANÇADO (19–28)",
+   "name": "21 · Bancos NoSQL e Estratégias de Cache",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão ensina a escolher e usar bancos de dados não relacionais e sistemas de cache. Cobre os fundamentos de sistemas de dados (armazenamento, replicação, particionamento, consistência), bancos de chave-valor e cache (Redis), de documentos (MongoDB), colunares de família larga (Cassandra), de grafos (Neo4j), de séries temporais, de busca (Elasticsearch/OpenSearch) e vetoriais (pgvector, Qdrant). Aborda modelagem orientada a consultas, estratégias de cache (cache-aside, write-through, invalidação), consistência e transações, desempenho, segurança, operação e como decidir entre as opções (persistência poliglota). Termina com um projeto que combina vários bancos.",
+    "",
+    "**Fase:** 🟠 Avançado · **Pré-requisitos:** Cartões 11 (SQL), 13 (Backend) e 20 (Arquitetura).",
+    "",
+    "## 🎯 Por que estudar",
+    "- Nenhum banco resolve todos os problemas. Escolher a ferramenta certa define desempenho, custo e simplicidade.",
+    "- Cache bem usado reduz latência e custo em ordens de grandeza, e mal usado gera bugs difíceis.",
+    "- Busca, recomendação, grafos sociais e IA generativa (RAG) dependem de bancos especializados.",
+    "- Entender esses sistemas por dentro (replicação, particionamento, consistência) prepara você para system design (Cartão 33).",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Redis, MongoDB, Elasticsearch/OpenSearch, Cassandra e DynamoDB aparecem com muita frequência em vagas de backend e dados.",
+    "- Bancos vetoriais (pgvector, Pinecone, Qdrant, Weaviate) cresceram com RAG e aplicações de IA.",
+    "- A mudança de licenças (Redis, Elasticsearch) levou a forks como Valkey e OpenSearch, e vale conhecer o cenário.",
+    "- Bancos gerenciados na nuvem (DynamoDB, Cosmos DB, Atlas, ElastiCache) tornaram a decisão também uma questão de custo.",
+    "- Entrevistas sênior perguntam \"qual banco você escolheria e por quê?\" com trade-offs claros.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Explicar os modelos de dados NoSQL, seus trade-offs e o teorema CAP/PACELC.",
+    "- Modelar dados orientados a consultas em MongoDB, Cassandra e DynamoDB.",
+    "- Usar Redis para cache, filas, rankings, limitação de taxa e bloqueios distribuídos.",
+    "- Projetar estratégias de cache e de invalidação que evitam inconsistências.",
+    "- Usar Elasticsearch/OpenSearch para busca textual e agregações.",
+    "- Usar bancos de grafos, séries temporais e vetoriais em casos adequados.",
+    "- Decidir entre SQL, NoSQL e arquiteturas poliglotas com argumentos.",
+    "- Operar, proteger e monitorar esses bancos.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *Designing Data-Intensive Applications*, de Martin Kleppmann (capítulos 3 a 7 e 9).",
+    "- *NoSQL Distilled*, de Pramod Sadalage e Martin Fowler.",
+    "- *Redis in Action*, de Josiah Carlson.",
+    "- *MongoDB: The Definitive Guide*, de Shannon Bradshaw et al.",
+    "- *Cassandra: The Definitive Guide*, de Jeff Carpenter e Eben Hewitt.",
+    "- *The DynamoDB Book*, de Alex DeBrie.",
+    "- *Graph Databases*, de Ian Robinson, Jim Webber e Emil Eifrem.",
+    "",
+    "**Documentação e cursos**",
+    "- Documentação do Redis, MongoDB, Cassandra, Neo4j, Elasticsearch e DynamoDB.",
+    "- MongoDB University (gratuito), Redis University (gratuito) e DataStax Academy.",
+    "- Neo4j GraphAcademy (gratuito).",
+    "- Alex DeBrie e Rick Houlihan (palestras sobre modelagem no DynamoDB, no YouTube).",
+    "",
+    "**Prática**",
+    "- Docker Compose com todos os bancos localmente.",
+    "- Bases de exemplo (MongoDB sample datasets, Stack Overflow dump, MovieLens).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Comece pelas consultas e padrões de acesso. Em NoSQL a modelagem segue as perguntas, não as entidades.",
+    "- Não use NoSQL só porque é \"moderno\". Para a maioria dos sistemas, PostgreSQL resolve bem e por mais tempo.",
+    "- Cache não é fonte da verdade. Defina o que acontece quando ele falha ou fica obsoleto.",
+    "- Invalidação de cache é difícil: use TTLs, versões de chave e eventos de forma deliberada.",
+    "- Cuidado com chaves quentes (hot keys) e partições desbalanceadas.",
+    "- Nunca exponha Redis, MongoDB ou Elasticsearch sem autenticação à internet. É uma das causas mais comuns de vazamentos.",
+    "- Meça com dados e carga realistas antes de decidir."
+   ],
+   "checklists": [
+    {
+     "name": "Fundamentos de Sistemas de Dados Distribuídos",
+     "items": [
+      "Revisar os modelos de dados: relacional, documento, grafo e chave-valor",
+      "Entender armazenamento em disco: B-trees e LSM-trees",
+      "Entender replicação: líder e seguidores, multilíder e sem líder",
+      "Entender particionamento (sharding) por faixa e por hash",
+      "Entender hashing consistente",
+      "Revisar o teorema CAP e o PACELC",
+      "Entender níveis de consistência: forte, eventual, causal e leitura própria",
+      "Entender quóruns e a notação N, R, W",
+      "Ler os capítulos 3, 5 e 6 de Designing Data-Intensive Applications",
+      "Criar o repositório estudos-nosql",
+      "Subir um docker-compose com PostgreSQL, Redis e MongoDB"
+     ]
+    },
+    {
+     "name": "Redis: Estruturas de Dados e Comandos",
+     "items": [
+      "Entender o modelo do Redis (em memória, thread única para comandos e persistência opcional)",
+      "Usar o redis-cli e os comandos básicos (SET, GET, DEL, EXPIRE, TTL)",
+      "Usar Strings, Hashes e Lists",
+      "Usar Sets, Sorted Sets e Bitmaps",
+      "Usar HyperLogLog, Geo e Streams",
+      "Entender a complexidade de tempo de cada comando",
+      "Evitar comandos bloqueantes (KEYS) e usar SCAN",
+      "Usar pipelines e transações (MULTI/EXEC)",
+      "Usar scripts Lua e Functions",
+      "Conectar a partir de Python com redis-py",
+      "Concluir o curso introdutório da Redis University"
+     ]
+    },
+    {
+     "name": "Redis: Casos de Uso Práticos",
+     "items": [
+      "Implementar um ranking com Sorted Sets",
+      "Implementar contadores e limitação de taxa (rate limiting)",
+      "Implementar armazenamento de sessões",
+      "Implementar filas leves com Lists e Streams",
+      "Implementar um sistema de publicação e assinatura (Pub/Sub)",
+      "Implementar um bloqueio distribuído e conhecer as críticas ao Redlock",
+      "Implementar filtros de contagem de visitantes únicos com HyperLogLog",
+      "Implementar buscas por proximidade com Geo",
+      "Conhecer o Valkey e o fork de licenças do Redis",
+      "Testar cada caso com testes automatizados",
+      "Medir o desempenho com redis-benchmark"
+     ]
+    },
+    {
+     "name": "Estratégias de Cache",
+     "items": [
+      "Entender cache em camadas: navegador, CDN, aplicação e banco",
+      "Implementar o padrão cache-aside",
+      "Implementar read-through e write-through",
+      "Implementar write-behind e entender seus riscos",
+      "Definir TTLs e aplicar jitter para evitar expiração simultânea",
+      "Evitar o cache stampede com bloqueio ou atualização probabilística",
+      "Evitar cache penetration e cache avalanche",
+      "Implementar invalidação por evento e por versão de chave",
+      "Medir taxa de acerto (hit ratio) e latência",
+      "Escolher políticas de remoção (LRU, LFU)",
+      "Adicionar cache à API do Cartão 13 e documentar os ganhos medidos"
+     ]
+    },
+    {
+     "name": "Redis em Produção: Persistência, Replicação e Cluster",
+     "items": [
+      "Entender persistência com RDB e AOF e seus trade-offs",
+      "Configurar replicação com réplicas de leitura",
+      "Entender o Redis Sentinel e o failover automático",
+      "Entender o Redis Cluster, os slots de hash e a redistribuição",
+      "Subir um cluster Redis local com Docker",
+      "Configurar a política de memória máxima (maxmemory-policy)",
+      "Monitorar com INFO, SLOWLOG e latência",
+      "Proteger com autenticação, ACLs e TLS",
+      "Conhecer os serviços gerenciados (ElastiCache, Memorystore, Upstash)",
+      "Simular falha do nó principal e observar o failover",
+      "Escrever um runbook operacional do Redis"
+     ]
+    },
+    {
+     "name": "MongoDB: Modelo de Documentos e Operações",
+     "items": [
+      "Entender documentos BSON e coleções",
+      "Instalar o MongoDB e usar o mongosh",
+      "Executar operações CRUD (insertOne, find, updateOne, deleteOne)",
+      "Usar operadores de consulta, projeção, ordenação e paginação",
+      "Usar operadores de atualização ($set, $inc, $push, $pull)",
+      "Trabalhar com arrays e documentos aninhados",
+      "Conectar a partir de Python com PyMongo ou Motor",
+      "Validar esquemas com JSON Schema",
+      "Carregar um conjunto de dados de exemplo",
+      "Resolver os exercícios do MongoDB University",
+      "Comparar as mesmas consultas em SQL e no MongoDB"
+     ]
+    },
+    {
+     "name": "MongoDB: Modelagem, Agregações e Índices",
+     "items": [
+      "Escolher entre incorporar (embedding) e referenciar",
+      "Aplicar os padrões de esquema do MongoDB (bucket, outlier, subset, computed)",
+      "Modelar um catálogo de produtos orientado às consultas",
+      "Usar o pipeline de agregação ($match, $group, $lookup, $unwind, $project)",
+      "Criar índices simples, compostos, multichave, de texto e TTL",
+      "Usar explain() e interpretar o plano de execução",
+      "Entender a regra ESR (igualdade, ordenação e faixa) em índices compostos",
+      "Usar transações multidocumento e entender o custo",
+      "Usar change streams",
+      "Conhecer o Atlas Search e a busca vetorial do Atlas",
+      "Otimizar 5 consultas lentas e medir o ganho"
+     ]
+    },
+    {
+     "name": "MongoDB em Produção",
+     "items": [
+      "Entender replica sets, eleição de líder e write concern",
+      "Entender read preference e read concern",
+      "Entender sharding, chaves de shard e balanceamento",
+      "Evitar hot shards e chaves de shard monotônicas",
+      "Configurar autenticação, autorização por papéis e TLS",
+      "Fazer backup e restauração (mongodump e snapshots)",
+      "Monitorar com db.serverStatus e o profiler",
+      "Usar o MongoDB Atlas (plano gratuito)",
+      "Entender o armazenamento WiredTiger",
+      "Subir um replica set local com Docker e testar um failover",
+      "Escrever um guia de decisão: quando usar MongoDB e quando usar PostgreSQL"
+     ]
+    },
+    {
+     "name": "Bancos Colunares de Família Larga: Cassandra e DynamoDB",
+     "items": [
+      "Entender a arquitetura do Cassandra (anel, gossip e replicação sem líder)",
+      "Entender chaves de partição e de clusterização",
+      "Modelar dados orientados a consultas (uma tabela por consulta)",
+      "Usar CQL e os níveis de consistência ajustáveis",
+      "Entender LSM-trees, memtables e compactação",
+      "Entender tombstones e seus problemas",
+      "Entender o modelo do DynamoDB: chaves, índices secundários e capacidade",
+      "Aplicar o design de tabela única (single-table design) no DynamoDB",
+      "Ler The DynamoDB Book (capítulos iniciais) ou assistir às palestras de Rick Houlihan",
+      "Implementar o mesmo caso de uso (feed de eventos) em Cassandra e DynamoDB",
+      "Comparar custo e operação dos dois"
+     ]
+    },
+    {
+     "name": "Bancos de Grafos",
+     "items": [
+      "Entender o modelo de grafo de propriedades (nós, relações e propriedades)",
+      "Conhecer os casos de uso: redes sociais, recomendação, detecção de fraude e conhecimento",
+      "Instalar o Neo4j e usar o navegador de grafos",
+      "Aprender a linguagem Cypher (MATCH, CREATE, MERGE, WHERE)",
+      "Escrever consultas de caminhos e de vizinhança variável",
+      "Modelar um grafo social com amigos e recomendações",
+      "Criar índices e restrições",
+      "Conhecer a biblioteca de ciência de dados em grafos (GDS): PageRank e comunidades",
+      "Conhecer o GQL e o SPARQL (grafos RDF) de forma introdutória",
+      "Concluir um curso do GraphAcademy",
+      "Comparar uma consulta recursiva em SQL com a mesma em Cypher"
+     ]
+    },
+    {
+     "name": "Busca de Texto: Elasticsearch e OpenSearch",
+     "items": [
+      "Entender índices invertidos e como a busca textual funciona",
+      "Subir o Elasticsearch ou OpenSearch com Docker",
+      "Indexar documentos e definir mapeamentos",
+      "Entender analisadores, tokenizadores e filtros",
+      "Escrever consultas match, bool, term e range",
+      "Entender relevância, BM25 e boosting",
+      "Usar agregações para facetas e estatísticas",
+      "Implementar autocompletar e correção ortográfica (fuzzy)",
+      "Entender shards, réplicas e o impacto no desempenho",
+      "Sincronizar dados do PostgreSQL para o índice de busca",
+      "Criar um buscador de produtos com filtros e facetas"
+     ]
+    },
+    {
+     "name": "Séries Temporais e Bancos Analíticos",
+     "items": [
+      "Entender dados de séries temporais e seus padrões de acesso",
+      "Usar o TimescaleDB (extensão do PostgreSQL) com hypertables",
+      "Conhecer o InfluxDB e o Prometheus",
+      "Definir políticas de retenção e de compressão",
+      "Usar agregações contínuas e downsampling",
+      "Entender o armazenamento colunar e por que acelera análises",
+      "Usar o DuckDB em arquivos Parquet",
+      "Conhecer o ClickHouse para análises em larga escala",
+      "Comparar OLTP e OLAP",
+      "Armazenar e consultar métricas de sensores simulados",
+      "Anotar temas para o Cartão 27 (Engenharia de Dados)"
+     ]
+    },
+    {
+     "name": "Bancos de Dados Vetoriais e Busca Semântica",
+     "items": [
+      "Revisar vetores e distâncias do Cartão 02 (cosseno, euclidiana e produto escalar)",
+      "Entender embeddings e busca por similaridade",
+      "Entender a busca aproximada de vizinhos (ANN): HNSW e IVF",
+      "Usar o pgvector no PostgreSQL com índices HNSW",
+      "Conhecer Qdrant, Weaviate, Milvus e Pinecone",
+      "Gerar embeddings de textos com um modelo (local ou via API)",
+      "Implementar busca semântica sobre documentos",
+      "Combinar busca por palavras-chave e vetorial (busca híbrida)",
+      "Entender filtros por metadados e o trade-off entre precisão e velocidade",
+      "Medir a qualidade da recuperação (recall@k)",
+      "Anotar a relação com RAG para o Cartão 31"
+     ]
+    },
+    {
+     "name": "Consistência, Transações e Modelagem Poliglota",
+     "items": [
+      "Entender ACID e BASE",
+      "Entender o suporte a transações em cada banco estudado",
+      "Entender idempotência e escritas condicionais",
+      "Usar controle de concorrência otimista com versões",
+      "Entender CRDTs e resolução de conflitos de forma introdutória",
+      "Entender o padrão CDC (Change Data Capture) com Debezium",
+      "Sincronizar dados entre bancos com CDC e eventos",
+      "Entender o padrão Outbox na prática",
+      "Estudar a persistência poliglota e seus custos operacionais",
+      "Desenhar a arquitetura de dados de um e-commerce com mais de um banco",
+      "Escrever um ADR justificando cada banco escolhido"
+     ]
+    },
+    {
+     "name": "Desempenho, Segurança e Operação",
+     "items": [
+      "Medir latência (p50, p95, p99) e vazão de cada banco",
+      "Fazer um teste de carga com k6 ou ferramentas do banco",
+      "Identificar hot keys e partições desbalanceadas",
+      "Dimensionar memória, disco e rede",
+      "Configurar autenticação, TLS e rede privada em todos os bancos",
+      "Entender como vazamentos acontecem por bancos expostos",
+      "Configurar backups e testar restaurações",
+      "Monitorar com Prometheus e Grafana",
+      "Estimar custos em serviços gerenciados",
+      "Escrever um checklist de produção para bancos de dados",
+      "Revisar a segurança do docker-compose do projeto"
+     ]
+    },
+    {
+     "name": "Projeto Final: Plataforma com Persistência Poliglota",
+     "items": [
+      "Escolher o sistema: e-commerce com busca, rede social de livros ou plataforma de eventos",
+      "Levantar os padrões de acesso e os requisitos de consistência",
+      "Escolher o banco de cada parte e documentar com ADRs",
+      "Implementar o núcleo transacional no PostgreSQL",
+      "Implementar o cache com Redis usando cache-aside e invalidação por eventos",
+      "Implementar a busca com Elasticsearch ou OpenSearch (ou busca vetorial com pgvector)",
+      "Implementar um segundo banco (MongoDB, Neo4j ou DynamoDB) para um caso de uso adequado",
+      "Sincronizar os dados entre os bancos com CDC ou Outbox",
+      "Fazer testes de carga e documentar os ganhos de cada componente",
+      "Configurar segurança, backups e monitoramento",
+      "Escrever um README com a arquitetura de dados e os trade-offs",
+      "Publicar no GitHub e adicionar ao portfólio"
+     ]
+    }
+   ]
+  }
+ ]
+}

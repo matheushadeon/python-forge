@@ -1,0 +1,1189 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "FRENCH",
+   "name": "FR 07 · Módulo: Pronúncia e Fonética",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo transversal de pronúncia e fonética do francês para falantes de português brasileiro. Cobre o sistema vocálico (vogais orais e nasais, o 'u' /y/, 'eu' /ø œ/, o 'e muet'), as consoantes (o 'r' uvular, ch, j, gn, s/z, h), as semivogais, as letras mudas, a ligação (liaison), o enlace (enchaînement), a elisão, o ritmo silábico e o grupo rítmico, a entonação, a relação entre escrita e som (ortografia fonética), a variação regional (França, Quebec, Bélgica, Suíça e África) e a correção dos erros típicos do brasileiro. Trabalha percepção (ouvir a diferença), produção (gravar e comparar), ferramentas (IPA, Forvo, shadowing e gravações) e um plano de manutenção. Pode ser feito em paralelo aos cartões de nível, de preferência já no A1.",
+    "",
+    "**Nível:** transversal (A1 a C2) · **Carga estimada:** 10 a 15 minutos por dia em paralelo aos níveis, ao longo de 3 a 6 meses · **Pré-requisitos:** nenhum.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O francês escrito e o francês falado são muito distantes. O brasileiro que lê com a pronúncia do português não será entendido, e não vai entender o falado.",
+    "- Pronúncia ruim fossiliza cedo. Corrigir no A1 custa muito menos do que no B2.",
+    "- Boa pronúncia melhora a compreensão auditiva, que é a maior dificuldade do francês.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Em atendimento, vendas, ensino e reuniões, a clareza de pronúncia pesa tanto quanto a gramática.",
+    "- Provas orais como o DELF, o DALF, o TCF e o TEF avaliam pronúncia e entonação dentro da fluência. Confirme os critérios nos sites oficiais.",
+    "- Um sotaque brasileiro muito marcado (vogais abertas, 'r' do português e nasais exageradas) reduz a inteligibilidade em ambientes francófonos.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Produzir as vogais orais e nasais, inclusive o 'u' /y/ e 'eu', sem recorrer ao português.",
+    "- Dominar o 'r' uvular, ch, j, gn e s/z.",
+    "- Aplicar a ligação, o enlace e a elisão nos casos obrigatórios.",
+    "- Falar com ritmo silábico e entonação adequados.",
+    "- Ler em voz alta com naturalidade e relacionar escrita e som com segurança.",
+    "- Autocorrigir-se com gravações e ferramentas.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências**",
+    "- Association phonétique internationale (IPA): quadros de símbolos e áudios.",
+    "- *Phonétique progressive du français* (CLE International), níveis iniciante, intermediário e avançado.",
+    "- *Pratique de la phonétique* e livros de fonética contrastiva português–francês (consulte manuais universitários e as edições atuais).",
+    "",
+    "**Ferramentas gratuitas**",
+    "- Forvo (áudios nativos por região), Wiktionnaire (IPA e áudio) e Le Robert (pronúncia).",
+    "- TV5Monde (exercícios de fonética), RFI Savoirs e Français Authentique.",
+    "- *Easy French* e *InnerFrench* para ouvir variedades.",
+    "- Audacity ou Praat (gravação e comparação de ondas e entonação).",
+    "",
+    "**Trava-línguas e textos**",
+    "- Virelangues (por exemplo, 'Les chaussettes de l'archiduchesse') e textos curtos de leitura expressiva.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Grave-se sempre. Você não ouve o seu sotaque enquanto fala.",
+    "- O 'u' francês não é nem 'u' nem 'i' do português: é /y/, com lábios arredondados e língua para frente.",
+    "- As nasais não têm consoante 'n' final. 'Bon' não é 'bonn'.",
+    "- O 'r' francês é na garganta, não na ponta da língua.",
+    "- Escolha uma variedade-alvo (por exemplo, francês padrão da França) e mantenha a consistência."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Gravação de Linha de Base",
+     "items": [
+      "Gravar 1 minuto lendo um texto simples em francês e guardar como linha de base",
+      "Gravar 1 minuto de fala livre sobre você e guardar",
+      "Gravar a leitura de 30 palavras difíceis (rue, rouge, bonjour, je ne sais pas, quatre-vingt-dix)",
+      "Pedir a um tutor ou nativo que aponte os 5 maiores desvios",
+      "Escolher a variedade-alvo (francês padrão da França, Quebec ou outra) e justificar",
+      "Listar os 10 sons que mais te desafiam",
+      "Criar a pasta 'Pronúncia' com gravações por data",
+      "Definir a meta (10 minutos por dia durante 12 semanas)",
+      "Criar a planilha de acompanhamento (som, data, nota de 1 a 5)",
+      "Instalar o Audacity ou outro gravador e testar o microfone",
+      "Combinar sessões quinzenais de feedback com um tutor nativo"
+     ]
+    },
+    {
+     "name": "Alfabeto, Nomes das Letras e Soletração",
+     "items": [
+      "Aprender o alfabeto e o nome de cada letra em francês",
+      "Distinguir os nomes difíceis (g/j, e/i, w, y 'i grec', h 'hache')",
+      "Soletrar o seu nome e o sobrenome sem hesitar",
+      "Soletrar um e-mail com arobase, point, tiret e tiret du bas",
+      "Soletrar 20 nomes próprios ouvidos em áudio",
+      "Aprender o nome dos acentos (accent aigu, grave, circonflexe, tréma e cédille)",
+      "Treinar o ditado de letras com um colega",
+      "Soletrar siglas (SNCF, ONU, TVA, CPF)",
+      "Gravar o alfabeto completo e comparar com o modelo",
+      "Criar 30 cartões de soletração",
+      "Fazer um quiz de letras e sons"
+     ]
+    },
+    {
+     "name": "Vogais Orais: a, e, é, è, i, o, ô, u",
+     "items": [
+      "Aprender o quadro das vogais orais do francês (12 vogais orais, de acordo com as variedades)",
+      "Treinar /a/ e /ɑ/ em 20 palavras (patte, pâte)",
+      "Treinar /e/ (é) e /ɛ/ (è) em 40 palavras e em pares (les/lait, été/étais)",
+      "Treinar /i/ e /y/ em pares (si/su, vit/vue)",
+      "Treinar /o/ e /ɔ/ (beau/botte, pôle/Paul)",
+      "Treinar /u/ e /y/ em pares (rou/rue, tout/tu, sous/sus)",
+      "Evitar ditongar as vogais como no português (vie, nuit, eau)",
+      "Evitar reduzir as vogais átonas finais como no português",
+      "Gravar 40 palavras e comparar com o Forvo",
+      "Fazer um quiz auditivo de vogais",
+      "Criar 40 cartões de áudio"
+     ]
+    },
+    {
+     "name": "O U Francês /y/ e as Vogais Arredondadas Anteriores",
+     "items": [
+      "Entender a articulação do /y/ (lábios em 'u', língua em 'i')",
+      "Treinar o exercício 'i → y → i → y' sentindo a mudança dos lábios",
+      "Treinar /y/ em 40 palavras (tu, rue, lune, sûr, bureau, voiture)",
+      "Treinar /ø/ (eu fechado: deux, peu, bleu) e /œ/ (eu aberto: peur, sœur, jeune)",
+      "Treinar 'eu' no final de palavra e antes de /z/ (heureux, chanteuse)",
+      "Treinar os pares mínimos (vu/vous, tu/tout, peu/peau, deux/doux)",
+      "Evitar trocar /y/ por /u/ ou por /i/",
+      "Gravar 40 palavras e comparar",
+      "Fazer um ditado de 20 palavras com /y/ e /u/",
+      "Criar 40 cartões",
+      "Fazer um quiz auditivo"
+     ]
+    },
+    {
+     "name": "Vogais Nasais: /ɑ̃/, /ɔ̃/, /ɛ̃/ e /œ̃/",
+     "items": [
+      "Aprender as 3 vogais nasais principais e a quarta menos comum (/œ̃/ como 'un', que tende a /ɛ̃/)",
+      "Treinar /ɑ̃/ (an, en, am, em: enfant, dans, temps, vent)",
+      "Treinar /ɔ̃/ (on, om: bon, nom, maison, long)",
+      "Treinar /ɛ̃/ (in, ain, ein, im, ien: vin, pain, plein, bien)",
+      "Evitar adicionar a consoante 'n' ou 'ng' no final como no português",
+      "Distinguir vogal nasal de vogal oral + n (bon/bonne, vin/vigne, an/ane)",
+      "Treinar as regras de nasalização (antes de m, n e consoante, e a denasalização antes de vogal)",
+      "Treinar 40 pares mínimos (an/on, vin/vent, bon/banc)",
+      "Gravar 40 palavras e comparar com nativos",
+      "Fazer um quiz auditivo de nasais",
+      "Criar 40 cartões de áudio"
+     ]
+    },
+    {
+     "name": "Semivogais e Encontros Vocálicos",
+     "items": [
+      "Aprender as semivogais /j/, /w/ e /ɥ/",
+      "Treinar /j/ (bien, yeux, travail, fille, pied)",
+      "Treinar /w/ (oui, moi, voiture, jouer, quoi)",
+      "Treinar /ɥ/ (nuit, huit, lui, cuisine, suis)",
+      "Distinguir os pares /w/ e /ɥ/ (oui/huit, louer/lueur)",
+      "Treinar os encontros de vogais (hiatos) e a formação de semivogais",
+      "Treinar 30 palavras com 'ill' e as exceções (ville, mille, tranquille)",
+      "Gravar 30 palavras e comparar",
+      "Fazer um ditado de 15 palavras",
+      "Criar 30 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "O R Uvular Francês",
+     "items": [
+      "Entender a articulação do 'r' francês (fricativa uvular /ʁ/)",
+      "Treinar o gargarejo suave com e sem água para sentir o ponto de articulação",
+      "Treinar o 'r' depois de vogal (art, mer, père)",
+      "Treinar o 'r' antes de vogal (rue, rouge, rire, mari)",
+      "Treinar o 'r' em grupos consonantais (trois, france, prêt, droit, crabe)",
+      "Treinar 'r' em início, meio e fim de palavra e entre vogais",
+      "Evitar o 'r' do português (carioca /h/, paulista caipira /ɾ/ e vibrante)",
+      "Treinar os trava-línguas com 'r' (Un chasseur sachant chasser…, Trois gros rats…)",
+      "Gravar 40 palavras e comparar",
+      "Fazer um quiz auditivo",
+      "Criar 30 cartões"
+     ]
+    },
+    {
+     "name": "Consoantes: Ch, J, Gn, S, Z, C, G, Qu e H",
+     "items": [
+      "Treinar 'ch' /ʃ/ (chat, chose, acheter) e evitar o 'tch'",
+      "Treinar 'j' e 'g' diante de e/i /ʒ/ (jour, genou, mangeons)",
+      "Treinar 'gn' /ɲ/ (montagne, signe, ligne)",
+      "Treinar 's' inicial /s/, 's' entre vogais /z/ (maison, rose) e 'ss' /s/ (poisson)",
+      "Treinar 'c' diante de a/o/u /k/, diante de e/i /s/ e 'ç' /s/ (garçon)",
+      "Treinar 'qu' /k/ (qui, quand) e 'gu' /g/ (guerre, langue)",
+      "Treinar o 'h' mudo e o 'h aspiré' (l'homme, le héros)",
+      "Treinar o 'x' (examen /gz/, six /s/, deux /z/ em ligação, taxi /ks/)",
+      "Gravar 40 palavras e comparar",
+      "Fazer um ditado de 20 palavras",
+      "Criar 40 cartões"
+     ]
+    },
+    {
+     "name": "Letras Mudas, Consoantes Finais e a Regra CaReFuL",
+     "items": [
+      "Aprender que as consoantes finais costumam ser mudas (petit, grand, vous, trop, nuit)",
+      "Aprender as consoantes finais pronunciadas (c, r, f, l: sac, bonjour, neuf, mal)",
+      "Aprender as exceções (clef, nerf, août, tous pronome, plus, fils, but)",
+      "Aprender o 'e' final mudo e o efeito de abrir sílaba (petit/petite)",
+      "Aprender as terminações verbais mudas (-es, -ent: il parle, ils parlent)",
+      "Aprender as terminações homófonas (parlé, parler, parlez, parlais)",
+      "Treinar 50 palavras com consoantes finais",
+      "Fazer 5 ditados para fixar a relação som-escrita",
+      "Gravar 40 palavras e comparar",
+      "Criar 50 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "O E Mudo (Schwa) e o Ritmo Silábico",
+     "items": [
+      "Aprender os contextos em que o 'e muet' é pronunciado e em que cai",
+      "Aprender a regra dos 3 consoantes (evitar grupos de 3 consoantes)",
+      "Treinar 'je ne sais pas' → 'j'sais pas', 'petit' → 'p'tit' e 'samedi' → 'sam'di'",
+      "Aprender o ritmo do francês (sílabas de duração parecida, acento no fim do grupo)",
+      "Treinar a divisão em grupos rítmicos em 20 frases",
+      "Praticar poemas curtos para sentir o ritmo",
+      "Praticar 30 frases em voz alta com e muet",
+      "Gravar e comparar com o modelo",
+      "Fazer shadowing de 10 frases",
+      "Criar 30 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Liaison, Enchaînement e Elisão",
+     "items": [
+      "Aprender o enchaînement (consoante final ligada à vogal inicial: il_a, une_amie)",
+      "Aprender a liaison obrigatória (les_amis, vous_avez, un_ami, très_aimable)",
+      "Aprender a liaison proibida (et_elle, un_héros, après un nom singular, devant 'h aspiré')",
+      "Aprender a liaison facultativa e o efeito de registro (formal e familiar)",
+      "Aprender as mudanças de som na liaison (grand_homme /t/, neuf_heures /v/, des_amis /z/)",
+      "Aprender a elisão (l'amour, j'ai, qu'il, d'accord, s'il)",
+      "Treinar 50 frases com liaison, enchaînement e elisão",
+      "Marcar as ligações em 5 textos curtos",
+      "Gravar e comparar com o modelo",
+      "Criar 40 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Entonação e Prosódia",
+     "items": [
+      "Aprender os padrões de entonação de afirmação, pergunta e exclamação",
+      "Aprender a entonação das perguntas sim/não e das perguntas com pronome interrogativo",
+      "Aprender a entonação de listas e de enumerações",
+      "Aprender a entonação de ênfase, ironia, dúvida e cortesia",
+      "Treinar 40 frases com a curva de entonação correta",
+      "Comparar a entonação do francês e do português em perguntas",
+      "Fazer shadowing de diálogos curtos com marcação de entonação",
+      "Gravar 20 frases e comparar com o modelo",
+      "Analisar a entonação em 3 áudios de variedades diferentes",
+      "Criar 30 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Escrita e Som: Ortografia Fonética e Homófonos",
+     "items": [
+      "Estudar as correspondências entre som e grafia (o /o/ = o, au, eau, ô)",
+      "Estudar os homófonos mais comuns (a/à, ou/où, ces/ses/c'est/s'est, ni/n'y)",
+      "Estudar os homófonos verbais (parlé/parler/parlez, fini/finir)",
+      "Estudar os acentos e a sua relação com o som",
+      "Fazer 10 ditados e corrigir a grafia",
+      "Ouvir 30 palavras e escrever com a ortografia correta",
+      "Criar 60 cartões de homófonos",
+      "Fazer um quiz de homófonos",
+      "Registrar as palavras em que a grafia engana",
+      "Revisar os erros semanalmente",
+      "Aplicar nos textos escritos"
+     ]
+    },
+    {
+     "name": "Pares Mínimos e Treino de Percepção Auditiva",
+     "items": [
+      "Listar 60 pares mínimos úteis (dessus/dessous, vu/vous, an/on, bon/beau)",
+      "Treinar a percepção de pares em exercícios de A/B",
+      "Treinar a percepção de pares em exercícios de A/B/X",
+      "Fazer ditados de palavras isoladas e frases com pares",
+      "Gravar os pares e comparar",
+      "Treinar com o Forvo as palavras que mais confunde",
+      "Fazer 3 sessões de percepção com um tutor",
+      "Criar 60 cartões de áudio no Anki",
+      "Fazer um quiz de percepção",
+      "Registrar os pares em que mais erra",
+      "Reforçar os pares difíceis por 2 semanas"
+     ]
+    },
+    {
+     "name": "Shadowing e Treino de Imitação",
+     "items": [
+      "Escolher 5 áudios curtos (1 a 2 minutos) de nativos da variedade-alvo",
+      "Ler a transcrição e marcar pausas, acentos e ligações",
+      "Fazer shadowing em 5 passes (ouvir, ler junto, repetir, repetir sem texto e gravar)",
+      "Comparar a sua gravação com o original",
+      "Registrar os 3 pontos de melhora por áudio",
+      "Fazer shadowing de 10 minutos por dia durante 4 semanas",
+      "Aumentar a velocidade gradualmente",
+      "Trocar de áudio a cada semana para variar o ritmo",
+      "Fazer shadowing de um diálogo de série",
+      "Gravar um áudio final comparando com a linha de base",
+      "Guardar as gravações por data"
+     ]
+    },
+    {
+     "name": "Leitura em Voz Alta, Virelangues e Poemas",
+     "items": [
+      "Ler em voz alta 10 minutos por dia durante 4 semanas",
+      "Ler 10 virelangues com velocidade crescente",
+      "Ler 5 poemas curtos e analisar o ritmo",
+      "Ler um conto curto em voz alta e gravar",
+      "Ler diálogos com personagens diferentes",
+      "Ler notícias em voz alta com entonação neutra",
+      "Ler um texto formal e um informal e comparar",
+      "Gravar uma leitura expressiva de 2 minutos",
+      "Pedir feedback de um nativo",
+      "Registrar os erros recorrentes",
+      "Reler os textos após 2 semanas"
+     ]
+    },
+    {
+     "name": "Variedades: França, Quebec, Bélgica, Suíça e África",
+     "items": [
+      "Ouvir 2 horas de cada variedade principal",
+      "Anotar os traços fonéticos de cada variedade (vogais, nasais e ritmo)",
+      "Estudar o francês do Quebec (a africação de t/d diante de i/u, vogais ditongadas e 'tu' fala)",
+      "Estudar o francês da Bélgica e da Suíça (septante, nonante e as diferenças de vogal)",
+      "Estudar o francês da África e do Magrebe (ritmo, entonação e 'r')",
+      "Estudar as variedades do sul da França (sotaque meridional e 'e muet' pronunciado)",
+      "Escolher a variedade de produção e manter a consistência",
+      "Criar 40 cartões de variantes",
+      "Fazer um quiz de variedades",
+      "Registrar o que mais se aproxima do seu ouvido",
+      "Imitar o sotaque de cada variedade por 1 minuto, em modo de treino"
+     ]
+    },
+    {
+     "name": "Erros Típicos do Brasileiro e Correção",
+     "items": [
+      "Listar os 20 erros fonéticos mais comuns de brasileiros em francês",
+      "Corrigir o 'u' pronunciado como /u/ ou /i/",
+      "Corrigir as nasais com 'n' final adicionado",
+      "Corrigir o 'r' do português no lugar do 'r' francês",
+      "Corrigir a ditongação das vogais",
+      "Corrigir as consoantes finais pronunciadas em excesso (petit, grand)",
+      "Corrigir 'ch' e 'j' pronunciados como /tʃ/ e /dʒ/",
+      "Corrigir a ausência de liaison e a ligação errada",
+      "Fazer uma lista pessoal dos 10 erros que mais comete",
+      "Criar exercícios dirigidos para cada erro",
+      "Revisar as gravações a cada 2 semanas"
+     ]
+    },
+    {
+     "name": "Ferramentas: IPA, Gravação e Análise de Voz",
+     "items": [
+      "Aprender os símbolos do IPA usados no francês (y, ø, œ, ɑ̃, ɔ̃, ɛ̃, ʁ, ʃ, ʒ, ɲ, ɥ)",
+      "Consultar a transcrição fonética no Wiktionnaire e no Robert",
+      "Usar o Forvo para 100 palavras difíceis",
+      "Usar o Audacity ou Praat para ver a forma de onda e o pitch de 5 frases",
+      "Comparar o seu pitch e o do nativo em perguntas",
+      "Usar um app de reconhecimento de voz em francês e anotar os erros",
+      "Usar um tutor de IA para feedback, confrontando com nativos",
+      "Montar um kit de ferramentas de pronúncia",
+      "Documentar o passo a passo do seu treino",
+      "Revisar as ferramentas a cada 4 semanas",
+      "Registrar o que realmente funciona para você"
+     ]
+    },
+    {
+     "name": "Revisão, Checkpoint e Plano de Manutenção",
+     "items": [
+      "Gravar de novo o texto e a fala livre da linha de base e comparar",
+      "Pedir um feedback final a um nativo",
+      "Fazer um teste de percepção de pares mínimos com meta de 90%",
+      "Preencher a grade de sons (domina, em progresso e difícil)",
+      "Revisar os 10 sons que mais precisam de reforço",
+      "Montar um plano de manutenção (shadowing 2 vezes por semana)",
+      "Definir uma checagem trimestral com gravação",
+      "Fazer uma leitura expressiva de 3 minutos para o portfólio",
+      "Registrar as conquistas na planilha",
+      "Planejar a integração com os módulos de Listening e Speaking",
+      "Compartilhar o plano com o tutor"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "FRENCH",
+   "name": "FR 08 · Módulo: Listening (Compreensão Auditiva)",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de compreensão auditiva do francês, do A1 ao C2. Organizado por faixas de nível, cobre input compreensível, escuta intensiva e extensiva, ditado, shadowing, notas durante a escuta, treino de velocidade, escuta de variedades (França, Quebec, Bélgica, Suíça e África), fala natural com reduções, liaisons, queda do 'e muet' e do 'ne', verlan e argot, notícias, podcasts, palestras, séries e filmes, escuta para provas (DELF, DALF, TCF e TEF) e estratégias de manutenção. A escuta é a maior dificuldade do brasileiro em francês: o texto escrito é familiar, mas a fala é rápida, ligada e cheia de reduções.",
+    "",
+    "**Nível:** transversal (A1 a C2) · **Carga estimada:** 30 a 60 minutos por dia, o ano todo · **Pré-requisitos:** nenhum, pode começar no A1.",
+    "",
+    "## 🎯 Por que estudar",
+    "- A escuta é a habilidade que mais evolui com volume de input, e a mais difícil no francês por causa das ligações e reduções.",
+    "- Entender sotaques e velocidade reais é o que separa quem 'sabe a gramática' de quem 'entende gente de verdade'.",
+    "- É a base para conversar, assistir a séries, trabalhar em reuniões e passar nas provas.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Reuniões, atendimento e vendas em francês exigem escuta rápida e precisa, em várias variedades.",
+    "- As provas DELF, DALF, TCF e TEF têm seção de compreensão oral com peso relevante. Confirme o formato atual nos sites oficiais.",
+    "- Conteúdo em francês (podcasts, YouTube, séries e cursos) cresce e depende de escuta confortável.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Entender conversas cotidianas, notícias, aulas e reuniões em ritmo natural.",
+    "- Entender várias variedades regionais sem perder o fio.",
+    "- Tomar notas durante a escuta e resumir o conteúdo.",
+    "- Perceber tom, ironia, humor e implícitos.",
+    "- Assistir a séries e filmes sem legenda.",
+    "- Atingir a pontuação-alvo na seção de escuta do DELF, do DALF, do TCF ou do TEF.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Input compreensível por nível**",
+    "- TV5Monde Apprendre le français (por nível, com exercícios), RFI Savoirs e *Journal en français facile* (RFI).",
+    "- Easy French, InnerFrench, Français Authentique, Le Point du FLE e 1jour1actu.",
+    "- *Coffee Break French* e Lumni (conteúdo educativo).",
+    "",
+    "**Intermediário e avançado**",
+    "- France Culture, France Inter, France Info, RFI, Radio-Canada, RTBF e RTS.",
+    "- Podcasts temáticos de diferentes países; conferências universitárias e TEDx em francês.",
+    "- Séries e filmes em francês com legenda em francês (consulte as plataformas disponíveis).",
+    "",
+    "**Ferramentas**",
+    "- Language Reactor, LingQ e legendas duplas (para marcar palavras).",
+    "- Anki para frases ouvidas e ditados.",
+    "- Modelos de prova do DELF e do DALF (France Éducation international) para treino cronometrado.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Compreender 'o assunto' não é compreender o texto. Verifique com ditado e resumo.",
+    "- Acostume o ouvido às liaisons e às reduções (j'sais pas, y'a, t'as vu) desde o A2.",
+    "- Exponha-se a variedades diferentes a partir do B1, não só à parisiense.",
+    "- Use legendas em francês, nunca em português, a partir do B1.",
+    "- Priorize volume. Duas horas por dia de input compreensível valem mais que 20 minutos de exercícios."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Rotina de Escuta",
+     "items": [
+      "Fazer um teste de escuta de francês e registrar o resultado",
+      "Definir o nível atual de escuta (A1 a C2) e a meta de 6 meses",
+      "Escolher 3 fontes principais de input para o seu nível",
+      "Definir a meta de volume (30 a 60 minutos por dia)",
+      "Criar a planilha de horas de escuta",
+      "Montar um caderno de 'o que entendi e o que não entendi'",
+      "Criar o baralho de frases ouvidas no Anki",
+      "Definir os horários fixos de escuta (deslocamento, academia e refeições)",
+      "Instalar o Language Reactor ou ferramenta de legendas duplas",
+      "Salvar 10 canais e podcasts em uma lista",
+      "Fazer uma escuta de linha de base e gravar o seu percentual de compreensão"
+     ]
+    },
+    {
+     "name": "Princípios: Input Compreensível, Intensivo e Extensivo",
+     "items": [
+      "Estudar o conceito de input compreensível (i + 1)",
+      "Diferenciar escuta intensiva (trecho curto, detalhada) e extensiva (volume, prazer)",
+      "Estudar o papel da repetição e do espaçamento",
+      "Estudar a diferença entre ouvir ativamente e passivamente",
+      "Estudar o papel das legendas (nenhuma, no idioma e em português)",
+      "Definir as proporções (70% extensiva e 30% intensiva no início)",
+      "Estudar por que o francês falado é difícil para quem lê bem (a ilusão de compreensão)",
+      "Montar um protocolo de escuta intensiva de 5 passos",
+      "Montar um protocolo de escuta extensiva",
+      "Aplicar os protocolos em 3 áudios",
+      "Registrar o que funcionou melhor"
+     ]
+    },
+    {
+     "name": "Escuta A1: Primeiros Sons e Frases Curtas",
+     "items": [
+      "Ouvir 30 áudios de nível A1 (cumprimentos, números e dados pessoais)",
+      "Assistir a 20 vídeos de nível iniciante (Easy French e TV5Monde)",
+      "Fazer 10 ditados de frases de 5 a 7 palavras",
+      "Fazer 10 ditados de números, horas e datas (soixante-dix, quatre-vingts)",
+      "Treinar a escuta de nomes soletrados",
+      "Ouvir 10 diálogos de cumprimentos e apresentações",
+      "Responder a perguntas simples de compreensão",
+      "Fazer shadowing de 10 frases curtas por dia",
+      "Criar 30 cartões de áudio",
+      "Registrar as palavras novas",
+      "Fazer um teste de escuta do DELF A1"
+     ]
+    },
+    {
+     "name": "Escuta A2: Diálogos do Dia a Dia",
+     "items": [
+      "Ouvir 40 áudios de nível A2 (compras, viagens, rotina e saúde)",
+      "Assistir a 30 vídeos de nível básico (Easy French e InnerFrench A2)",
+      "Ouvir 10 episódios do Journal en français facile",
+      "Fazer 15 ditados de frases de 8 a 12 palavras",
+      "Treinar a escuta de preços, horas, direções e horários",
+      "Treinar a escuta do passé composé e do imparfait",
+      "Responder a perguntas de múltipla escolha de compreensão",
+      "Fazer shadowing de 10 minutos por dia durante 2 semanas",
+      "Criar 50 cartões de áudio",
+      "Registrar as palavras novas",
+      "Fazer um teste de escuta do DELF A2"
+     ]
+    },
+    {
+     "name": "Escuta B1: Conversas, Notícias Simples e Relatos",
+     "items": [
+      "Ouvir 50 áudios de nível B1",
+      "Assistir a 50 vídeos de nível intermediário",
+      "Ouvir 10 episódios do InnerFrench e do Coffee Break French",
+      "Ouvir 10 notícias do RFI Savoirs e resumir",
+      "Fazer 15 ditados de trechos de 20 a 30 palavras",
+      "Treinar a escuta do subjonctif e do conditionnel",
+      "Treinar a escuta de relatos pessoais",
+      "Fazer shadowing de 10 minutos por dia durante 3 semanas",
+      "Criar 60 cartões de áudio",
+      "Registrar as palavras novas",
+      "Fazer um teste de escuta do DELF B1"
+     ]
+    },
+    {
+     "name": "Escuta B2: Podcasts, Debates e Séries com Legenda",
+     "items": [
+      "Ouvir 60 áudios de nível B2",
+      "Ouvir 20 episódios de podcasts de França Culture, France Inter e Radio-Canada",
+      "Assistir a 10 notícias da France 24 e da TV5Monde e resumir",
+      "Assistir a 20 episódios de séries com legenda em francês",
+      "Ouvir 5 debates e anotar os argumentos",
+      "Fazer 20 ditados de trechos de 30 a 40 palavras",
+      "Treinar a escuta de ironia e de humor",
+      "Fazer shadowing de 15 minutos por dia durante 4 semanas",
+      "Criar 80 cartões de áudio",
+      "Registrar as palavras novas",
+      "Fazer um teste de escuta do DELF B2"
+     ]
+    },
+    {
+     "name": "Escuta C1: Conferências, Entrevistas e Séries sem Legenda",
+     "items": [
+      "Ouvir 30 conferências e entrevistas de 20 a 40 minutos",
+      "Assistir a 20 episódios de séries sem legenda",
+      "Ouvir 20 episódios de podcasts nativos sem transcrição",
+      "Fazer 20 ditados de trechos de 40 a 60 palavras",
+      "Treinar a escuta de fala rápida, sobreposição e interrupções",
+      "Treinar a percepção de implícitos e de tom",
+      "Tomar notas durante 10 conferências e reconstruir o conteúdo",
+      "Resumir 10 áudios em 8 frases",
+      "Criar 80 cartões de áudio",
+      "Registrar as palavras novas",
+      "Fazer um teste de escuta do DALF C1"
+     ]
+    },
+    {
+     "name": "Escuta C2: Compreensão Total e Variedades Extremas",
+     "items": [
+      "Ouvir 30 horas de materiais sem apoio (rádio, conferências e debates)",
+      "Assistir a filmes e séries de várias regiões sem legenda",
+      "Ouvir variedades difíceis (sul da França, Quebec rápido, argot e verlan)",
+      "Ouvir linguagem jurídica, acadêmica e literária lida em voz alta",
+      "Treinar a escuta de gírias e de humor local",
+      "Fazer 20 ditados de trechos de 60 a 80 palavras",
+      "Resumir áudios longos em 10 frases",
+      "Criar 60 cartões de áudio",
+      "Registrar as palavras novas",
+      "Fazer um teste de escuta do DALF C2",
+      "Registrar o percentual de compreensão"
+     ]
+    },
+    {
+     "name": "Ditado e Transcrição Intensiva",
+     "items": [
+      "Estudar o método de ditado em 4 passos (ouvir, escrever, conferir e analisar)",
+      "Fazer 5 ditados por semana de trechos de 20 a 60 palavras",
+      "Conferir com a transcrição e marcar os erros",
+      "Classificar os erros (som, vocabulário, gramática, homófonos e atenção)",
+      "Repetir os ditados dos trechos em que errou mais",
+      "Fazer ditado de números, nomes e siglas",
+      "Fazer ditado de trechos com liaisons e reduções",
+      "Criar cartões das palavras que não ouviu",
+      "Registrar o seu percentual de acerto por semana",
+      "Fazer um ditado final e comparar com o inicial",
+      "Compartilhar os erros com o tutor"
+     ]
+    },
+    {
+     "name": "Shadowing e Escuta Ativa",
+     "items": [
+      "Escolher 5 áudios de 1 a 2 minutos do seu nível",
+      "Fazer shadowing em 5 passes e gravar",
+      "Comparar a gravação com o original e anotar 3 pontos",
+      "Fazer shadowing de 10 minutos por dia durante 4 semanas",
+      "Fazer shadowing de um diálogo de série",
+      "Aumentar a velocidade de 0,8x a 1,2x gradualmente",
+      "Fazer shadowing com legenda e depois sem legenda",
+      "Usar o shadowing para fixar expressões e conectores",
+      "Registrar o seu progresso",
+      "Trocar de áudio semanalmente",
+      "Fazer um shadowing final e comparar com o inicial"
+     ]
+    },
+    {
+     "name": "Tomada de Notas e Resumo",
+     "items": [
+      "Estudar técnicas de notas (palavras-chave, mapas e abreviações)",
+      "Criar um conjunto de abreviações em francês",
+      "Tomar notas durante 5 áudios curtos",
+      "Tomar notas durante 5 áudios de 5 a 10 minutos",
+      "Tomar notas durante 3 conferências de 20 minutos",
+      "Reconstruir o conteúdo a partir das notas",
+      "Escrever um resumo de 80 a 150 palavras por áudio",
+      "Gravar um resumo oral de 2 minutos",
+      "Comparar o resumo com a transcrição",
+      "Pedir feedback de um tutor",
+      "Registrar o seu progresso"
+     ]
+    },
+    {
+     "name": "Fala Natural: Reduções, Queda do E Mudo e do Ne",
+     "items": [
+      "Estudar as reduções da fala espontânea (j'sais pas, chuis, t'as vu, y'a, p'têt)",
+      "Estudar a queda do 'ne' da negação (je sais pas, il y a pas)",
+      "Estudar a queda do 'e muet' e a perda de sílabas",
+      "Estudar a assimilação e a elisão da fala (tu as → t'as, il y a → y'a)",
+      "Estudar as contrações coloquiais (c'est-à-dire → c'est-à-dire, genre, ouais)",
+      "Ouvir 20 trechos com reduções e transcrever",
+      "Comparar a fala cuidada e a fala espontânea",
+      "Praticar a escuta de 5 programas de rádio",
+      "Criar 60 cartões de reduções",
+      "Registrar os padrões de cada variedade",
+      "Fazer um quiz de reduções"
+     ]
+    },
+    {
+     "name": "Liaisons, Enchaînements e Fronteiras de Palavras",
+     "items": [
+      "Estudar como as liaisons e os enchaînements apagam as fronteiras entre palavras",
+      "Treinar a segmentação de frases (les amis / lézami; un nami / un ami)",
+      "Ouvir 30 frases com liaisons e escrever com a segmentação correta",
+      "Treinar os pares ambíguos (l'amie/la mie, un hôtel/un autel, c'est assez/c'est ça sait)",
+      "Treinar a escuta de números e datas em ligação (neuf heures, dix ans)",
+      "Treinar a escuta de elisões (qu'il/qui, j'ai/jet, l'eau/lot)",
+      "Fazer ditados com ênfase em ligações",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Registrar os casos em que mais se confunde",
+      "Reforçar por 2 semanas"
+     ]
+    },
+    {
+     "name": "Escuta de Variedades: França, Quebec, Bélgica, Suíça e África",
+     "items": [
+      "Ouvir 5 horas de cada variedade principal",
+      "Anotar as diferenças de pronúncia, ritmo e vocabulário",
+      "Aprender 20 palavras que mudam por região (déjeuner/dîner/souper, char/voiture, septante/soixante-dix)",
+      "Assistir a 3 episódios de série de cada região",
+      "Ouvir 3 podcasts de cada região",
+      "Fazer ditados de cada variedade",
+      "Estudar o sotaque quebequense (africação, ditongação e vocabulário)",
+      "Estudar o ritmo e o vocabulário do francês africano e magrebino",
+      "Registrar a variedade em que tem mais dificuldade",
+      "Reforçar a variedade difícil por 4 semanas",
+      "Escolher a variedade de compreensão prioritária"
+     ]
+    },
+    {
+     "name": "Verlan, Argot e Fala Jovem",
+     "items": [
+      "Estudar o verlan (meuf, relou, ouf, chelou, tromé) e a origem",
+      "Estudar o argot e as gírias mais comuns (bouffer, bosser, kiffer, thune, mec, nana)",
+      "Estudar as abreviações (ado, resto, appart, apéro, sympa)",
+      "Ouvir 10 músicas de rap e de chanson e anotar as gírias",
+      "Assistir a 5 episódios de série juvenil",
+      "Estudar as palavras que viram de moda e as que já saíram",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Registrar quando não usar cada gíria",
+      "Usar 5 expressões em uma conversa de forma natural",
+      "Conversar com um nativo jovem sobre o tema"
+     ]
+    },
+    {
+     "name": "Notícias, Rádio e Mídia",
+     "items": [
+      "Ouvir 20 notícias de rádio de países diferentes",
+      "Assistir a 20 telejornais da France 24, TV5Monde e Radio-Canada",
+      "Resumir 10 notícias em 5 frases",
+      "Ouvir 5 entrevistas políticas e anotar os argumentos",
+      "Ouvir 5 programas de economia e anotar o vocabulário",
+      "Aprender o vocabulário de notícias (le scrutin, la grève, le sommet, les législatives)",
+      "Fazer ditado de manchetes",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar as fontes preferidas",
+      "Acompanhar as notícias por 4 semanas"
+     ]
+    },
+    {
+     "name": "Podcasts, YouTube e Conteúdo Autêntico",
+     "items": [
+      "Selecionar 10 podcasts de temas do seu interesse",
+      "Selecionar 10 canais de YouTube em francês de diferentes países",
+      "Ouvir 5 episódios de cada por semana",
+      "Usar a velocidade 1,0x e subir para 1,25x gradualmente",
+      "Anotar as expressões e as gírias novas",
+      "Fazer a escuta extensiva por 30 minutos por dia",
+      "Criar 50 cartões de frases ouvidas",
+      "Fazer um quiz de vocabulário",
+      "Registrar a quantidade de horas por semana",
+      "Pedir recomendações a nativos",
+      "Revisar a lista a cada 4 semanas"
+     ]
+    },
+    {
+     "name": "Séries, Filmes e Música",
+     "items": [
+      "Escolher 3 séries e 3 filmes do seu nível e interesse",
+      "Assistir com legenda em francês e depois sem legenda",
+      "Fazer sentence mining de 10 frases por episódio",
+      "Assistir a um episódio duas vezes (com e sem legenda)",
+      "Anotar as gírias e as expressões",
+      "Ouvir 20 músicas e ler as letras",
+      "Cantar 5 músicas em voz alta",
+      "Fazer um quiz de frases de filmes",
+      "Registrar as séries assistidas",
+      "Participar de um clube de filme em francês",
+      "Discutir um episódio com um tutor"
+     ]
+    },
+    {
+     "name": "Escuta para Provas: DELF, DALF, TCF e TEF",
+     "items": [
+      "Estudar o formato de compreensão oral do DELF e do DALF do seu nível no site oficial",
+      "Estudar o formato de escuta do TCF e do TEF (confirme no site oficial)",
+      "Fazer 3 provas de escuta cronometradas",
+      "Estudar as estratégias (ler as perguntas antes, antecipar e marcar palavras-chave)",
+      "Treinar a escuta com ruído e com número limitado de repetições",
+      "Treinar a escuta com leitura rápida das alternativas",
+      "Corrigir os simulados e classificar os erros",
+      "Fazer um simulado completo de escuta",
+      "Revisar os distratores mais comuns",
+      "Registrar o seu percentual de acerto",
+      "Consultar as datas e a inscrição no site oficial"
+     ]
+    },
+    {
+     "name": "Escuta Profissional: Reuniões, Apresentações e Ligações",
+     "items": [
+      "Assistir a 10 reuniões e apresentações corporativas em francês",
+      "Ouvir 5 ligações de atendimento e anotar as frases",
+      "Aprender 60 expressões de reunião (je prends note, on fait le point, revenons à)",
+      "Treinar a escuta de números, prazos e valores",
+      "Treinar a escuta de nomes e de siglas",
+      "Fazer um role-play de escuta de reunião com resumo",
+      "Escrever um compte rendu de 100 palavras a partir de um áudio",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar a escuta de variedades em contexto profissional",
+      "Registrar o vocabulário da sua área"
+     ]
+    },
+    {
+     "name": "Falsos Amigos e Armadilhas da Escuta para Brasileiros",
+     "items": [
+      "Listar as palavras que 'parecem' do português mas significam outra coisa",
+      "Treinar a escuta de falsos amigos em contexto (actuellement, rester, attendre, librairie)",
+      "Treinar a escuta de palavras parecidas com sons diferentes (dessus/dessous, vu/vous)",
+      "Treinar a escuta dos homófonos verbais (parlé, parler, parlez)",
+      "Treinar a escuta de pronomes (y, en, lui, leur) e de artigos",
+      "Treinar a escuta de números (soixante-dix, quatre-vingts, quatre-vingt-dix)",
+      "Ouvir 20 frases e escrever o significado real",
+      "Criar 60 cartões de armadilhas auditivas",
+      "Fazer um quiz",
+      "Registrar os 10 erros que mais comete",
+      "Reforçar por 2 semanas"
+     ]
+    },
+    {
+     "name": "Estratégias de Compreensão e Inferência",
+     "items": [
+      "Estudar as estratégias de antecipação (tema, contexto e palavras-chave)",
+      "Estudar a escuta de cima para baixo e de baixo para cima",
+      "Treinar a inferência do significado pelo contexto",
+      "Treinar a compreensão de partes sem entender todas as palavras",
+      "Treinar a compreensão de ironia e de sentido figurado",
+      "Treinar a identificação da ideia principal e dos detalhes",
+      "Treinar a identificação do tom e da intenção do falante",
+      "Fazer 20 exercícios de inferência",
+      "Registrar as suas estratégias favoritas",
+      "Pedir feedback de um tutor",
+      "Aplicar as estratégias em 5 áudios novos"
+     ]
+    },
+    {
+     "name": "Manutenção, Métricas e Checkpoint",
+     "items": [
+      "Fazer um teste de escuta e comparar com a linha de base",
+      "Calcular as horas totais de escuta",
+      "Calcular o percentual de compreensão em áudios novos",
+      "Revisar o caderno de 'o que não entendi'",
+      "Revisar os cartões de áudio do Anki",
+      "Escolher os 5 gargalos principais",
+      "Montar um plano de manutenção (30 minutos por dia)",
+      "Definir uma checagem trimestral",
+      "Registrar as conquistas na planilha",
+      "Fazer um simulado de escuta do DELF ou do DALF do seu nível",
+      "Planejar a integração com Speaking e Reading"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "FRENCH",
+   "name": "FR 09 · Módulo: Speaking (Conversação e Fala)",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de conversação e fala do francês, do A1 ao C2. Cobre o treino de fala por faixas de nível, role-plays, monólogos, descrição, narração, debate, apresentações, entrevistas, reuniões, conversa informal, estratégias de comunicação (parafrasear, ganhar tempo, pedir repetição, reparar erros), fluência e naturalidade (muletillas, conectores), correção de erros típicos do brasileiro (pronúncia, gênero, interferência), registros (tu e vous), o uso de tutores, intercâmbio de idiomas e comunidades (inclusive a Alliance Française), gravação e autoavaliação, e preparação para a prova oral do DELF, do DALF, do TCF e do TEF. O foco é falar muito, com correção e sem medo de errar.",
+    "",
+    "**Nível:** transversal (A1 a C2) · **Carga estimada:** 3 a 5 horas semanais de fala ativa · **Pré-requisitos:** nenhum, pode começar no A1.",
+    "",
+    "## 🎯 Por que estudar",
+    "- Falar é a habilidade que mais depende de prática ativa. Estudar gramática não basta.",
+    "- Para brasileiros, o francês falado exige coordenar pronúncia, ligação e gramática ao mesmo tempo. Só a prática torna isso automático.",
+    "- A fala é a habilidade mais valorizada no mercado e a que mais abre portas pessoais e profissionais.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Vendas, atendimento, ensino, turismo, luxo, hotelaria e liderança exigem fala fluente e clara.",
+    "- A prova oral do DELF, do DALF, do TCF e do TEF tem peso importante. Confirme o formato nos sites oficiais.",
+    "- Entrevistas, reuniões e negociações em francês são comuns em empresas com operação na França, no Canadá e na África francófona.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Manter conversas informais e profissionais com naturalidade.",
+    "- Narrar, descrever, argumentar e fazer apresentações.",
+    "- Usar estratégias para contornar lacunas de vocabulário.",
+    "- Ajustar o registro (tu e vous) e o vocabulário ao interlocutor.",
+    "- Falar com pronúncia clara, com liaisons e com ritmo corretos.",
+    "- Atingir a pontuação-alvo na prova oral do DELF, do DALF, do TCF ou do TEF.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Tutores e prática**",
+    "- Plataformas de aulas particulares (iTalki, Preply, Cambly) e de troca de idiomas (Tandem, HelloTalk).",
+    "- Alliance Française e outros centros culturais (cursos, eventos e clubes de conversação).",
+    "- Meetups e grupos de conversação (consulte comunidades locais e online).",
+    "",
+    "**Materiais**",
+    "- *Alter Ego+*, *Édito* e *Cosmopolite* para atividades de fala por nível.",
+    "- *Grammaire progressive du français* para dúvidas.",
+    "- *Expression orale* (CLE International) e livros de conversação por nível.",
+    "- France Éducation international: modelos de prova oral do DELF e do DALF.",
+    "",
+    "**Ferramentas gratuitas**",
+    "- Anki para frases-modelo e Forvo para pronúncia.",
+    "- Gravador do celular, Audacity e transcrição automática para autoavaliação.",
+    "- Easy French e InnerFrench para modelos de fala.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Fale desde o primeiro dia. A fluência vem do volume de produção, não só de estudo.",
+    "- Aceite errar: corrija depois, não durante a fala.",
+    "- Grave-se e escute com critério. Peça correção de um nativo.",
+    "- Evite misturar português e francês por conforto. Em caso de lacuna, parafraseie em francês.",
+    "- Aprenda 'blocos' prontos (chunks) em vez de palavras soltas."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Rotina de Fala",
+     "items": [
+      "Fazer uma conversa de 10 minutos com um tutor para avaliar o nível de fala",
+      "Gravar 2 minutos de fala livre como linha de base",
+      "Definir o nível atual de fala (A1 a C2) e a meta de 6 meses",
+      "Definir a meta de volume (3 a 5 horas semanais de fala ativa)",
+      "Escolher um tutor, um parceiro de intercâmbio e um grupo de conversação",
+      "Agendar as sessões fixas da semana",
+      "Criar a planilha de horas de fala",
+      "Criar um caderno 'Phrases utilisées et phrases manquantes'",
+      "Criar o baralho de chunks no Anki",
+      "Definir um objetivo de conversa por semana",
+      "Registrar as suas inseguranças na fala e como vai trabalhá-las"
+     ]
+    },
+    {
+     "name": "Mentalidade, Ansiedade e Cultura do Erro",
+     "items": [
+      "Estudar o filtro afetivo e o efeito da ansiedade na fala",
+      "Definir a regra 'comunicar primeiro, corrigir depois'",
+      "Estudar a diferença entre erro de produção e erro de competência",
+      "Listar as 5 situações em que mais trava e planejar o enfrentamento",
+      "Praticar a exposição gradual (sozinho, tutor e grupo)",
+      "Fazer uma conversa curta por dia com um parceiro",
+      "Registrar as vitórias semanais",
+      "Aprender 20 frases para pedir ajuda, repetição e esclarecimento (Pouvez-vous répéter ?)",
+      "Praticar frases para lidar com lacunas (Comment dit-on… ?, c'est-à-dire…)",
+      "Pedir feedback positivo e negativo ao tutor",
+      "Revisar a mentalidade a cada 4 semanas"
+     ]
+    },
+    {
+     "name": "Fala A1: Apresentações, Rotina e Pedidos Básicos",
+     "items": [
+      "Apresentar-se em 1 minuto (nome, origem, profissão e idade)",
+      "Falar sobre a família em 8 frases",
+      "Descrever a rotina diária em 8 frases",
+      "Fazer e responder a 20 perguntas básicas",
+      "Fazer um role-play de cumprimentos",
+      "Fazer um role-play de pedido no restaurante",
+      "Fazer um role-play de compra simples",
+      "Falar números, horas, datas e preços em voz alta",
+      "Fazer 3 conversas de 15 minutos com um tutor",
+      "Fazer shadowing de 10 frases curtas por dia",
+      "Fazer a simulação da prova oral do DELF A1"
+     ]
+    },
+    {
+     "name": "Fala A2: Passado, Planos e Situações Práticas",
+     "items": [
+      "Contar o que fez no fim de semana por 2 minutos",
+      "Contar uma viagem recente por 2 minutos",
+      "Falar sobre planos futuros por 2 minutos",
+      "Fazer um role-play de hotel, transporte e direções",
+      "Fazer um role-play de consulta médica simples",
+      "Fazer um role-play de convite e resposta",
+      "Fazer 5 conversas de 20 minutos com um tutor",
+      "Descrever uma foto por 1 minuto",
+      "Aprender 30 muletillas e conectores básicos (alors, bon, ben, en fait)",
+      "Gravar e analisar uma conversa",
+      "Fazer a simulação da prova oral do DELF A2"
+     ]
+    },
+    {
+     "name": "Fala B1: Experiências, Opiniões e Hipóteses",
+     "items": [
+      "Contar uma experiência pessoal por 3 minutos",
+      "Dar uma opinião e justificá-la em 2 minutos",
+      "Falar sobre hipóteses (si j'avais…) por 2 minutos",
+      "Fazer um role-play de situação de trabalho",
+      "Fazer um role-play de reclamação",
+      "Fazer 8 conversas de 30 minutos com um tutor",
+      "Descrever uma foto por 1 minuto e discutir por mais 2",
+      "Praticar o subjonctif em fala espontânea",
+      "Aprender 40 expressões de opinião e de reação",
+      "Gravar e analisar 3 conversas",
+      "Fazer a simulação da prova oral do DELF B1"
+     ]
+    },
+    {
+     "name": "Fala B2: Debates, Argumentação e Entrevistas",
+     "items": [
+      "Preparar 5 temas de debate e posições",
+      "Debater 5 temas por 10 minutos com um tutor",
+      "Fazer um monólogo de 4 minutos com argumentos",
+      "Fazer uma entrevista de emprego simulada em francês",
+      "Fazer um role-play de negociação",
+      "Fazer 10 conversas de 40 minutos com um tutor",
+      "Aprender 50 fórmulas de argumentação e de concessão",
+      "Praticar a reformulação e a autocorreção",
+      "Gravar e analisar 3 debates",
+      "Pedir feedback sobre o registro e o léxico",
+      "Fazer a simulação da prova oral do DELF B2"
+     ]
+    },
+    {
+     "name": "Fala C1: Apresentações, Reuniões e Fala Espontânea",
+     "items": [
+      "Fazer 3 apresentações de 5 a 10 minutos",
+      "Participar de 5 reuniões simuladas com negociação",
+      "Improvisar 5 minutos sobre temas sorteados",
+      "Fazer 2 entrevistas de emprego avançadas",
+      "Fazer 10 conversas de 40 a 60 minutos com um tutor",
+      "Treinar o humor, a ironia e a ênfase",
+      "Treinar a hierarquia de registros (tu e vous)",
+      "Aprender 60 expressões de apresentação e de transição",
+      "Gravar e analisar 3 apresentações",
+      "Pedir feedback de um nativo culto",
+      "Fazer a simulação da prova oral do DALF C1"
+     ]
+    },
+    {
+     "name": "Fala C2: Maestria, Precisão e Estilo Oral",
+     "items": [
+      "Fazer 5 exposições de 10 minutos sobre temas complexos",
+      "Improvisar 10 minutos sobre temas abstratos",
+      "Participar de 3 debates formais",
+      "Fazer uma conferência de 15 minutos gravada",
+      "Fazer 10 conversas de 60 minutos com nativos cultos",
+      "Treinar a precisão lexical e o matiz",
+      "Treinar a autocorreção e a reformulação elegante",
+      "Treinar o humor e a ironia em contexto",
+      "Gravar e analisar 3 exposições",
+      "Pedir feedback de dois nativos cultos",
+      "Fazer a simulação da prova oral do DALF C2"
+     ]
+    },
+    {
+     "name": "Role-plays: Situações do Dia a Dia",
+     "items": [
+      "Montar 20 cenários (restaurante, hotel, banco, aeroporto, médico, loja e polícia)",
+      "Fazer cada role-play 2 vezes (papel de cliente e de atendente)",
+      "Gravar 5 role-plays e analisar",
+      "Aprender 100 frases-modelo de situações práticas",
+      "Praticar com um tutor 5 role-plays difíceis",
+      "Praticar role-plays com problemas e imprevistos",
+      "Criar 60 cartões de frases-modelo",
+      "Fazer um quiz",
+      "Registrar as frases que mais usou",
+      "Reforçar os cenários em que travou",
+      "Fazer um role-play final improvisado"
+     ]
+    },
+    {
+     "name": "Monólogo, Descrição e Narração",
+     "items": [
+      "Estudar a estrutura de descrição (visão geral, detalhes e impressão)",
+      "Estudar a estrutura de narração (cenário, fatos, clímax e fim)",
+      "Descrever 10 fotos por 1 a 2 minutos",
+      "Narrar 10 histórias por 2 a 3 minutos",
+      "Falar sobre 10 temas por 2 minutos sem preparação",
+      "Gravar e analisar 5 monólogos",
+      "Aprender 40 conectores de narração e de descrição",
+      "Praticar os tempos do passado em fala (passé composé e imparfait)",
+      "Pedir feedback",
+      "Criar 40 cartões",
+      "Registrar o tempo de fala sem pausa"
+     ]
+    },
+    {
+     "name": "Conversa Informal, Humor e Vida Social",
+     "items": [
+      "Aprender 60 expressões de conversa informal (Ça va ?, Quoi de neuf ?)",
+      "Aprender 40 expressões de reação (c'est pas vrai !, carrément, trop bien)",
+      "Aprender 30 gírias comuns da sua variedade-alvo",
+      "Praticar o small talk (clima, fim de semana e esportes)",
+      "Praticar convites, recusas e desculpas",
+      "Contar 3 anedotas e piadas",
+      "Participar de 3 encontros de conversação",
+      "Gravar 2 conversas informais e analisar",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar as expressões que usou"
+     ]
+    },
+    {
+     "name": "Fala Profissional: Reuniões, Apresentações e Negociações",
+     "items": [
+      "Aprender 80 expressões de reunião e de apresentação",
+      "Preparar uma apresentação de 5 minutos sobre o seu trabalho",
+      "Participar de 3 reuniões simuladas",
+      "Fazer uma negociação simulada de preço e de prazos",
+      "Fazer 3 simulações de entrevista de emprego",
+      "Fazer 3 ligações profissionais simuladas",
+      "Treinar a fala de números, prazos e valores",
+      "Gravar e analisar as simulações",
+      "Criar 60 cartões",
+      "Pedir feedback de um profissional francófono",
+      "Escrever um resumo pós-reunião em francês"
+     ]
+    },
+    {
+     "name": "Debate, Argumentação e Persuasão Oral",
+     "items": [
+      "Estudar a estrutura de argumentação oral",
+      "Aprender 50 fórmulas de concordância, discordância e concessão",
+      "Preparar 10 posições sobre temas atuais",
+      "Debater 5 temas por 15 minutos",
+      "Praticar a refutação educada",
+      "Praticar a ênfase e a pausa",
+      "Gravar e analisar 3 debates",
+      "Ouvir 2 debates de nativos e anotar as técnicas",
+      "Pedir feedback",
+      "Criar 40 cartões",
+      "Registrar os pontos fortes e fracos"
+     ]
+    },
+    {
+     "name": "Estratégias de Comunicação: Parafrasear, Ganhar Tempo e Reparar",
+     "items": [
+      "Aprender 30 fórmulas para ganhar tempo (alors, bon, voyons, comment dire)",
+      "Aprender 30 fórmulas para pedir repetição e esclarecimento",
+      "Aprender 20 fórmulas para parafrasear (c'est-à-dire, autrement dit, en gros)",
+      "Aprender 20 fórmulas para corrigir-se (pardon, je voulais dire)",
+      "Praticar a descrição de palavras que não sabe",
+      "Praticar o uso de gestos e de exemplos",
+      "Fazer um jogo de 'descreva sem dizer a palavra'",
+      "Fazer um role-play com lacunas de vocabulário",
+      "Criar 40 cartões",
+      "Registrar as estratégias que mais usou",
+      "Aplicar as estratégias em 3 conversas"
+     ]
+    },
+    {
+     "name": "Fluência, Naturalidade e Muletillas",
+     "items": [
+      "Estudar a diferença entre fluência e correção",
+      "Aprender 50 muletillas e conectores naturais (du coup, en fait, bref, quoi, tu vois)",
+      "Praticar a velocidade com virelangues e leitura em voz alta",
+      "Praticar a fala sem pausa por 2 minutos",
+      "Praticar a fala com timer e ritmo",
+      "Fazer shadowing de 15 minutos por dia",
+      "Gravar e analisar a velocidade e as pausas",
+      "Reduzir as pausas longas e os 'hum' em português",
+      "Criar 40 cartões",
+      "Registrar o tempo de fala contínua",
+      "Pedir feedback"
+     ]
+    },
+    {
+     "name": "Pronúncia na Fala: Liaisons, Nasais e E Mudo",
+     "items": [
+      "Aplicar os sons do módulo de Pronúncia na fala espontânea",
+      "Treinar o 'u', 'eu', o 'r' e as nasais em frases e em conversas",
+      "Treinar as liaisons obrigatórias e evitar as proibidas na fala",
+      "Treinar a queda do 'e muet' e do 'ne' na fala informal",
+      "Corrigir o 'portuñol' e as interferências na fala (muito, mas, ainda)",
+      "Gravar 5 conversas e anotar 5 erros por conversa",
+      "Criar exercícios de correção",
+      "Pedir correção em tempo real ao tutor",
+      "Reler as correções após 2 semanas",
+      "Criar 60 cartões de erros",
+      "Registrar a evolução"
+     ]
+    },
+    {
+     "name": "Registro, Cortesia e Variedades na Fala",
+     "items": [
+      "Estudar o uso de 'tu' e 'vous' em cada contexto e país",
+      "Estudar fórmulas de cortesia em francês (excusez-moi, auriez-vous la gentillesse de)",
+      "Estudar as diferenças de formalidade em cada cultura (França e Quebec)",
+      "Estudar as diferenças lexicais regionais na fala",
+      "Escolher a variedade de produção",
+      "Praticar a fala formal e a informal sobre o mesmo tema",
+      "Fazer um role-play com um interlocutor formal",
+      "Fazer um role-play com um amigo",
+      "Criar 40 cartões",
+      "Registrar as diferenças",
+      "Pedir feedback de nativos de países diferentes"
+     ]
+    },
+    {
+     "name": "Tutores, Intercâmbio e Comunidades",
+     "items": [
+      "Escolher um tutor profissional e agendar sessões semanais",
+      "Escolher 2 parceiros de intercâmbio (português por francês)",
+      "Participar de um grupo de conversação online ou da Alliance Française",
+      "Participar de um evento presencial ou de um meetup",
+      "Preparar um roteiro para cada sessão (temas, perguntas e vocabulário)",
+      "Gravar as sessões com permissão",
+      "Revisar as sessões e anotar as correções",
+      "Pedir ao tutor um foco por semana",
+      "Registrar as horas de fala por semana",
+      "Avaliar a cada 4 semanas se o tutor atende",
+      "Trocar de parceiro quando necessário"
+     ]
+    },
+    {
+     "name": "Gravação, Autoavaliação e Feedback",
+     "items": [
+      "Gravar um áudio de 3 minutos por semana",
+      "Transcrever 1 minuto da gravação e marcar os erros",
+      "Avaliar a gravação com uma grade (pronúncia, fluência, gramática, léxico e coesão)",
+      "Comparar as gravações a cada 4 semanas",
+      "Enviar 2 gravações por mês para um tutor corrigir",
+      "Usar ferramentas de transcrição automática para detectar erros",
+      "Criar cartões das correções",
+      "Registrar a evolução na planilha",
+      "Revisar os 10 erros mais frequentes a cada mês",
+      "Compartilhar a grade com o tutor",
+      "Definir as metas do mês seguinte"
+     ]
+    },
+    {
+     "name": "Preparação para a Prova Oral: DELF, DALF, TCF e TEF",
+     "items": [
+      "Estudar o formato da prova oral do seu nível no site oficial",
+      "Estudar os critérios de avaliação (adequação, fluência, correção, léxico e coerência)",
+      "Fazer 3 simulações de prova oral com tutor",
+      "Treinar as tarefas (entretien dirigé, monólogo, exercício de interação e exposé)",
+      "Treinar o gerenciamento de tempo",
+      "Treinar o uso de conectores e de léxico variado",
+      "Gravar e analisar 3 simulações",
+      "Corrigir os pontos fracos",
+      "Fazer um simulado completo",
+      "Registrar o seu desempenho",
+      "Consultar as datas e a inscrição no site oficial"
+     ]
+    },
+    {
+     "name": "Checkpoint, Métricas e Manutenção",
+     "items": [
+      "Fazer uma conversa de 20 a 30 minutos com um tutor e comparar com a linha de base",
+      "Gravar 3 minutos de fala livre e comparar com a gravação inicial",
+      "Calcular as horas totais de fala",
+      "Preencher a grade de autoavaliação por habilidade",
+      "Escolher os 5 gargalos principais",
+      "Montar um plano de manutenção (2 sessões por semana)",
+      "Definir uma checagem trimestral",
+      "Registrar as conquistas",
+      "Revisar os cartões de chunks do Anki",
+      "Planejar a integração com Reading, Writing e Vocabulário",
+      "Compartilhar o plano com o tutor"
+     ]
+    }
+   ]
+  }
+ ]
+}

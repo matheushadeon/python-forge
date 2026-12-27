@@ -1,0 +1,1254 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "FRENCH",
+   "name": "FR 04 · B2 Intermediário Superior",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão leva você de B1 a B2 em francês, o nível de usuário independente avançado: entender as ideias principais de textos complexos, interagir com espontaneidade com nativos e produzir textos claros e detalhados. O foco é consolidar o subjonctif (présent e passé) em todos os contextos, o conditionnel passé e as hipóteses, a concordância dos tempos, a concordância do particípio passado, os pronomes e a ordem dos clíticos, os conectores e a coesão, a argumentação, as colocações e expressões idiomáticas, os registros (formal, neutro e familiar), a escuta de fala natural em várias variedades (França, Canadá, Bélgica, Suíça e África) e a escrita de textos de 180 a 250 palavras. Inclui as armadilhas persistentes do falante de português (falsos amigos, pronomes y e en, gênero, preposições) e um checkpoint com simulado de DELF B2.",
+    "",
+    "**Nível:** B2 (Intermediário Superior) · **Carga estimada:** use as faixas gerais do CEFR como referência (cerca de 500 a 600 horas guiadas acumuladas, valor aproximado) · **Pré-requisitos:** Cartão FR 03 (B1) concluído.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O B2 é o nível mais pedido por universidades francófonas, por empresas e por processos de imigração e de bolsa (confirme o nível exigido em cada caso).",
+    "- É onde o falante deixa de 'se virar' e passa a discutir, negociar e argumentar com naturalidade.",
+    "- Para brasileiros, é também o ponto em que erros fossilizados de gênero, de pronomes e de pronúncia se consolidam se não forem corrigidos agora.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- B2 é o patamar comum em vagas que pedem francês 'fluente' ou 'avançado' em organizações internacionais, luxo, turismo, aviação, comércio exterior, ensino e atendimento.",
+    "- O DELF B2 (vitalício), o TCF e o TEF são aceitos em admissões e em processos migratórios. Confirme requisitos, validade e formato nos sites oficiais.",
+    "- Quem chega ao B2 consegue trabalhar em equipes francófonas com autonomia.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Participar de reuniões e debates, defendendo pontos de vista com argumentos e contra-argumentos.",
+    "- Usar o subjonctif, o conditionnel e os tempos compostos com segurança em fala e escrita.",
+    "- Escrever e-mails formais, relatórios, artigos de opinião e cartas de reclamação de 180 a 250 palavras.",
+    "- Entender notícias, documentários, podcasts e séries com apoio mínimo.",
+    "- Variar o registro (formal, neutro e familiar) conforme a situação.",
+    "- Alcançar a pontuação-alvo em um simulado do DELF B2.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências oficiais**",
+    "- France Éducation international: modelos de prova do DELF B2 (consulte o site oficial).",
+    "- Académie française (dictionnaire e 'Dire, ne pas dire'), CNRTL, Le Robert, Larousse e Wiktionnaire.",
+    "- Portail de la langue française e Banque de dépannage linguistique (Office québécois de la langue française).",
+    "",
+    "**Gramática e livros-texto**",
+    "- *Alter Ego+ 4* (Hachette), *Édito B2* (Didier) ou *Cosmopolite 4*.",
+    "- *Grammaire progressive du français, niveau avancé* (CLE International) e *Bescherelle: la grammaire pour tous*.",
+    "- *Vocabulaire progressif du français, niveau avancé*.",
+    "",
+    "**Recursos gratuitos**",
+    "- RFI, France 24, TV5Monde, Arte, France Culture (podcasts), Le Monde, Le Figaro, Libération, Courrier International e Radio-Canada.",
+    "- InnerFrench, Français Authentique e Lumni.",
+    "- Podcasts e séries em francês (consulte as plataformas disponíveis).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- O platô do B2 é real. Quem só consome input não evolui na produção. Escreva e fale toda semana, com correção.",
+    "- Cuidado com o acordo do particípio passado (com avoir e COD antes do verbo e com os pronominais) e com os pronomes y e en.",
+    "- Mantenha um caderno de colocações (prendre une décision, avoir lieu, tenir compte de) em vez de palavras soltas.",
+    "- Ouça sotaques variados. Quem só treina uma variedade tem dificuldade fora dela.",
+    "- Peça feedback de um tutor nativo pelo menos 2 vezes por mês."
+   ],
+   "checklists": [
+    {
+     "name": "Ponte B1 → B2: Diagnóstico e Plano",
+     "items": [
+      "Fazer um teste de nível de francês e registrar o resultado",
+      "Revisar o subjonctif présent com 60 exercícios e anotar os erros",
+      "Revisar o vocabulário do B1 com 250 cartões do Anki",
+      "Identificar as 5 maiores dificuldades do B1",
+      "Definir a meta do B2, a data e o exame-alvo (DELF B2, TCF ou TEF)",
+      "Escolher o livro-texto principal do B2",
+      "Montar a rotina semanal com blocos de escuta, leitura, escrita e fala",
+      "Gravar um áudio de 3 minutos de opinião livre como linha de base",
+      "Escrever um texto de 180 palavras como linha de base",
+      "Atualizar a planilha de progresso",
+      "Escolher um tutor nativo para correções quinzenais"
+     ]
+    },
+    {
+     "name": "Subjonctif Consolidado: Présent e Passé",
+     "items": [
+      "Revisar a formação do subjonctif présent, incluindo irregulares",
+      "Estudar o subjonctif passé (que j'aie mangé, qu'il soit parti)",
+      "Estudar o uso do subjonctif passé (je suis content que tu sois venu)",
+      "Estudar a correlação de tempos (présent para simultâneo e futuro, passé para anterior)",
+      "Estudar o subjonctif com verbos de juízo (il est incroyable que)",
+      "Escrever 25 frases com contraste entre indicatif e subjonctif",
+      "Corrigir 15 erros típicos (je ne crois pas qu'il vient)",
+      "Fazer 80 exercícios e conferir",
+      "Criar 40 cartões de frases-modelo",
+      "Ouvir 3 áudios e identificar os usos do subjonctif",
+      "Falar 3 minutos usando 10 estruturas de subjonctif"
+     ]
+    },
+    {
+     "name": "Subjonctif: Conjunções, Relativas e Infinitivo",
+     "items": [
+      "Revisar as conjunções com subjonctif (pour que, afin que, bien que, quoique, jusqu'à ce que, à moins que)",
+      "Estudar 'sans que', 'avant que', 'à condition que' e 'pourvu que'",
+      "Estudar o subjonctif nas relativas (je cherche un livre qui soit utile)",
+      "Estudar o subjonctif depois de superlativos (le seul qui, le premier qui)",
+      "Estudar a escolha entre infinitivo e subjonctif com o mesmo sujeito",
+      "Estudar a escolha entre 'après que' + indicatif e 'avant que' + subjonctif",
+      "Escrever 25 frases com conjunções",
+      "Fazer 80 exercícios",
+      "Criar 40 cartões",
+      "Reescrever um texto próprio com conjunções mais variadas",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Conditionnel Passé, Hipóteses e Concordância dos Tempos",
+     "items": [
+      "Revisar as 3 estruturas com 'si' (présent/futur, imparfait/conditionnel, plus-que-parfait/conditionnel passé)",
+      "Estudar o conditionnel passé (j'aurais voulu, il serait venu)",
+      "Estudar o conditionnel para informação não confirmada e para arrependimento",
+      "Estudar condicionais alternativas (au cas où, à supposer que, même si, sinon)",
+      "Estudar a concordância dos tempos no discurso indireto",
+      "Estudar 'au cas où' + conditionnel e 'si' nunca + conditionnel",
+      "Escrever 25 frases hipotéticas sobre a sua vida",
+      "Falar 3 minutos sobre 'Si j'avais su…'",
+      "Fazer 60 exercícios",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos (si j'aurais su)"
+     ]
+    },
+    {
+     "name": "Concordância do Particípio Passado",
+     "items": [
+      "Revisar a concordância com être (sujeito) e com avoir (COD antes do verbo)",
+      "Estudar o particípio dos verbos pronominais (elles se sont lavées / elles se sont lavé les mains)",
+      "Estudar o particípio com 'en' e com 'le' neutro",
+      "Estudar o particípio de verbos seguidos de infinitivo (les chansons que j'ai entendu chanter)",
+      "Estudar o particípio de 'coûté', 'pesé', 'vécu' (sentido figurado e próprio)",
+      "Estudar a concordância com 'on' e com 'nous' de modéstia",
+      "Fazer 80 exercícios de concordância",
+      "Corrigir 15 frases com erros",
+      "Criar 40 cartões",
+      "Escrever 20 frases com particípio concordado",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Pronomes, Clíticos e Ordem das Palavras",
+     "items": [
+      "Revisar os pronomes COD e COI e a colocação",
+      "Estudar a ordem de dois pronomes (me le, le lui, lui en, y en)",
+      "Estudar a colocação com impératif afirmativo e negativo",
+      "Estudar a colocação com infinitivo, com modais e com 'faire' + infinitivo",
+      "Estudar o pronome 'en' com quantidade e com 'de + coisa'",
+      "Estudar o pronome 'y' com 'à + coisa' e lugar",
+      "Praticar 30 frases substituindo complementos",
+      "Fazer 60 exercícios",
+      "Criar 30 cartões",
+      "Ouvir 3 áudios e identificar os pronomes",
+      "Corrigir os erros típicos de brasileiros (je lui ai vu)"
+     ]
+    },
+    {
+     "name": "Preposições, Regências e Verbos com Preposição",
+     "items": [
+      "Estudar os verbos com 'à' (penser à, s'intéresser à, répondre à)",
+      "Estudar os verbos com 'de' (parler de, se souvenir de, avoir besoin de)",
+      "Estudar os verbos que mudam de sentido com a preposição (penser à/de, jouer à/de)",
+      "Estudar as preposições compostas (grâce à, à cause de, au sujet de, en ce qui concerne)",
+      "Estudar a preposição antes de infinitivo (commencer à, finir de, essayer de, hésiter à)",
+      "Estudar 'depuis', 'pendant', 'il y a', 'dans' e 'en' com tempo",
+      "Escrever 30 frases com regências",
+      "Fazer 80 exercícios",
+      "Criar 50 cartões",
+      "Corrigir os erros típicos do português (rêver de, penser que)",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Conectores, Coesão e Estrutura de Texto",
+     "items": [
+      "Listar 60 conectores por função (adição, oposição, causa, consequência, ordem e conclusão)",
+      "Estudar o registro de cada conector (formal e coloquial)",
+      "Estudar a estrutura de parágrafo (ideia, desenvolvimento e exemplo)",
+      "Estudar a progressão temática e a referência (ceci, ce qui précède, cela dit)",
+      "Reescrever 5 textos curtos com melhor coesão",
+      "Analisar 3 artigos de opinião e anotar a estrutura",
+      "Escrever 3 parágrafos com 8 conectores variados cada",
+      "Fazer 60 exercícios",
+      "Criar 40 cartões",
+      "Receber feedback sobre a coesão",
+      "Corrigir a repetição de 'mais', 'et' e 'donc'"
+     ]
+    },
+    {
+     "name": "Colocações, Expressões Idiomáticas e Frases Feitas",
+     "items": [
+      "Aprender 60 colocações verbo + substantivo (prendre une décision, avoir lieu, tenir compte de)",
+      "Aprender 40 colocações adjetivo + substantivo (une forte pluie, un fort risque)",
+      "Aprender 40 expressões idiomáticas (tomber dans les pommes, mettre les pieds dans le plat)",
+      "Aprender 30 provérbios e frases feitas",
+      "Aprender 30 locuções verbais (faire semblant, se rendre compte, avoir beau)",
+      "Pesquisar equivalentes em português e anotar as diferenças",
+      "Usar 10 expressões novas em um texto",
+      "Usar 10 expressões novas em uma conversa",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Montar um caderno de colocações por tema"
+     ]
+    },
+    {
+     "name": "Vocabulário: Trabalho, Economia e Negócios",
+     "items": [
+      "Aprender 60 palavras de economia e finanças",
+      "Aprender 50 palavras de negócios, marketing e vendas",
+      "Aprender 40 palavras de recursos humanos e carreira",
+      "Aprender 30 expressões para reuniões e negociações",
+      "Ler 5 notícias de economia (Les Echos, Le Monde e Le Figaro) e resumir",
+      "Ouvir 3 podcasts de negócios e anotar o vocabulário",
+      "Escrever um relatório curto de 180 palavras",
+      "Fazer um role-play de negociação",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Montar um glossário de 150 palavras"
+     ]
+    },
+    {
+     "name": "Vocabulário: Sociedade, Política e Mídia",
+     "items": [
+      "Aprender 50 palavras de política e instituições francófonas",
+      "Aprender 50 palavras de sociedade e direitos",
+      "Aprender 40 palavras de mídia e comunicação",
+      "Ler 5 editoriais e anotar a estrutura argumentativa",
+      "Ouvir 3 debates e anotar os argumentos",
+      "Escrever um artigo de opinião de 200 palavras",
+      "Fazer um debate de 10 minutos com um tutor",
+      "Comparar o sistema político de 2 países francófonos",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Montar um glossário de 140 palavras"
+     ]
+    },
+    {
+     "name": "Vocabulário: Ciência, Tecnologia e Meio Ambiente",
+     "items": [
+      "Aprender 50 palavras de ciência e pesquisa",
+      "Aprender 50 palavras de tecnologia e inteligência artificial",
+      "Aprender 40 palavras de meio ambiente e energia",
+      "Ler 5 artigos de divulgação científica",
+      "Ouvir 3 podcasts de ciência e tecnologia",
+      "Escrever um texto de opinião de 200 palavras sobre tecnologia",
+      "Explicar um conceito técnico em 3 minutos",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Montar um glossário de 140 palavras",
+      "Comparar os termos usados na França e no Canadá"
+     ]
+    },
+    {
+     "name": "Vocabulário: Cultura, Arte, Literatura e Cinema",
+     "items": [
+      "Aprender 50 palavras de arte e literatura",
+      "Aprender 40 palavras de cinema e teatro",
+      "Aprender 40 palavras de música",
+      "Ler 2 contos de autores francófonos (Maupassant, Camus ou similares)",
+      "Assistir a 2 filmes em francês com legenda em francês",
+      "Escrever uma crítica de 200 palavras",
+      "Falar 3 minutos sobre um autor ou diretor",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Montar um glossário de 120 palavras",
+      "Anotar as referências culturais novas"
+     ]
+    },
+    {
+     "name": "Registros: Formal, Neutro e Familiar",
+     "items": [
+      "Estudar as diferenças de registro em vocabulário e gramática",
+      "Estudar as fórmulas formais de e-mail (Madame, Monsieur, Je vous prie d'agréer…)",
+      "Estudar as fórmulas informais (Salut, Bises, À plus)",
+      "Estudar o uso de tu e vous em contextos profissionais",
+      "Reescrever 5 textos informais em registro formal",
+      "Reescrever 5 textos formais em registro informal",
+      "Ouvir 3 situações e classificar o registro",
+      "Aprender 30 gírias e expressões familiares com cuidado (boulot, bouffe, mec)",
+      "Fazer 40 exercícios",
+      "Criar 40 cartões",
+      "Fazer um role-play formal e outro informal"
+     ]
+    },
+    {
+     "name": "Argumentação, Debate e Persuasão",
+     "items": [
+      "Aprender 40 expressões para argumentar (force est de constater que, d'une part)",
+      "Aprender 30 expressões para concordar, discordar parcialmente e ressalvar",
+      "Aprender a estrutura de argumento (tese, razão, exemplo, contra-argumento e conclusão)",
+      "Preparar 5 posições sobre temas atuais com prós e contras",
+      "Debater 5 temas por 10 minutos com um tutor",
+      "Gravar uma resposta de 3 minutos defendendo uma tese",
+      "Escrever um texto argumentativo de 220 palavras",
+      "Ouvir 2 debates e anotar as técnicas retóricas",
+      "Pedir feedback sobre a estrutura e a clareza",
+      "Reescrever o texto aplicando as correções",
+      "Criar 40 cartões de fórmulas argumentativas"
+     ]
+    },
+    {
+     "name": "Discurso Indireto Avançado e Reportar Informação",
+     "items": [
+      "Revisar o discurso indireto no presente e no passado",
+      "Estudar a concordância dos tempos em frases complexas",
+      "Estudar os verbos de relato (affirmer, soutenir, avertir, reconnaître, nier, prétendre)",
+      "Estudar a reformulação de perguntas e ordens no discurso indireto",
+      "Estudar os marcadores de fonte (selon, d'après, il paraît que)",
+      "Transformar 25 frases do discurso direto para o indireto",
+      "Resumir um áudio de 3 minutos no discurso indireto",
+      "Escrever um parágrafo de ata de reunião",
+      "Fazer 60 exercícios",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Listening B2",
+     "items": [
+      "Ouvir 30 áudios de nível B2 (livros-texto e TV5Monde)",
+      "Ouvir 15 episódios de podcasts (InnerFrench e France Culture)",
+      "Assistir a 10 notícias da France 24, TV5Monde ou Radio-Canada e resumir",
+      "Assistir a 10 episódios de uma série com legenda em francês",
+      "Fazer 20 ditados de trechos de 25 a 30 palavras",
+      "Fazer shadowing de 15 minutos por dia durante 3 semanas",
+      "Treinar a escuta de sotaques (França, Quebec, Bélgica, Suíça e Senegal)",
+      "Treinar a escuta de velocidade natural e de reduções",
+      "Resumir cada áudio em 5 frases",
+      "Fazer um teste de escuta do DELF B2",
+      "Registrar o percentual de compreensão"
+     ]
+    },
+    {
+     "name": "Reading B2",
+     "items": [
+      "Ler 30 textos de nível B2",
+      "Ler um livro graduado ou autêntico de nível B2 (um romance curto)",
+      "Ler 20 artigos de Le Monde, RFI e Radio-Canada e resumir em 4 frases",
+      "Ler 5 editoriais e identificar tese e argumentos",
+      "Ler 5 relatórios, contratos ou documentos de trabalho",
+      "Treinar skimming e scanning com limite de tempo",
+      "Treinar a inferência de vocabulário pelo contexto",
+      "Ler em voz alta 10 minutos por dia durante 2 semanas",
+      "Criar 10 cartões por texto no Anki",
+      "Fazer um teste de leitura do DELF B2",
+      "Registrar semanalmente o que leu"
+     ]
+    },
+    {
+     "name": "Writing B2: E-mails, Relatórios e Artigos de Opinião",
+     "items": [
+      "Escrever 4 e-mails formais de 150 a 180 palavras",
+      "Escrever 2 cartas de reclamação ou de solicitação (lettre formelle)",
+      "Escrever 3 artigos de opinião de 200 a 250 palavras",
+      "Escrever 2 relatórios curtos com introdução, dados e recomendações",
+      "Escrever 2 críticas de filme ou de livro",
+      "Estudar a estrutura de cada gênero",
+      "Usar subjonctif, conectores e colocações em cada texto",
+      "Revisar cada texto com checklist (tempos, subjonctif, particípio, pronomes, acentos e pontuação)",
+      "Pedir correção de um tutor e anotar os 10 erros mais frequentes",
+      "Reescrever os textos depois da correção",
+      "Fazer a simulação da prova escrita do DELF B2"
+     ]
+    },
+    {
+     "name": "Speaking B2, Pronúncia e Fluência",
+     "items": [
+      "Fazer 10 conversas de 30 minutos com um tutor",
+      "Falar 3 minutos sem preparação sobre temas variados, 3 vezes por semana",
+      "Fazer um monólogo de 4 minutos sobre um tema com argumentos",
+      "Fazer 5 debates de 10 minutos",
+      "Fazer shadowing de 15 minutos por dia com áudios nativos",
+      "Treinar entonação, ritmo e liaisons com 30 frases",
+      "Treinar a pronúncia de u, eu, r, nasais e e muet",
+      "Gravar e ouvir 5 conversas anotando 5 erros por conversa",
+      "Aprender 40 muletillas e fórmulas de interação",
+      "Fazer a simulação da prova oral do DELF B2",
+      "Registrar o tempo de fala por semana"
+     ]
+    },
+    {
+     "name": "Falsos Amigos, Erros Fossilizados e Interferências",
+     "items": [
+      "Estudar os falsos amigos de nível B2 (éventuellement, actuel, prétendre, déception, sensible)",
+      "Estudar as falsas equivalências de verbos (ficar, deixar, botar, pegar)",
+      "Estudar os erros de preposição por influência do português",
+      "Estudar os erros de gênero e de número (le sang, la dent, les travaux)",
+      "Estudar os erros de pronomes y e en",
+      "Estudar os erros de pronúncia (nasais, 'u' e liaisons)",
+      "Criar 80 cartões de armadilhas com erro e acerto",
+      "Revisar 10 textos antigos e corrigir os erros recorrentes",
+      "Anotar os 20 erros que mais comete e criar exercícios de reforço",
+      "Fazer um quiz de falsos amigos e interferências",
+      "Praticar 10 frases por dia evitando misturar português e francês"
+     ]
+    },
+    {
+     "name": "Simulados e Estratégias para o DELF B2",
+     "items": [
+      "Estudar o formato atual do DELF B2 no site da France Éducation international",
+      "Estudar os critérios de avaliação de cada prova",
+      "Fazer 3 provas de compreensão da escrita cronometradas",
+      "Fazer 3 provas de compreensão do oral cronometradas",
+      "Fazer 3 provas de produção escrita (argumentação) cronometradas",
+      "Fazer 3 simulações de produção oral (exposé e debate)",
+      "Estudar o gerenciamento de tempo em cada prova",
+      "Corrigir os simulados com os critérios oficiais",
+      "Listar os pontos fracos por prova",
+      "Fazer um simulado completo em um dia",
+      "Consultar datas, locais e inscrição no site oficial"
+     ]
+    },
+    {
+     "name": "Revisão, Checkpoint B2 e Planejamento do C1",
+     "items": [
+      "Revisar o caderno de erros e escolher os 20 mais frequentes",
+      "Revisar os cartões do Anki por 20 minutos por dia durante 14 dias",
+      "Refazer os exercícios dos tópicos com menos de 80% de acerto",
+      "Fazer um simulado completo do DELF B2",
+      "Refazer o teste de nível e comparar com o anterior",
+      "Gravar um vídeo de 5 minutos defendendo uma tese",
+      "Escrever um texto de 220 palavras sem consulta",
+      "Fazer uma conversa de 20 minutos com um tutor sem consultar notas",
+      "Preencher a lista de 'eu consigo' do CEFR B2 e marcar o que falta",
+      "Planejar duas semanas de reforço nos pontos fracos",
+      "Planejar o início do C1 e a rotina das próximas 4 semanas"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "FRENCH",
+   "name": "FR 05 · C1 Avançado",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão leva você de B2 a C1, o nível de usuário proficiente: entender textos longos e exigentes, perceber sentidos implícitos, expressar-se com fluência e espontaneidade sem procurar palavras e usar a língua com flexibilidade em contextos sociais, acadêmicos e profissionais. Cobre os tempos e modos em seus matizes (subjonctif imparfait e plus-que-parfait em leitura, conditionnel de atenuação, passé simple, futur antérieur), orações reduzidas (infinitivo, gérondif e particípio), ênfase e ordem de palavras, nominalização, registro e estilo, léxico acadêmico e profissional, coloquialismos, argot e verlan, variação regional (França, Canadá, Bélgica, Suíça e África), textos de extensão média a longa (250 a 350 palavras), apresentações, entrevistas e debates complexos, além de leitura literária e jornalística. Inclui a síntese de documentos e a argumentação, e prepara para o DALF C1, o TCF e o TEF.",
+    "",
+    "**Nível:** C1 (Avançado) · **Carga estimada:** use as faixas gerais do CEFR como referência (cerca de 700 a 800 horas guiadas acumuladas, valor aproximado) · **Pré-requisitos:** Cartão FR 04 (B2) concluído.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O C1 é o nível exigido em cursos de pós-graduação, em cargos de liderança e em trabalhos que exigem escrita e fala de alta precisão.",
+    "- É o ponto em que a língua deixa de ser objeto de estudo e vira instrumento.",
+    "- Para brasileiros, o C1 exige dominar nuances que o português 'ajuda e atrapalha' ao mesmo tempo, e uma escuta de alta velocidade.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- C1 é desejado em posições de liderança em empresas e organizações internacionais com operações em países francófonos, em tradução, ensino, jornalismo, diplomacia, pesquisa e luxo.",
+    "- O DALF C1 (vitalício) e outros testes são reconhecidos para ensino superior e profissões regulamentadas. Confirme requisitos no site oficial.",
+    "- Habilita a atuação como professor e a entrada em mestrados e doutorados em francês.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Compreender textos longos, complexos e implícitos e perceber ironia, humor e tom.",
+    "- Expressar-se com fluência e precisão, com poucos erros e sem busca visível de palavras.",
+    "- Produzir textos claros, bem estruturados e detalhados sobre temas complexos, incluindo a síntese de vários documentos.",
+    "- Adaptar registro e estilo a cada público.",
+    "- Debater, negociar e apresentar em contextos profissionais e acadêmicos.",
+    "- Alcançar a pontuação-alvo em um simulado do DALF C1.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências oficiais**",
+    "- France Éducation international: modelos de prova do DALF C1 (consulte o site oficial).",
+    "- Académie française (dictionnaire e 'Dire, ne pas dire'), CNRTL, Trésor de la langue française informatisé, Le Robert e Larousse.",
+    "- Banque de dépannage linguistique (OQLF), Le Grand Dictionnaire terminologique e FranceTerme.",
+    "",
+    "**Gramática, estilo e livros-texto**",
+    "- *Grammaire méthodique du français* (Riegel, Pellat e Rioul).",
+    "- *Le bon usage* (Grevisse) para consulta.",
+    "- *Alter Ego+ 5* (Hachette), *Édito C1* (Didier) e *Réussir le DALF C1* (Didier).",
+    "",
+    "**Recursos gratuitos**",
+    "- Le Monde, Le Figaro, Libération, Le Devoir, La Presse, Le Soir e Jeune Afrique.",
+    "- France Culture, RFI, France Inter, Radio-Canada, RTBF e RTS (podcasts e programas).",
+    "- Palestras e entrevistas (universidades, Collège de France e TEDx em francês).",
+    "- Literatura: Gallica (BnF) e Bibliothèque numérique de domínio público.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- O C1 exige atenção a nuances: matizes de tempos, registros, regionalismos e implícitos.",
+    "- Leia literatura e imprensa de diferentes países e anote construções que você não usaria.",
+    "- Evite o 'francês de manual': aprenda como os nativos hesitam, reformulam e usam marcadores discursivos.",
+    "- Gaste tempo com a escrita formal: síntese, ensaio, relatório e carta.",
+    "- Revise erros fossilizados com um tutor nativo e com ferramentas de correção, sem depender só de IA."
+   ],
+   "checklists": [
+    {
+     "name": "Ponte B2 → C1: Diagnóstico e Plano",
+     "items": [
+      "Fazer um teste de nível de francês e registrar o resultado",
+      "Fazer uma autoavaliação das 5 habilidades com a grade do CECRL",
+      "Identificar os 5 maiores gargalos do B2",
+      "Definir a meta do C1, a data e o exame-alvo (DALF C1, TCF ou TEF)",
+      "Escolher o livro-texto principal do C1 (Alter Ego+ 5 ou Édito C1)",
+      "Montar a rotina semanal com 6 dias de prática",
+      "Gravar um áudio de 4 minutos de opinião como linha de base",
+      "Escrever um texto de 250 palavras como linha de base",
+      "Atualizar a planilha de progresso",
+      "Contratar um tutor nativo para sessões semanais",
+      "Definir o primeiro objetivo: sustentar 30 minutos de conversa sem trocar para o português"
+     ]
+    },
+    {
+     "name": "Tempos e Modos: Matizes e Valores Estilísticos",
+     "items": [
+      "Estudar o présent de narração e o présent de vérité générale",
+      "Estudar o imparfait de atenuação, de conato e 'pitoresco' (le lendemain, il mourait)",
+      "Estudar o conditionnel de atenuação, de rumor e de irrealidade",
+      "Estudar o futur antérieur e o futur de conjetura (il sera arrivé)",
+      "Estudar o passé simple e o passé antérieur em leitura literária",
+      "Estudar o plus-que-parfait de modéstia e de irrealidade",
+      "Analisar esses valores em 3 textos literários",
+      "Escrever 25 frases com valores estilísticos",
+      "Fazer 60 exercícios",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Subjonctif Avançado: Imparfait e Plus-que-parfait",
+     "items": [
+      "Estudar a formação do subjonctif imparfait (qu'il parlât, qu'il finît)",
+      "Estudar a formação do subjonctif plus-que-parfait (qu'il eût parlé)",
+      "Estudar o uso na escrita literária e formal e a concordância dos tempos",
+      "Estudar a substituição pelo présent e o passé na linguagem corrente",
+      "Estudar o subjonctif em estruturas concessivas (quel que soit, si… que, qui que ce soit)",
+      "Estudar o subjonctif em frases independentes (Vive la France ! Qu'il vienne !)",
+      "Estudar a alternância indicatif/subjonctif com matiz de sentido",
+      "Escrever 30 frases complexas",
+      "Fazer 80 exercícios",
+      "Criar 40 cartões",
+      "Analisar o subjonctif em 3 textos jornalísticos e 1 literário"
+     ]
+    },
+    {
+     "name": "Orações Reduzidas: Infinitivo, Gérondif e Particípio",
+     "items": [
+      "Estudar as orações de infinitivo (après avoir fini, sans avoir compris)",
+      "Estudar o gérondif e o particípio presente (formas e valores)",
+      "Estudar as orações de particípio passado e as construções absolutas (le travail terminé)",
+      "Estudar o risco de ambiguidade do sujeito nas orações reduzidas",
+      "Estudar a nominalização como alternativa (dès son arrivée)",
+      "Transformar 25 orações subordinadas em reduzidas",
+      "Analisar estas orações em 3 textos",
+      "Fazer 60 exercícios",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos",
+      "Escrever um parágrafo formal com orações reduzidas"
+     ]
+    },
+    {
+     "name": "Ordem de Palavras, Ênfase e Estruturas de Destaque",
+     "items": [
+      "Estudar a topicalização e a dislocação (Ce livre-là, je ne l'ai pas lu)",
+      "Estudar as estruturas de destaque (c'est… qui, c'est… que, ce que… c'est)",
+      "Estudar a inversão estilística (Ainsi parla-t-il, Peut-être viendra-t-il)",
+      "Estudar a posição do adjetivo com mudança de sentido (un grand homme / un homme grand)",
+      "Estudar as interjeições e exclamações (Quel…!, Comme…!, Que de…!)",
+      "Estudar os marcadores de ênfase (justement, précisément, même, voire)",
+      "Reescrever 20 frases com ênfase diferente",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Analisar a ênfase em 3 discursos",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Marcadores do Discurso e Coesão Avançada",
+     "items": [
+      "Listar 80 marcadores do discurso por função",
+      "Estudar os marcadores de reformulação (autrement dit, c'est-à-dire, en d'autres termes)",
+      "Estudar os marcadores de digressão e de ênfase (d'ailleurs, à ce propos)",
+      "Estudar os marcadores de conclusão e de resumo (en somme, somme toute, en définitive)",
+      "Estudar os marcadores conversacionais (enfin, bon, ben, tu vois, quoi)",
+      "Estudar a diferença entre escrita formal e fala",
+      "Reescrever 5 textos com marcadores mais variados",
+      "Fazer 60 exercícios",
+      "Criar 60 cartões",
+      "Analisar a coesão em 3 artigos de opinião",
+      "Usar 15 marcadores em uma conversa de 10 minutos"
+     ]
+    },
+    {
+     "name": "Léxico Avançado: Sinonímia, Matizes e Polissemia",
+     "items": [
+      "Estudar sinônimos por matiz (dire: affirmer, prétendre, déclarer, avouer)",
+      "Estudar a polissemia (avoir lieu, tirer, rendre, tenir)",
+      "Estudar os falsos sinônimos e as restrições de uso",
+      "Estudar a derivação e a composição (prefixos e sufixos)",
+      "Estudar famílias de palavras (60 raízes)",
+      "Estudar os cultismos e os latinismos",
+      "Consultar o CNRTL e o Robert para 40 palavras",
+      "Criar 100 cartões",
+      "Escrever 20 frases com palavras novas",
+      "Fazer um quiz",
+      "Montar um caderno de léxico C1"
+     ]
+    },
+    {
+     "name": "Léxico Acadêmico e Profissional",
+     "items": [
+      "Aprender 80 palavras de vocabulário acadêmico",
+      "Aprender 60 palavras de direito e administração",
+      "Aprender 60 palavras de economia e finanças",
+      "Aprender 40 palavras de saúde e ciências",
+      "Aprender 40 palavras de tecnologia e dados",
+      "Ler 5 artigos acadêmicos em francês e anotar o vocabulário",
+      "Resumir um artigo em 150 palavras",
+      "Criar 120 cartões",
+      "Escrever um abstract de 150 palavras",
+      "Fazer um quiz",
+      "Montar um glossário de 200 palavras"
+     ]
+    },
+    {
+     "name": "Coloquialismos, Argot, Verlan e Humor",
+     "items": [
+      "Aprender 60 expressões coloquiais por região (França, Quebec, Bélgica e África)",
+      "Aprender 40 provérbios e ditos populares (qui vole un œuf vole un bœuf)",
+      "Aprender 30 gírias de série, música e rap",
+      "Aprender o verlan e o argot mais comuns (ouf, meuf, relou, kiffer)",
+      "Estudar o humor, a ironia e o duplo sentido",
+      "Estudar as interjeições e os palavrões com cuidado de registro",
+      "Assistir a 5 episódios de série cômica com legenda em francês",
+      "Criar 80 cartões",
+      "Usar 10 expressões em uma conversa",
+      "Fazer um quiz",
+      "Registrar quando não usar cada expressão"
+     ]
+    },
+    {
+     "name": "Variação Regional e Francofonia",
+     "items": [
+      "Estudar o mapa da francofonia (OIF, países e territórios)",
+      "Estudar as diferenças fonéticas (França, Quebec, Bélgica, Suíça e África)",
+      "Estudar o francês do Quebec (vocabulário, anglicismos e tu na fala)",
+      "Estudar os belgicismos e helvétismes (septante, nonante, huitante)",
+      "Estudar o francês africano (vocabulário e variedades)",
+      "Estudar o créole e outras línguas em contato",
+      "Ouvir 5 horas de cada variedade principal",
+      "Fazer uma comparação escrita de 250 palavras entre duas variedades",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Escolher a sua variedade de produção e as de compreensão"
+     ]
+    },
+    {
+     "name": "Estilo, Registro e Adequação Textual",
+     "items": [
+      "Estudar os gêneros textuais (relatório, ensaio, carta, compte rendu, communiqué e article)",
+      "Estudar a diferença entre texto escrito e oral",
+      "Estudar a precisão e a concisão",
+      "Estudar a nominalização e o estilo impessoal",
+      "Estudar a polidez e a atenuação (il me semble que, peut-être)",
+      "Estudar a intensificação e a atenuação",
+      "Reescrever 5 textos para públicos diferentes",
+      "Receber feedback sobre o estilo",
+      "Fazer 40 exercícios",
+      "Criar 40 cartões",
+      "Escrever 3 textos com registros diferentes"
+     ]
+    },
+    {
+     "name": "Síntese de Documentos e Compte Rendu",
+     "items": [
+      "Estudar a estrutura da síntese (introdução, plano e conclusão)",
+      "Estudar a diferença entre síntese, resumo e compte rendu",
+      "Estudar a identificação de problemática e de plano a partir de 2 ou 3 documentos",
+      "Estudar a paráfrase e a reformulação sem copiar",
+      "Fazer 5 sínteses de 2 documentos curtos (200 a 250 palavras)",
+      "Fazer 3 sínteses de 3 documentos (250 a 300 palavras)",
+      "Treinar a leitura rápida com anotações",
+      "Corrigir cada síntese com os critérios oficiais",
+      "Pedir feedback a um tutor",
+      "Criar 40 cartões de fórmulas",
+      "Registrar os erros recorrentes"
+     ]
+    },
+    {
+     "name": "Escrita Avançada: Ensaios e Textos Argumentativos",
+     "items": [
+      "Estudar a estrutura de ensaio (introdução, desenvolvimento e conclusão)",
+      "Estudar a argumentação e os contra-argumentos",
+      "Estudar a citação e a paráfrase",
+      "Escrever 3 ensaios de 300 a 350 palavras",
+      "Escrever 2 artigos de opinião de 250 a 300 palavras",
+      "Escrever 1 carta ao jornal de 200 palavras",
+      "Revisar cada texto com checklist (tese, coesão, léxico e gramática)",
+      "Pedir a correção de um tutor",
+      "Reescrever depois da correção",
+      "Guardar os textos em um portfólio",
+      "Fazer a simulação da produção escrita do DALF C1"
+     ]
+    },
+    {
+     "name": "Escrita Profissional: Relatórios, Propostas e E-mails Complexos",
+     "items": [
+      "Estudar a estrutura de um relatório (introdução, dados, análise e recomendações)",
+      "Estudar a estrutura de uma proposta comercial",
+      "Estudar a estrutura de um compte rendu de reunião",
+      "Estudar as fórmulas de e-mail formal complexo",
+      "Escrever 2 relatórios de 300 palavras",
+      "Escrever 1 proposta de 250 palavras",
+      "Escrever 3 e-mails difíceis (reclamação, recusa e negociação)",
+      "Estudar o tom e a diplomacia",
+      "Revisar cada texto com checklist",
+      "Receber feedback profissional",
+      "Guardar os textos como modelo"
+     ]
+    },
+    {
+     "name": "Fala Avançada: Exposé, Entrevistas e Reuniões",
+     "items": [
+      "Estudar a estrutura de uma apresentação oral",
+      "Preparar e gravar 3 exposés de 5 a 10 minutos",
+      "Fazer 3 simulações de entrevista de emprego em francês",
+      "Participar de 5 reuniões simuladas com negociação",
+      "Aprender 50 expressões para apresentar, enfatizar e transicionar",
+      "Treinar as respostas a perguntas difíceis",
+      "Gravar e analisar os exposés",
+      "Receber feedback de um tutor nativo",
+      "Treinar a entonação, o ritmo e as pausas",
+      "Fazer a simulação da produção oral do DALF C1",
+      "Registrar o tempo de fala por semana"
+     ]
+    },
+    {
+     "name": "Debate, Negociação e Persuasão",
+     "items": [
+      "Estudar as técnicas de retórica (ethos, pathos, logos)",
+      "Estudar as fórmulas de concessão e refutação",
+      "Estudar as técnicas de negociação em francês",
+      "Debater 5 temas por 15 minutos com um tutor",
+      "Fazer 2 role-plays de negociação difícil",
+      "Gravar e analisar um debate de 10 minutos",
+      "Ouvir 3 debates de nativos e anotar as fórmulas",
+      "Criar 60 cartões de fórmulas",
+      "Escrever um discurso de 300 palavras",
+      "Pedir feedback sobre a persuasão",
+      "Registrar os pontos fracos"
+     ]
+    },
+    {
+     "name": "Listening C1",
+     "items": [
+      "Ouvir 30 áudios de nível C1",
+      "Ouvir 20 episódios de podcasts nativos sem transcrição (France Culture e France Inter)",
+      "Assistir a 10 conferências e entrevistas de 20 a 40 minutos",
+      "Assistir a 15 episódios de séries sem legenda",
+      "Fazer 20 ditados de trechos de 40 a 50 palavras",
+      "Treinar a escuta de sotaques regionais diversos",
+      "Treinar a escuta de fala rápida, sobreposição e verlan",
+      "Treinar a percepção de implícitos, ironia e tom",
+      "Tomar notas durante 10 palestras e reconstruir o conteúdo",
+      "Fazer um teste de escuta do DALF C1",
+      "Registrar o percentual de compreensão"
+     ]
+    },
+    {
+     "name": "Reading C1: Imprensa, Ensaio e Literatura",
+     "items": [
+      "Ler 30 textos de nível C1",
+      "Ler 3 romances ou coletâneas de contos em francês",
+      "Ler 30 artigos de opinião e análises de diferentes países",
+      "Ler 5 artigos acadêmicos curtos",
+      "Ler poesia e analisar 5 poemas",
+      "Treinar a leitura crítica e a identificação de implícitos",
+      "Treinar o skimming e o scanning com tempo",
+      "Criar 10 cartões por texto",
+      "Fazer um teste de leitura do DALF C1",
+      "Escrever um resumo crítico de 150 palavras por semana",
+      "Registrar semanalmente o que leu"
+     ]
+    },
+    {
+     "name": "Pronúncia, Entonação e Naturalidade",
+     "items": [
+      "Gravar 10 minutos de fala livre e analisar",
+      "Treinar a entonação em perguntas, ênfase e ironia",
+      "Treinar o ritmo e as ligações (liaisons e enchaînements)",
+      "Treinar o 'e muet' facultativo e a queda de sílabas na fala",
+      "Fazer shadowing de 20 minutos por dia com podcasts e entrevistas",
+      "Comparar a sua fala com a do modelo gravado",
+      "Trabalhar com um tutor foneticista por 4 sessões",
+      "Registrar os 5 sons que mais precisam de melhora",
+      "Ensaiar um texto lido em voz alta",
+      "Gravar uma leitura expressiva de 3 minutos",
+      "Pedir feedback sobre a naturalidade"
+     ]
+    },
+    {
+     "name": "Erros Fossilizados, Falsos Amigos e Armadilhas do C1",
+     "items": [
+      "Listar os erros recorrentes dos últimos textos e áudios",
+      "Estudar os falsos amigos sutis (actuel, assister, éventuel, sympathique, demander)",
+      "Estudar as armadilhas de preposição e de regência",
+      "Estudar as armadilhas de pronomes e de clíticos",
+      "Estudar os anglicismos e lusismos mais comuns",
+      "Estudar os erros de pontuação e ortografia (acentos, maiúsculas, hifens)",
+      "Criar 80 cartões de armadilhas",
+      "Revisar 10 textos antigos e corrigir os erros recorrentes",
+      "Fazer um quiz",
+      "Praticar 10 frases por dia com foco nos erros",
+      "Pedir a um nativo que corrija um texto de 300 palavras"
+     ]
+    },
+    {
+     "name": "Cultura Francófona Avançada e Imersão",
+     "items": [
+      "Ler sobre a história da França e da francofonia em 5 textos",
+      "Assistir a 3 documentários sobre cultura e sociedade francófonas",
+      "Ler um romance de um autor de cada região (França, Quebec, África e Bélgica)",
+      "Acompanhar um jornal de cada país por 2 semanas",
+      "Estudar as referências culturais mais comuns em conversas",
+      "Participar de um evento ou grupo de conversação em francês",
+      "Conhecer 10 expressões ligadas a eventos e tradições",
+      "Escrever um texto de 300 palavras sobre um aspecto cultural",
+      "Conversar com 3 nativos de países diferentes",
+      "Registrar o que aprendeu sobre cada cultura",
+      "Fazer um quiz cultural"
+     ]
+    },
+    {
+     "name": "Simulados e Estratégias para o DALF C1",
+     "items": [
+      "Estudar o formato atual do DALF C1 no site da France Éducation international",
+      "Estudar os critérios de avaliação de cada prova",
+      "Fazer 3 provas de compreensão do oral cronometradas",
+      "Fazer 3 provas de compreensão da escrita cronometradas",
+      "Fazer 3 provas de produção escrita (síntese e texto argumentativo) cronometradas",
+      "Fazer 3 simulações de produção oral (exposé e debate)",
+      "Estudar o gerenciamento de tempo em cada prova",
+      "Corrigir os simulados com os critérios oficiais",
+      "Listar os pontos fracos por prova",
+      "Fazer um simulado completo",
+      "Consultar datas, locais e inscrição no site oficial"
+     ]
+    },
+    {
+     "name": "Revisão, Checkpoint C1 e Planejamento do C2",
+     "items": [
+      "Revisar o caderno de erros e escolher os 20 mais frequentes",
+      "Revisar os cartões do Anki por 20 minutos por dia durante 14 dias",
+      "Refazer os exercícios dos tópicos com menos de 80% de acerto",
+      "Fazer um simulado completo do DALF C1",
+      "Refazer o teste de nível e comparar",
+      "Gravar um vídeo de 6 minutos de apresentação de um tema complexo",
+      "Escrever um ensaio de 300 palavras sem consulta",
+      "Fazer uma conversa de 30 minutos com um tutor sem consultar notas",
+      "Preencher a lista de 'eu consigo' do CEFR C1 e marcar o que falta",
+      "Planejar duas semanas de reforço nos pontos fracos",
+      "Planejar o início do C2 e a rotina das próximas 4 semanas"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "FRENCH",
+   "name": "FR 06 · C2 Domínio",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão leva você de C1 a C2 em francês, o nível de maestria: compreender praticamente tudo o que se lê e ouve, resumir informações de diferentes fontes com coerência, expressar-se com espontaneidade, precisão e sutileza de matiz em situações complexas. O foco é a precisão e a elegância: estilo literário, jornalístico, jurídico e acadêmico, retórica, ironia, humor, léxico raro, variação diacrônica e diatópica, ortografia e a norma (Académie française, ortografia reformada de 1990, feminização de profissões e escrita inclusiva em debate), tradução e mediação entre português e francês, escrita profissional de alto nível, e a manutenção contínua. Prepara para o DALF C2, com um projeto final de maestria.",
+    "",
+    "**Nível:** C2 (Domínio) · **Carga estimada:** use as faixas gerais do CEFR como referência (cerca de 1.000 horas guiadas acumuladas ou mais, valor aproximado) · **Pré-requisitos:** Cartão FR 05 (C1) concluído.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O C2 é o nível de quem usa o francês em pé de igualdade com nativos cultos, inclusive para ensinar, traduzir, escrever e liderar.",
+    "- A diferença para o C1 está no refinamento: matiz, registro, estilo e velocidade.",
+    "- Para brasileiros, é o nível que permite 'pensar em francês' e separar com clareza as duas línguas.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- C2 é diferencial em tradução e interpretação, docência universitária, jornalismo, diplomacia, direito internacional, organizações internacionais e pesquisa.",
+    "- O DALF C2 é uma das certificações oficiais mais exigentes do francês. Confirme formato, validade e requisitos no site da France Éducation international.",
+    "- Abre portas em posições de liderança em empresas e organizações com operações em países francófonos.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Entender sem esforço praticamente qualquer texto ou fala, em qualquer variedade, incluindo argot, verlan e linguagem literária.",
+    "- Resumir e reconstruir argumentos de diferentes fontes em uma apresentação coerente.",
+    "- Expressar-se com fluência, precisão e nuances finas, distinguindo matizes de significado.",
+    "- Escrever textos complexos, bem estruturados e estilisticamente adequados.",
+    "- Mediar entre português e francês (tradução e interpretação básica).",
+    "- Manter e ampliar o domínio de modo autônomo.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências oficiais**",
+    "- France Éducation international: modelos de prova do DALF C2 (consulte o site oficial).",
+    "- Académie française (dictionnaire), Trésor de la langue française informatisé (TLFi), Le Grand Robert, Littré e Dictionnaire de l'Académie.",
+    "- Banque de dépannage linguistique (OQLF) e Office québécois de la langue française.",
+    "",
+    "**Gramática, estilo e consulta**",
+    "- *Le bon usage* (Grevisse e Goosse) e *Grammaire méthodique du français* (Riegel, Pellat e Rioul).",
+    "- *Dictionnaire des difficultés de la langue française* (Thomas) e *Précis de style* (consulte manuais de estilo).",
+    "- *Code typographique* e *Lexique des règles typographiques en usage à l'Imprimerie nationale*.",
+    "",
+    "**Literatura e imprensa**",
+    "- Hugo, Balzac, Flaubert, Proust, Camus, Beauvoir, Duras, Yourcenar, Césaire, Senghor, Modiano, Annie Ernaux e outros.",
+    "- Le Monde, Le Monde diplomatique, Le Figaro, Libération, L'Obs, Le Devoir e Jeune Afrique.",
+    "- Gallica (BnF) e Bibliothèque numérique.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- No C2, o desafio é manter o nível e refinar o estilo. Escreva e fale com regularidade, com leitores exigentes.",
+    "- Leia autores de épocas e regiões diferentes e analise como constroem o estilo.",
+    "- Traduza entre português e francês por prazer. Isso expõe as interferências residuais.",
+    "- Não aposte só na IA para corrigir texto: confronte com dicionários e corpus.",
+    "- O DALF C2 exige sutileza e velocidade. Treine com tempo e com critérios oficiais."
+   ],
+   "checklists": [
+    {
+     "name": "Ponte C1 → C2: Diagnóstico e Plano de Maestria",
+     "items": [
+      "Fazer um teste de nível de francês e registrar o resultado",
+      "Fazer uma autoavaliação detalhada nas 5 habilidades com a grade do CECRL",
+      "Identificar os 5 principais gargalos do C1",
+      "Definir a meta do C2, a data e o exame-alvo (DALF C2)",
+      "Escolher os recursos principais e um tutor nativo culto",
+      "Montar a rotina semanal com 6 dias de prática",
+      "Gravar um áudio de 5 minutos de exposição como linha de base",
+      "Escrever um texto de 350 palavras como linha de base",
+      "Atualizar a planilha de progresso",
+      "Definir um portfólio de maestria (ensaios, gravações e traduções)",
+      "Marcar sessões mensais de feedback com um tutor"
+     ]
+    },
+    {
+     "name": "Gramática de Refinamento: Matizes Finos e Exceções",
+     "items": [
+      "Estudar os usos raros do subjonctif e do indicatif em alternância livre",
+      "Estudar o subjonctif imparfait e plus-que-parfait em leitura e escrita formal",
+      "Estudar os usos do passé simple e do passé antérieur",
+      "Estudar o artigo (omissões e usos enfáticos) e os determinantes raros",
+      "Estudar a concordância difícil (la plupart, un des… qui, ce sont, c'est)",
+      "Estudar o acordo dos particípios nos casos mais difíceis",
+      "Estudar a pontuação avançada (ponto e vírgula, dois-pontos, travessão e reticências)",
+      "Estudar os casos de 'ne' explétif e de 'ne' literário",
+      "Fazer 60 exercícios de revisão avançada",
+      "Criar 40 cartões de exceções",
+      "Consultar o Grevisse e o Dictionnaire de l'Académie para 30 casos"
+     ]
+    },
+    {
+     "name": "Ortografia, Norma e Debates Linguísticos",
+     "items": [
+      "Estudar as regras de ortografia e as exceções mais difíceis",
+      "Estudar a ortografia rectifiée de 1990 e as formas aceitas (nénuphar/nénufar, oignon/ognon)",
+      "Estudar a feminização de nomes de profissões (autrice, la ministre, la présidente)",
+      "Estudar o debate sobre a escrita inclusiva (ponto mediano) e posições institucionais",
+      "Estudar os hifens e as maiúsculas em nomes e em títulos",
+      "Estudar a tipografia francesa (espaços antes de : ; ? !, aspas « »)",
+      "Estudar o papel da Académie française e das normas de outros países",
+      "Debater o tema com um tutor",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar a sua posição de uso, com critério por contexto"
+     ]
+    },
+    {
+     "name": "Léxico Raro, Precisão Semântica e Registros Literários",
+     "items": [
+      "Aprender 100 palavras de registro culto e literário",
+      "Estudar as palavras de uso regional e dialetal",
+      "Estudar os arcaísmos e os cultismos (naguère, moult, gésir)",
+      "Estudar a diferença entre sinônimos de matiz fino",
+      "Estudar as metáforas e as figuras de linguagem (métonymie, synecdoque, ironie)",
+      "Ler 10 textos de autores diferentes e anotar o léxico raro",
+      "Consultar o TLFi, o Robert e o Littré para 60 palavras",
+      "Criar 150 cartões",
+      "Escrever 20 frases com palavras novas em contexto",
+      "Fazer um quiz",
+      "Montar um glossário de 250 palavras"
+     ]
+    },
+    {
+     "name": "Fraseologia, Provérbios e Expressões de Alto Nível",
+     "items": [
+      "Aprender 80 locuções verbais e adverbiais de registro culto",
+      "Aprender 60 provérbios e ditos populares com origem",
+      "Aprender 40 expressões de origem bíblica, clássica e literária",
+      "Estudar as expressões com variantes regionais (França, Quebec, Bélgica e África)",
+      "Estudar as expressões obsoletas que ainda aparecem em textos",
+      "Estudar os eufemismos e os disfemismos",
+      "Estudar as expressões de humor e ironia",
+      "Criar 100 cartões",
+      "Usar 15 expressões em uma exposição oral",
+      "Fazer um quiz",
+      "Montar um caderno de fraseologia"
+     ]
+    },
+    {
+     "name": "Retórica, Argumentação e Discurso Público",
+     "items": [
+      "Estudar as figuras retóricas e seus usos",
+      "Estudar a estrutura do discurso (exórdio, narração, argumentação e peroração)",
+      "Analisar 5 discursos de líderes francófonos",
+      "Escrever 2 discursos de 400 palavras",
+      "Gravar 2 discursos de 5 minutos",
+      "Estudar a refutação e a concessão estratégica",
+      "Estudar a ironia, o sarcasmo e o humor como argumentos",
+      "Debater 5 temas complexos por 20 minutos com um tutor",
+      "Pedir feedback sobre a retórica",
+      "Criar 60 cartões de fórmulas retóricas",
+      "Registrar os pontos fortes e fracos"
+     ]
+    },
+    {
+     "name": "Estilo Literário: Análise e Imitação",
+     "items": [
+      "Ler e analisar 5 contos de autores diferentes",
+      "Ler e analisar 3 capítulos de romances de épocas diferentes",
+      "Ler e analisar 10 poemas e identificar métrica e figuras (alexandrin, rime, hémistiche)",
+      "Analisar o estilo de Flaubert, Proust e Camus",
+      "Imitar o estilo de um autor em um texto de 300 palavras",
+      "Escrever um conto de 500 palavras",
+      "Escrever um poema curto",
+      "Revisar os textos com um tutor",
+      "Anotar os recursos estilísticos mais interessantes",
+      "Criar 60 cartões",
+      "Reescrever um trecho em outro estilo"
+     ]
+    },
+    {
+     "name": "Estilo Jornalístico: Crônica, Reportagem e Opinião",
+     "items": [
+      "Analisar 10 crônicas e 10 colunas de opinião",
+      "Estudar a estrutura da reportagem (attaque, corps e chute)",
+      "Estudar o uso da voz e do ponto de vista",
+      "Escrever 2 crônicas de 400 palavras",
+      "Escrever 2 colunas de opinião de 350 palavras",
+      "Escrever 1 reportagem de 500 palavras",
+      "Estudar o livro de estilo de um jornal",
+      "Revisar com um tutor",
+      "Criar 60 cartões de vocabulário jornalístico",
+      "Guardar os textos em um portfólio",
+      "Ler um jornal de cada país por uma semana"
+     ]
+    },
+    {
+     "name": "Estilo Acadêmico e Científico",
+     "items": [
+      "Estudar a estrutura de um artigo acadêmico (résumé, introduction, méthode, résultats e discussion)",
+      "Estudar o uso do impessoal e da voz passiva em texto acadêmico",
+      "Estudar a citação e a bibliografia em francês",
+      "Ler 5 artigos acadêmicos completos e resumir",
+      "Escrever um résumé de 200 palavras",
+      "Escrever um ensaio acadêmico de 600 palavras",
+      "Estudar o uso de marcadores acadêmicos",
+      "Revisar o texto com um tutor",
+      "Criar 80 cartões de léxico acadêmico",
+      "Fazer um quiz",
+      "Montar um glossário da sua área"
+     ]
+    },
+    {
+     "name": "Francês Jurídico, Administrativo e Corporativo",
+     "items": [
+      "Estudar a estrutura de contratos, atas e requerimentos",
+      "Estudar o vocabulário jurídico básico (assignation, jugement, recours, clause)",
+      "Estudar o registro administrativo (Je soussigné, Veuillez agréer, En application de)",
+      "Ler 3 contratos ou documentos oficiais e anotar a estrutura",
+      "Escrever 2 documentos formais (procès-verbal e requête)",
+      "Estudar o uso do futur e do subjonctif em documentos jurídicos",
+      "Estudar as fórmulas de abertura e de encerramento",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Revisar com um profissional da área",
+      "Montar um glossário de 150 palavras"
+     ]
+    },
+    {
+     "name": "Leitura Crítica e Compreensão Total",
+     "items": [
+      "Ler 5 textos densos por semana (ensaios, filosofia e crítica)",
+      "Ler 3 obras de épocas diferentes (incluindo um clássico do século XVII ou XIX)",
+      "Ler textos com linguagem irônica e subentendidos",
+      "Treinar a leitura rápida de textos longos",
+      "Resumir textos de 1.500 palavras em 200 palavras",
+      "Identificar a tese, os argumentos e as falhas lógicas",
+      "Anotar o vocabulário desconhecido sem recorrer ao dicionário primeiro",
+      "Criar 10 cartões por texto",
+      "Fazer um teste de leitura do DALF C2",
+      "Registrar semanalmente o que leu",
+      "Comparar a leitura de um texto em português e em francês"
+     ]
+    },
+    {
+     "name": "Escuta Total: Variedades, Velocidade e Implícitos",
+     "items": [
+      "Ouvir 30 horas de podcasts e entrevistas sem legenda",
+      "Assistir a 20 episódios de séries em variedades diferentes",
+      "Assistir a 10 palestras universitárias de 40 a 60 minutos",
+      "Treinar a escuta de fala muito rápida e de sobreposição",
+      "Treinar a escuta de variedades (parisiense, do sul, quebequense, belga, suíça e africana)",
+      "Treinar a percepção de ironia, humor e tom",
+      "Fazer 20 ditados de trechos de 60 a 80 palavras",
+      "Resumir cada áudio em 8 frases",
+      "Fazer um teste de escuta do DALF C2",
+      "Registrar o percentual de compreensão",
+      "Assistir a um filme sem legenda"
+     ]
+    },
+    {
+     "name": "Fala Avançada: Exposição, Improviso e Espontaneidade",
+     "items": [
+      "Fazer 10 conversas de 40 minutos com um tutor nativo",
+      "Fazer 5 exposições de 10 minutos sobre temas complexos",
+      "Improvisar 5 minutos sobre temas sorteados, 3 vezes por semana",
+      "Treinar a reformulação e a autocorreção",
+      "Treinar o humor, a ironia e a ênfase na fala",
+      "Participar de um grupo de conversação ou debate em francês",
+      "Gravar e analisar 5 exposições",
+      "Pedir feedback sobre a precisão e o matiz",
+      "Fazer a simulação da produção oral do DALF C2",
+      "Registrar o tempo de fala por semana",
+      "Ensaiar a pronúncia e a entonação com um foneticista"
+     ]
+    },
+    {
+     "name": "Escrita de Maestria: Ensaio, Crônica e Texto Profissional",
+     "items": [
+      "Escrever 4 ensaios de 400 a 500 palavras",
+      "Escrever 3 crônicas ou artigos de opinião de 400 palavras",
+      "Escrever 2 relatórios profissionais de 500 palavras",
+      "Escrever 1 carta formal complexa",
+      "Revisar cada texto com checklist de estilo, coesão e léxico",
+      "Cortar 20% de cada texto para ganhar concisão",
+      "Pedir a correção de dois leitores nativos",
+      "Reescrever depois da correção",
+      "Guardar os textos em um portfólio",
+      "Fazer a simulação da produção escrita do DALF C2",
+      "Registrar os erros residuais"
+     ]
+    },
+    {
+     "name": "Mediação e Tradução: Português ↔ Francês",
+     "items": [
+      "Estudar as diferenças estruturais entre português e francês",
+      "Estudar as armadilhas de tradução (falsos amigos, gênero e preposições)",
+      "Traduzir 5 textos curtos do português para o francês",
+      "Traduzir 5 textos curtos do francês para o português",
+      "Comparar as suas traduções com traduções profissionais",
+      "Estudar a tradução de expressões e de ironia",
+      "Fazer uma interpretação consecutiva simples de um áudio de 2 minutos",
+      "Resumir em francês um texto em português",
+      "Resumir em português um texto em francês",
+      "Criar 60 cartões de pares de tradução difíceis",
+      "Escrever uma nota de tradução sobre as escolhas"
+     ]
+    },
+    {
+     "name": "Variação Diacrônica e Diatópica",
+     "items": [
+      "Estudar a evolução do francês (latim, ancien français, moyen français e francês moderno)",
+      "Estudar as características do francês clássico (século XVII) e o papel da Académie",
+      "Ler 3 trechos de textos medievais e do Renascimento com notas",
+      "Estudar as variedades (França, Quebec, Bélgica, Suíça, Magrebe, África subsaariana e Antilhas)",
+      "Estudar o francês e as línguas em contato (créoles e línguas africanas)",
+      "Estudar o francês e o inglês (empréstimos e política linguística)",
+      "Ouvir 3 horas de cada variedade principal",
+      "Escrever um texto de 400 palavras comparando variedades",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Debater com um tutor as normas e a Académie"
+     ]
+    },
+    {
+     "name": "Humor, Ironia, Sátira e Cultura Popular",
+     "items": [
+      "Estudar a ironia e o sarcasmo na linguagem",
+      "Estudar o humor linguístico (jogos de palavras, calembours e duplo sentido)",
+      "Assistir a 5 programas de humor em variedades diferentes",
+      "Ler 3 textos satíricos (Le Canard enchaîné e Charlie Hebdo, com critério)",
+      "Aprender 50 jogos de palavras e virelangues (trava-línguas)",
+      "Estudar o humor de cada região",
+      "Criar 60 cartões",
+      "Escrever um texto humorístico de 300 palavras",
+      "Fazer um quiz",
+      "Contar 3 piadas em francês",
+      "Registrar os padrões de humor"
+     ]
+    },
+    {
+     "name": "Cultura, História e Pensamento Francófono",
+     "items": [
+      "Ler sobre a história da França e da francofonia em profundidade",
+      "Ler 3 obras de pensamento (Montaigne, Voltaire, Sartre, Beauvoir, Fanon ou similares)",
+      "Assistir a 5 documentários históricos",
+      "Estudar os movimentos literários (classicisme, Lumières, romantisme, existentialisme e négritude)",
+      "Estudar o cinema francófono (Nouvelle Vague, Truffaut, Varda, Sembène e Denis Villeneuve)",
+      "Estudar a música e a arte (impressionismo, chanson française e rap francófono)",
+      "Escrever um ensaio de 500 palavras sobre um tema",
+      "Debater com um tutor",
+      "Criar 60 cartões de referências culturais",
+      "Fazer um quiz",
+      "Visitar virtualmente 3 museus francófonos"
+     ]
+    },
+    {
+     "name": "Armadilhas Residuais e Interferências do Português",
+     "items": [
+      "Listar os erros residuais dos últimos textos e áudios",
+      "Estudar as interferências sutis (artigos, preposições e gênero)",
+      "Estudar os falsos amigos raros",
+      "Estudar os calcos sintáticos do português",
+      "Estudar os erros de colocação dos pronomes e de y e en",
+      "Estudar os erros de pontuação, de acentos e de hifens",
+      "Criar 80 cartões",
+      "Revisar 10 textos antigos e corrigir os erros recorrentes",
+      "Fazer um quiz",
+      "Pedir a um nativo culto que corrija um texto de 500 palavras",
+      "Anotar os padrões residuais"
+     ]
+    },
+    {
+     "name": "Simulados e Estratégias para o DALF C2",
+     "items": [
+      "Estudar o formato atual do DALF C2 no site da France Éducation international",
+      "Estudar os critérios de avaliação de cada prova",
+      "Fazer 3 provas de compreensão do oral e da escrita cronometradas",
+      "Fazer 3 provas de produção escrita (dissertation e synthèse) cronometradas",
+      "Fazer 3 simulações de produção oral (exposé argumentado e entretien)",
+      "Estudar o gerenciamento de tempo em cada prova",
+      "Corrigir os simulados com os critérios oficiais",
+      "Listar os pontos fracos por prova",
+      "Fazer um simulado completo",
+      "Estudar a estrutura de uma exposição de 30 minutos com preparação",
+      "Consultar datas, locais e inscrição no site oficial"
+     ]
+    },
+    {
+     "name": "Projeto Final de Maestria",
+     "items": [
+      "Escolher um projeto (ensaio longo, tradução, série de crônicas ou podcast em francês)",
+      "Definir o escopo, o público e o cronograma de 8 semanas",
+      "Pesquisar fontes em francês sobre o tema",
+      "Escrever o primeiro rascunho",
+      "Receber feedback de 2 leitores nativos",
+      "Revisar o estilo, a coesão e o léxico",
+      "Gravar uma apresentação oral de 10 minutos sobre o projeto",
+      "Publicar o projeto (blog, revista ou plataforma)",
+      "Compartilhar com uma comunidade francófona",
+      "Fazer uma autoavaliação do projeto",
+      "Registrar as lições aprendidas"
+     ]
+    },
+    {
+     "name": "Revisão, Checkpoint C2 e Manutenção Contínua",
+     "items": [
+      "Revisar o caderno de erros e escolher os 20 mais frequentes",
+      "Revisar os cartões do Anki por 20 minutos por dia durante 14 dias",
+      "Fazer um simulado completo do DALF C2",
+      "Refazer o teste de nível e comparar",
+      "Gravar um vídeo de 8 minutos de exposição sobre um tema complexo",
+      "Escrever um ensaio de 400 palavras sem consulta",
+      "Fazer uma conversa de 45 minutos com um tutor sem consultar notas",
+      "Preencher a lista de 'eu consigo' do CEFR C2 e marcar o que falta",
+      "Planejar a manutenção contínua (leitura, escuta, escrita e fala semanais)",
+      "Definir metas anuais de leitura (12 livros) e de escrita",
+      "Planejar a entrada nos módulos de habilidade e de fechamento"
+     ]
+    }
+   ]
+  }
+ ]
+}

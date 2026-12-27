@@ -1,0 +1,1430 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "SPANISH",
+   "name": "ES 01 · A1 Iniciante",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão leva você do zero ao nível A1 do CEFR em espanhol, aproveitando a proximidade com o português, sem cair nas armadilhas dessa proximidade. Cobre o alfabeto, a pronúncia e a ortografia, a diferença entre os sons do espanhol e os do português, acentuação, cumprimentos e apresentações, tú, usted, vos e vosotros, números, datas e horas, artigos e gênero, ser, estar e hay, presente de indicativo (regulares, irregulares e reflexivos), gustar, adjetivos e possessivos, interrogativos e preposições, e o vocabulário essencial do dia a dia. Inclui os primeiros exercícios de leitura, escrita, escuta e fala, os falsos amigos (heterossemânticos) mais frequentes e um checkpoint com simulado do DELE A1.",
+    "",
+    "**Nível:** A1 (Iniciante) · **Carga estimada:** use as faixas gerais do CEFR como referência (cerca de 90 a 100 horas guiadas, valor aproximado). Para falantes de português o início costuma ser mais rápido, mas a compreensão rápida do 'portuñol' pode atrasar a correção de erros · **Pré-requisitos:** nenhum.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O espanhol é uma das línguas mais faladas do mundo e a mais presente na América Latina, vizinha do Brasil.",
+    "- A proximidade com o português acelera o começo, mas também cria vícios de 'portuñol' difíceis de tirar depois. O A1 é a hora de montar a base certa.",
+    "- Pronúncia, acentuação e falsos amigos precisam ser tratados desde o início.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- O Mercosul, o comércio com a América Latina e as empresas multinacionais mantêm a procura por profissionais que falem espanhol.",
+    "- Espanhol é valorizado em turismo, comércio exterior, atendimento ao cliente, educação, saúde e tecnologia.",
+    "- Certificações como o DELE e o SIELE comprovam o nível, e o CELU é relevante para quem se relaciona com a Argentina.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Cumprimentar, apresentar-se e falar de família, rotina e gostos com frases simples e corretas.",
+    "- Pronunciar os sons do espanhol sem 'portuñolizar' (j, ll, z, r e vogais puras).",
+    "- Usar ser, estar, hay, tener e o presente de indicativo com segurança.",
+    "- Fazer e responder perguntas simples sobre dados pessoais, horários, preços e localização.",
+    "- Entender textos curtos, avisos e conversas lentas e claras.",
+    "- Escrever mensagens e formulários simples.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências oficiais**",
+    "- Instituto Cervantes: *Plan Curricular del Instituto Cervantes (PCIC)*, com os descritores de cada nível (cvc.cervantes.es).",
+    "- Real Academia Española (RAE): *Diccionario de la lengua española (DLE)* e *Diccionario panhispánico de dudas*.",
+    "- Fundéu RAE (dúvidas de uso).",
+    "",
+    "**Gramática e livros-texto**",
+    "- *Gramática básica del estudiante de español* (Difusión).",
+    "- *Gramática de uso del español: A1-B2* (SM).",
+    "- *Aula Internacional* (Difusión), *Nuevo Prisma* (Edinumen) e *Español en marcha* (SGEL), níveis A1.",
+    "",
+    "**Recursos gratuitos**",
+    "- SpanishDict e WordReference (dicionários e conjugação).",
+    "- Dreaming Spanish (vídeos de input compreensível por nível).",
+    "- Easy Spanish (entrevistas de rua com legenda), Notes in Spanish e Español con Juan.",
+    "- Radio Ambulante (a partir do A2/B1) e RTVE (notícias, séries e documentários).",
+    "- Instituto Cervantes: modelos de prova do DELE A1.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Não confie na intuição: palavras 'iguais' podem ter sentidos diferentes (embarazada, exquisito, oficina, rato, largo).",
+    "- Treine a pronúncia desde o dia 1: j /x/, ll/y, ñ, a vogal pura sem ditongar e o 'r' forte.",
+    "- Escolha uma variedade de referência (por exemplo, a latino-americana ou a peninsular) e seja consistente, mas conheça as outras.",
+    "- Aprenda ser, estar e hay em contextos, não por regras isoladas.",
+    "- Evite falar 'portuñol' misturando as línguas. Em caso de dúvida, consulte o DLE ou o WordReference.",
+    "- Fale em voz alta todos os dias, mesmo que sozinho."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas, Rotina e Escolha da Variedade",
+     "items": [
+      "Fazer um teste de nível de espanhol gratuito (Instituto Cervantes ou similar) e registrar o resultado",
+      "Escrever o motivo principal para aprender espanhol (trabalho, viagem, estudo, cultura ou família)",
+      "Definir a meta de 6 meses (A2 ou B1) e o exame-alvo (DELE, SIELE ou CELU)",
+      "Conhecer as principais variedades (peninsular, mexicana, caribenha, andina e rioplatense)",
+      "Escolher a variedade de referência para a fala e justificar a escolha",
+      "Escolher o livro-texto principal (Aula Internacional ou Nuevo Prisma)",
+      "Criar a conta no Anki e o baralho 'Español A1'",
+      "Criar o caderno de estudos 'Cuaderno de español' e a planilha de acompanhamento",
+      "Definir um horário fixo de estudo (30 a 60 minutos por dia)",
+      "Gravar um áudio de 30 segundos em espanhol (mesmo 'portuñol') como linha de base",
+      "Registrar no caderno as 5 palavras que você já conhece e as 5 que acha que conhece"
+     ]
+    },
+    {
+     "name": "Alfabeto, Vogais e Sons Básicos",
+     "items": [
+      "Aprender o alfabeto espanhol e o nome de cada letra",
+      "Soletrar o seu nome, o sobrenome e o e-mail em espanhol",
+      "Aprender as 5 vogais puras (a, e, i, o, u) e evitar o ditongo e a nasalização do português",
+      "Treinar a pronúncia das vogais em 30 palavras",
+      "Aprender a pronúncia de ch, ll, ñ e rr",
+      "Aprender o 'j' e o 'g' diante de e/i (/x/) e a diferença para o 'j' do português",
+      "Aprender o 'z' e o 'c' diante de e/i (seseo e distinción)",
+      "Aprender que a 'h' é muda e que 'b' e 'v' soam igual",
+      "Aprender o uso de 'qu' e 'gu' (queso, guerra, guitarra, pingüino)",
+      "Gravar 20 palavras e comparar com áudios de nativos (Forvo ou SpanishDict)",
+      "Fazer um quiz de pronúncia do alfabeto"
+     ]
+    },
+    {
+     "name": "Pronúncia para Falantes de Português: Erros Típicos",
+     "items": [
+      "Estudar os erros típicos de brasileiros ao falar espanhol (portuñol)",
+      "Treinar 'j' (jamón, trabajo) sem trocar pelo 'j' do português",
+      "Treinar 'll' e 'y' (calle, yo) sem 'lh' do português",
+      "Treinar 'ñ' (año, español) sem trocar por 'nh'",
+      "Treinar o 'r' inicial e o 'rr' (perro, rápido) e o 'r' simples (pero, caro)",
+      "Treinar o 'd' entre vogais e o 'd' final (Madrid, verdad) sem africar como em português",
+      "Treinar o 'e' e o 'o' átonos sem reduzir para /i/ e /u/ como no português",
+      "Treinar o 's' final e o 's' entre vogais (casa) sem sonorizar como /z/ no espanhol padrão",
+      "Treinar 20 pares de palavras que confundem (poco/pouco, mucho/muito, cuando/quando)",
+      "Gravar 20 frases com os sons difíceis e comparar com o modelo",
+      "Anotar os 5 sons em que você mais erra e planejar reforço"
+     ]
+    },
+    {
+     "name": "Acentuação, Sílabas e Pontuação",
+     "items": [
+      "Aprender a dividir sílabas em espanhol",
+      "Aprender as palavras agudas, graves (llanas) e esdrújulas",
+      "Aprender as regras básicas de acentuação gráfica (tilde)",
+      "Praticar a tilde em 40 palavras (cómo, está, música, canción)",
+      "Aprender os acentos diacríticos básicos (sí/si, tú/tu, él/el, qué/que)",
+      "Aprender o uso de ¿ ¡ ? ! e as regras de pontuação em espanhol",
+      "Aprender que dias, meses, nacionalidades e idiomas são escritos com minúscula",
+      "Fazer 5 ditados de frases curtas e corrigir a ortografia",
+      "Criar 30 cartões de palavras com tilde no Anki",
+      "Fazer 30 exercícios de acentuação",
+      "Revisar os erros mais frequentes no caderno"
+     ]
+    },
+    {
+     "name": "Cumprimentos, Apresentações e Cortesia",
+     "items": [
+      "Aprender 15 cumprimentos e despedidas (hola, buenos días, hasta luego, nos vemos)",
+      "Aprender as fórmulas de cortesia (por favor, gracias, de nada, perdón, lo siento)",
+      "Apresentar-se com nome, idade, origem e profissão em voz alta",
+      "Perguntar e responder '¿Cómo te llamas?', '¿De dónde eres?' e '¿A qué te dedicas?'",
+      "Aprender os países, as nacionalidades e os idiomas (brasileño/a, español/a, mexicano/a)",
+      "Apresentar outra pessoa (Te presento a mi amigo…)",
+      "Preencher um formulário em espanhol com dados pessoais",
+      "Escrever um perfil pessoal de 5 linhas",
+      "Gravar um vídeo de 1 minuto se apresentando",
+      "Criar 30 cartões de cumprimentos e apresentações",
+      "Fazer um role-play de apresentação com um tutor ou colega"
+     ]
+    },
+    {
+     "name": "Pronomes Pessoais e as Formas de Tratamento (Tú, Usted, Vos, Vosotros)",
+     "items": [
+      "Aprender os pronomes pessoais sujeito (yo, tú, él, ella, nosotros, vosotros, ellos)",
+      "Entender o uso de 'usted' e 'ustedes' e a diferença de formalidade",
+      "Entender o 'vos' (voseo) na Argentina, no Uruguai e em outras regiões",
+      "Entender o 'vosotros' na Espanha e 'ustedes' na América Latina",
+      "Saber que o sujeito costuma ser omitido em espanhol",
+      "Praticar a conjugação com tú e usted em 20 frases",
+      "Escolher a forma de tratamento adequada em 15 situações",
+      "Ouvir 5 diálogos e identificar o tratamento usado",
+      "Criar 20 cartões com as variantes de tratamento",
+      "Fazer um quiz de tratamento",
+      "Anotar no caderno a sua escolha de variedade e as formas que vai usar"
+     ]
+    },
+    {
+     "name": "Números, Datas, Horas e Dinheiro",
+     "items": [
+      "Aprender os números de 0 a 30 e repeti-los em voz alta",
+      "Aprender as dezenas e as centenas (treinta, cuarenta, cien, quinientos, setecientos)",
+      "Aprender os milhares e ler 10 números grandes",
+      "Aprender os números ordinais mais usados (primero, segundo, tercero)",
+      "Aprender os dias da semana e os meses do ano",
+      "Dizer a data de hoje e o aniversário em espanhol",
+      "Aprender a dizer as horas (son las tres y media, es la una menos cuarto)",
+      "Aprender os valores e as moedas (euros, pesos e dólares) e ler 10 preços",
+      "Fazer um ditado de 10 números, datas e preços",
+      "Treinar as armadilhas: 'quinientos' (não cincoentos), 'setecientos' e 'novecientos'",
+      "Criar 30 cartões de números e de horas"
+     ]
+    },
+    {
+     "name": "Artigos, Gênero e Número",
+     "items": [
+      "Estudar os artigos definidos (el, la, los, las) e indefinidos (un, una, unos, unas)",
+      "Estudar o gênero dos substantivos (terminações em -o, -a, -ción, -dad)",
+      "Estudar os gêneros que diferem do português (la leche, el puente, la sangre, el color, la sal)",
+      "Estudar as palavras com gênero variável de significado (el/la capital, el/la cura)",
+      "Estudar o plural regular e o plural dos substantivos terminados em -z e -ión",
+      "Estudar o artigo 'el' diante de 'a' tônico (el agua, las aguas)",
+      "Estudar a contração al e del",
+      "Estudar a concordância de artigo, substantivo e adjetivo",
+      "Fazer 40 exercícios de artigos e gênero",
+      "Criar 40 cartões de substantivos com artigo",
+      "Corrigir os erros mais comuns no caderno"
+     ]
+    },
+    {
+     "name": "Ser, Estar e Hay",
+     "items": [
+      "Estudar a conjugação de ser no presente",
+      "Estudar a conjugação de estar no presente",
+      "Estudar o uso de ser (identidade, origem, profissão, características e hora)",
+      "Estudar o uso de estar (localização, estados e emoções)",
+      "Estudar o verbo hay e a diferença entre 'hay' e 'está/están'",
+      "Estudar os adjetivos que mudam de significado com ser e estar (aburrido, listo, abierto)",
+      "Escrever 15 frases sobre você com ser",
+      "Escrever 15 frases sobre localização e estados com estar",
+      "Descrever a casa e a cidade usando hay e estar",
+      "Fazer 40 exercícios e conferir o gabarito",
+      "Criar 30 cartões com frases-modelo"
+     ]
+    },
+    {
+     "name": "Presente de Indicativo: Verbos Regulares",
+     "items": [
+      "Estudar a conjugação dos verbos em -ar (hablar, trabajar, estudiar)",
+      "Estudar a conjugação dos verbos em -er (comer, beber, aprender)",
+      "Estudar a conjugação dos verbos em -ir (vivir, escribir, abrir)",
+      "Estudar o 'vosotros' e o 'vos' nas conjugações",
+      "Memorizar 40 verbos regulares mais frequentes",
+      "Escrever 20 frases sobre a sua rotina",
+      "Praticar as formas negativas e interrogativas",
+      "Fazer uma entrevista de 3 minutos sobre a sua rotina com um tutor",
+      "Fazer 40 exercícios de conjugação",
+      "Criar 40 cartões de verbos regulares",
+      "Gravar um áudio de 1 minuto descrevendo uma rotina"
+     ]
+    },
+    {
+     "name": "Presente de Indicativo: Verbos Irregulares",
+     "items": [
+      "Estudar os verbos de ditongação (e→ie: querer, empezar; o→ue: poder, dormir)",
+      "Estudar os verbos de mudança e→i (pedir, repetir, seguir)",
+      "Estudar os verbos irregulares na primeira pessoa (hacer, poner, salir, traer, conocer, saber)",
+      "Estudar os verbos totalmente irregulares (ir, tener, venir, decir, oír)",
+      "Estudar tener que + infinitivo e hay que + infinitivo",
+      "Estudar a diferença entre saber e conocer",
+      "Memorizar 30 verbos irregulares mais frequentes",
+      "Escrever 20 frases com verbos irregulares",
+      "Fazer 40 exercícios de conjugação",
+      "Criar 40 cartões de verbos irregulares com frases",
+      "Corrigir os erros típicos (yo sabo, yo tengo que ir)"
+     ]
+    },
+    {
+     "name": "Verbos Reflexivos e Rotina Diária",
+     "items": [
+      "Estudar os pronomes reflexivos (me, te, se, nos, os, se)",
+      "Estudar a conjugação de levantarse, ducharse, acostarse e despertarse",
+      "Estudar a posição dos pronomes reflexivos com infinitivo",
+      "Aprender 30 verbos de rotina (desayunar, almorzar, cenar, trabajar, volver)",
+      "Aprender os advérbios de frequência (siempre, a veces, nunca, todos los días)",
+      "Aprender as refeições e os horários típicos em países de língua espanhola",
+      "Descrever a sua rotina da manhã em 8 frases",
+      "Descrever a sua rotina da noite em 8 frases",
+      "Gravar um áudio de 1 minuto sobre a rotina",
+      "Criar 30 cartões de verbos de rotina",
+      "Fazer 30 exercícios e conferir"
+     ]
+    },
+    {
+     "name": "Gustar e Verbos Afins",
+     "items": [
+      "Estudar o verbo gustar e a estrutura (a mí) me gusta/gustan",
+      "Estudar a diferença entre 'me gusta' e 'me gustan'",
+      "Estudar os verbos encantar, interesar, molestar, doler, parecer",
+      "Estudar os pronomes de objeto indireto (me, te, le, nos, os, les)",
+      "Estudar a construção 'a mí también / tampoco'",
+      "Estudar 'me gusta + infinitivo' e 'me gusta que + subjuntivo' (introdução)",
+      "Falar sobre 10 gostos e 10 desgostos",
+      "Fazer uma entrevista de gostos com um tutor",
+      "Fazer 30 exercícios e conferir",
+      "Criar 20 cartões com gustar",
+      "Corrigir os erros típicos (yo gusto el café)"
+     ]
+    },
+    {
+     "name": "Adjetivos, Possessivos e Demonstrativos",
+     "items": [
+      "Estudar a concordância de gênero e número dos adjetivos",
+      "Estudar a posição do adjetivo (geralmente depois do substantivo)",
+      "Estudar os adjetivos apocopados (buen, mal, gran, primer)",
+      "Estudar os possessivos átonos (mi, tu, su, nuestro, vuestro)",
+      "Estudar os possessivos tônicos (mío, tuyo, suyo)",
+      "Estudar os demonstrativos (este, ese, aquel) e a diferença de distância",
+      "Aprender 40 adjetivos de descrição de pessoas e de coisas",
+      "Descrever 5 pessoas e 5 objetos em 5 frases cada",
+      "Fazer 40 exercícios",
+      "Criar 40 cartões de adjetivos",
+      "Corrigir os erros típicos (la casa es grande y blanco)"
+     ]
+    },
+    {
+     "name": "Interrogativos e Perguntas Básicas",
+     "items": [
+      "Estudar qué, quién, cuál, dónde, cuándo, cómo, cuánto e por qué",
+      "Estudar a diferença entre 'por qué', 'porque', 'porqué' e 'por que'",
+      "Estudar a diferença entre qué e cuál",
+      "Estudar a entonação das perguntas e a pontuação ¿ ?",
+      "Fazer 10 perguntas sobre cada tema: família, trabalho e casa",
+      "Fazer uma entrevista de 3 minutos com um tutor",
+      "Responder a 20 perguntas ouvidas em áudio",
+      "Aprender a pedir repetição e esclarecimento (¿Puede repetir, por favor?)",
+      "Criar 30 cartões de perguntas e respostas",
+      "Fazer 30 exercícios",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Preposições, Advérbios de Lugar e Localização",
+     "items": [
+      "Estudar a, de, en, con, para, por e sin em usos básicos",
+      "Estudar as preposições de lugar (encima de, debajo de, al lado de, entre, delante de)",
+      "Estudar os advérbios de lugar (aquí, ahí, allí, cerca, lejos)",
+      "Estudar a diferença entre 'a' e 'en' com verbos de movimento (voy a la playa, estoy en la playa)",
+      "Descrever o seu quarto com 8 frases",
+      "Descrever a rua em que mora com 8 frases",
+      "Perguntar e dar localizações simples",
+      "Fazer um jogo de descrição de imagens com um colega",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos (estoy en casa de mi amigo, voy a casa)"
+     ]
+    },
+    {
+     "name": "Vocabulário: Família, Pessoas e Descrição",
+     "items": [
+      "Aprender 30 palavras de família (abuelo, tío, primo, cuñado, suegra)",
+      "Desenhar a sua árvore genealógica com legendas em espanhol",
+      "Aprender 30 adjetivos de caráter e de aparência",
+      "Aprender as partes do corpo (30 palavras)",
+      "Aprender as cores e as características do cabelo e dos olhos",
+      "Aprender o verbo llevar e tener para descrever (lleva gafas, tiene el pelo largo)",
+      "Descrever 3 pessoas famosas em 5 frases cada",
+      "Escrever um parágrafo de 60 palavras sobre a sua família",
+      "Fazer uma conversa de 2 minutos sobre a família",
+      "Criar 30 cartões com imagens",
+      "Fazer um quiz de vocabulário"
+     ]
+    },
+    {
+     "name": "Vocabulário: Casa, Cidade e Lugares",
+     "items": [
+      "Aprender 30 palavras de cômodos e móveis",
+      "Aprender 30 palavras de lugares da cidade (banco, farmacia, ayuntamiento, plaza)",
+      "Aprender os tipos de moradia (piso, apartamento, casa, chalé)",
+      "Aprender o vocabulário de eletrodomésticos e de objetos do dia a dia",
+      "Descrever a sua casa em 10 frases",
+      "Descrever o seu bairro em 10 frases",
+      "Ler 3 anúncios de aluguel em espanhol e anotar o vocabulário",
+      "Fazer um mapa do bairro com legendas",
+      "Criar 30 cartões com imagens",
+      "Fazer um jogo de nomear 20 objetos em 60 segundos",
+      "Fazer um quiz de vocabulário"
+     ]
+    },
+    {
+     "name": "Vocabulário: Comida, Restaurantes e Compras",
+     "items": [
+      "Aprender 50 alimentos e bebidas",
+      "Aprender os utensílios e os pratos típicos (tortilla, paella, tacos, empanadas)",
+      "Aprender o vocabulário de restaurante (la carta, la cuenta, el camarero, la propina)",
+      "Aprender as medidas e as embalagens (un kilo de, una botella de, una lata de)",
+      "Aprender as expressões de compras (¿Cuánto cuesta? ¿Tiene…?)",
+      "Fazer um role-play de pedido em restaurante",
+      "Fazer um role-play de compra no mercado",
+      "Ler 2 cardápios e anotar as palavras novas",
+      "Criar 40 cartões com imagens",
+      "Fazer um quiz de vocabulário",
+      "Escrever uma receita simples em 8 frases"
+     ]
+    },
+    {
+     "name": "Vocabulário: Roupas, Clima e Estações",
+     "items": [
+      "Aprender 30 peças de roupa e acessórios",
+      "Aprender os tamanhos, as cores e as formas de pagamento",
+      "Aprender 30 palavras de clima e estações do ano",
+      "Aprender as expressões de clima (hace calor, llueve, está nublado)",
+      "Fazer um role-play de compra de roupas",
+      "Ler a previsão do tempo de 3 cidades em espanhol",
+      "Descrever o que você veste hoje em 6 frases",
+      "Criar 30 cartões com imagens",
+      "Fazer um quiz de vocabulário",
+      "Comparar o clima de 3 países de língua espanhola",
+      "Corrigir os erros típicos (tengo calor, hace frío)"
+     ]
+    },
+    {
+     "name": "Vocabulário: Trabalho, Estudos e Tempo Livre",
+     "items": [
+      "Aprender 40 profissões e locais de trabalho",
+      "Falar sobre o seu trabalho e as suas tarefas em 5 frases",
+      "Aprender as matérias escolares e os termos de estudo",
+      "Aprender 30 atividades de lazer (jugar al fútbol, ir de compras, salir con amigos)",
+      "Aprender a diferença entre jugar e tocar (jugar al tenis, tocar la guitarra)",
+      "Falar sobre 5 hobbies e quando os pratica",
+      "Escrever um perfil profissional de 5 linhas",
+      "Ouvir 3 pessoas falando sobre o trabalho e anotar as profissões",
+      "Criar 40 cartões",
+      "Fazer uma conversa de 3 minutos sobre trabalho e hobbies",
+      "Fazer um quiz de vocabulário"
+     ]
+    },
+    {
+     "name": "Viagens, Transporte e Direções",
+     "items": [
+      "Aprender 30 palavras de transporte e de viagem",
+      "Aprender as direções (a la derecha, a la izquierda, todo recto, la primera calle)",
+      "Aprender o vocabulário de aeroporto, hotel e estação",
+      "Pedir e dar direções com um mapa",
+      "Fazer um role-play de compra de passagem",
+      "Fazer um role-play de check-in em um hotel",
+      "Aprender frases de emergência (necesito un médico, llame a la policía)",
+      "Ouvir 3 diálogos de direções e traçar o caminho no mapa",
+      "Escrever um e-mail curto de reserva de hotel",
+      "Criar 30 cartões",
+      "Registrar as frases de sobrevivência para viagem"
+     ]
+    },
+    {
+     "name": "Falsos Amigos e Interferências do Português",
+     "items": [
+      "Estudar a lista de heterossemânticos mais comuns (embarazada, exquisito, oficina, rato, largo)",
+      "Estudar os falsos amigos de comida e de casa (taza, vaso, copa, aceite, cena, sitio)",
+      "Estudar os falsos amigos de pessoas (apellido, rubio, preso, propina)",
+      "Estudar os verbos que enganam (pegar, botar, tirar, esperar, buscar)",
+      "Estudar as diferenças de gênero (el puente, la leche, la sangre)",
+      "Estudar as diferenças de preposições (voy a casa, pensar en, soñar con)",
+      "Estudar a ausência de 'ão' e as terminações -ción, -sión",
+      "Estudar o uso do artigo diante de possessivos (mi madre, não a minha mãe)",
+      "Criar 60 cartões de 'armadilhas' com erro e acerto",
+      "Fazer um quiz de falsos amigos",
+      "Anotar os 10 falsos amigos que mais te pegam"
+     ]
+    },
+    {
+     "name": "Primeiras Leituras, Escrita, Escuta e Fala",
+     "items": [
+      "Ler 20 textos curtos de nível A1 (Instituto Cervantes e livros-texto)",
+      "Ler 5 avisos, cardápios e anúncios reais em espanhol",
+      "Escrever 10 mensagens de texto de 15 a 20 palavras",
+      "Escrever 3 e-mails curtos de apresentação de 40 palavras",
+      "Escrever um parágrafo de 60 palavras sobre sua rotina",
+      "Ouvir 20 áudios de nível A1 e responder a perguntas",
+      "Assistir a 10 vídeos do Dreaming Spanish (nível iniciante)",
+      "Fazer 5 ditados de frases curtas",
+      "Fazer 3 conversas de 15 minutos com um tutor ou parceiro",
+      "Fazer shadowing de 10 frases curtas por dia",
+      "Registrar o progresso no caderno"
+     ]
+    },
+    {
+     "name": "Revisão Espaçada e Consolidação do A1",
+     "items": [
+      "Revisar os cartões do Anki por 15 minutos por dia durante 14 dias",
+      "Revisar a gramática de cada tópico com um resumo de uma página",
+      "Refazer os exercícios que errou nas unidades de gramática",
+      "Rever as 300 palavras mais frequentes em espanhol",
+      "Fazer uma revisão de pronúncia com 30 palavras difíceis",
+      "Praticar 30 minutos de fala livre sobre os temas do A1",
+      "Pedir feedback de um tutor sobre os 3 pontos mais fracos",
+      "Planejar 2 semanas de reforço nos pontos fracos",
+      "Reler os textos produzidos e reescrever com as correções",
+      "Registrar o progresso na planilha",
+      "Revisar os erros mais comuns do caderno"
+     ]
+    },
+    {
+     "name": "Checkpoint A1 e Projeto Final",
+     "items": [
+      "Refazer o teste de nível inicial e comparar",
+      "Fazer um simulado de DELE A1 do Instituto Cervantes",
+      "Gravar um vídeo de 2 minutos: apresentação, família, rotina e gostos",
+      "Escrever um texto de 80 palavras sobre você",
+      "Ler um texto novo de 150 palavras e responder a perguntas",
+      "Ouvir um áudio novo e anotar 5 informações",
+      "Fazer uma conversa de 5 minutos com um tutor, sem consultar notas",
+      "Preencher a lista de 'eu consigo' do CEFR A1 e marcar o que falta",
+      "Revisar os pontos abaixo de 80% de acerto",
+      "Registrar a conquista no caderno",
+      "Planejar o início do A2 e a rotina das próximas 4 semanas"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "SPANISH",
+   "name": "ES 02 · A2 Básico",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão leva você de A1 a A2 em espanhol: o nível em que a língua passa a permitir contar o passado, falar de planos, comparar, dar conselhos e se virar em viagens e no trabalho. Cobre os tempos do passado (pretérito perfecto, indefinido e imperfecto) e o contraste entre eles, o futuro, o condicional de cortesia, o imperativo, os pronomes de objeto direto e indireto, comparativos e superlativos, por e para, perífrases verbais, conectores, e vocabulário de saúde, viagens, trabalho e vida social. Trabalha as variedades (tú, vos, usted e vosotros), os falsos amigos de nível A2, e treina leitura, escrita, escuta e fala, com um checkpoint com simulado do DELE A2.",
+    "",
+    "**Nível:** A2 (Básico) · **Carga estimada:** use as faixas gerais do CEFR como referência (cerca de 180 a 200 horas guiadas acumuladas, valor aproximado) · **Pré-requisitos:** Cartão ES 01 (A1) concluído.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O A2 é onde muita gente para. Ele exige passado, pronomes e preposições, que são os pontos em que o 'portuñol' mais aparece.",
+    "- É o primeiro nível em que você consegue se virar em viagens e em mensagens de trabalho simples.",
+    "- Dá a base para o subjuntivo e a fluência do B1.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Com A2 já é possível ler e-mails simples, atender clientes em situações previsíveis e participar de atividades de baixo risco com falantes de espanhol.",
+    "- O DELE A2 e o SIELE certificam esse nível, e muitos programas de intercâmbio e de bolsas aceitam comprovantes a partir do A2 ou do B1.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Contar o que fez, como era antes e o que aconteceu, com os três tempos do passado.",
+    "- Falar de planos e de intenções com ir a + infinitivo e o futuro.",
+    "- Fazer pedidos educados com o condicional e dar ordens e conselhos com o imperativo.",
+    "- Usar pronomes de objeto direto e indireto e comparar pessoas, lugares e coisas.",
+    "- Usar por e para e as perífrases mais comuns.",
+    "- Escrever e-mails e mensagens simples e entender textos e áudios de ritmo lento.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências oficiais**",
+    "- Instituto Cervantes: *Plan Curricular* (descritores A2) e modelos de prova do DELE A2.",
+    "- RAE: *DLE* e *Diccionario panhispánico de dudas*.",
+    "",
+    "**Gramática e livros-texto**",
+    "- *Gramática básica del estudiante de español* e *Aula Internacional 2* (Difusión).",
+    "- *Gramática de uso del español: A1-B2* (SM).",
+    "- *Nuevo Prisma A2* (Edinumen) e *Español en marcha 2* (SGEL).",
+    "",
+    "**Recursos gratuitos**",
+    "- SpanishDict, WordReference e Conjugación (conjugación.org).",
+    "- Dreaming Spanish (nível intermediário), Easy Spanish, Notes in Spanish e Español con Juan.",
+    "- RTVE Play (séries e documentários), News in Slow Spanish e Coffee Break Spanish.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Em muitos países da América Latina usa-se mais o indefinido onde na Espanha se usa o perfecto. Conheça as duas normas.",
+    "- O 'portuñol' aparece nos pronomes (le/lo, se lo) e nas preposições (por/para). Treine com frases completas.",
+    "- Aprenda o passado em histórias, não em tabelas isoladas.",
+    "- Fale e escreva sobre o seu passado todos os dias, mesmo com poucas frases.",
+    "- Revise os verbos irregulares do indefinido em grupos (tener, estar, poder; decir, traer; ser e ir)."
+   ],
+   "checklists": [
+    {
+     "name": "Ponte A1 → A2: Revisão e Diagnóstico",
+     "items": [
+      "Fazer um teste de nível de espanhol e registrar o resultado",
+      "Revisar ser, estar, hay, tener e o presente de indicativo com 40 exercícios",
+      "Revisar o vocabulário do A1 com 150 cartões do Anki",
+      "Identificar as 5 maiores dificuldades do A1 e planejar reforço",
+      "Definir a meta do A2, a data e o exame-alvo (DELE A2)",
+      "Escolher o livro-texto principal do A2 (Aula Internacional 2 ou Nuevo Prisma A2)",
+      "Montar a rotina semanal de estudo com 5 dias de prática",
+      "Gravar um áudio de 1 minuto descrevendo um dia e guardar como linha de base",
+      "Escrever um parágrafo de 60 palavras sobre você e guardar",
+      "Atualizar a planilha de progresso",
+      "Definir o primeiro objetivo de conversa: 10 minutos sem trocar para o português"
+     ]
+    },
+    {
+     "name": "Pretérito Perfecto Compuesto",
+     "items": [
+      "Estudar a formação do perfecto (haber + particípio)",
+      "Estudar os particípios regulares e irregulares (hecho, dicho, visto, puesto, escrito, vuelto)",
+      "Estudar os marcadores do perfecto (hoy, esta semana, nunca, ya, todavía no)",
+      "Estudar o uso do perfecto na Espanha e na América Latina",
+      "Estudar as diferenças em relação ao pretérito perfeito composto do português",
+      "Escrever 15 frases sobre experiências (He visitado…, Nunca he comido…)",
+      "Fazer uma entrevista '¿Has estado alguna vez en…?' com 10 perguntas",
+      "Corrigir 10 erros (he comido ayer)",
+      "Fazer 40 exercícios e conferir",
+      "Criar 30 cartões de frases com perfecto",
+      "Gravar um áudio de 1 minuto sobre experiências"
+     ]
+    },
+    {
+     "name": "Pretérito Indefinido: Verbos Regulares",
+     "items": [
+      "Estudar a formação dos regulares em -ar (hablé, hablaste, habló)",
+      "Estudar a formação dos regulares em -er e -ir (comí, viví)",
+      "Estudar a acentuação do indefinido (habló, comí, vivió)",
+      "Estudar os marcadores do indefinido (ayer, anoche, el año pasado, en 2020)",
+      "Escrever 10 frases sobre o que fez ontem",
+      "Escrever 10 frases sobre o fim de semana passado",
+      "Estudar a diferença entre o indefinido e o pretérito perfeito simples do português",
+      "Fazer uma narrativa de 80 palavras sobre um dia especial",
+      "Fazer 40 exercícios e conferir",
+      "Criar 30 cartões de verbos no indefinido",
+      "Gravar um áudio de 1 minuto"
+     ]
+    },
+    {
+     "name": "Pretérito Indefinido: Verbos Irregulares",
+     "items": [
+      "Estudar ser/ir (fui, fuiste, fue) e a coincidência de formas",
+      "Estudar os verbos com raiz irregular (tuve, estuve, pude, puse, supe, quise, vine, hice)",
+      "Estudar os verbos com -j (dije, traje, conduje)",
+      "Estudar os verbos com mudança e→i e o→u na 3ª pessoa (pidió, durmió, murieron)",
+      "Estudar os verbos com i→y (leyó, oyó, construyó)",
+      "Estudar a ausência de acento nas formas irregulares de 1ª e 3ª pessoa (hizo, tuvo)",
+      "Memorizar 40 verbos irregulares mais frequentes",
+      "Escrever 20 frases contando uma viagem",
+      "Fazer 50 exercícios e conferir",
+      "Criar 50 cartões de verbos irregulares",
+      "Corrigir os erros típicos (yo hací, él tuvió)"
+     ]
+    },
+    {
+     "name": "Pretérito Imperfecto",
+     "items": [
+      "Estudar a formação do imperfecto (hablaba, comía, vivía)",
+      "Estudar os 3 irregulares (ser: era, ir: iba, ver: veía)",
+      "Estudar os usos: hábitos no passado, descrições e ações em curso",
+      "Estudar os marcadores do imperfecto (antes, siempre, cuando era niño, todos los días)",
+      "Estudar soler + infinitivo e estar + gerundio no imperfecto",
+      "Escrever 10 frases sobre a infância",
+      "Escrever 10 frases sobre como era a sua vida antes",
+      "Descrever uma cena do passado em 8 frases",
+      "Fazer 40 exercícios e conferir",
+      "Criar 30 cartões com imperfecto",
+      "Gravar um áudio de 1 minuto"
+     ]
+    },
+    {
+     "name": "Contraste entre os Tempos do Passado",
+     "items": [
+      "Estudar o contraste entre indefinido e imperfecto (ação pontual e fundo da cena)",
+      "Estudar o contraste entre perfecto e indefinido",
+      "Estudar as variantes regionais (preferência por perfecto na Espanha e por indefinido na América Latina)",
+      "Estudar os marcadores de cada tempo",
+      "Escrever 10 narrativas curtas com os três tempos",
+      "Contar uma história em voz alta e gravar",
+      "Ler 3 textos curtos e sublinhar os tempos do passado",
+      "Fazer 50 exercícios de escolha do tempo",
+      "Corrigir 15 erros de uso",
+      "Ouvir 3 relatos e identificar os tempos",
+      "Criar 30 cartões"
+     ]
+    },
+    {
+     "name": "Futuro Próximo, Futuro Simples e Planos",
+     "items": [
+      "Estudar ir a + infinitivo para planos e intenções",
+      "Estudar o futuro simples (hablaré, comeré, viviré)",
+      "Estudar os irregulares do futuro (tendré, haré, podré, diré, sabré, saldré)",
+      "Estudar o uso do presente com valor de futuro",
+      "Estudar os marcadores de futuro (mañana, el próximo año, dentro de dos días)",
+      "Escrever 10 frases sobre planos para o fim de semana",
+      "Escrever 10 previsões sobre o futuro",
+      "Falar por 2 minutos sobre planos de férias",
+      "Fazer 40 exercícios e conferir",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Condicional Simples e Pedidos Educados",
+     "items": [
+      "Estudar a formação do condicional (hablaría, comería, viviría)",
+      "Estudar os irregulares (tendría, haría, podría, diría, sabría)",
+      "Estudar o uso do condicional para cortesia (¿Podría ayudarme? Me gustaría…)",
+      "Estudar o uso do condicional para conselhos (Yo que tú, iría…)",
+      "Estudar o uso do condicional para hipóteses simples",
+      "Praticar 20 pedidos e ofertas educadas",
+      "Fazer um role-play de pedido em loja e em restaurante",
+      "Fazer 30 exercícios e conferir",
+      "Criar 20 cartões",
+      "Gravar um áudio de 1 minuto",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Imperativo Afirmativo e Negativo",
+     "items": [
+      "Estudar o imperativo afirmativo de tú (habla, come, escribe) e os irregulares (ten, haz, ven, di, sal, pon, ve, sé)",
+      "Estudar o imperativo de usted (hable, coma, escriba)",
+      "Estudar o imperativo de vos e de vosotros (hablá, hablad) em visão geral",
+      "Estudar o imperativo negativo (no hables, no comas)",
+      "Estudar a posição dos pronomes com o imperativo (dímelo, no me lo digas)",
+      "Escrever 10 instruções de receita ou de uso",
+      "Escrever 10 conselhos para um amigo",
+      "Ler 5 avisos e placas com imperativo",
+      "Fazer 40 exercícios",
+      "Criar 20 cartões",
+      "Gravar um áudio de 1 minuto dando instruções"
+     ]
+    },
+    {
+     "name": "Pronomes de Objeto Direto e Indireto",
+     "items": [
+      "Estudar os pronomes de objeto direto (lo, la, los, las)",
+      "Estudar os pronomes de objeto indireto (le, les) e a mudança 'le + lo → se lo'",
+      "Estudar a colocação dos pronomes (antes do verbo e depois do infinitivo e do gerúndio)",
+      "Estudar o 'leísmo' e as variantes regionais",
+      "Estudar a diferença com os pronomes do português (o, a, lhe)",
+      "Substituir os complementos em 30 frases",
+      "Praticar os pronomes duplos em 20 frases (me lo das, se lo digo)",
+      "Fazer 50 exercícios e conferir",
+      "Ouvir 3 diálogos e identificar os pronomes",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos (le vi a ella, lo di el libro)"
+     ]
+    },
+    {
+     "name": "Comparativos e Superlativos",
+     "items": [
+      "Estudar más… que, menos… que e tan… como",
+      "Estudar os comparativos irregulares (mejor, peor, mayor, menor)",
+      "Estudar o superlativo relativo (el más alto de…) e o absoluto (altísimo, muy alto)",
+      "Estudar tanto/a/os/as… como",
+      "Estudar 'cuanto más… más…'",
+      "Comparar 5 cidades, 5 carros ou 5 celulares com 10 frases",
+      "Comparar o passado e o presente da sua vida com 8 frases",
+      "Escrever um parágrafo de 80 palavras comparando dois lugares",
+      "Fazer 40 exercícios",
+      "Criar 20 cartões",
+      "Corrigir os erros típicos (más mejor, más grande que de)"
+     ]
+    },
+    {
+     "name": "Por e Para",
+     "items": [
+      "Estudar os usos de para (finalidade, destinatário, prazo e opinião)",
+      "Estudar os usos de por (causa, meio, troca, duração e trajeto)",
+      "Estudar os contrastes difíceis (por/para en viajes, trabajos y plazos)",
+      "Comparar com 'por' e 'para' do português e anotar as diferenças",
+      "Estudar as expressões fixas (por favor, por eso, para siempre, por ejemplo)",
+      "Fazer 60 exercícios e conferir",
+      "Escrever 20 frases com por e 20 com para",
+      "Corrigir 15 erros típicos",
+      "Ouvir 3 áudios e identificar os usos",
+      "Criar 30 cartões",
+      "Fazer um quiz de por e para"
+     ]
+    },
+    {
+     "name": "Perífrases e Verbos com Preposição",
+     "items": [
+      "Estudar tener que + infinitivo, hay que + infinitivo e deber + infinitivo",
+      "Estudar estar + gerundio e seguir + gerundio",
+      "Estudar ir a + infinitivo e acabar de + infinitivo",
+      "Estudar volver a + infinitivo, empezar a + infinitivo e dejar de + infinitivo",
+      "Estudar os verbos com preposição (pensar en, soñar con, depender de, ayudar a)",
+      "Escrever 20 frases com perífrases",
+      "Comparar com as perífrases do português",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Ouvir 3 diálogos e identificar as perífrases",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Quantificadores, Indefinidos e Negação",
+     "items": [
+      "Estudar mucho/a, poco/a, bastante, demasiado, suficiente",
+      "Estudar algún, ninguno, alguien, nadie, algo, nada",
+      "Estudar a dupla negação (no tengo nada, no viene nadie)",
+      "Estudar la diferença entre muy e mucho",
+      "Estudar tampoco e también",
+      "Estudar cada, todo e todos/todas",
+      "Fazer 40 exercícios",
+      "Escrever 20 frases com indefinidos e negação",
+      "Criar 20 cartões",
+      "Corrigir os erros típicos (muy gente, mucho bonito)",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Conectores Básicos e Organização de Frases",
+     "items": [
+      "Estudar y, pero, o, porque, así que, entonces e también",
+      "Estudar aunque, cuando, si e mientras em frases simples",
+      "Estudar a sequência de ações (primero, luego, después, finalmente)",
+      "Estudar a diferença entre 'porque' e 'por qué'",
+      "Estudar as marcas de organização do discurso (en primer lugar, por último)",
+      "Escrever 10 frases compostas com dois conectores",
+      "Escrever um parágrafo de 80 palavras com 6 conectores",
+      "Ler um texto e sublinhar os conectores",
+      "Fazer 30 exercícios",
+      "Criar 20 cartões",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Vocabulário: Saúde e Corpo",
+     "items": [
+      "Aprender 40 palavras de sintomas e doenças comuns",
+      "Aprender o vocabulário de farmácia e de consulta médica",
+      "Aprender as expressões (me duele la cabeza, tengo fiebre, estoy resfriado)",
+      "Fazer um role-play de consulta médica",
+      "Fazer um role-play de compra de remédios",
+      "Aprender conselhos de saúde (tienes que descansar, debes beber agua)",
+      "Ouvir um diálogo de consulta e anotar sintomas e conselhos",
+      "Escrever uma mensagem avisando que está doente",
+      "Criar 30 cartões",
+      "Fazer um quiz",
+      "Registrar as frases de emergência"
+     ]
+    },
+    {
+     "name": "Vocabulário: Viagens, Hotéis e Turismo",
+     "items": [
+      "Aprender 40 palavras de viagem e de hospedagem",
+      "Aprender o vocabulário de aeroporto e de transporte",
+      "Aprender as expressões de reserva e de cancelamento",
+      "Aprender o vocabulário de passeios e de pontos turísticos",
+      "Fazer um role-play de reserva de hotel por telefone",
+      "Fazer um role-play de reclamação simples",
+      "Escrever um e-mail de reserva de 60 palavras",
+      "Planejar uma viagem de 3 dias e descrever em 10 frases",
+      "Criar 30 cartões",
+      "Ouvir uma conversa de turista e responder a 5 perguntas",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Vocabulário: Trabalho, Tecnologia e Vida Cotidiana",
+     "items": [
+      "Aprender 40 palavras do ambiente de trabalho",
+      "Aprender 30 palavras de tecnologia e de internet",
+      "Aprender as frases comuns de e-mail (Estimado/a…, Le saluda atentamente)",
+      "Falar sobre o trabalho atual e as tarefas em 8 frases",
+      "Falar sobre experiências anteriores no passado em 8 frases",
+      "Escrever uma apresentação profissional de 60 palavras",
+      "Fazer um role-play de ligação de trabalho simples",
+      "Ler 3 descrições de vagas e anotar os requisitos",
+      "Criar 40 cartões",
+      "Escrever o seu currículo básico em espanhol",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Vida Social: Convites, Planos e Opiniões Simples",
+     "items": [
+      "Aprender 30 expressões para convidar, aceitar e recusar",
+      "Aprender 20 expressões para dar opiniões simples (creo que, me parece que)",
+      "Aprender a marcar encontros (¿quedamos?, ¿a qué hora?)",
+      "Fazer um role-play de convite para um evento",
+      "Escrever 5 mensagens de convite, resposta e desculpa",
+      "Falar sobre planos de fim de semana por 2 minutos",
+      "Aprender as expressões de reação (¡qué bien!, ¡qué pena!, ¡no me digas!)",
+      "Ouvir um diálogo de planos e anotar dia e hora",
+      "Criar 30 cartões",
+      "Fazer um quiz",
+      "Registrar as expressões novas"
+     ]
+    },
+    {
+     "name": "Variedades: Tú, Vos, Usted e Vosotros e Diferenças Regionais",
+     "items": [
+      "Estudar o uso de tú, vos, usted e vosotros nos países de língua espanhola",
+      "Estudar o voseo (Argentina e Uruguai) e a conjugação em vos",
+      "Estudar a diferença entre seseo e distinción",
+      "Estudar o yeísmo e o 'll/y' rioplatense",
+      "Estudar o vocabulário diferente (coche/carro/auto, ordenador/computadora, móvil/celular)",
+      "Ouvir 3 horas de cada variedade principal (Espanha, México e Argentina)",
+      "Assistir a 5 vídeos de cada variedade e anotar as diferenças",
+      "Escolher a variedade de referência e manter a consistência",
+      "Criar 40 cartões de diferenças lexicais",
+      "Fazer um quiz de variedades",
+      "Registrar as palavras que muda de acordo com o interlocutor"
+     ]
+    },
+    {
+     "name": "Listening A2",
+     "items": [
+      "Ouvir 20 áudios de nível A2 (Instituto Cervantes e livros-texto)",
+      "Assistir a 10 vídeos do Dreaming Spanish de nível intermediário",
+      "Ouvir 10 diálogos do Easy Spanish com legenda em espanhol",
+      "Fazer 10 ditados de frases de 10 a 12 palavras",
+      "Fazer shadowing de 10 minutos por dia durante 2 semanas",
+      "Responder a perguntas de compreensão após cada áudio",
+      "Anotar números, horas e nomes ouvidos em 10 diálogos",
+      "Ouvir uma conversa de 3 minutos e resumir em 3 frases",
+      "Assistir a um episódio de série simples com legenda em espanhol e anotar 25 palavras",
+      "Registrar no caderno 'o que entendi' e 'o que não entendi'",
+      "Fazer um teste de escuta do DELE A2"
+     ]
+    },
+    {
+     "name": "Reading A2",
+     "items": [
+      "Ler 20 textos de nível A2 (Instituto Cervantes e livros-texto)",
+      "Ler um livro graduado de nível A2",
+      "Ler 10 e-mails e mensagens reais e responder a perguntas",
+      "Ler 5 notícias simples (News in Slow Spanish ou RTVE) e resumir em 3 frases",
+      "Ler 3 anúncios de emprego ou de aluguel e extrair as informações",
+      "Ler um cardápio, um horário e um mapa e responder a perguntas",
+      "Aprender a deduzir palavras pelo contexto, aproveitando os cognatos",
+      "Sublinhar 10 palavras novas por texto e criar cartões",
+      "Ler em voz alta 5 minutos por dia durante 2 semanas",
+      "Fazer um teste de leitura do DELE A2",
+      "Registrar semanalmente o que leu"
+     ]
+    },
+    {
+     "name": "Writing A2: E-mails, Mensagens e Textos Curtos",
+     "items": [
+      "Estudar a estrutura de um e-mail informal e formal em espanhol",
+      "Escrever 3 e-mails informais de 60 a 80 palavras",
+      "Escrever 2 e-mails formais curtos (reserva e pedido de informação)",
+      "Escrever um cartão-postal e uma mensagem de agradecimento",
+      "Escrever uma descrição de pessoa, lugar e evento de 60 a 80 palavras",
+      "Escrever uma narrativa curta no passado de 80 palavras",
+      "Usar conectores e pontuação corretamente em cada texto",
+      "Reescrever cada texto depois da correção",
+      "Pedir a correção de um tutor ou de uma IA e anotar as 5 correções mais frequentes",
+      "Guardar os textos na pasta 'Escritura A2'",
+      "Fazer a simulação da prova escrita do DELE A2"
+     ]
+    },
+    {
+     "name": "Speaking A2: Conversas Simuladas",
+     "items": [
+      "Fazer 10 role-plays sobre situações do dia a dia",
+      "Fazer 5 conversas de 10 minutos com um tutor",
+      "Falar por 1 minuto sobre um tema simples sem parar",
+      "Falar sobre o passado e o futuro por 2 minutos",
+      "Descrever uma foto por 1 minuto",
+      "Fazer e responder a 20 perguntas pessoais",
+      "Aprender 20 expressões para ganhar tempo (a ver, pues, bueno, o sea)",
+      "Gravar uma conversa e anotar 5 erros",
+      "Praticar a pronúncia dos sons difíceis (j, ll, r, z)",
+      "Fazer a simulação da prova oral do DELE A2",
+      "Registrar o tempo de fala por semana"
+     ]
+    },
+    {
+     "name": "Falsos Amigos e Armadilhas do A2",
+     "items": [
+      "Estudar os falsos amigos de verbos (pegar, botar, esperar, tirar, mirar)",
+      "Estudar os falsos amigos de adjetivos (largo, rico, raro, exquisito, simpático)",
+      "Estudar os falsos amigos de substantivos (oficina, rato, salsa, cena, plato)",
+      "Estudar as armadilhas de preposições e de verbos pronominais",
+      "Estudar os erros de pronomes (se, le, lo) por influência do português",
+      "Estudar a diferença entre haber e tener",
+      "Estudar a omissão do artigo em contextos errados",
+      "Criar 60 cartões de armadilhas com erro e acerto",
+      "Fazer um quiz de falsos amigos",
+      "Revisar os erros do caderno e escolher os 15 mais frequentes",
+      "Praticar 10 frases por dia evitando o 'portuñol'"
+     ]
+    },
+    {
+     "name": "Revisão e Checkpoint A2",
+     "items": [
+      "Revisar o caderno de erros e escolher os 15 mais frequentes",
+      "Revisar os cartões do Anki por 15 minutos por dia durante 14 dias",
+      "Fazer a revisão de verbos irregulares com um quiz",
+      "Refazer os exercícios em que errou mais de 30%",
+      "Fazer um simulado completo do DELE A2",
+      "Refazer o teste de nível e comparar com o anterior",
+      "Gravar um vídeo de 3 minutos contando uma experiência recente e planos futuros",
+      "Escrever um e-mail de 100 palavras sobre uma viagem",
+      "Preencher a lista de 'eu consigo' do CEFR A2 e marcar o que falta",
+      "Planejar duas semanas de reforço nos pontos fracos",
+      "Planejar o início do B1 e a rotina das próximas 4 semanas"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "SPANISH",
+   "name": "ES 03 · B1 Intermediário",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão leva você de A2 a B1, o nível de usuário independente: entender o essencial de assuntos de trabalho, estudo e lazer, lidar com a maioria das situações em viagens e produzir textos simples e coesos. É o cartão em que entra o subjuntivo, o ponto mais difícil e mais característico do espanhol. Cobre o pretérito pluscuamperfecto, o contraste entre os tempos do passado em narrativas, futuro e condicional para hipóteses e probabilidade, presente de subjuntivo (deseo, duda, emoción e opinión), subjuntivo em orações temporais e finais, imperfecto de subjuntivo e frases condicionais, estilo indireto, passiva e se impessoal, pronomes relativos, perífrases avançadas, ser e estar em contrastes difíceis, conectores, vocabulário (trabalho, meio ambiente, sociedade e cultura), expressões idiomáticas e coloquiais, e argumentação. Trabalha leitura, escrita, escuta e fala, com um checkpoint e um simulado do DELE B1.",
+    "",
+    "**Nível:** B1 (Intermediário) · **Carga estimada:** use as faixas gerais do CEFR como referência (cerca de 350 a 400 horas guiadas acumuladas, valor aproximado) · **Pré-requisitos:** Cartão ES 02 (A2) concluído.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O B1 é o primeiro nível de usuário independente. É onde o espanhol começa a ser útil de verdade no trabalho, em estudos e na vida social.",
+    "- O subjuntivo é o que separa quem 'se vira' de quem fala de forma natural. Os brasileiros têm vantagem por conhecerem o subjuntivo do português, mas os usos nem sempre coincidem.",
+    "- É o nível exigido em muitos processos seletivos, intercâmbios e programas de bolsas.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- B1 permite participar de reuniões com apoio, ler documentos e escrever e-mails objetivos em espanhol.",
+    "- O DELE B1 e o SIELE são reconhecidos para estudo e para trabalho em países de língua espanhola, e muitas empresas pedem B1 ou B2.",
+    "- Para quem trabalha com comércio exterior, turismo, saúde ou educação, o B1 já traz impacto prático imediato.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Contar histórias e experiências com clareza, com os tempos corretos do passado.",
+    "- Dar opiniões e justificar com razões, e expressar dúvida, desejo e emoção com subjuntivo.",
+    "- Falar de planos, esperanças e hipóteses (si tuviera, me gustaría que…).",
+    "- Entender os pontos principais de áudios e textos sobre temas familiares.",
+    "- Escrever e-mails, relatos e textos de opinião de 120 a 180 palavras.",
+    "- Reportar o que alguém disse e descrever processos.",
+    "- Alcançar a pontuação-alvo em um simulado do DELE B1.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências oficiais**",
+    "- Instituto Cervantes: *Plan Curricular* (descritores B1) e modelos de prova do DELE B1.",
+    "- RAE: *DLE*, *Diccionario panhispánico de dudas* e *Nueva gramática de la lengua española* (manual).",
+    "",
+    "**Gramática e livros-texto**",
+    "- *Gramática de uso del español: A1-B2* (SM) e *Gramática básica del estudiante de español* (Difusión).",
+    "- *Aula Internacional 3* (Difusión), *Nuevo Prisma B1* (Edinumen) e *Español en marcha 3* (SGEL).",
+    "- *Practice Makes Perfect: Spanish Verb Tenses* (McGraw-Hill) como complemento de exercícios.",
+    "",
+    "**Recursos gratuitos**",
+    "- SpanishDict, WordReference, Conjugación e Fundéu RAE.",
+    "- Dreaming Spanish, Easy Spanish, Notes in Spanish, Español con Juan e Coffee Break Spanish.",
+    "- Radio Ambulante (com transcrição), RTVE Play, News in Slow Spanish e Hoy Hablamos (podcast).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Estude o subjuntivo por situações (desejo, dúvida, emoção, opinião, tempo e finalidade), e não por tabelas isoladas.",
+    "- Em orações temporais com valor de futuro, o espanhol exige subjuntivo (cuando llegue), como no português.",
+    "- Cuidado com os 'falsos amigos gramaticais': o infinitivo flexionado do português não existe em espanhol, e o futuro do subjuntivo é raro.",
+    "- Ouça espanhol natural todos os dias (Dreaming Spanish, séries e podcasts). A compreensão é o que mais cresce no B1.",
+    "- Escreva um diário curto em espanhol e peça correção de um tutor pelo menos 2 vezes por mês."
+   ],
+   "checklists": [
+    {
+     "name": "Ponte A2 → B1: Revisão e Diagnóstico",
+     "items": [
+      "Fazer um teste de nível de espanhol e registrar o resultado",
+      "Revisar indefinido, imperfecto, perfecto e futuro com 50 exercícios",
+      "Revisar o vocabulário do A2 com 200 cartões do Anki",
+      "Identificar as 5 maiores dificuldades do A2 e planejar reforço",
+      "Definir a meta do B1, a data e o exame-alvo (DELE B1 ou SIELE)",
+      "Escolher o livro-texto principal do B1 (Aula Internacional 3 ou Nuevo Prisma B1)",
+      "Montar a rotina semanal de estudo com blocos de escuta, leitura, escrita e fala",
+      "Gravar um áudio de 2 minutos sobre um tema livre como linha de base",
+      "Escrever um texto de 120 palavras como linha de base",
+      "Atualizar a planilha de progresso",
+      "Definir o primeiro objetivo de conversa: 20 minutos sem trocar para o português"
+     ]
+    },
+    {
+     "name": "Pretérito Pluscuamperfecto e Narrativas",
+     "items": [
+      "Estudar a formação do pluscuamperfecto (había + particípio)",
+      "Estudar o uso para ações anteriores a outro momento do passado",
+      "Estudar os marcadores (ya, todavía no, antes de, cuando)",
+      "Diferenciar pluscuamperfecto, indefinido e imperfecto",
+      "Escrever 10 frases com dois momentos do passado",
+      "Escrever uma narrativa de 120 palavras com os 4 tempos do passado",
+      "Contar uma história em voz alta com eventos em ordem diferente",
+      "Ler 3 contos curtos e identificar os tempos",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos de escolha do tempo"
+     ]
+    },
+    {
+     "name": "Contraste de Tempos do Passado em Narrativas Complexas",
+     "items": [
+      "Revisar o uso de perfecto, indefinido, imperfecto e pluscuamperfecto",
+      "Estudar as perífrases do passado (estaba + gerundio, solía, acababa de)",
+      "Estudar os conectores de narrativa (de repente, mientras tanto, al cabo de, por fin)",
+      "Analisar a estrutura de 5 narrativas curtas",
+      "Escrever 3 histórias de 150 palavras",
+      "Contar 3 histórias pessoais de 2 minutos",
+      "Fazer 40 exercícios de escolha do tempo",
+      "Corrigir 15 erros em textos próprios",
+      "Receber feedback de um tutor",
+      "Reescrever os textos depois da correção",
+      "Registrar os erros novos no caderno"
+     ]
+    },
+    {
+     "name": "Futuro e Condicional para Hipóteses e Probabilidade",
+     "items": [
+      "Estudar o futuro simples de probabilidade (serán las dos, estará enfermo)",
+      "Estudar o condicional de probabilidade no passado (serían las dos, tendría diez años)",
+      "Estudar o futuro perfecto (habré terminado) e o condicional perfecto (habría ido)",
+      "Estudar a diferença entre 'ir a' e o futuro simples",
+      "Estudar as expressões de probabilidade (quizá, tal vez, seguramente)",
+      "Escrever 15 frases de probabilidade",
+      "Falar 2 minutos sobre planos e previsões",
+      "Fazer 40 exercícios",
+      "Criar 20 cartões",
+      "Corrigir os erros típicos",
+      "Ouvir 3 áudios com hipóteses e identificar os tempos"
+     ]
+    },
+    {
+     "name": "Presente de Subjuntivo: Formação",
+     "items": [
+      "Estudar a formação regular do presente de subjuntivo (hable, coma, viva)",
+      "Estudar os irregulares de 1ª pessoa (tenga, haga, salga, conozca, ponga, traiga)",
+      "Estudar os irregulares totais (sea, esté, vaya, sepa, haya, dé)",
+      "Estudar os verbos com ditongação (quiera, pueda, duerma) e mudança e→i (pida)",
+      "Estudar o 'vos' e o 'vosotros' no subjuntivo",
+      "Praticar a conjugação de 40 verbos",
+      "Comparar com o subjuntivo do português e anotar as diferenças",
+      "Fazer 60 exercícios de conjugação",
+      "Criar 50 cartões de subjuntivo",
+      "Corrigir os erros típicos de formação",
+      "Gravar um áudio conjugando 20 verbos"
+     ]
+    },
+    {
+     "name": "Subjuntivo: Desejo, Influência, Emoção e Dúvida",
+     "items": [
+      "Estudar o subjuntivo com verbos de desejo e de influência (quiero que, prefiero que, te pido que)",
+      "Estudar o subjuntivo com emoções (me alegra que, siento que, me molesta que)",
+      "Estudar o subjuntivo com dúvida e negação (dudo que, no creo que, es posible que)",
+      "Estudar o subjuntivo com expressões impessoais (es importante que, hace falta que)",
+      "Estudar quando se usa infinitivo em vez de subjuntivo (quiero ir / quiero que vayas)",
+      "Escrever 20 frases com desejo e influência",
+      "Escrever 20 frases com emoção e dúvida",
+      "Fazer 60 exercícios e conferir",
+      "Criar 40 cartões de frases-modelo",
+      "Corrigir os erros típicos (quiero que tú vas)",
+      "Falar 2 minutos sobre desejos e esperanças"
+     ]
+    },
+    {
+     "name": "Subjuntivo vs. Indicativo: Opinião, Certeza e Crença",
+     "items": [
+      "Estudar creo que + indicativo e no creo que + subjuntivo",
+      "Estudar es verdad que + indicativo e no es verdad que + subjuntivo",
+      "Estudar parece que + indicativo e no parece que + subjuntivo",
+      "Estudar a distinção entre fato e opinião com 'está claro que', 'es evidente que'",
+      "Estudar quizá, tal vez e a lo mejor (com indicativo ou subjuntivo)",
+      "Estudar o subjuntivo em orações relativas (busco una casa que tenga…)",
+      "Escrever 20 frases de opinião",
+      "Debater um tema por 5 minutos com um tutor",
+      "Fazer 60 exercícios e conferir",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos (creo que sea)"
+     ]
+    },
+    {
+     "name": "Subjuntivo em Orações Temporais, Finais e Concessivas",
+     "items": [
+      "Estudar cuando, en cuanto, hasta que e antes de que com subjuntivo (futuro)",
+      "Estudar o contraste entre cuando + indicativo (hábito e passado) e cuando + subjuntivo (futuro)",
+      "Estudar para que + subjuntivo (finalidade)",
+      "Estudar aunque + indicativo e aunque + subjuntivo",
+      "Estudar a diferença entre 'para + infinitivo' e 'para que + subjuntivo'",
+      "Estudar a diferença entre 'después de + infinitivo' e 'después de que + subjuntivo'",
+      "Escrever 20 frases com orações temporais e finais",
+      "Fazer 60 exercícios e conferir",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos (cuando llegaré)",
+      "Falar 2 minutos sobre planos futuros usando orações temporais"
+     ]
+    },
+    {
+     "name": "Imperativo Completo e Subjuntivo Negativo",
+     "items": [
+      "Revisar o imperativo afirmativo e negativo",
+      "Estudar o imperativo de usted e de ustedes (subjuntivo)",
+      "Estudar o imperativo de vosotros e de vos",
+      "Estudar a colocação dos pronomes com imperativo",
+      "Estudar as fórmulas de cortesia (¿Podría…? Le agradecería que…)",
+      "Escrever 10 instruções e 10 conselhos",
+      "Fazer 40 exercícios",
+      "Fazer um role-play de dar e receber instruções",
+      "Criar 20 cartões",
+      "Corrigir os erros típicos (no hables / no habla)",
+      "Registrar os usos formais e informais"
+     ]
+    },
+    {
+     "name": "Imperfecto de Subjuntivo e Orações Condicionais",
+     "items": [
+      "Estudar a formação do imperfecto de subjuntivo (hablara/hablase, comiera/comiese)",
+      "Estudar as formas irregulares (tuviera, hiciera, fuera, dijera, pudiera)",
+      "Estudar si + imperfecto de subjuntivo + condicional (si tuviera tiempo, viajaría)",
+      "Estudar si + pluscuamperfecto de subjuntivo + condicional perfecto (si hubiera sabido, habría ido)",
+      "Estudar 'ojalá + subjuntivo' e 'como si + imperfecto de subjuntivo'",
+      "Estudar o imperfecto de subjuntivo para cortesia (quisiera, pudiera)",
+      "Escrever 20 frases hipotéticas sobre a sua vida",
+      "Falar 3 minutos sobre 'Si pudiera cambiar algo…'",
+      "Fazer 60 exercícios",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos (si tendría tiempo)"
+     ]
+    },
+    {
+     "name": "Estilo Indireto e Verbos de Fala",
+     "items": [
+      "Estudar o estilo indireto (dijo que…, preguntó si…)",
+      "Estudar as mudanças de tempo verbal (presente → imperfecto, indefinido → pluscuamperfecto)",
+      "Estudar as mudanças de pronomes e de expressões de tempo e de lugar",
+      "Estudar os verbos de fala (decir, preguntar, pedir, contar, responder, explicar)",
+      "Estudar o imperativo no estilo indireto (me pidió que + subjuntivo)",
+      "Transformar 20 frases do estilo direto para o indireto",
+      "Reportar uma conversa ouvida em um áudio",
+      "Fazer um role-play de reportar uma conversa",
+      "Fazer 40 exercícios",
+      "Criar 20 cartões",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Voz Passiva, Passiva Refleja e Se Impessoal",
+     "items": [
+      "Estudar a voz passiva com ser + particípio (fue construido por…)",
+      "Estudar a passiva refleja (se venden coches, se habla español)",
+      "Estudar o se impessoal (se dice que, aquí se come bien)",
+      "Estudar a diferença entre passiva refleja e se impessoal",
+      "Estudar a passiva com estar + particípio (resultado)",
+      "Transformar 20 frases ativas em passivas",
+      "Descrever um processo com se (como se hace el café)",
+      "Ler 3 textos e sublinhar os 'se'",
+      "Fazer 40 exercícios",
+      "Criar 20 cartões",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Pronomes Relativos e Orações Complexas",
+     "items": [
+      "Estudar que, quien, donde, cuando e como como relativos",
+      "Estudar el que, la que, el cual e lo que",
+      "Estudar cuyo, cuya, cuyos, cuyas",
+      "Estudar a preposição antes do relativo (la persona con la que hablé)",
+      "Estudar a diferença entre relativas restritivas e explicativas",
+      "Estudar o subjuntivo nas relativas (busco a alguien que sepa)",
+      "Combinar 20 pares de frases em uma frase com relativo",
+      "Ler 3 textos e sublinhar os relativos",
+      "Fazer 40 exercícios",
+      "Criar 20 cartões",
+      "Corrigir os erros típicos (la mujer que su hijo…)"
+     ]
+    },
+    {
+     "name": "Perífrases Verbais Avançadas",
+     "items": [
+      "Estudar llevar + gerundio e llevar + particípio",
+      "Estudar seguir sin + infinitivo e dejar de + infinitivo",
+      "Estudar ponerse a, echarse a, romper a e acabar + gerundio",
+      "Estudar haber de, tener que e deber de (obrigação e suposição)",
+      "Estudar estar a punto de e ir + gerundio",
+      "Estudar volver a, acabar por e terminar de",
+      "Escrever 20 frases com perífrases",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Ouvir 3 áudios e identificar as perífrases",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Ser e Estar: Contrastes Difíceis",
+     "items": [
+      "Revisar os usos básicos de ser e estar",
+      "Estudar os adjetivos que mudam de sentido (ser listo/estar listo, ser bueno/estar bueno)",
+      "Estudar ser + particípio e estar + particípio",
+      "Estudar ser + lugar (eventos) e estar + lugar",
+      "Estudar as expressões fixas (estar de acuerdo, ser de fiar, estar de moda)",
+      "Estudar os contrastes com as diferenças do português",
+      "Escrever 30 frases contrastivas",
+      "Fazer 60 exercícios",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Conectores e Organização do Discurso",
+     "items": [
+      "Listar 40 conectores úteis por função (adição, contraste, causa, consequência e exemplo)",
+      "Estudar o uso dos conectores com indicativo e com subjuntivo (aunque, a pesar de que, de modo que)",
+      "Estudar os marcadores do discurso (en primer lugar, por otro lado, en conclusión)",
+      "Estudar a posição e a pontuação dos conectores",
+      "Escrever um parágrafo de 120 palavras com 8 conectores",
+      "Ler um texto e destacar os conectores e sua função",
+      "Reescrever 5 textos com frases soltas usando conectores",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Receber feedback sobre a coesão",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Vocabulário: Trabalho, Carreira e Estudos",
+     "items": [
+      "Aprender 50 palavras de carreira e processos seletivos",
+      "Aprender 40 palavras de reuniões e de projetos",
+      "Aprender 30 palavras de finanças básicas",
+      "Aprender as frases comuns de e-mail profissional",
+      "Escrever 3 e-mails profissionais de 100 a 120 palavras",
+      "Fazer um role-play de entrevista de emprego",
+      "Escrever o currículo e a carta de apresentação em espanhol",
+      "Ouvir uma entrevista de trabalho e anotar as perguntas",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar 10 minutos de conversa profissional"
+     ]
+    },
+    {
+     "name": "Vocabulário: Meio Ambiente, Tecnologia e Sociedade",
+     "items": [
+      "Aprender 50 palavras de tecnologia e internet",
+      "Aprender 40 palavras de meio ambiente",
+      "Aprender 40 palavras de sociedade e notícias",
+      "Ler 5 notícias de nível B1 e resumir em 3 frases",
+      "Ouvir 5 podcasts curtos e anotar os argumentos",
+      "Escrever um texto de opinião de 120 palavras sobre tecnologia",
+      "Escrever um texto de opinião de 120 palavras sobre meio ambiente",
+      "Fazer um debate de 5 minutos com um tutor",
+      "Criar 50 cartões",
+      "Fazer um quiz de vocabulário temático",
+      "Montar um glossário de 100 palavras"
+     ]
+    },
+    {
+     "name": "Vocabulário: Cultura, Mídia, Saúde e Lazer",
+     "items": [
+      "Aprender 40 palavras de cultura, arte e entretenimento",
+      "Aprender 30 palavras de saúde e bem-estar",
+      "Aprender 30 palavras de educação",
+      "Aprender 30 palavras de esportes e lazer",
+      "Falar sobre um filme ou livro recente em 2 minutos",
+      "Escrever uma resenha de 120 palavras",
+      "Ouvir 3 entrevistas curtas e anotar as ideias",
+      "Conhecer 5 festas e tradições do mundo hispânico (Día de Muertos, La Tomatina, Carnaval…)",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Montar um glossário de 80 palavras"
+     ]
+    },
+    {
+     "name": "Expressões Idiomáticas, Coloquialismos e Colocações B1",
+     "items": [
+      "Aprender 30 expressões idiomáticas comuns (estar en las nubes, meter la pata, ser pan comido)",
+      "Aprender 20 colocações verbo + substantivo (tomar una decisión, hacer una pregunta)",
+      "Aprender 20 expressões coloquiais de reação (¡vaya!, ¡qué fuerte!, ¡ni hablar!)",
+      "Aprender as muletillas da fala (o sea, pues, bueno, es que, vale)",
+      "Aprender 20 diminutivos e aumentativos (casita, grandote) e seus usos regionais",
+      "Aprender a diferença entre expressões comuns na Espanha e na América Latina",
+      "Escrever 20 frases com as novas expressões",
+      "Reconhecer expressões em 3 episódios de série",
+      "Criar 50 cartões",
+      "Usar 5 expressões em uma conversa de 5 minutos",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Opinar, Argumentar e Discutir",
+     "items": [
+      "Aprender 30 expressões para dar opinião (en mi opinión, a mi modo de ver)",
+      "Aprender 20 expressões para concordar e discordar",
+      "Aprender a estrutura de um argumento (afirmação, razão e exemplo)",
+      "Praticar um debate de 5 minutos com um tutor",
+      "Praticar prós e contras de um tema em 2 minutos",
+      "Escrever um parágrafo de opinião de 100 palavras",
+      "Escrever um texto de prós e contras de 150 palavras",
+      "Ouvir um debate curto e anotar os argumentos",
+      "Gravar uma resposta de 2 minutos a '¿Crees que…?'",
+      "Pedir feedback sobre a clareza dos argumentos",
+      "Criar 30 cartões de expressões de opinião"
+     ]
+    },
+    {
+     "name": "Listening B1",
+     "items": [
+      "Ouvir 25 áudios de nível B1 (Instituto Cervantes e livros-texto)",
+      "Ouvir 10 episódios do Radio Ambulante com transcrição",
+      "Assistir a 20 vídeos do Dreaming Spanish de nível avançado",
+      "Assistir a 5 episódios de uma série em espanhol com legenda em espanhol",
+      "Fazer 15 ditados de trechos de 20 a 25 palavras",
+      "Fazer shadowing de 10 minutos por dia durante 3 semanas",
+      "Resumir cada áudio em 3 a 5 frases",
+      "Treinar a escuta de formas reduzidas e de ligações em fala natural",
+      "Treinar a escuta de sotaques diferentes (Espanha, México e Argentina)",
+      "Fazer um teste de escuta do DELE B1",
+      "Registrar o percentual de compreensão"
+     ]
+    },
+    {
+     "name": "Reading B1",
+     "items": [
+      "Ler 25 textos de nível B1",
+      "Ler um livro graduado de nível B1 e um conto autêntico curto",
+      "Ler 20 notícias de RTVE, BBC Mundo e El País e resumir em 3 frases",
+      "Ler 5 artigos de opinião curtos e identificar a opinião do autor",
+      "Ler 5 e-mails e relatórios curtos de trabalho",
+      "Treinar a leitura rápida (skimming) e a busca de informação (scanning)",
+      "Treinar a inferência de significado pelo contexto",
+      "Ler em voz alta 10 minutos por dia durante 2 semanas",
+      "Criar 10 cartões por texto no Anki",
+      "Fazer um teste de leitura do DELE B1",
+      "Registrar semanalmente o que leu"
+     ]
+    },
+    {
+     "name": "Writing B1: E-mails, Relatos e Textos de Opinião",
+     "items": [
+      "Escrever 4 e-mails formais e semiformais de 100 a 140 palavras",
+      "Escrever 3 relatos de experiência de 120 a 150 palavras",
+      "Escrever 3 textos de opinião de 130 a 160 palavras",
+      "Escrever 2 resenhas de 120 palavras",
+      "Escrever 2 histórias de 150 palavras com início, meio e fim",
+      "Estudar a estrutura de parágrafo e a coesão",
+      "Usar subjuntivo e conectores em cada texto",
+      "Revisar cada texto com checklist (tempos, subjuntivo, pronomes e pontuação)",
+      "Reescrever os textos depois da correção",
+      "Pedir a correção de um tutor e anotar os erros mais frequentes",
+      "Fazer a simulação da prova escrita do DELE B1"
+     ]
+    },
+    {
+     "name": "Speaking B1 e Pronúncia",
+     "items": [
+      "Fazer 10 conversas de 20 minutos com um tutor sobre temas variados",
+      "Falar 2 minutos sobre um tema sem preparação, 3 vezes por semana",
+      "Contar uma história pessoal por 3 minutos",
+      "Descrever uma foto por 1 minuto e discutir por mais 2",
+      "Fazer um role-play de situação de trabalho e de viagem",
+      "Praticar entonação e ritmo com 20 frases em shadowing",
+      "Treinar os sons difíceis (j, ll, r, rr, z) e a acentuação",
+      "Gravar e ouvir 5 conversas anotando 5 erros por conversa",
+      "Aprender 30 muletillas naturais (o sea, pues, la verdad es que)",
+      "Fazer a simulação da prova oral do DELE B1",
+      "Registrar o tempo de fala por semana"
+     ]
+    },
+    {
+     "name": "Falsos Amigos, Interferências e Erros Comuns do B1",
+     "items": [
+      "Estudar os falsos amigos de nível B1 (carpeta, despacho, asistir, constipado, sensible)",
+      "Estudar os falsos amigos de gramática (haber vs. tener, estar de pie, hace tres años)",
+      "Estudar os erros de subjuntivo causados pelo português (cuando tendré, si tendría)",
+      "Estudar os erros de pronomes (se, le, lo) e de preposições",
+      "Estudar a diferença entre 'a' e 'en', 'de' e 'desde' em contextos de tempo",
+      "Estudar o uso do artigo em contextos errados",
+      "Criar 60 cartões de armadilhas com erro e acerto",
+      "Fazer um quiz de falsos amigos e interferências",
+      "Revisar os textos antigos e corrigir os erros recorrentes",
+      "Anotar os 15 erros que mais cometeu",
+      "Praticar 10 frases por dia evitando o 'portuñol'"
+     ]
+    },
+    {
+     "name": "Revisão, Checkpoint B1 e Planejamento do B2",
+     "items": [
+      "Revisar o caderno de erros e escolher os 20 mais frequentes",
+      "Revisar os cartões do Anki por 20 minutos por dia durante 14 dias",
+      "Refazer os exercícios dos tópicos com menos de 80% de acerto",
+      "Fazer um simulado completo do DELE B1",
+      "Refazer o teste de nível e comparar com o anterior",
+      "Gravar um vídeo de 4 minutos com opinião, experiência e planos",
+      "Escrever um texto de 150 palavras sem consulta",
+      "Fazer uma conversa de 15 minutos com um tutor sem consultar notas",
+      "Preencher a lista de 'eu consigo' do CEFR B1 e marcar o que falta",
+      "Planejar duas semanas de reforço nos pontos fracos",
+      "Planejar o início do B2 e a rotina das próximas 4 semanas"
+     ]
+    }
+   ]
+  }
+ ]
+}

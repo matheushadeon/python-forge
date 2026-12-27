@@ -1,0 +1,1220 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "SPANISH",
+   "name": "ES 04 · B2 Intermediário Superior",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão leva você de B1 a B2 em espanhol, o nível de usuário independente avançado: entender as ideias principais de textos complexos, interagir com espontaneidade com nativos e produzir textos claros e detalhados. O foco é consolidar o subjuntivo em todos os contextos, ampliar o registro formal e profissional, dominar conectores e coesão, argumentar com precisão, usar colocações e expressões idiomáticas, ouvir fala natural em várias variedades e escrever textos de 180 a 250 palavras. Inclui as armadilhas persistentes do falante de português (falsos amigos, leísmo, preposições, 'portuñol' fossilizado) e um checkpoint com simulado do DELE B2.",
+    "",
+    "**Nível:** B2 (Intermediário Superior) · **Carga estimada:** use as faixas gerais do CEFR como referência (cerca de 500 a 600 horas guiadas acumuladas, valor aproximado) · **Pré-requisitos:** Cartão ES 03 (B1) concluído.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O B2 é o nível mais pedido por universidades, empresas e processos de bolsa na Espanha e na América Latina.",
+    "- É onde o falante deixa de 'se virar' e passa a discutir, negociar e argumentar com naturalidade.",
+    "- Para brasileiros, é também o ponto em que erros fossilizados do 'portuñol' se consolidam se não forem corrigidos agora.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- B2 é o patamar comum em vagas que pedem espanhol 'fluente' ou 'avançado' em comércio exterior, atendimento, vendas, turismo, educação e tecnologia.",
+    "- O DELE B2 e o SIELE são aceitos por universidades e órgãos para admissão e para comprovação de nível. Confirme sempre requisitos e validade no site da instituição.",
+    "- Quem chega ao B2 consegue trabalhar em equipes hispanófonas com autonomia.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Participar de reuniões e debates, defendendo pontos de vista com argumentos e contra-argumentos.",
+    "- Usar o subjuntivo e os tempos compostos com segurança em fala e em escrita.",
+    "- Escrever e-mails formais, relatórios, artigos de opinião e cartas de reclamação de 180 a 250 palavras.",
+    "- Entender notícias, documentários, podcasts e séries com apoio mínimo.",
+    "- Variar o registro (formal, neutro e coloquial) conforme a situação.",
+    "- Alcançar a pontuação-alvo em um simulado do DELE B2.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências oficiais**",
+    "- Instituto Cervantes: *Plan Curricular* (descritores B2) e modelos de prova do DELE B2.",
+    "- RAE: *DLE*, *Diccionario panhispánico de dudas*, *Nueva gramática de la lengua española (manual)*; Fundéu RAE.",
+    "",
+    "**Gramática e livros-texto**",
+    "- *Gramática de uso del español: B1-B2* (SM) e *Gramática de uso del español: C1-C2* (SM, consulta).",
+    "- *Aula Internacional 4* (Difusión), *Nuevo Prisma B2* (Edinumen) e *Español en marcha 4* (SGEL).",
+    "- *Practice Makes Perfect: Spanish Verb Tenses* e *Complete Spanish Grammar* (McGraw-Hill) como exercícios.",
+    "",
+    "**Recursos gratuitos**",
+    "- WordReference (fóruns), SpanishDict, Linguee e CREA/CORPES (corpus da RAE).",
+    "- Radio Ambulante, Hoy Hablamos, El País, BBC Mundo, RTVE Play, Deutsche Welle em espanhol.",
+    "- Dreaming Spanish (nível avançado), YouTube em espanhol e séries com legenda em espanhol.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- O platô do B2 é real. Quem só consome input não evolui na produção. Escreva e fale toda semana, com correção.",
+    "- Cuidado com o leísmo, loísmo e laísmo na Espanha e com o uso do 'le' como objeto direto, que varia por região.",
+    "- Mantenha um caderno de colocações (hacer caso, tomar una decisión, echar de menos) em vez de palavras soltas.",
+    "- Ouça sotaques variados. Quem só treina uma variedade tem dificuldade fora dela.",
+    "- Peça feedback de um tutor nativo pelo menos 2 vezes por mês."
+   ],
+   "checklists": [
+    {
+     "name": "Ponte B1 → B2: Diagnóstico e Plano",
+     "items": [
+      "Fazer um teste de nível de espanhol e registrar o resultado",
+      "Revisar o subjuntivo (presente e imperfecto) com 60 exercícios e anotar os erros",
+      "Revisar o vocabulário do B1 com 250 cartões do Anki",
+      "Identificar as 5 maiores dificuldades do B1",
+      "Definir a meta do B2, a data e o exame-alvo (DELE B2 ou SIELE)",
+      "Escolher o livro-texto principal do B2 (Aula Internacional 4 ou Nuevo Prisma B2)",
+      "Montar a rotina semanal com blocos de escuta, leitura, escrita e fala",
+      "Gravar um áudio de 3 minutos de opinião livre como linha de base",
+      "Escrever um texto de 180 palavras como linha de base",
+      "Atualizar a planilha de progresso",
+      "Escolher um tutor nativo para correções quinzenais"
+     ]
+    },
+    {
+     "name": "Subjuntivo Consolidado: Presente e Perfecto",
+     "items": [
+      "Revisar a formação do presente de subjuntivo, incluindo irregulares",
+      "Estudar o pretérito perfecto de subjuntivo (haya + particípio)",
+      "Estudar o uso do perfecto de subjuntivo (me alegro de que hayas venido)",
+      "Estudar a correlação de tempos entre oração principal e subordinada",
+      "Estudar subjuntivo com verbos de percepção e juízo (me parece increíble que)",
+      "Escrever 25 frases com contraste entre indicativo e subjuntivo",
+      "Corrigir 15 erros típicos (no creo que viene)",
+      "Fazer 80 exercícios e conferir",
+      "Criar 40 cartões de frases-modelo",
+      "Ouvir 3 áudios e identificar os usos do subjuntivo",
+      "Falar 3 minutos usando 10 estruturas de subjuntivo"
+     ]
+    },
+    {
+     "name": "Subjuntivo Consolidado: Imperfecto e Pluscuamperfecto",
+     "items": [
+      "Revisar a formação do imperfecto de subjuntivo (-ra e -se)",
+      "Estudar o pluscuamperfecto de subjuntivo (hubiera + particípio)",
+      "Estudar a concordância de tempos (quería que viniera, habría querido que hubiera venido)",
+      "Estudar 'ojalá' com todos os tempos",
+      "Estudar 'como si' e 'por si acaso'",
+      "Estudar o subjuntivo em 'lamentar', 'temer' e 'sentir que' no passado",
+      "Escrever 25 frases no passado com subjuntivo",
+      "Corrigir 15 erros típicos de correlação de tempos",
+      "Fazer 80 exercícios e conferir",
+      "Criar 40 cartões",
+      "Contar uma história 'Si hubiera sabido…' por 2 minutos"
+     ]
+    },
+    {
+     "name": "Orações Condicionais, Concessivas e Causais Avançadas",
+     "items": [
+      "Revisar as condicionais tipo 1, 2 e 3 (si tengo, si tuviera, si hubiera tenido)",
+      "Estudar condicionais mistas (si hubiera estudiado, ahora tendría trabajo)",
+      "Estudar condicionais alternativas (en caso de que, siempre que, a no ser que, con tal de que)",
+      "Estudar concessivas (aunque, a pesar de que, por mucho que, aun cuando)",
+      "Estudar causais (puesto que, ya que, dado que, debido a que, como)",
+      "Estudar consecutivas (de modo que, así que, tan… que, por lo tanto)",
+      "Estudar a diferença de registro entre 'porque' e 'puesto que'",
+      "Escrever 20 frases por categoria",
+      "Fazer 80 exercícios e conferir",
+      "Criar 40 cartões",
+      "Reescrever um texto próprio com conectores mais variados"
+     ]
+    },
+    {
+     "name": "Voz Passiva, Impessoalidade e Nominalização",
+     "items": [
+      "Revisar a passiva com ser + particípio e a passiva refleja",
+      "Estudar os usos de 'se' (reflexivo, recíproco, impessoal, passivo, ético e acidental)",
+      "Estudar a passiva acidental (se me olvidó, se le cayó)",
+      "Estudar a nominalização (decidir → la decisión, llegar → la llegada)",
+      "Estudar o infinitivo, o gerúndio e o particípio como orações reduzidas",
+      "Transformar 20 orações em nominalizações",
+      "Ler 3 notícias e sublinhar os recursos de impessoalidade",
+      "Fazer 60 exercícios",
+      "Criar 30 cartões",
+      "Escrever um parágrafo formal com impessoalidade",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Pronomes, Leísmo e Colocação de Clíticos",
+     "items": [
+      "Revisar os pronomes de objeto direto e indireto e os pronomes duplos",
+      "Estudar o leísmo, o loísmo e o laísmo e as normas da RAE",
+      "Estudar a colocação dos clíticos com infinitivo, gerúndio e imperativo",
+      "Estudar a duplicação de complementos (a Juan le dije)",
+      "Estudar o 'se' espúrio (se lo di)",
+      "Estudar os pronomes tônicos (a mí, conmigo, contigo, consigo)",
+      "Praticar 30 frases substituindo complementos",
+      "Fazer 60 exercícios",
+      "Criar 30 cartões",
+      "Ouvir 3 áudios e identificar os clíticos",
+      "Corrigir os erros típicos de brasileiros (lo dije a él)"
+     ]
+    },
+    {
+     "name": "Preposições, Regimes Verbais e Dequeísmo",
+     "items": [
+      "Estudar os verbos com preposição fixa (depender de, insistir en, soñar con, fijarse en)",
+      "Estudar os verbos que mudam de sentido com a preposição (pensar de/en, tratar de/con)",
+      "Estudar o dequeísmo e o queísmo (pienso que, me alegro de que)",
+      "Estudar a diferença entre 'a' e 'en' e entre 'por' e 'para' em usos avançados",
+      "Estudar as preposições compostas (a pesar de, en cuanto a, con respecto a)",
+      "Estudar a 'a' pessoal (veo a María / veo la mesa)",
+      "Escrever 30 frases com regimes verbais",
+      "Fazer 80 exercícios",
+      "Criar 50 cartões",
+      "Corrigir os erros típicos do português (gosto de → me gusta)",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Conectores, Coesão e Estrutura de Texto",
+     "items": [
+      "Listar 60 conectores por função (adição, oposição, causa, consequência, ordem e conclusão)",
+      "Estudar o registro de cada conector (formal e coloquial)",
+      "Estudar a estrutura de parágrafo (ideia, desenvolvimento e exemplo)",
+      "Estudar a progressão temática e a referência (esto, lo anterior, dicho esto)",
+      "Reescrever 5 textos curtos com melhor coesão",
+      "Analisar 3 artigos de opinião e anotar a estrutura",
+      "Escrever 3 parágrafos com 8 conectores variados cada",
+      "Fazer 60 exercícios",
+      "Criar 40 cartões",
+      "Receber feedback sobre a coesão",
+      "Corrigir a repetição de 'pero', 'y' e 'entonces'"
+     ]
+    },
+    {
+     "name": "Colocações, Expressões Idiomáticas e Frases Feitas",
+     "items": [
+      "Aprender 60 colocações verbo + substantivo (tomar una decisión, echar de menos, hacer caso)",
+      "Aprender 40 colocações adjetivo + substantivo (fuerte lluvia / lluvia fuerte)",
+      "Aprender 40 expressões idiomáticas (tirar la toalla, costar un ojo de la cara, estar en las últimas)",
+      "Aprender 30 refrões e frases feitas",
+      "Aprender 30 phrasal-like expressions com verbos de movimento (echar a perder, dar a luz)",
+      "Pesquisar equivalentes em português e anotar as diferenças",
+      "Usar 10 expressões novas em um texto",
+      "Usar 10 expressões novas em uma conversa",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Montar um caderno de colocações por tema"
+     ]
+    },
+    {
+     "name": "Vocabulário: Trabalho, Economia e Negócios",
+     "items": [
+      "Aprender 60 palavras de economia e finanças",
+      "Aprender 50 palavras de negócios, marketing e vendas",
+      "Aprender 40 palavras de recursos humanos e carreira",
+      "Aprender 30 expressões para reuniões e negociações",
+      "Ler 5 notícias de economia (El País, Expansión, BBC Mundo) e resumir",
+      "Ouvir 3 podcasts de negócios e anotar o vocabulário",
+      "Escrever um relatório curto de 180 palavras",
+      "Fazer um role-play de negociação",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Montar um glossário de 150 palavras"
+     ]
+    },
+    {
+     "name": "Vocabulário: Sociedade, Política e Mídia",
+     "items": [
+      "Aprender 50 palavras de política e instituições",
+      "Aprender 50 palavras de sociedade e direitos",
+      "Aprender 40 palavras de mídia e comunicação",
+      "Ler 5 editoriais e anotar a estrutura argumentativa",
+      "Ouvir 3 debates e anotar os argumentos",
+      "Escrever um artigo de opinião de 200 palavras",
+      "Fazer um debate de 10 minutos com um tutor",
+      "Comparar o sistema político de 2 países hispânicos",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Montar um glossário de 140 palavras"
+     ]
+    },
+    {
+     "name": "Vocabulário: Ciência, Tecnologia e Meio Ambiente",
+     "items": [
+      "Aprender 50 palavras de ciência e pesquisa",
+      "Aprender 50 palavras de tecnologia e inteligência artificial",
+      "Aprender 40 palavras de meio ambiente e energia",
+      "Ler 5 artigos de divulgação científica",
+      "Ouvir 3 podcasts de ciência e tecnologia",
+      "Escrever um texto de opinião de 200 palavras sobre tecnologia",
+      "Explicar um conceito técnico em 3 minutos",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Montar um glossário de 140 palavras",
+      "Comparar os termos usados na Espanha e na América Latina"
+     ]
+    },
+    {
+     "name": "Vocabulário: Cultura, Arte, Literatura e Cinema",
+     "items": [
+      "Aprender 50 palavras de arte e literatura",
+      "Aprender 40 palavras de cinema e teatro",
+      "Aprender 40 palavras de música",
+      "Ler 2 contos de autores hispânicos (Cortázar, Borges, García Márquez ou similares)",
+      "Assistir a 2 filmes em espanhol com legenda em espanhol",
+      "Escrever uma resenha de 200 palavras",
+      "Falar 3 minutos sobre um autor ou diretor",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Montar um glossário de 120 palavras",
+      "Anotar as referências culturais novas"
+     ]
+    },
+    {
+     "name": "Registros: Formal, Neutro e Coloquial",
+     "items": [
+      "Estudar as diferenças de registro em vocabulário e gramática",
+      "Estudar fórmulas formais de e-mail (Le escribo para…, Quedo a su disposición)",
+      "Estudar fórmulas informais (¿Qué tal?, Un abrazo)",
+      "Estudar o uso de usted, tú e vos em contextos profissionais",
+      "Reescrever 5 textos informais em registro formal",
+      "Reescrever 5 textos formais em registro informal",
+      "Ouvir 3 situações e classificar o registro",
+      "Aprender 30 gírias e coloquialismos comuns com cuidado",
+      "Fazer 40 exercícios",
+      "Criar 40 cartões",
+      "Fazer um role-play formal e outro informal"
+     ]
+    },
+    {
+     "name": "Argumentação, Debate e Persuasão",
+     "items": [
+      "Aprender 40 expressões para argumentar (cabe señalar que, en primer lugar)",
+      "Aprender 30 expressões para concordar, discordar parcialmente e ressalvar",
+      "Aprender a estrutura de argumento (tese, razão, exemplo, contra-argumento e conclusão)",
+      "Preparar 5 posições sobre temas atuais com prós e contras",
+      "Debater 5 temas por 10 minutos com um tutor",
+      "Gravar uma resposta de 3 minutos defendendo uma tese",
+      "Escrever um texto argumentativo de 220 palavras",
+      "Ouvir 2 debates e anotar as técnicas retóricas",
+      "Pedir feedback sobre a estrutura e a clareza",
+      "Reescrever o texto aplicando as correções",
+      "Criar 40 cartões de fórmulas argumentativas"
+     ]
+    },
+    {
+     "name": "Estilo Indireto Avançado e Reportar Informação",
+     "items": [
+      "Revisar o estilo indireto no presente e no passado",
+      "Estudar a correlação de tempos em frases complexas",
+      "Estudar os verbos de relato (afirmar, sostener, advertir, reconocer, negar)",
+      "Estudar a reformulação de perguntas e ordens no estilo indireto",
+      "Estudar os marcadores de fonte (según, de acuerdo con, se dice que)",
+      "Transformar 25 frases do estilo direto para o indireto",
+      "Resumir um áudio de 3 minutos no estilo indireto",
+      "Escrever um parágrafo de ata de reunião",
+      "Fazer 60 exercícios",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Listening B2",
+     "items": [
+      "Ouvir 30 áudios de nível B2 (Instituto Cervantes e livros-texto)",
+      "Ouvir 15 episódios do Radio Ambulante e do Hoy Hablamos",
+      "Assistir a 10 notícias da RTVE ou da BBC Mundo e resumir",
+      "Assistir a 10 episódios de uma série com legenda em espanhol",
+      "Fazer 20 ditados de trechos de 25 a 30 palavras",
+      "Fazer shadowing de 15 minutos por dia durante 3 semanas",
+      "Treinar a escuta de sotaques (Espanha, México, Argentina, Colômbia, Chile e Caribe)",
+      "Treinar a escuta de velocidade natural e de reduções",
+      "Resumir cada áudio em 5 frases",
+      "Fazer um teste de escuta do DELE B2",
+      "Registrar o percentual de compreensão"
+     ]
+    },
+    {
+     "name": "Reading B2",
+     "items": [
+      "Ler 30 textos de nível B2",
+      "Ler um livro graduado ou autêntico de nível B2 (um romance curto)",
+      "Ler 20 artigos de El País, BBC Mundo e Infobae e resumir em 4 frases",
+      "Ler 5 editoriais e identificar tese e argumentos",
+      "Ler 5 relatórios, contratos ou documentos de trabalho",
+      "Treinar skimming e scanning com limite de tempo",
+      "Treinar a inferência de vocabulário pelo contexto",
+      "Ler em voz alta 10 minutos por dia durante 2 semanas",
+      "Criar 10 cartões por texto no Anki",
+      "Fazer um teste de leitura do DELE B2",
+      "Registrar semanalmente o que leu"
+     ]
+    },
+    {
+     "name": "Writing B2: E-mails, Relatórios e Artigos de Opinião",
+     "items": [
+      "Escrever 4 e-mails formais de 150 a 180 palavras",
+      "Escrever 2 cartas de reclamação ou de solicitação",
+      "Escrever 3 artigos de opinião de 200 a 250 palavras",
+      "Escrever 2 relatórios curtos com introdução, dados e recomendações",
+      "Escrever 2 resenhas de filme ou de livro",
+      "Estudar a estrutura de cada gênero",
+      "Usar subjuntivo, conectores e colocações em cada texto",
+      "Revisar cada texto com checklist (tempos, subjuntivo, clíticos, preposições e pontuação)",
+      "Pedir correção de um tutor e anotar os 10 erros mais frequentes",
+      "Reescrever os textos depois da correção",
+      "Fazer a simulação da prova escrita do DELE B2"
+     ]
+    },
+    {
+     "name": "Speaking B2, Pronúncia e Fluência",
+     "items": [
+      "Fazer 10 conversas de 30 minutos com um tutor",
+      "Falar 3 minutos sem preparação sobre temas variados, 3 vezes por semana",
+      "Fazer um monólogo de 4 minutos sobre um tema com argumentos",
+      "Fazer 5 debates de 10 minutos",
+      "Fazer shadowing de 15 minutos por dia com áudios nativos",
+      "Treinar entonação, ritmo e acentuação com 30 frases",
+      "Treinar a pronúncia de j, ll, r, rr, z e d entre vogais",
+      "Gravar e ouvir 5 conversas anotando 5 erros por conversa",
+      "Aprender 40 muletillas e fórmulas de interação",
+      "Fazer a simulação da prova oral do DELE B2",
+      "Registrar o tempo de fala por semana"
+     ]
+    },
+    {
+     "name": "Falsos Amigos, Erros Fossilizados e Interferências",
+     "items": [
+      "Estudar os falsos amigos de nível B2 (embarazoso, realizar, pretender, atender, contestar)",
+      "Estudar as falsas equivalências de verbos (ficar, deixar, botar, pegar)",
+      "Estudar os erros de preposição por influência do português",
+      "Estudar os erros de gênero e de número (el color, la leche, las crisis)",
+      "Estudar os erros de pronomes e de concordância",
+      "Estudar os erros de 'portuñol' (muito → muy, não → no, mas → pero)",
+      "Criar 80 cartões de armadilhas com erro e acerto",
+      "Revisar 10 textos antigos e corrigir os erros recorrentes",
+      "Anotar os 20 erros que mais comete e criar exercícios de reforço",
+      "Fazer um quiz de falsos amigos e interferências",
+      "Praticar 10 frases por dia evitando o 'portuñol'"
+     ]
+    },
+    {
+     "name": "Simulados e Estratégias para o DELE B2",
+     "items": [
+      "Estudar o formato atual do DELE B2 no site do Instituto Cervantes",
+      "Estudar os critérios de avaliação de cada prova",
+      "Fazer 3 provas de leitura cronometradas",
+      "Fazer 3 provas de escuta cronometradas",
+      "Fazer 3 provas de expressão escrita (tarefas 1 e 2) cronometradas",
+      "Fazer 3 simulações de prova oral",
+      "Estudar o gerenciamento de tempo em cada prova",
+      "Corrigir os simulados com os critérios oficiais",
+      "Listar os pontos fracos por prova",
+      "Fazer um simulado completo em um dia",
+      "Consultar datas, locais e inscrição no site oficial"
+     ]
+    },
+    {
+     "name": "Revisão, Checkpoint B2 e Planejamento do C1",
+     "items": [
+      "Revisar o caderno de erros e escolher os 20 mais frequentes",
+      "Revisar os cartões do Anki por 20 minutos por dia durante 14 dias",
+      "Refazer os exercícios dos tópicos com menos de 80% de acerto",
+      "Fazer um simulado completo do DELE B2",
+      "Refazer o teste de nível e comparar com o anterior",
+      "Gravar um vídeo de 5 minutos defendendo uma tese",
+      "Escrever um texto de 220 palavras sem consulta",
+      "Fazer uma conversa de 20 minutos com um tutor sem consultar notas",
+      "Preencher a lista de 'eu consigo' do CEFR B2 e marcar o que falta",
+      "Planejar duas semanas de reforço nos pontos fracos",
+      "Planejar o início do C1 e a rotina das próximas 4 semanas"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "SPANISH",
+   "name": "ES 05 · C1 Avançado",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão leva você de B2 a C1, o nível de usuário proficiente: entender textos longos e exigentes, perceber sentidos implícitos, expressar-se com fluência e espontaneidade sem procurar palavras e usar a língua com flexibilidade em contextos sociais, acadêmicos e profissionais. Cobre os tempos e modos em seus matizes (subjuntivo em estruturas complexas, futuro e condicional de conjetura, gerúndio, particípio e infinitivo em orações reduzidas), ordem de palavras e ênfase, registro e estilo, léxico acadêmico e profissional, coloquialismos, refrões, variação regional, textos de extensão média a longa (250 a 350 palavras), apresentações, entrevistas e debates complexos, além de leitura literária e jornalística. Prepara para o DELE C1 e o SIELE.",
+    "",
+    "**Nível:** C1 (Avançado) · **Carga estimada:** use as faixas gerais do CEFR como referência (cerca de 700 a 800 horas guiadas acumuladas, valor aproximado) · **Pré-requisitos:** Cartão ES 04 (B2) concluído.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O C1 é o nível exigido em cursos de pós-graduação, em cargos de liderança e em trabalhos que exigem escrita e fala de alta precisão.",
+    "- É o ponto em que a língua deixa de ser objeto de estudo e vira instrumento.",
+    "- Para brasileiros, o C1 exige dominar nuances que o português 'ajuda e atrapalha' ao mesmo tempo.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- C1 é desejado em posições de liderança em empresas com operações na América Latina e na Espanha, em tradução, ensino, jornalismo, diplomacia e pesquisa.",
+    "- O DELE C1 e o SIELE são reconhecidos para ensino superior e profissões regulamentadas. Confirme requisitos no site oficial.",
+    "- Habilita a atuação como professor de português para hispanófonos e a entrada em mestrados e doutorados em espanhol.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Compreender textos longos, complexos e implícitos, e perceber ironia, humor e tom.",
+    "- Expressar-se com fluência e precisão, com poucos erros e sem busca visível de palavras.",
+    "- Produzir textos claros, bem estruturados e detalhados sobre temas complexos.",
+    "- Adaptar registro e estilo a cada público.",
+    "- Debater, negociar e apresentar em contextos profissionais e acadêmicos.",
+    "- Alcançar a pontuação-alvo em um simulado do DELE C1.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências oficiais**",
+    "- Instituto Cervantes: *Plan Curricular* (descritores C1) e modelos de prova do DELE C1.",
+    "- RAE: *DLE*, *Diccionario panhispánico de dudas*, *Nueva gramática de la lengua española*, *Ortografía de la lengua española*; CORPES XXI e CREA.",
+    "- Fundéu RAE e *Libro de estilo* de El País ou de EFE.",
+    "",
+    "**Gramática e livros-texto**",
+    "- *Gramática de uso del español: C1-C2* (SM).",
+    "- *Aula Internacional 5* (Difusión), *Nuevo Prisma C1* (Edinumen) e *Español en marcha 5*.",
+    "- *Gramática descriptiva de la lengua española* (Bosque e Demonte) para consulta.",
+    "",
+    "**Recursos gratuitos**",
+    "- Radio Ambulante, El País, El Mundo, La Nación, BBC Mundo, DW, France 24 em espanhol e RTVE.",
+    "- Palestras e entrevistas do YouTube em espanhol (universidades, TED en español).",
+    "- Literatura: Cervantes Virtual (biblioteca).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- O C1 exige atenção a nuances: matizes de tempos, registros, regionalismos e implícitos.",
+    "- Leia literatura e imprensa de diferentes países e anote construções que você não usaria.",
+    "- Evite o 'espanhol de manual': aprenda como os nativos hesitam, reformulam e usam marcadores discursivos.",
+    "- Gaste tempo com a escrita formal: relatório, ensaio e carta de apresentação.",
+    "- Revise erros fossilizados com um tutor nativo e com ferramentas de correção, sem depender só de IA."
+   ],
+   "checklists": [
+    {
+     "name": "Ponte B2 → C1: Diagnóstico e Plano",
+     "items": [
+      "Fazer um teste de nível de espanhol e registrar o resultado",
+      "Fazer uma autoavaliação das 5 habilidades com a grade do Instituto Cervantes",
+      "Identificar os 5 maiores gargalos do B2",
+      "Definir a meta do C1, a data e o exame-alvo (DELE C1 ou SIELE)",
+      "Escolher o livro-texto principal do C1 (Aula Internacional 5 ou Nuevo Prisma C1)",
+      "Montar a rotina semanal com 6 dias de prática",
+      "Gravar um áudio de 4 minutos de opinião como linha de base",
+      "Escrever um texto de 250 palavras como linha de base",
+      "Atualizar a planilha de progresso",
+      "Contratar um tutor nativo para sessões semanais",
+      "Definir o primeiro objetivo: sustentar 30 minutos de conversa sem trocar para o português"
+     ]
+    },
+    {
+     "name": "Tempos e Modos: Matizes e Valores Estilísticos",
+     "items": [
+      "Estudar o presente histórico e o presente de conjetura",
+      "Estudar o futuro e o condicional de conjetura (serán las tres, tendría 40 años)",
+      "Estudar o uso do pretérito perfecto e do indefinido em contextos regionais",
+      "Estudar o imperfecto de cortesia, de conato e onírico",
+      "Estudar o pluscuamperfecto com valor de surpresa e de distanciamento",
+      "Estudar o futuro perfecto e o condicional perfecto de conjetura",
+      "Analisar esses valores em 3 textos literários",
+      "Escrever 25 frases com valores estilísticos",
+      "Fazer 60 exercícios",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Subjuntivo Avançado em Estruturas Complexas",
+     "items": [
+      "Estudar subjuntivo em orações relativas com antecedente indefinido",
+      "Estudar subjuntivo em orações concessivas e condicionais complexas",
+      "Estudar o subjuntivo com 'cualquiera que', 'dondequiera que', 'comoquiera que'",
+      "Estudar 'sea como sea', 'pase lo que pase', 'por más que'",
+      "Estudar o subjuntivo em estruturas reduplicadas (diga lo que diga)",
+      "Estudar a alternância -ra/-se e usos formais, literários e jurídicos",
+      "Estudar o subjuntivo em verbos de pensamento no negativo e na interrogação",
+      "Escrever 30 frases complexas",
+      "Fazer 80 exercícios",
+      "Criar 40 cartões",
+      "Analisar o subjuntivo em 3 textos jornalísticos e 1 literário"
+     ]
+    },
+    {
+     "name": "Orações Reduzidas: Infinitivo, Gerúndio e Particípio",
+     "items": [
+      "Estudar as orações de infinitivo (al llegar, de haberlo sabido)",
+      "Estudar as orações de gerúndio (hablando se entiende la gente)",
+      "Estudar os usos incorretos do gerúndio (galicismo e anglicismo)",
+      "Estudar as orações de particípio (terminado el trabajo, dicho esto)",
+      "Estudar o infinitivo compuesto (haber + particípio)",
+      "Estudar as construções absolutas",
+      "Transformar 25 orações subordinadas em reduzidas",
+      "Analisar estas orações em 3 textos",
+      "Fazer 60 exercícios",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Ordem de Palavras, Ênfase e Estruturas Enfáticas",
+     "items": [
+      "Estudar a ordem sujeito–verbo e a posição do adjetivo com mudança de sentido",
+      "Estudar a topicalização e a dislocação (A mí, eso no me gusta)",
+      "Estudar as perífrases de relevo (fue Juan quien…, es aquí donde…)",
+      "Estudar a anteposição com valor enfático (Tarde llegas)",
+      "Estudar as interjeições e exclamações (¡qué + adj.!, ¡vaya + sust.!, ¡cómo!)",
+      "Estudar os marcadores de ênfase (precisamente, justamente, ni siquiera)",
+      "Reescrever 20 frases com ênfase diferente",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Analisar a ênfase em 3 discursos",
+      "Corrigir os erros típicos de 'portuñol'"
+     ]
+    },
+    {
+     "name": "Marcadores do Discurso e Coesão Avançada",
+     "items": [
+      "Listar 80 marcadores do discurso por função",
+      "Estudar os marcadores de reformulação (es decir, o sea, dicho de otro modo)",
+      "Estudar os marcadores de digressão e de ênfase (por cierto, a propósito)",
+      "Estudar os marcadores de conclusão e de resumo (en definitiva, en suma)",
+      "Estudar os marcadores conversacionais (bueno, pues, vamos, hombre, mira)",
+      "Estudar a diferença entre escrita formal e fala",
+      "Reescrever 5 textos com marcadores mais variados",
+      "Fazer 60 exercícios",
+      "Criar 60 cartões",
+      "Analisar a coesão em 3 artigos de opinião",
+      "Usar 15 marcadores em uma conversa de 10 minutos"
+     ]
+    },
+    {
+     "name": "Léxico Avançado: Sinonímia, Matizes e Polissemia",
+     "items": [
+      "Estudar sinônimos por matiz (decir: afirmar, sostener, aseverar, manifestar)",
+      "Estudar a polissemia (cabo, planta, mano, banco)",
+      "Estudar os falsos sinônimos e as restrições de uso",
+      "Estudar a derivação e a composição (prefixos e sufixos)",
+      "Estudar famílias de palavras (60 raízes)",
+      "Estudar os cultismos e os latinismos",
+      "Consultar o DLE e o CORPES para 40 palavras",
+      "Criar 100 cartões",
+      "Escrever 20 frases com palavras novas",
+      "Fazer um quiz",
+      "Montar um caderno de léxico C1"
+     ]
+    },
+    {
+     "name": "Léxico Acadêmico e Profissional",
+     "items": [
+      "Aprender 80 palavras de vocabulário acadêmico",
+      "Aprender 60 palavras de direito e administração",
+      "Aprender 60 palavras de economia e finanças",
+      "Aprender 40 palavras de saúde e ciências",
+      "Aprender 40 palavras de tecnologia e dados",
+      "Ler 5 artigos acadêmicos em espanhol e anotar o vocabulário",
+      "Resumir um artigo em 150 palavras",
+      "Criar 120 cartões",
+      "Escrever um abstract de 150 palavras",
+      "Fazer um quiz",
+      "Montar um glossário de 200 palavras"
+     ]
+    },
+    {
+     "name": "Coloquialismos, Refrões, Gírias e Humor",
+     "items": [
+      "Aprender 60 expressões coloquiais por região (Espanha, México, Argentina, Colômbia e Chile)",
+      "Aprender 40 refrões e ditos populares (a caballo regalado no le mires el diente)",
+      "Aprender 30 gírias de série e de música",
+      "Estudar o humor, a ironia e o duplo sentido",
+      "Estudar as interjeições e os palavrões com cuidado de registro",
+      "Assistir a 5 episódios de série cômica com legenda em espanhol",
+      "Anotar 50 expressões novas",
+      "Criar 80 cartões",
+      "Usar 10 expressões em uma conversa",
+      "Fazer um quiz",
+      "Registrar quando não usar cada expressão"
+     ]
+    },
+    {
+     "name": "Variação Regional e Sociolinguística",
+     "items": [
+      "Estudar as zonas dialetais do espanhol (Espanha, México, Caribe, Andes, Cone Sul, Chile)",
+      "Estudar as diferenças fonéticas (seseo, ceceo, yeísmo, aspiração do s)",
+      "Estudar as diferenças morfossintáticas (vos, vosotros, leísmo)",
+      "Estudar as diferenças lexicais (coger, guagua, carro, auto, coche)",
+      "Estudar o espanhol em contato com outras línguas (Spanglish, guarani, quéchua)",
+      "Ouvir 5 horas de cada variedade principal",
+      "Fazer uma comparação escrita de 250 palavras entre duas variedades",
+      "Criar 80 cartões de diferenças",
+      "Fazer um quiz",
+      "Debater com um tutor as diferenças de registro",
+      "Escolher a sua variedade de produção e as de compreensão"
+     ]
+    },
+    {
+     "name": "Estilo, Registro e Adequação Textual",
+     "items": [
+      "Estudar os gêneros textuais (relatório, ensaio, carta, ata, artigo e comunicado)",
+      "Estudar a diferença entre texto escrito e oral",
+      "Estudar a precisão e a concisão",
+      "Estudar a nominalização e o estilo impessoal",
+      "Estudar a polidez e a atenuação (quizá, me parece que, tal vez)",
+      "Estudar a intensificação e a atenuação",
+      "Reescrever 5 textos para públicos diferentes",
+      "Receber feedback sobre o estilo",
+      "Fazer 40 exercícios",
+      "Criar 40 cartões",
+      "Escrever 3 textos com registros diferentes"
+     ]
+    },
+    {
+     "name": "Escrita Avançada: Ensaios e Textos Argumentativos",
+     "items": [
+      "Estudar a estrutura de ensaio (tese, desenvolvimento e conclusão)",
+      "Estudar a argumentação e os contra-argumentos",
+      "Estudar a citação e a paráfrase",
+      "Escrever 3 ensaios de 300 a 350 palavras",
+      "Escrever 2 artigos de opinião de 250 a 300 palavras",
+      "Escrever 1 carta ao diretor de 200 palavras",
+      "Revisar cada texto com checklist (tese, coesão, léxico e gramática)",
+      "Pedir a correção de um tutor",
+      "Reescrever depois da correção",
+      "Guardar os textos em um portfólio",
+      "Fazer a simulação da prova escrita do DELE C1"
+     ]
+    },
+    {
+     "name": "Escrita Profissional: Relatórios, Propostas e E-mails Complexos",
+     "items": [
+      "Estudar a estrutura de um relatório (introdução, dados, análise e recomendações)",
+      "Estudar a estrutura de uma proposta comercial",
+      "Estudar a estrutura de uma ata de reunião",
+      "Estudar as fórmulas de e-mail formal complexo",
+      "Escrever 2 relatórios de 300 palavras",
+      "Escrever 1 proposta de 250 palavras",
+      "Escrever 3 e-mails difíceis (reclamação, recusa e negociação)",
+      "Estudar o tom e a diplomacia",
+      "Revisar cada texto com checklist",
+      "Receber feedback profissional",
+      "Guardar os textos como modelo"
+     ]
+    },
+    {
+     "name": "Fala Avançada: Apresentações, Entrevistas e Reuniões",
+     "items": [
+      "Estudar a estrutura de uma apresentação oral",
+      "Preparar e gravar 3 apresentações de 5 minutos",
+      "Fazer 3 simulações de entrevista de emprego em espanhol",
+      "Participar de 5 reuniões simuladas com negociação",
+      "Aprender 50 expressões para apresentar, enfatizar e transicionar",
+      "Treinar as respostas a perguntas difíceis",
+      "Gravar e analisar as apresentações",
+      "Receber feedback de um tutor nativo",
+      "Treinar a entonação, o ritmo e as pausas",
+      "Fazer a simulação da prova oral do DELE C1",
+      "Registrar o tempo de fala por semana"
+     ]
+    },
+    {
+     "name": "Debate, Negociação e Persuasão",
+     "items": [
+      "Estudar as técnicas de retórica (ethos, pathos, logos)",
+      "Estudar as fórmulas de concessão e refutação",
+      "Estudar as técnicas de negociação em espanhol",
+      "Debater 5 temas por 15 minutos com um tutor",
+      "Fazer 2 role-plays de negociação difícil",
+      "Gravar e analisar um debate de 10 minutos",
+      "Ouvir 3 debates de nativos e anotar as fórmulas",
+      "Criar 60 cartões de fórmulas",
+      "Escrever um discurso de 300 palavras",
+      "Pedir feedback sobre a persuasão",
+      "Registrar os pontos fracos"
+     ]
+    },
+    {
+     "name": "Listening C1",
+     "items": [
+      "Ouvir 30 áudios de nível C1",
+      "Ouvir 20 episódios de podcasts nativos sem legenda",
+      "Assistir a 10 palestras e entrevistas de 20 a 40 minutos",
+      "Assistir a 15 episódios de séries sem legenda",
+      "Fazer 20 ditados de trechos de 40 a 50 palavras",
+      "Treinar a escuta de sotaques regionais diversos",
+      "Treinar a escuta de fala rápida e de sobreposição",
+      "Treinar a percepção de ironia e de implícitos",
+      "Resumir cada áudio em 6 frases",
+      "Fazer um teste de escuta do DELE C1",
+      "Registrar o percentual de compreensão"
+     ]
+    },
+    {
+     "name": "Reading C1: Imprensa, Ensaio e Literatura",
+     "items": [
+      "Ler 30 textos de nível C1",
+      "Ler 3 romances ou coletâneas de contos em espanhol",
+      "Ler 30 artigos de opinião e análises de diferentes países",
+      "Ler 5 artigos acadêmicos curtos",
+      "Ler poesia e analisar 5 poemas",
+      "Treinar a leitura crítica e a identificação de implícitos",
+      "Treinar o skimming e o scanning com tempo",
+      "Criar 10 cartões por texto",
+      "Fazer um teste de leitura do DELE C1",
+      "Escrever um resumo crítico de 150 palavras por semana",
+      "Registrar semanalmente o que leu"
+     ]
+    },
+    {
+     "name": "Pronúncia, Entonação e Naturalidade",
+     "items": [
+      "Gravar 10 minutos de fala livre e analisar",
+      "Treinar a entonação em perguntas, ênfase e ironia",
+      "Treinar o ritmo e as ligações entre palavras",
+      "Treinar a pronúncia de sinalefas e de grupos consonantais",
+      "Fazer shadowing de 20 minutos por dia com podcasts e entrevistas",
+      "Comparar a sua fala com a do modelo gravado",
+      "Trabalhar com um tutor foneticista por 4 sessões",
+      "Registrar os 5 sons que mais precisam de melhora",
+      "Ensaiar um texto lido em voz alta",
+      "Gravar uma leitura expressiva de 3 minutos",
+      "Pedir feedback sobre a naturalidade"
+     ]
+    },
+    {
+     "name": "Erros Fossilizados, Falsos Amigos e Armadilhas do C1",
+     "items": [
+      "Listar os erros recorrentes dos últimos textos e áudios",
+      "Estudar os falsos amigos sutis (asistir, atender, actual, éxito, compromiso)",
+      "Estudar as armadilhas de preposição e de regência",
+      "Estudar as armadilhas de leísmo e de clíticos",
+      "Estudar os galicismos e anglicismos mais comuns",
+      "Estudar os erros de pontuação e de ortografia (tildes, mayúsculas, b/v)",
+      "Criar 80 cartões de armadilhas",
+      "Revisar 10 textos antigos e corrigir os erros recorrentes",
+      "Fazer um quiz",
+      "Praticar 10 frases por dia com foco nos erros",
+      "Pedir a um nativo que corrija um texto de 300 palavras"
+     ]
+    },
+    {
+     "name": "Cultura Hispânica Avançada e Imersão",
+     "items": [
+      "Ler sobre a história da Espanha e da América Latina em 5 textos",
+      "Assistir a 3 documentários sobre cultura e sociedade hispânicas",
+      "Ler um romance de um autor de cada região (Espanha, México, Argentina e Colômbia)",
+      "Acompanhar um jornal de cada país por 2 semanas",
+      "Estudar as referências culturais mais comuns em conversas",
+      "Participar de um evento ou grupo de conversação em espanhol",
+      "Conhecer 10 expressões ligadas a eventos e tradições",
+      "Escrever um texto de 300 palavras sobre um aspecto cultural",
+      "Conversar com 3 nativos de países diferentes",
+      "Registrar o que aprendeu sobre cada cultura",
+      "Fazer um quiz cultural"
+     ]
+    },
+    {
+     "name": "Simulados e Estratégias para o DELE C1",
+     "items": [
+      "Estudar o formato atual do DELE C1 no site do Instituto Cervantes",
+      "Estudar os critérios de avaliação de cada prova",
+      "Fazer 3 provas de leitura cronometradas",
+      "Fazer 3 provas de escuta cronometradas",
+      "Fazer 3 provas de expressão escrita cronometradas",
+      "Fazer 3 simulações de prova oral",
+      "Estudar o gerenciamento de tempo em cada prova",
+      "Corrigir os simulados com os critérios oficiais",
+      "Listar os pontos fracos por prova",
+      "Fazer um simulado completo em um dia",
+      "Consultar datas, locais e inscrição no site oficial"
+     ]
+    },
+    {
+     "name": "Revisão, Checkpoint C1 e Planejamento do C2",
+     "items": [
+      "Revisar o caderno de erros e escolher os 20 mais frequentes",
+      "Revisar os cartões do Anki por 20 minutos por dia durante 14 dias",
+      "Refazer os exercícios dos tópicos com menos de 80% de acerto",
+      "Fazer um simulado completo do DELE C1",
+      "Refazer o teste de nível e comparar",
+      "Gravar um vídeo de 6 minutos de apresentação de um tema complexo",
+      "Escrever um ensaio de 300 palavras sem consulta",
+      "Fazer uma conversa de 30 minutos com um tutor sem consultar notas",
+      "Preencher a lista de 'eu consigo' do CEFR C1 e marcar o que falta",
+      "Planejar duas semanas de reforço nos pontos fracos",
+      "Planejar o início do C2 e a rotina das próximas 4 semanas"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "SPANISH",
+   "name": "ES 06 · C2 Domínio",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão leva você de C1 a C2, o nível de maestria: compreender praticamente tudo o que se lê e ouve, resumir informações de diferentes fontes com coerência, expressar-se com espontaneidade, precisão e sutileza de matiz em situações complexas. O foco é a precisão e a elegância: estilo literário, jornalístico, jurídico e acadêmico, retórica, ironia, humor, léxico raro, variação diacrônica e diatópica, tradução e mediação entre português e espanhol, escrita profissional de alto nível, e a manutenção contínua. Prepara para o DELE C2 e o SIELE, com um projeto final de maestria.",
+    "",
+    "**Nível:** C2 (Domínio) · **Carga estimada:** use as faixas gerais do CEFR como referência (cerca de 1.000 horas guiadas acumuladas ou mais, valor aproximado) · **Pré-requisitos:** Cartão ES 05 (C1) concluído.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O C2 é o nível de quem usa o espanhol em pé de igualdade com nativos cultos, inclusive para ensinar, traduzir, escrever e liderar.",
+    "- A diferença para o C1 está no refinamento: matiz, registro, estilo e velocidade.",
+    "- Para brasileiros, é o nível que permite 'pensar em espanhol' e separar com clareza as duas línguas.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- C2 é diferencial em tradução e interpretação, docência universitária, jornalismo, diplomacia, direito internacional e pesquisa.",
+    "- O DELE C2 é uma das certificações oficiais mais exigentes do espanhol. Confirme formato, validade e requisitos no site do Instituto Cervantes.",
+    "- Abre portas em posições de liderança em empresas e organizações com operações em países hispânicos.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Entender sem esforço praticamente qualquer texto ou fala, em qualquer variedade, incluindo gírias e linguagem literária.",
+    "- Resumir e reconstruir argumentos de diferentes fontes em uma apresentação coerente.",
+    "- Expressar-se com fluência, precisão e nuances finas, distinguindo matizes de significado.",
+    "- Escrever textos complexos, bem estruturados e estilisticamente adequados.",
+    "- Mediar entre português e espanhol (tradução e interpretação básica).",
+    "- Manter e ampliar o domínio de modo autônomo.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências oficiais**",
+    "- Instituto Cervantes: *Plan Curricular* (descritores C2) e modelos de prova do DELE C2.",
+    "- RAE: *DLE*, *Diccionario panhispánico de dudas*, *Nueva gramática*, *Ortografía*; *Diccionario de americanismos* (ASALE); CORPES XXI, CREA e CORDE (corpus histórico).",
+    "- *Diccionario del español jurídico* (RAE e CGPJ) e *Libro de estilo de la justicia*.",
+    "",
+    "**Gramática, estilo e consulta**",
+    "- *Gramática descriptiva de la lengua española* (Bosque e Demonte).",
+    "- *Manual de estilo de la lengua española* (José Martínez de Sousa).",
+    "- *Diccionario de uso del español* (María Moliner) e *Diccionario de dudas y dificultades de la lengua española* (Manuel Seco).",
+    "",
+    "**Literatura e imprensa**",
+    "- Cervantes, Borges, Cortázar, García Márquez, Vargas Llosa, Neruda, Paz, Rulfo, Bolaño, Valdés, Cercas, Marías e outros.",
+    "- El País, La Vanguardia, La Nación, Clarín, Letras Libres e Revista de Occidente.",
+    "- Biblioteca Virtual Miguel de Cervantes.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- No C2, o desafio é manter o nível e refinar o estilo. Escreva e fale com regularidade, com leitores exigentes.",
+    "- Leia autores de épocas e regiões diferentes e analise como constroem o estilo.",
+    "- Traduza entre português e espanhol por prazer. Isso expõe as interferências residuais.",
+    "- Não aposte só na IA para corrigir texto: confronte com dicionários e corpus.",
+    "- O DELE C2 exige sutileza e velocidade. Treine com tempo e com critérios oficiais."
+   ],
+   "checklists": [
+    {
+     "name": "Ponte C1 → C2: Diagnóstico e Plano de Maestria",
+     "items": [
+      "Fazer um teste de nível de espanhol e registrar o resultado",
+      "Fazer uma autoavaliação detalhada nas 5 habilidades com a grade do Instituto Cervantes",
+      "Identificar os 5 principais gargalos do C1",
+      "Definir a meta do C2, a data e o exame-alvo (DELE C2 ou SIELE)",
+      "Escolher os recursos principais e um tutor nativo culto",
+      "Montar a rotina semanal com 6 dias de prática",
+      "Gravar um áudio de 5 minutos de exposição como linha de base",
+      "Escrever um texto de 350 palavras como linha de base",
+      "Atualizar a planilha de progresso",
+      "Definir um portfólio de maestria (ensaios, gravações e traduções)",
+      "Marcar sessões mensais de feedback com um tutor"
+     ]
+    },
+    {
+     "name": "Gramática de Refinamento: Matizes Finos e Exceções",
+     "items": [
+      "Estudar os usos raros do subjuntivo e do indicativo em alternância livre",
+      "Estudar o futuro do subjuntivo na linguagem jurídica e arcaica",
+      "Estudar os usos literários do pretérito anterior (hubo terminado)",
+      "Estudar as construções com 'haber de', 'haber que' e 'haber menester'",
+      "Estudar o artigo (omissões e usos enfáticos) e os determinantes raros",
+      "Estudar a concordância difícil (la mayoría de, uno de los que, cualquiera de)",
+      "Estudar a pontuação avançada (ponto e vírgula, dois-pontos e travessão)",
+      "Estudar os casos de 'queísmo' e 'dequeísmo' sutis",
+      "Fazer 60 exercícios de revisão avançada",
+      "Criar 40 cartões de exceções",
+      "Consultar o Diccionario panhispánico de dudas para 30 casos"
+     ]
+    },
+    {
+     "name": "Léxico Raro, Precisão Semântica e Registros Literários",
+     "items": [
+      "Aprender 100 palavras de registro culto e literário",
+      "Estudar as palavras de uso regional e dialetal",
+      "Estudar os arcaísmos e os cultismos (otrora, empero, sendos)",
+      "Estudar a diferença entre sinônimos de matiz fino",
+      "Estudar as metáforas e as figuras de linguagem (metonímia, sinédoque, ironia)",
+      "Ler 10 textos de autores diferentes e anotar o léxico raro",
+      "Consultar o DLE, o CORDE e o Moliner para 60 palavras",
+      "Criar 150 cartões",
+      "Escrever 20 frases com palavras novas em contexto",
+      "Fazer um quiz",
+      "Montar um glossário de 250 palavras"
+     ]
+    },
+    {
+     "name": "Fraseologia, Refrões e Expressões de Alto Nível",
+     "items": [
+      "Aprender 80 locuções verbais e adverbiais de registro culto",
+      "Aprender 60 refrões e ditos populares com origem",
+      "Aprender 40 expressões de origem bíblica, clássica e literária",
+      "Estudar as expressões com variantes regionais (Espanha e América Latina)",
+      "Estudar as expressões obsoletas que ainda aparecem em textos",
+      "Estudar os eufemismos e os disfemismos",
+      "Estudar as expressões de humor e ironia",
+      "Criar 100 cartões",
+      "Usar 15 expressões em uma exposição oral",
+      "Fazer um quiz",
+      "Montar um caderno de fraseologia"
+     ]
+    },
+    {
+     "name": "Retórica, Argumentação e Discurso Público",
+     "items": [
+      "Estudar as figuras retóricas e seus usos",
+      "Estudar a estrutura do discurso (exórdio, narração, argumentação e peroração)",
+      "Analisar 5 discursos de líderes hispânicos",
+      "Escrever 2 discursos de 400 palavras",
+      "Gravar 2 discursos de 5 minutos",
+      "Estudar a refutação e a concessão estratégica",
+      "Estudar a ironia, o sarcasmo e o humor como argumentos",
+      "Debater 5 temas complexos por 20 minutos com um tutor",
+      "Pedir feedback sobre a retórica",
+      "Criar 60 cartões de fórmulas retóricas",
+      "Registrar os pontos fortes e fracos"
+     ]
+    },
+    {
+     "name": "Estilo Literário: Análise e Imitação",
+     "items": [
+      "Ler e analisar 5 contos de autores diferentes",
+      "Ler e analisar 3 capítulos de romances de épocas diferentes",
+      "Ler e analisar 10 poemas e identificar métrica e figuras",
+      "Analisar o estilo de Borges, García Márquez e Cortázar",
+      "Imitar o estilo de um autor em um texto de 300 palavras",
+      "Escrever um conto de 500 palavras",
+      "Escrever um poema curto",
+      "Revisar os textos com um tutor",
+      "Anotar os recursos estilísticos mais interessantes",
+      "Criar 60 cartões",
+      "Reescrever um trecho em outro estilo"
+     ]
+    },
+    {
+     "name": "Estilo Jornalístico: Crônica, Reportagem e Opinião",
+     "items": [
+      "Analisar 10 crônicas e 10 colunas de opinião",
+      "Estudar a estrutura da reportagem (entrada, corpo e fecho)",
+      "Estudar o uso da voz e do ponto de vista",
+      "Escrever 2 crônicas de 400 palavras",
+      "Escrever 2 colunas de opinião de 350 palavras",
+      "Escrever 1 reportagem de 500 palavras",
+      "Estudar o livro de estilo de um jornal",
+      "Revisar com um tutor",
+      "Criar 60 cartões de vocabulário jornalístico",
+      "Guardar os textos em um portfólio",
+      "Ler um jornal de cada país por uma semana"
+     ]
+    },
+    {
+     "name": "Estilo Acadêmico e Científico",
+     "items": [
+      "Estudar a estrutura de um artigo acadêmico (resumo, introdução, método, resultados e discussão)",
+      "Estudar o uso do impessoal e da voz passiva em texto acadêmico",
+      "Estudar a citação e a bibliografia (APA em espanhol)",
+      "Ler 5 artigos acadêmicos completos e resumir",
+      "Escrever um resumo (abstract) de 200 palavras",
+      "Escrever um ensaio acadêmico de 600 palavras",
+      "Estudar o uso de marcadores acadêmicos",
+      "Revisar o texto com um tutor",
+      "Criar 80 cartões de léxico acadêmico",
+      "Fazer um quiz",
+      "Montar um glossário da sua área"
+     ]
+    },
+    {
+     "name": "Espanhol Jurídico, Administrativo e Corporativo",
+     "items": [
+      "Estudar a estrutura de contratos, atas e requerimentos",
+      "Estudar o vocabulário jurídico básico (demanda, sentencia, recurso, cláusula)",
+      "Estudar o registro administrativo (Por la presente, Se ruega, En virtud de)",
+      "Ler 3 contratos ou documentos oficiais e anotar a estrutura",
+      "Escrever 2 documentos formais (ata e requerimento)",
+      "Estudar o uso do futuro do subjuntivo em documentos jurídicos",
+      "Estudar as fórmulas de abertura e de encerramento",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Revisar com um profissional da área",
+      "Montar um glossário de 150 palavras"
+     ]
+    },
+    {
+     "name": "Leitura Crítica e Compreensão Total",
+     "items": [
+      "Ler 5 textos densos por semana (ensaios, filosofia e crítica)",
+      "Ler 3 obras de autores de épocas diferentes (incluindo um clássico do Século de Oro)",
+      "Ler textos com linguagem irônica e subentendidos",
+      "Treinar a leitura rápida de textos longos",
+      "Resumir textos de 1.500 palavras em 200 palavras",
+      "Identificar a tese, os argumentos e as falhas lógicas",
+      "Anotar o vocabulário desconhecido sem recorrer ao dicionário primeiro",
+      "Criar 10 cartões por texto",
+      "Fazer um teste de leitura do DELE C2",
+      "Registrar semanalmente o que leu",
+      "Comparar a leitura de um texto em português e em espanhol"
+     ]
+    },
+    {
+     "name": "Escuta Total: Variedades, Velocidade e Implícitos",
+     "items": [
+      "Ouvir 30 horas de podcasts e entrevistas sem legenda",
+      "Assistir a 20 episódios de séries em variedades diferentes",
+      "Assistir a 10 palestras universitárias de 40 a 60 minutos",
+      "Treinar a escuta de fala muito rápida e de sobreposição",
+      "Treinar a escuta de dialetos (andaluz, rioplatense, caribenho, chileno e mexicano)",
+      "Treinar a percepção de ironia, humor e tom",
+      "Fazer 20 ditados de trechos de 60 a 80 palavras",
+      "Resumir cada áudio em 8 frases",
+      "Fazer um teste de escuta do DELE C2",
+      "Registrar o percentual de compreensão",
+      "Assistir a um filme sem legenda"
+     ]
+    },
+    {
+     "name": "Fala Avançada: Exposição, Improviso e Espontaneidade",
+     "items": [
+      "Fazer 10 conversas de 40 minutos com um tutor nativo",
+      "Fazer 5 exposições de 10 minutos sobre temas complexos",
+      "Improvisar 5 minutos sobre temas sorteados, 3 vezes por semana",
+      "Treinar a reformulação e a autocorreção",
+      "Treinar o humor, a ironia e a ênfase na fala",
+      "Participar de um grupo de conversação ou debate em espanhol",
+      "Gravar e analisar 5 exposições",
+      "Pedir feedback sobre a precisão e o matiz",
+      "Fazer a simulação da prova oral do DELE C2",
+      "Registrar o tempo de fala por semana",
+      "Ensaiar a pronúncia e a entonação com um foneticista"
+     ]
+    },
+    {
+     "name": "Escrita de Maestria: Ensaio, Crônica e Texto Profissional",
+     "items": [
+      "Escrever 4 ensaios de 400 a 500 palavras",
+      "Escrever 3 crônicas ou artigos de opinião de 400 palavras",
+      "Escrever 2 relatórios profissionais de 500 palavras",
+      "Escrever 1 carta formal complexa",
+      "Revisar cada texto com checklist de estilo, coesão e léxico",
+      "Cortar 20% de cada texto para ganhar concisão",
+      "Pedir a correção de dois leitores nativos",
+      "Reescrever depois da correção",
+      "Guardar os textos em um portfólio",
+      "Fazer a simulação da prova escrita do DELE C2",
+      "Registrar os erros residuais"
+     ]
+    },
+    {
+     "name": "Mediação e Tradução: Português ↔ Espanhol",
+     "items": [
+      "Estudar as diferenças estruturais entre português e espanhol",
+      "Estudar as armadilhas de tradução (falsos amigos, gênero e preposições)",
+      "Traduzir 5 textos curtos do português para o espanhol",
+      "Traduzir 5 textos curtos do espanhol para o português",
+      "Comparar as suas traduções com traduções profissionais",
+      "Estudar a tradução de expressões e de ironia",
+      "Fazer uma interpretação consecutiva simples de um áudio de 2 minutos",
+      "Resumir em espanhol um texto em português",
+      "Resumir em português um texto em espanhol",
+      "Criar 60 cartões de pares de tradução difíceis",
+      "Escrever uma nota de tradução sobre as escolhas"
+     ]
+    },
+    {
+     "name": "Variação Diacrônica e Diatópica",
+     "items": [
+      "Estudar a evolução do espanhol (latim ao espanhol moderno)",
+      "Estudar as características do espanhol medieval e clássico",
+      "Ler 3 trechos de textos do Século de Oro com notas",
+      "Estudar as variedades americanas (rioplatense, andina, mexicana, caribenha e chilena)",
+      "Estudar o espanhol nos Estados Unidos e nas Filipinas",
+      "Estudar o espanhol e as línguas indígenas",
+      "Ouvir 3 horas de cada variedade principal",
+      "Escrever um texto de 400 palavras comparando variedades",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Debater com um tutor as normas e a RAE"
+     ]
+    },
+    {
+     "name": "Humor, Ironia, Sátira e Cultura Popular",
+     "items": [
+      "Estudar a ironia e o sarcasmo na linguagem",
+      "Estudar o humor linguístico (jogos de palavras e duplo sentido)",
+      "Assistir a 5 programas de humor em variedades diferentes",
+      "Ler 3 textos satíricos",
+      "Aprender 50 jogos de palavras e trava-línguas",
+      "Estudar o humor de cada região",
+      "Criar 60 cartões",
+      "Escrever um texto humorístico de 300 palavras",
+      "Fazer um quiz",
+      "Contar 3 piadas em espanhol",
+      "Registrar os padrões de humor"
+     ]
+    },
+    {
+     "name": "Cultura, História e Pensamento Hispânico",
+     "items": [
+      "Ler sobre a história da Espanha e da América Latina em profundidade",
+      "Ler 3 obras de pensamento (Ortega y Gasset, Octavio Paz, Eduardo Galeano ou similares)",
+      "Assistir a 5 documentários históricos",
+      "Estudar os movimentos literários (Século de Oro, Modernismo, Generación del 27, Boom)",
+      "Estudar o cinema hispânico (Buñuel, Almodóvar, Del Toro, Cuarón, Lucrecia Martel)",
+      "Estudar a música e a arte (Gaudí, Picasso, Frida Kahlo, Botero)",
+      "Escrever um ensaio de 500 palavras sobre um tema",
+      "Debater com um tutor",
+      "Criar 60 cartões de referências culturais",
+      "Fazer um quiz",
+      "Visitar virtualmente 3 museus hispânicos"
+     ]
+    },
+    {
+     "name": "Armadilhas Residuais e Interferências do Português",
+     "items": [
+      "Listar os erros residuais dos últimos textos e áudios",
+      "Estudar as interferências sutis (artigos, preposições e gênero)",
+      "Estudar os falsos amigos raros",
+      "Estudar os calcos sintáticos do português",
+      "Estudar os erros de colocação de clíticos e de leísmo",
+      "Estudar os erros de pontuação e de acentuação",
+      "Criar 80 cartões",
+      "Revisar 10 textos antigos e corrigir os erros recorrentes",
+      "Fazer um quiz",
+      "Pedir a um nativo culto que corrija um texto de 500 palavras",
+      "Anotar os padrões residuais"
+     ]
+    },
+    {
+     "name": "Simulados e Estratégias para o DELE C2",
+     "items": [
+      "Estudar o formato atual do DELE C2 no site do Instituto Cervantes",
+      "Estudar os critérios de avaliação de cada prova",
+      "Fazer 3 provas de leitura e uso da língua cronometradas",
+      "Fazer 3 provas de escuta cronometradas",
+      "Fazer 3 provas de expressão escrita cronometradas",
+      "Fazer 3 simulações de prova oral",
+      "Estudar o gerenciamento de tempo em cada prova",
+      "Corrigir os simulados com os critérios oficiais",
+      "Listar os pontos fracos por prova",
+      "Fazer um simulado completo em um dia",
+      "Consultar datas, locais e inscrição no site oficial"
+     ]
+    },
+    {
+     "name": "Projeto Final de Maestria",
+     "items": [
+      "Escolher um projeto (ensaio longo, tradução, série de crônicas ou podcast em espanhol)",
+      "Definir o escopo, o público e o cronograma de 8 semanas",
+      "Pesquisar fontes em espanhol sobre o tema",
+      "Escrever o primeiro rascunho",
+      "Receber feedback de 2 leitores nativos",
+      "Revisar o estilo, a coesão e o léxico",
+      "Gravar uma apresentação oral de 10 minutos sobre o projeto",
+      "Publicar o projeto (blog, revista ou plataforma)",
+      "Compartilhar com uma comunidade hispânica",
+      "Fazer uma autoavaliação do projeto",
+      "Registrar as lições aprendidas"
+     ]
+    },
+    {
+     "name": "Revisão, Checkpoint C2 e Manutenção Contínua",
+     "items": [
+      "Revisar o caderno de erros e escolher os 20 mais frequentes",
+      "Revisar os cartões do Anki por 20 minutos por dia durante 14 dias",
+      "Fazer um simulado completo do DELE C2",
+      "Refazer o teste de nível e comparar",
+      "Gravar um vídeo de 8 minutos de exposição sobre um tema complexo",
+      "Escrever um ensaio de 400 palavras sem consulta",
+      "Fazer uma conversa de 45 minutos com um tutor sem consultar notas",
+      "Preencher a lista de 'eu consigo' do CEFR C2 e marcar o que falta",
+      "Planejar a manutenção contínua (leitura, escuta, escrita e fala semanais)",
+      "Definir metas anuais de leitura (12 livros) e de escrita",
+      "Planejar a entrada nos módulos de habilidade e de fechamento"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,984 @@
+{
+ "board": "ESTUDANDO PROGRAMAÇÃO",
+ "cards": [
+  {
+   "list": "🟡 FASE 2 | INTERMEDIÁRIO (06–18)",
+   "name": "12 · Desenvolvimento Frontend: HTML, CSS, React e Next.js",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão forma um desenvolvedor frontend moderno. Começa por HTML semântico e CSS sólido (box model, Flexbox, Grid, responsividade, design tokens), passa por acessibilidade básica e ferramentas, e entra em React com TypeScript: componentes, estado, hooks, formulários, roteamento, busca de dados, gerenciamento de estado e estilização. Depois cobre Next.js (renderização no servidor, Server Components), desempenho, testes de interface e publicação. Termina com uma aplicação React completa, acessível, testada e no ar.",
+    "",
+    "**Fase:** 🟡 Intermediário · **Pré-requisitos:** Cartões 07 (JavaScript e TypeScript) e 10 (Redes e Web).",
+    "",
+    "## 🎯 Por que estudar",
+    "- A interface é o que o usuário vê e usa. Uma boa experiência define o sucesso de um produto.",
+    "- O frontend moderno é engenharia de verdade: estado, desempenho, acessibilidade, testes e arquitetura de componentes.",
+    "- React e Next.js são a base de grande parte das aplicações web e também do mobile com React Native (Cartão 26).",
+    "- Mesmo quem segue para backend, dados ou IA precisa criar interfaces para demonstrar seus projetos.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- React é o framework web mais usado na pesquisa do Stack Overflow, e Next.js é o meta-framework React mais adotado.",
+    "- Vagas de frontend e fullstack pedem React, TypeScript, Next.js, testes e Tailwind CSS com muita frequência.",
+    "- Acessibilidade virou exigência legal em vários países (por exemplo, o European Accessibility Act, em vigor desde 2025, e a Lei Brasileira de Inclusão).",
+    "- Core Web Vitals afetam SEO e conversão, então desempenho de frontend tem impacto direto no negócio.",
+    "- Interfaces para produtos de IA (chat, streaming, agentes) criaram uma nova demanda de frontend.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Escrever HTML semântico e acessível.",
+    "- Criar layouts responsivos com Flexbox, Grid e media/container queries, sem depender de frameworks.",
+    "- Construir aplicações React com TypeScript, hooks, roteamento, formulários validados e busca de dados com cache.",
+    "- Escolher onde guardar o estado (local, contexto, store global, URL ou servidor).",
+    "- Estilizar com CSS Modules ou Tailwind CSS e usar bibliotecas de componentes acessíveis.",
+    "- Construir aplicações com Next.js usando App Router, Server Components e diferentes estratégias de renderização.",
+    "- Medir e melhorar Core Web Vitals.",
+    "- Testar componentes com Testing Library e fluxos completos com Playwright.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Documentação oficial**",
+    "- MDN Web Docs (HTML, CSS e APIs web), em português.",
+    "- react.dev (documentação nova do React, com exercícios).",
+    "- nextjs.org/learn (curso oficial e gratuito de Next.js).",
+    "- web.dev (Google): desempenho, acessibilidade e Core Web Vitals.",
+    "",
+    "**Livros**",
+    "- *CSS: The Definitive Guide*, de Eric Meyer e Estelle Weyl.",
+    "- *Every Layout*, de Heydon Pickering e Andy Bell.",
+    "- *Refactoring UI*, de Adam Wathan e Steve Schoger.",
+    "- *Inclusive Components*, de Heydon Pickering.",
+    "",
+    "**Cursos**",
+    "- The Odin Project (Foundations e trilha Full Stack JavaScript). É gratuito.",
+    "- freeCodeCamp (Responsive Web Design e Front End Development Libraries).",
+    "- CSS for JavaScript Developers e The Joy of React, de Josh W. Comeau.",
+    "- Cursos de HTML, CSS e React do Curso em Vídeo e da Rocketseat, em português.",
+    "",
+    "**Prática**",
+    "- Frontend Mentor (desafios com design pronto).",
+    "- Flexbox Froggy e Grid Garden (jogos de CSS).",
+    "- CSS Battle.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Domine HTML e CSS antes do React. A maioria dos problemas de layout não é de JavaScript.",
+    "- Use o elemento HTML certo (button, nav, label). Isso resolve boa parte da acessibilidade de graça.",
+    "- Não coloque tudo em estado global. Comece com estado local e suba só quando for preciso.",
+    "- Evite useEffect para dados derivados ou para sincronizar estado. Leia \"You Might Not Need an Effect\" no react.dev.",
+    "- Teste o comportamento do usuário, não detalhes de implementação.",
+    "- Teste em celular de verdade e navegue só com o teclado pelo menos uma vez por projeto.",
+    "- Não troque de framework a cada novidade. Os fundamentos se transferem."
+   ],
+   "checklists": [
+    {
+     "name": "HTML Semântico",
+     "items": [
+      "Entender a estrutura de um documento HTML (doctype, head, body, meta charset e viewport)",
+      "Usar títulos (h1 a h6) numa hierarquia correta",
+      "Usar os elementos semânticos header, nav, main, section, article, aside e footer",
+      "Criar listas, links e tabelas de dados com caption e th",
+      "Inserir imagens com textos alternativos adequados",
+      "Usar picture, srcset e sizes para imagens responsivas",
+      "Usar áudio, vídeo e iframes",
+      "Validar o HTML no validador do W3C",
+      "Entender metadados para SEO e compartilhamento (title, description, Open Graph)",
+      "Criar uma página de currículo apenas com HTML semântico",
+      "Criar o repositório estudos-frontend"
+     ]
+    },
+    {
+     "name": "Formulários Web",
+     "items": [
+      "Usar form, label, input, select, textarea e button corretamente",
+      "Conhecer os tipos de input (email, number, date, tel, url, range, file)",
+      "Associar label a input com for e id",
+      "Agrupar campos com fieldset e legend",
+      "Usar a validação nativa (required, pattern, min, max, minlength)",
+      "Estilizar estados de validação com :invalid e :user-invalid",
+      "Exibir mensagens de erro acessíveis",
+      "Entender os métodos GET e POST e o envio de formulários",
+      "Usar autocomplete para facilitar o preenchimento",
+      "Criar um formulário de cadastro completo e acessível",
+      "Testar o formulário apenas com o teclado"
+     ]
+    },
+    {
+     "name": "Fundamentos de CSS",
+     "items": [
+      "Entender as formas de incluir CSS e a ordem de aplicação",
+      "Usar seletores de tipo, classe, id, atributo, pseudo-classe e pseudo-elemento",
+      "Entender a cascata, a especificidade e a herança",
+      "Usar camadas de cascata (@layer)",
+      "Entender o box model e box-sizing: border-box",
+      "Entender display block, inline e inline-block",
+      "Usar as unidades px, em, rem, %, vw, vh e as unidades dinâmicas (dvh)",
+      "Trabalhar com cores (hex, rgb, hsl, oklch) e contraste",
+      "Trabalhar com tipografia e web fonts",
+      "Entender posicionamento: static, relative, absolute, fixed e sticky",
+      "Entender z-index e contextos de empilhamento",
+      "Estilizar a página de currículo"
+     ]
+    },
+    {
+     "name": "Layout com Flexbox e Grid",
+     "items": [
+      "Entender eixo principal e eixo transversal no Flexbox",
+      "Usar justify-content, align-items, flex-wrap e gap",
+      "Controlar o tamanho com flex-grow, flex-shrink e flex-basis",
+      "Concluir o jogo Flexbox Froggy",
+      "Criar layouts com CSS Grid: linhas, colunas, fr e repeat",
+      "Usar grid-template-areas",
+      "Usar minmax, auto-fit e auto-fill para grades responsivas sem media queries",
+      "Usar subgrid",
+      "Concluir o jogo Grid Garden",
+      "Decidir quando usar Flexbox e quando usar Grid",
+      "Recriar o layout de 3 sites conhecidos"
+     ]
+    },
+    {
+     "name": "Design Responsivo e CSS Moderno",
+     "items": [
+      "Entender a abordagem mobile first",
+      "Usar media queries para tamanhos de tela e preferências do usuário",
+      "Usar container queries",
+      "Criar tipografia fluida com clamp()",
+      "Usar variáveis CSS (custom properties) para design tokens",
+      "Implementar tema claro e escuro com prefers-color-scheme",
+      "Usar os seletores :has(), :is() e :where()",
+      "Usar CSS aninhado (nesting) nativo",
+      "Criar transições e animações respeitando prefers-reduced-motion",
+      "Testar em vários tamanhos com as DevTools e num celular real",
+      "Resolver 3 desafios do Frontend Mentor"
+     ]
+    },
+    {
+     "name": "Acessibilidade Web Essencial",
+     "items": [
+      "Entender as WCAG 2.2 e os princípios POUR",
+      "Garantir contraste mínimo de cores",
+      "Garantir navegação completa por teclado e foco visível",
+      "Entender a ordem de foco e tabindex",
+      "Usar ARIA apenas quando o HTML nativo não resolver",
+      "Usar regiões ARIA live para mensagens dinâmicas",
+      "Criar um link 'pular para o conteúdo'",
+      "Testar com um leitor de tela (NVDA ou VoiceOver)",
+      "Auditar com o Lighthouse e o axe DevTools",
+      "Corrigir todos os problemas encontrados nos projetos anteriores",
+      "Anotar os temas para aprofundar no Cartão 18"
+     ]
+    },
+    {
+     "name": "Ferramentas do Frontend Moderno",
+     "items": [
+      "Criar projetos com Vite",
+      "Entender módulos, bundling, tree shaking e code splitting",
+      "Configurar ESLint e Prettier",
+      "Usar PostCSS e conhecer o Sass",
+      "Usar as DevTools: Elements, Console, Network, Performance e Application",
+      "Depurar JavaScript com breakpoints no navegador",
+      "Entender polyfills e a compatibilidade entre navegadores (caniuse.com)",
+      "Conhecer o Baseline do web.dev",
+      "Configurar aliases e variáveis de ambiente no Vite",
+      "Publicar um site estático no GitHub Pages, Netlify ou Vercel",
+      "Configurar deploy automático a cada push"
+     ]
+    },
+    {
+     "name": "React: Fundamentos",
+     "items": [
+      "Entender a abordagem declarativa e o DOM virtual",
+      "Criar um projeto React com Vite e TypeScript",
+      "Escrever componentes com JSX",
+      "Passar props e tipá-las com TypeScript",
+      "Usar children e composição de componentes",
+      "Renderizar listas com key e entender por que a key importa",
+      "Fazer renderização condicional",
+      "Tratar eventos",
+      "Usar o estado com useState e entender a imutabilidade",
+      "Elevar o estado (lifting state up) para compartilhar entre componentes",
+      "Fazer o tutorial 'Tic-Tac-Toe' do react.dev",
+      "Ler a seção 'Thinking in React'"
+     ]
+    },
+    {
+     "name": "React: Hooks e Padrões",
+     "items": [
+      "Entender o ciclo de renderização e quando o React renderiza de novo",
+      "Usar useEffect corretamente para sincronizar com sistemas externos",
+      "Ler 'You Might Not Need an Effect' e remover efeitos desnecessários",
+      "Usar useRef para acessar o DOM e guardar valores mutáveis",
+      "Usar useReducer para estados complexos",
+      "Usar useContext para evitar prop drilling",
+      "Usar useMemo e useCallback apenas quando houver ganho medido",
+      "Conhecer o React Compiler",
+      "Criar hooks personalizados (useLocalStorage, useDebounce, useFetch)",
+      "Usar Error Boundaries e Suspense",
+      "Usar o React DevTools e o Profiler"
+     ]
+    },
+    {
+     "name": "Formulários, Roteamento e Busca de Dados",
+     "items": [
+      "Criar formulários controlados e não controlados",
+      "Usar React Hook Form com validação via Zod",
+      "Exibir erros de validação de forma acessível",
+      "Configurar o roteamento com React Router ou TanStack Router",
+      "Criar rotas aninhadas, parâmetros dinâmicos e páginas 404",
+      "Proteger rotas que exigem login",
+      "Buscar dados com fetch e tratar carregamento e erro",
+      "Usar TanStack Query para cache, revalidação e mutações",
+      "Implementar paginação e rolagem infinita",
+      "Implementar atualização otimista",
+      "Guardar filtros e buscas na URL"
+     ]
+    },
+    {
+     "name": "Gerenciamento de Estado e Arquitetura de Componentes",
+     "items": [
+      "Classificar o estado: local, compartilhado, do servidor, da URL e de formulário",
+      "Usar Context com useReducer para estado compartilhado simples",
+      "Usar Zustand para estado global",
+      "Conhecer Redux Toolkit e quando ele ainda faz sentido",
+      "Separar componentes de apresentação e de lógica",
+      "Organizar pastas por funcionalidade (feature-based)",
+      "Criar componentes reutilizáveis com uma API clara",
+      "Usar o padrão de componentes compostos",
+      "Documentar componentes com Storybook",
+      "Refatorar um projeto para eliminar prop drilling",
+      "Escrever um guia de arquitetura de frontend para seus projetos"
+     ]
+    },
+    {
+     "name": "Estilização e Design Systems",
+     "items": [
+      "Comparar CSS Modules, Tailwind CSS e CSS-in-JS",
+      "Estilizar componentes com CSS Modules",
+      "Estilizar componentes com Tailwind CSS",
+      "Criar design tokens (cores, espaçamentos, tipografia)",
+      "Usar componentes acessíveis sem estilo (Radix UI, React Aria)",
+      "Usar shadcn/ui e entender como ele funciona",
+      "Implementar tema claro e escuro no React",
+      "Criar animações com CSS e com Motion (Framer Motion)",
+      "Ler o livro Refactoring UI e aplicar 5 dicas",
+      "Reproduzir uma tela do Figma com fidelidade",
+      "Criar uma mini biblioteca de componentes (botão, input, modal, toast)"
+     ]
+    },
+    {
+     "name": "Next.js e Renderização no Servidor",
+     "items": [
+      "Entender CSR, SSR, SSG, ISR e streaming",
+      "Fazer o curso oficial nextjs.org/learn",
+      "Usar o App Router, layouts e rotas dinâmicas",
+      "Entender Server Components e Client Components",
+      "Buscar dados no servidor e entender o cache do Next.js",
+      "Usar Server Actions para mutações",
+      "Criar Route Handlers (APIs)",
+      "Configurar metadados e SEO",
+      "Otimizar imagens e fontes com next/image e next/font",
+      "Implementar autenticação com Auth.js ou outro provedor",
+      "Conhecer alternativas: Remix/React Router, Astro, SvelteKit e Nuxt",
+      "Publicar uma aplicação Next.js na Vercel"
+     ]
+    },
+    {
+     "name": "Desempenho Web",
+     "items": [
+      "Entender as Core Web Vitals: LCP, INP e CLS",
+      "Medir com Lighthouse, PageSpeed Insights e a aba Performance",
+      "Otimizar imagens (formatos WebP/AVIF, tamanhos, carregamento preguiçoso)",
+      "Otimizar fontes (font-display, pré-carregamento, subconjuntos)",
+      "Reduzir o JavaScript com code splitting e importação dinâmica",
+      "Analisar o tamanho do bundle",
+      "Evitar renderizações desnecessárias no React",
+      "Virtualizar listas longas",
+      "Entender cache de recursos e Service Workers",
+      "Conhecer PWAs e criar um manifesto",
+      "Levar um projeto a 90 ou mais pontos no Lighthouse"
+     ]
+    },
+    {
+     "name": "Testes de Frontend",
+     "items": [
+      "Configurar Vitest com React Testing Library",
+      "Testar componentes pelo comportamento visível ao usuário",
+      "Usar consultas por papel e texto (getByRole, getByLabelText)",
+      "Simular interações com user-event",
+      "Testar componentes assíncronos e estados de carregamento",
+      "Simular a API com MSW",
+      "Testar hooks personalizados",
+      "Escrever testes de ponta a ponta com Playwright",
+      "Adicionar testes de acessibilidade automatizados com axe",
+      "Conhecer testes de regressão visual",
+      "Rodar todos os testes no GitHub Actions"
+     ]
+    },
+    {
+     "name": "Projeto Final: Aplicação React Completa",
+     "items": [
+      "Escolher o tema: painel financeiro, rede social de livros, gestor de tarefas em equipe ou loja",
+      "Escrever os requisitos e desenhar as telas (Figma ou papel)",
+      "Criar o projeto com Next.js ou Vite, TypeScript e Tailwind",
+      "Implementar autenticação e rotas protegidas",
+      "Implementar formulários validados e busca de dados com cache",
+      "Consumir uma API real (sua do Cartão 07 ou pública)",
+      "Garantir responsividade e tema claro e escuro",
+      "Garantir acessibilidade (sem erros no axe e navegação por teclado)",
+      "Atingir 90 ou mais pontos no Lighthouse",
+      "Escrever testes de componentes e pelo menos 3 testes E2E com Playwright",
+      "Configurar CI e publicar na Vercel ou Netlify",
+      "Escrever um README com capturas de tela, decisões e link da demonstração",
+      "Adicionar ao portfólio"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "🟡 FASE 2 | INTERMEDIÁRIO (06–18)",
+   "name": "13 · Desenvolvimento Backend e APIs",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão forma um desenvolvedor backend capaz de construir APIs seguras, escaláveis e bem documentadas. Cobre o papel do servidor, o design de APIs REST (recursos, verbos, códigos de status, versionamento, paginação), OpenAPI, autenticação e autorização (sessões, JWT, OAuth 2.0, OpenID Connect), validação, tratamento de erros, persistência, cache, filas e processamento em segundo plano, arquivos, GraphQL, gRPC, webhooks, logs, configuração e deploy. A trilha principal usa Python com FastAPI, com equivalentes em Node.js (NestJS/Fastify) e Java (Spring Boot).",
+    "",
+    "**Fase:** 🟡 Intermediário · **Pré-requisitos:** Cartões 04, 06, 10 e 11 (Python, POO, Redes e SQL). O Cartão 08 ajuda na trilha Java.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O backend guarda as regras de negócio, os dados e a segurança de qualquer aplicação.",
+    "- APIs são o \"contrato\" entre frontend, aplicativos móveis, parceiros e agentes de IA.",
+    "- Decisões de backend (modelo de dados, autenticação, cache, filas) definem custo, desempenho e confiabilidade.",
+    "- É a base para arquitetura, microsserviços, cloud e system design (Cartões 20, 22, 23 e 33).",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Backend é uma das áreas com mais vagas no Brasil e no exterior, em Java, C#, Python, Node.js e Go.",
+    "- FastAPI está entre os frameworks web que mais crescem, impulsionado por aplicações de IA.",
+    "- Toda aplicação com IA generativa precisa de backend: orquestração de modelos, streaming, filas e controle de custos.",
+    "- Segurança de APIs (OWASP API Security Top 10) virou prioridade, com vazamentos frequentes por falhas de autorização.",
+    "- Padrões como OpenAPI, OAuth 2.0 e OpenTelemetry são exigidos em empresas maduras.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Projetar APIs REST consistentes, versionadas e documentadas com OpenAPI.",
+    "- Implementar autenticação com senhas seguras, sessões, JWT e OAuth 2.0/OIDC, e autorização por papéis e por recurso.",
+    "- Validar entradas, tratar erros de forma padronizada (Problem Details) e aplicar limites de requisição.",
+    "- Persistir dados com ORM, migrações e transações, evitando N+1.",
+    "- Usar cache (Redis), filas e tarefas em segundo plano.",
+    "- Implementar upload de arquivos, webhooks, streaming e WebSockets.",
+    "- Conhecer GraphQL e gRPC e saber quando usá-los.",
+    "- Configurar logs estruturados, health checks e empacotar a API com Docker.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Documentação oficial**",
+    "- FastAPI (fastapi.tiangolo.com), com tradução para o português.",
+    "- Documentação de NestJS, Fastify e Spring Boot para as trilhas alternativas.",
+    "- OpenAPI Specification (spec.openapis.org) e o RFC 9457 (Problem Details).",
+    "- OWASP API Security Top 10 e as Cheat Sheets da OWASP.",
+    "",
+    "**Livros**",
+    "- *Designing Web APIs*, de Brenda Jin, Saurabh Sahni e Amir Shevat.",
+    "- *API Design Patterns*, de JJ Geewax.",
+    "- *OAuth 2 in Action*, de Justin Richer e Antonio Sanso.",
+    "- *Architecture Patterns with Python* (Cosmic Python), de Harry Percival e Bob Gregory. É gratuito.",
+    "- *Designing Data-Intensive Applications*, de Martin Kleppmann.",
+    "",
+    "**Guias e cursos**",
+    "- Microsoft REST API Guidelines, Google API Design Guide e Zalando RESTful API Guidelines.",
+    "- roadmap.sh/backend (roteiro de referência).",
+    "- Cursos de FastAPI do Eduardo Mendes (Dunossauro), gratuitos em português.",
+    "- Boot.dev (trilha de backend).",
+    "",
+    "**Ferramentas**",
+    "- Bruno, Insomnia ou Postman (testar APIs), HTTPie e curl.",
+    "- Docker, PostgreSQL e Redis.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Projete a API antes de programar. Escreva o contrato OpenAPI e revise com quem vai consumi-la.",
+    "- Nunca confie na entrada do cliente. Valide tudo no servidor.",
+    "- Autenticação diz quem é. Autorização diz o que pode. A maioria dos vazamentos vem de falha de autorização (BOLA/IDOR).",
+    "- Nunca guarde senhas em texto puro. Use Argon2 ou bcrypt.",
+    "- Não guarde segredos no código nem no Git. Use variáveis de ambiente ou um cofre de segredos.",
+    "- Use JWT com cuidado: expiração curta, revogação planejada e nada sensível no payload.",
+    "- Faça a API idempotente onde importa (pagamentos, pedidos) para suportar novas tentativas com segurança."
+   ],
+   "checklists": [
+    {
+     "name": "Fundamentos de Backend e Arquitetura Web",
+     "items": [
+      "Entender as responsabilidades do backend: regras de negócio, dados, segurança e integrações",
+      "Revisar o ciclo requisição e resposta HTTP do Cartão 10",
+      "Entender servidores web, servidores de aplicação, WSGI e ASGI",
+      "Comparar monólito, monólito modular e microsserviços de forma introdutória",
+      "Entender aplicações com estado e sem estado (stateless)",
+      "Conhecer as linguagens e frameworks backend mais usados e seus ecossistemas",
+      "Escolher a trilha principal (FastAPI, NestJS ou Spring Boot)",
+      "Ler o roteiro roadmap.sh/backend e marcar o que já sabe",
+      "Instalar Docker, PostgreSQL, Redis e um cliente de API (Bruno ou Insomnia)",
+      "Criar o repositório estudos-backend",
+      "Desenhar a arquitetura de uma aplicação web típica com frontend, API, banco e cache"
+     ]
+    },
+    {
+     "name": "Primeira API com FastAPI",
+     "items": [
+      "Criar o projeto com uv e instalar FastAPI e Uvicorn",
+      "Criar as primeiras rotas GET e POST",
+      "Usar parâmetros de caminho, de consulta e corpo da requisição",
+      "Modelar entrada e saída com Pydantic",
+      "Explorar a documentação automática em /docs e /redoc",
+      "Retornar os códigos de status corretos",
+      "Organizar as rotas com APIRouter",
+      "Usar injeção de dependências do FastAPI (Depends)",
+      "Entender rotas síncronas e assíncronas",
+      "Fazer o tutorial oficial do FastAPI até a parte de dependências",
+      "Implementar um CRUD de tarefas em memória"
+     ]
+    },
+    {
+     "name": "Design de APIs REST",
+     "items": [
+      "Entender as restrições REST e o modelo de maturidade de Richardson",
+      "Nomear recursos com substantivos no plural e hierarquias claras",
+      "Mapear operações para os métodos HTTP corretos",
+      "Usar os códigos de status adequados (200, 201, 204, 400, 401, 403, 404, 409, 422, 429, 500)",
+      "Implementar paginação por offset e por cursor",
+      "Implementar filtros, ordenação e seleção de campos",
+      "Escolher uma estratégia de versionamento (URL ou cabeçalho)",
+      "Implementar idempotência com cabeçalho Idempotency-Key",
+      "Usar ETag para cache e controle de concorrência otimista",
+      "Ler os guias de API da Microsoft, do Google e da Zalando",
+      "Revisar a API de tarefas aplicando as boas práticas"
+     ]
+    },
+    {
+     "name": "Contrato e Documentação com OpenAPI",
+     "items": [
+      "Entender a especificação OpenAPI 3.1",
+      "Comparar as abordagens design-first e code-first",
+      "Escrever manualmente o contrato de uma API pequena em YAML",
+      "Enriquecer a documentação gerada pelo FastAPI com exemplos e descrições",
+      "Documentar erros, autenticação e paginação",
+      "Validar o contrato com Spectral",
+      "Gerar um cliente TypeScript a partir do contrato",
+      "Criar um servidor de mock a partir do contrato (Prism)",
+      "Detectar mudanças incompatíveis entre versões do contrato",
+      "Publicar a documentação com Redoc ou Scalar",
+      "Escrever um guia de uso da API para consumidores"
+     ]
+    },
+    {
+     "name": "Validação, Erros e Robustez",
+     "items": [
+      "Validar entradas com Pydantic (tipos, tamanhos, formatos e validadores personalizados)",
+      "Separar modelos de entrada, de saída e de banco",
+      "Padronizar respostas de erro com Problem Details (RFC 9457)",
+      "Criar tratadores globais de exceção",
+      "Mapear exceções do domínio para códigos HTTP",
+      "Implementar limite de requisições (rate limiting)",
+      "Definir tempos limite para chamadas externas",
+      "Implementar novas tentativas com backoff e circuit breaker",
+      "Limitar o tamanho das requisições",
+      "Configurar CORS corretamente",
+      "Testar a API com entradas inválidas e maliciosas"
+     ]
+    },
+    {
+     "name": "Persistência de Dados no Backend",
+     "items": [
+      "Conectar a API ao PostgreSQL com SQLAlchemy 2 (síncrono ou assíncrono)",
+      "Modelar entidades e relacionamentos no ORM",
+      "Versionar o esquema com Alembic",
+      "Implementar o padrão Repository",
+      "Implementar o padrão Unit of Work para transações",
+      "Gerenciar sessões de banco por requisição com dependências",
+      "Identificar e corrigir consultas N+1 com carregamento antecipado",
+      "Configurar o pool de conexões",
+      "Implementar exclusão lógica (soft delete) e auditoria",
+      "Popular dados iniciais com scripts de seed",
+      "Persistir a API de tarefas no PostgreSQL"
+     ]
+    },
+    {
+     "name": "Autenticação",
+     "items": [
+      "Entender autenticação e autorização e a diferença entre elas",
+      "Armazenar senhas com Argon2 ou bcrypt",
+      "Implementar cadastro e login com validação de senha forte",
+      "Implementar autenticação por sessão com cookies seguros",
+      "Implementar autenticação com JWT (access token e refresh token)",
+      "Entender os riscos do JWT e como mitigá-los",
+      "Implementar recuperação de senha com token de uso único",
+      "Implementar autenticação de dois fatores (TOTP)",
+      "Conhecer passkeys (WebAuthn)",
+      "Implementar chaves de API para integrações entre sistemas",
+      "Ler a OWASP Authentication Cheat Sheet"
+     ]
+    },
+    {
+     "name": "OAuth 2.0, OpenID Connect e Autorização",
+     "items": [
+      "Entender os papéis do OAuth 2.0 (cliente, servidor de autorização, servidor de recursos e dono do recurso)",
+      "Entender o fluxo Authorization Code com PKCE",
+      "Entender o fluxo Client Credentials",
+      "Entender o OpenID Connect e o ID Token",
+      "Implementar login com Google ou GitHub",
+      "Conhecer provedores de identidade (Keycloak, Auth0, Cognito, Entra ID)",
+      "Implementar autorização por papéis (RBAC)",
+      "Implementar autorização por recurso (o usuário só acessa os próprios dados)",
+      "Conhecer ABAC e ReBAC",
+      "Estudar o OWASP API Security Top 10 com foco em BOLA",
+      "Escrever testes que tentam acessar dados de outro usuário"
+     ]
+    },
+    {
+     "name": "Cache e Desempenho de APIs",
+     "items": [
+      "Entender onde aplicar cache: cliente, CDN, aplicação e banco",
+      "Subir o Redis com Docker e usá-lo a partir de Python",
+      "Implementar o padrão cache-aside",
+      "Definir TTL e estratégias de invalidação",
+      "Evitar a avalanche de cache (cache stampede)",
+      "Usar cabeçalhos de cache HTTP nas respostas",
+      "Comprimir respostas",
+      "Medir latência e vazão com um teste de carga (k6 ou Locust)",
+      "Encontrar gargalos com profiling (py-spy)",
+      "Comparar o desempenho antes e depois do cache",
+      "Documentar os ganhos medidos"
+     ]
+    },
+    {
+     "name": "Filas, Tarefas em Segundo Plano e Eventos",
+     "items": [
+      "Entender por que tirar tarefas lentas do ciclo de requisição",
+      "Usar BackgroundTasks do FastAPI para tarefas simples",
+      "Usar Celery, Dramatiq ou ARQ com Redis",
+      "Implementar envio de e-mails em segundo plano",
+      "Agendar tarefas periódicas",
+      "Entender filas e tópicos (RabbitMQ, Kafka, SQS) de forma introdutória",
+      "Implementar novas tentativas e filas de mensagens mortas (DLQ)",
+      "Garantir idempotência no consumo de mensagens",
+      "Entender o padrão Transactional Outbox",
+      "Monitorar filas e tarefas (Flower ou similar)",
+      "Anotar temas para os Cartões 20 e 33"
+     ]
+    },
+    {
+     "name": "Arquivos, Webhooks e Comunicação em Tempo Real",
+     "items": [
+      "Implementar upload de arquivos com validação de tipo e tamanho",
+      "Armazenar arquivos em armazenamento de objetos (S3 ou MinIO)",
+      "Gerar URLs pré-assinadas para upload e download direto",
+      "Gerar e baixar arquivos (CSV, PDF) sob demanda",
+      "Implementar o envio de webhooks com assinatura HMAC",
+      "Receber webhooks validando a assinatura",
+      "Implementar respostas em streaming",
+      "Implementar Server-Sent Events para progresso de tarefas",
+      "Implementar WebSockets para notificações",
+      "Fazer streaming de respostas de um LLM pela API",
+      "Testar os fluxos de arquivos e webhooks"
+     ]
+    },
+    {
+     "name": "GraphQL e gRPC",
+     "items": [
+      "Entender os problemas que o GraphQL resolve (excesso e falta de dados)",
+      "Escrever um esquema GraphQL com tipos, consultas e mutações",
+      "Implementar uma API GraphQL com Strawberry",
+      "Resolver o problema N+1 com DataLoader",
+      "Conhecer os riscos de segurança do GraphQL (profundidade e complexidade)",
+      "Entender Protocol Buffers",
+      "Implementar um serviço gRPC simples",
+      "Conhecer o streaming do gRPC",
+      "Comparar REST, GraphQL e gRPC em cenários reais",
+      "Conhecer tRPC e APIs orientadas a eventos (AsyncAPI)",
+      "Escrever um resumo de quando usar cada estilo"
+     ]
+    },
+    {
+     "name": "Configuração, Logs e Operação",
+     "items": [
+      "Seguir os princípios do The Twelve-Factor App",
+      "Carregar configuração de variáveis de ambiente com pydantic-settings",
+      "Separar ambientes de desenvolvimento, teste e produção",
+      "Gerenciar segredos sem colocá-los no Git",
+      "Configurar logs estruturados em JSON",
+      "Adicionar um ID de correlação a cada requisição",
+      "Criar endpoints de health check (liveness e readiness)",
+      "Expor métricas básicas no formato Prometheus",
+      "Instrumentar a API com OpenTelemetry",
+      "Implementar desligamento gracioso",
+      "Documentar o runbook básico da API"
+     ]
+    },
+    {
+     "name": "Segurança de APIs",
+     "items": [
+      "Estudar cada item do OWASP API Security Top 10",
+      "Prevenir injeção de SQL e de comandos",
+      "Prevenir exposição excessiva de dados nas respostas",
+      "Prevenir atribuição em massa (mass assignment)",
+      "Configurar cabeçalhos de segurança",
+      "Prevenir SSRF ao chamar URLs fornecidas pelo usuário",
+      "Auditar dependências com pip-audit ou Dependabot",
+      "Analisar o código com Bandit ou Semgrep",
+      "Testar a API com o OWASP ZAP em ambiente local",
+      "Registrar eventos de segurança (logins, falhas, mudanças de permissão)",
+      "Anotar temas para aprofundar no Cartão 24"
+     ]
+    },
+    {
+     "name": "Trilhas Alternativas, Containers e Deploy",
+     "items": [
+      "Reimplementar uma parte da API com NestJS ou Fastify em TypeScript",
+      "Comparar com o Spring Boot do Cartão 08",
+      "Criar um Dockerfile otimizado (multi-stage, usuário não root)",
+      "Orquestrar API, banco e Redis com Docker Compose",
+      "Rodar as migrações automaticamente no deploy",
+      "Configurar um servidor ASGI de produção (Uvicorn com Gunicorn)",
+      "Publicar a API no Render, Railway, Fly.io ou numa VM",
+      "Configurar um domínio e HTTPS",
+      "Configurar CI/CD no GitHub Actions",
+      "Configurar backups do banco",
+      "Testar a API publicada com um teste de carga leve"
+     ]
+    },
+    {
+     "name": "Projeto Final: API de Produção",
+     "items": [
+      "Escolher o domínio: marketplace, sistema de reservas, plataforma de cursos ou finanças pessoais",
+      "Escrever os requisitos e o contrato OpenAPI antes de codar",
+      "Implementar a API com FastAPI (ou NestJS/Spring Boot), PostgreSQL e Redis",
+      "Implementar autenticação com JWT ou OAuth 2.0 e autorização por papéis e por recurso",
+      "Implementar paginação, filtros, validação e erros no padrão Problem Details",
+      "Implementar cache, rate limiting e tarefas em segundo plano",
+      "Implementar upload de arquivos e pelo menos um webhook",
+      "Configurar logs estruturados, health checks e métricas",
+      "Escrever testes unitários e de integração com cobertura de 80% ou mais",
+      "Empacotar com Docker Compose e configurar CI/CD",
+      "Publicar a API com HTTPS e documentação pública",
+      "Escrever um README com arquitetura, decisões e guia de uso",
+      "Adicionar ao portfólio"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "🟡 FASE 2 | INTERMEDIÁRIO (06–18)",
+   "name": "14 · Testes de Software e Qualidade",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão ensina a garantir a qualidade do software com testes automatizados e práticas de Quality Assurance. Cobre os fundamentos de teste (níveis, tipos, técnicas de projeto de casos), testes unitários, dublês de teste, TDD e BDD, testes de integração e de contrato, testes de ponta a ponta, testes de API, desempenho, segurança e acessibilidade, testes baseados em propriedades e de mutação, testes de dados e de sistemas com IA, além de estratégia de testes, métricas e integração contínua. A prática usa pytest, Vitest, Playwright, k6 e outras ferramentas de mercado.",
+    "",
+    "**Fase:** 🟡 Intermediário · **Pré-requisitos:** Cartões 04, 07, 12 e 13 (Python, JS/TS, Frontend e Backend).",
+    "",
+    "## 🎯 Por que estudar",
+    "- Testes dão confiança para mudar o código. Sem eles, cada alteração vira um risco.",
+    "- Bugs encontrados cedo custam muito menos do que bugs em produção.",
+    "- Testes bem escritos documentam o comportamento esperado do sistema.",
+    "- São a base de CI/CD, refatoração e entregas frequentes (Cartões 15 e 22).",
+    "- Com código gerado por IA, testes viraram a principal forma de verificar se o código faz o que deveria.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Empresas esperam que todo desenvolvedor escreva testes. Vagas de pleno e sênior cobram estratégia de testes.",
+    "- QA evoluiu para engenharia de qualidade (SDET), com foco em automação, e Playwright virou a ferramenta E2E em mais rápido crescimento.",
+    "- As métricas DORA (frequência de deploy, taxa de falha de mudanças) dependem de uma boa suíte de testes.",
+    "- A certificação ISTQB continua sendo uma referência reconhecida para profissionais de qualidade.",
+    "- Avaliar sistemas com LLMs (evals) criou uma nova área de testes.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Explicar os níveis e tipos de teste e montar uma estratégia equilibrada (pirâmide, troféu).",
+    "- Projetar casos de teste com partição de equivalência, valor-limite e tabela de decisão.",
+    "- Escrever testes unitários legíveis e usar mocks, stubs e fakes com critério.",
+    "- Praticar TDD e escrever especificações BDD com Gherkin.",
+    "- Escrever testes de integração com bancos reais (Testcontainers) e testes de contrato (Pact).",
+    "- Automatizar testes E2E estáveis com Playwright.",
+    "- Executar testes de carga com k6, testes de segurança básicos e testes de acessibilidade automatizados.",
+    "- Usar testes baseados em propriedades e testes de mutação para avaliar a qualidade da suíte.",
+    "- Integrar tudo num pipeline de CI com relatórios e controle de testes instáveis.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *Test Driven Development: By Example*, de Kent Beck.",
+    "- *Unit Testing: Principles, Practices, and Patterns*, de Vladimir Khorikov.",
+    "- *Growing Object-Oriented Software, Guided by Tests*, de Steve Freeman e Nat Pryce.",
+    "- *xUnit Test Patterns*, de Gerard Meszaros.",
+    "- *Agile Testing*, de Lisa Crispin e Janet Gregory.",
+    "- *Python Testing with pytest*, de Brian Okken.",
+    "- *TDD: Desenvolvimento Guiado por Testes*, de Mauricio Aniche (Casa do Código).",
+    "",
+    "**Documentação e cursos**",
+    "- Documentação do pytest, Vitest, Playwright, k6, Testcontainers e Pact.",
+    "- Syllabus do ISTQB Foundation Level (gratuito, com versão em português no BSTQB).",
+    "- Test Automation University (gratuito).",
+    "- Artigos de Martin Fowler: Test Pyramid, Mocks Aren't Stubs e Practical Test Pyramid.",
+    "",
+    "**Comunidade**",
+    "- Kent C. Dodds (Testing Trophy e Testing JavaScript).",
+    "- Julio de Lima (QA e testes, em português).",
+    "- Ministry of Testing.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Teste comportamento, não implementação. Testes acoplados a detalhes quebram em toda refatoração.",
+    "- Mock demais deixa o teste verde e o sistema quebrado. Prefira fakes e bancos reais em contêiner nos testes de integração.",
+    "- Cobertura alta não garante qualidade. Use testes de mutação para medir a força da suíte.",
+    "- Testes instáveis (flaky) destroem a confiança. Corrija ou isole na hora.",
+    "- Um teste deve falhar por um único motivo e ter um nome que explique o comportamento.",
+    "- Não automatize tudo em E2E. Eles são lentos e frágeis. Cubra a maior parte com testes unitários e de integração.",
+    "- Escreva o teste que reproduz o bug antes de corrigi-lo."
+   ],
+   "checklists": [
+    {
+     "name": "Fundamentos de Teste de Software",
+     "items": [
+      "Entender erro, defeito e falha",
+      "Entender verificação e validação",
+      "Estudar os 7 princípios de teste do ISTQB",
+      "Entender o custo de corrigir defeitos em cada fase",
+      "Conhecer os níveis de teste: unidade, integração, sistema e aceitação",
+      "Conhecer os tipos: funcional, não funcional, de regressão e de confirmação",
+      "Entender teste caixa-preta, caixa-branca e caixa-cinza",
+      "Entender teste estático (revisões, análise estática) e dinâmico",
+      "Entender shift-left e shift-right",
+      "Ler o syllabus do ISTQB Foundation Level",
+      "Criar o repositório estudos-testes"
+     ]
+    },
+    {
+     "name": "Técnicas de Projeto de Casos de Teste",
+     "items": [
+      "Aplicar partição de equivalência",
+      "Aplicar análise de valor-limite",
+      "Construir tabelas de decisão",
+      "Aplicar teste de transição de estados",
+      "Aplicar teste por pares (pairwise)",
+      "Escrever casos a partir de casos de uso e histórias de usuário",
+      "Entender cobertura de comandos, de decisões e de condições",
+      "Aplicar teste exploratório com cartas de missão (charters)",
+      "Usar heurísticas e checklists de teste",
+      "Projetar casos de teste para um formulário de cadastro",
+      "Projetar casos de teste para um cálculo de frete com várias regras"
+     ]
+    },
+    {
+     "name": "Testes Unitários",
+     "items": [
+      "Definir o que é uma unidade (classe, função ou comportamento)",
+      "Seguir a estrutura Arrange, Act e Assert",
+      "Escrever nomes de teste que descrevem o comportamento",
+      "Seguir as propriedades FIRST (rápido, independente, repetível, autoavaliável, oportuno)",
+      "Usar fixtures e parametrização no pytest",
+      "Usar describe, it e test.each no Vitest",
+      "Testar casos-limite e caminhos de erro",
+      "Testar código com datas e aleatoriedade de forma determinística",
+      "Evitar lógica (if, for) dentro dos testes",
+      "Refatorar uma suíte de testes difícil de ler",
+      "Ler os primeiros capítulos do livro de Khorikov"
+     ]
+    },
+    {
+     "name": "Dublês de Teste",
+     "items": [
+      "Conhecer os tipos: dummy, stub, spy, mock e fake",
+      "Ler o artigo 'Mocks Aren't Stubs', de Martin Fowler",
+      "Usar unittest.mock e monkeypatch no Python",
+      "Usar vi.fn, vi.spyOn e vi.mock no Vitest",
+      "Usar Mockito no Java (ou Moq no C#)",
+      "Criar fakes em memória para repositórios",
+      "Simular HTTP com respx, responses ou MSW",
+      "Comparar as escolas clássica (Detroit) e mockista (Londres)",
+      "Identificar quando um mock esconde um bug de integração",
+      "Projetar código testável com injeção de dependências",
+      "Refatorar testes com excesso de mocks"
+     ]
+    },
+    {
+     "name": "TDD: Desenvolvimento Guiado por Testes",
+     "items": [
+      "Entender o ciclo vermelho, verde e refatorar",
+      "Ler o livro TDD by Example, de Kent Beck",
+      "Praticar o kata FizzBuzz com TDD",
+      "Praticar o kata String Calculator",
+      "Praticar o kata Bowling Game",
+      "Praticar o kata Roman Numerals",
+      "Entender as estratégias de implementação: falsificar, triangular e implementação óbvia",
+      "Aplicar TDD de fora para dentro (outside-in)",
+      "Praticar TDD em dupla (ping-pong)",
+      "Desenvolver uma funcionalidade nova da sua API com TDD",
+      "Anotar quando o TDD ajudou e quando atrapalhou"
+     ]
+    },
+    {
+     "name": "BDD e Testes de Aceitação",
+     "items": [
+      "Entender o BDD e a colaboração entre negócio, desenvolvimento e QA",
+      "Fazer uma sessão de Example Mapping",
+      "Escrever cenários em Gherkin (Dado, Quando, Então)",
+      "Escrever bons cenários: declarativos, curtos e sem detalhes de interface",
+      "Automatizar cenários com pytest-bdd ou Cucumber",
+      "Usar Scenario Outline com exemplos",
+      "Organizar os passos para reaproveitamento",
+      "Entender os critérios de aceitação das histórias de usuário",
+      "Conhecer a abordagem Specification by Example",
+      "Escrever a especificação de uma funcionalidade completa em Gherkin",
+      "Discutir os cenários com alguém de fora da área técnica"
+     ]
+    },
+    {
+     "name": "Testes de Integração",
+     "items": [
+      "Entender o que testar na integração (banco, filas, APIs, sistema de arquivos)",
+      "Usar Testcontainers para subir PostgreSQL e Redis nos testes",
+      "Isolar os testes com transações revertidas ou banco recriado",
+      "Testar repositórios e consultas reais",
+      "Testar a API com o TestClient do FastAPI ou com Supertest",
+      "Testar consumidores e produtores de filas",
+      "Simular serviços externos com WireMock",
+      "Gerenciar dados de teste com factories (factory_boy, Faker)",
+      "Separar testes lentos com marcadores",
+      "Rodar os testes de integração no CI com serviços em contêiner",
+      "Cobrir os fluxos principais da sua API com testes de integração"
+     ]
+    },
+    {
+     "name": "Testes de Contrato e de API",
+     "items": [
+      "Entender o problema da integração entre serviços de equipes diferentes",
+      "Entender testes de contrato guiados pelo consumidor",
+      "Implementar um teste de contrato com Pact entre um frontend e uma API",
+      "Validar respostas contra o esquema OpenAPI (Schemathesis)",
+      "Gerar testes automaticamente a partir do contrato",
+      "Testar APIs com Bruno, Postman ou Newman em linha de comando",
+      "Testar autenticação, autorização e códigos de erro da API",
+      "Testar paginação, filtros e idempotência",
+      "Detectar mudanças incompatíveis no contrato",
+      "Integrar os testes de contrato ao CI",
+      "Documentar a estratégia de testes de API"
+     ]
+    },
+    {
+     "name": "Testes de Ponta a Ponta com Playwright",
+     "items": [
+      "Entender quando vale a pena um teste E2E",
+      "Instalar e configurar o Playwright",
+      "Escrever testes com localizadores acessíveis (getByRole, getByLabel)",
+      "Entender a espera automática e evitar sleeps fixos",
+      "Usar o padrão Page Object Model",
+      "Reaproveitar a autenticação entre testes",
+      "Simular respostas de rede quando necessário",
+      "Rodar testes em vários navegadores e em modo paralelo",
+      "Usar o trace viewer e o modo UI para depurar falhas",
+      "Conhecer o Cypress e comparar com o Playwright",
+      "Automatizar os 5 fluxos mais críticos do seu projeto de frontend"
+     ]
+    },
+    {
+     "name": "Testes de Desempenho e Carga",
+     "items": [
+      "Entender os tipos: carga, estresse, pico, resistência e escalabilidade",
+      "Definir métricas: latência (p50, p95, p99), vazão e taxa de erro",
+      "Definir objetivos de desempenho a partir de requisitos",
+      "Escrever testes com k6",
+      "Criar cenários com usuários virtuais e rampas",
+      "Definir limites (thresholds) que fazem o teste falhar",
+      "Conhecer Locust, JMeter e Gatling",
+      "Monitorar a aplicação durante o teste",
+      "Identificar o gargalo (CPU, banco, rede, pool de conexões)",
+      "Executar um teste de carga na sua API e escrever um relatório",
+      "Integrar um teste de fumaça de desempenho ao CI"
+     ]
+    },
+    {
+     "name": "Testes de Segurança e de Acessibilidade",
+     "items": [
+      "Entender SAST, DAST, SCA e testes de penetração",
+      "Analisar o código com Semgrep ou Bandit",
+      "Verificar dependências com Dependabot, pip-audit ou npm audit",
+      "Procurar segredos vazados com gitleaks",
+      "Executar o OWASP ZAP contra a aplicação local",
+      "Escrever testes automatizados de autorização (BOLA/IDOR)",
+      "Executar o axe-core em testes automatizados",
+      "Adicionar verificação de acessibilidade aos testes do Playwright",
+      "Fazer um teste manual com leitor de tela",
+      "Registrar e priorizar os achados",
+      "Integrar as verificações de segurança ao CI"
+     ]
+    },
+    {
+     "name": "Testes Baseados em Propriedades e Testes de Mutação",
+     "items": [
+      "Entender testes baseados em propriedades",
+      "Escrever testes com Hypothesis (Python) ou fast-check (JS)",
+      "Identificar propriedades: ida e volta, invariantes, idempotência e oráculo",
+      "Entender o encolhimento (shrinking) dos contraexemplos",
+      "Encontrar um bug real com testes de propriedades",
+      "Entender testes de mutação e o escore de mutação",
+      "Executar o mutmut (Python) ou o Stryker (JS)",
+      "Analisar mutantes sobreviventes e melhorar os testes",
+      "Comparar cobertura de linhas e escore de mutação",
+      "Conhecer fuzzing (Atheris, AFL)",
+      "Aplicar as duas técnicas a uma biblioteca do Cartão 05"
+     ]
+    },
+    {
+     "name": "Testes de Dados e de Sistemas com IA",
+     "items": [
+      "Validar dados com Great Expectations ou Pandera",
+      "Testar pipelines de dados com dados de exemplo",
+      "Testar transformações SQL com testes do dbt",
+      "Entender por que sistemas com LLM não são determinísticos",
+      "Entender evals: conjuntos de referência, métricas e avaliação por LLM",
+      "Escrever testes de regressão para prompts",
+      "Usar ferramentas de evals (promptfoo, DeepEval ou similares)",
+      "Testar saídas estruturadas com validação de esquema",
+      "Testar segurança de LLM (injeção de prompt) de forma introdutória",
+      "Registrar as anotações para os Cartões 27, 31 e 32",
+      "Criar um pequeno conjunto de evals para um chatbot simples"
+     ]
+    },
+    {
+     "name": "Estratégia, Métricas e Gestão da Qualidade",
+     "items": [
+      "Estudar a pirâmide de testes, o troféu de testes e o favo de mel",
+      "Escrever uma estratégia de testes para um sistema",
+      "Planejar testes com base em risco",
+      "Definir critérios de entrada e de saída",
+      "Registrar defeitos com boas informações (passos, esperado, obtido, evidências)",
+      "Medir cobertura, escore de mutação, tempo da suíte e taxa de flakiness",
+      "Conhecer as métricas DORA",
+      "Entender teste em produção: feature flags, canary e monitoramento sintético",
+      "Conhecer engenharia do caos de forma introdutória",
+      "Fazer uma revisão de código focada em testes",
+      "Considerar estudar para o ISTQB Foundation Level (CTFL)"
+     ]
+    },
+    {
+     "name": "Testes no CI e Manutenção da Suíte",
+     "items": [
+      "Configurar o pipeline para rodar testes rápidos primeiro",
+      "Paralelizar a suíte no CI",
+      "Usar matriz de versões e sistemas operacionais",
+      "Gerar relatórios de testes e de cobertura (JUnit XML, Codecov)",
+      "Bloquear merges quando os testes falham",
+      "Identificar, isolar e corrigir testes instáveis",
+      "Reduzir o tempo da suíte em pelo menos 30%",
+      "Executar testes E2E em ambientes de preview",
+      "Rodar testes noturnos mais lentos (carga, mutação)",
+      "Configurar hooks de pre-commit para testes rápidos",
+      "Documentar no README como rodar cada tipo de teste"
+     ]
+    },
+    {
+     "name": "Projeto Final: Suíte de Testes Completa",
+     "items": [
+      "Escolher um projeto seu (API do Cartão 13 ou aplicação do Cartão 12)",
+      "Escrever a estratégia de testes com base em riscos",
+      "Atingir 85% ou mais de cobertura com testes unitários significativos",
+      "Escrever testes de integração com Testcontainers",
+      "Escrever testes de contrato com Pact ou Schemathesis",
+      "Automatizar os fluxos críticos com Playwright",
+      "Executar testes de carga com k6 e documentar os resultados",
+      "Adicionar testes de segurança e de acessibilidade ao pipeline",
+      "Atingir escore de mutação de 70% ou mais no núcleo do domínio",
+      "Configurar o CI com relatórios e bloqueio de merge",
+      "Escrever um relatório final de qualidade com métricas e próximos passos",
+      "Publicar no GitHub e adicionar ao portfólio"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,973 @@
+{
+ "board": "ESTUDANDO PROGRAMAÇÃO",
+ "cards": [
+  {
+   "list": "🟡 FASE 2 | INTERMEDIÁRIO (06–18)",
+   "name": "09 · Arquitetura de Computadores e Sistemas Operacionais",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão mostra o que acontece \"por baixo\" do código. Começa pela representação de dados e pela lógica digital (portas lógicas, circuitos e o caminho até uma CPU), passa pela arquitetura e organização de computadores (conjunto de instruções, assembly, pipeline, hierarquia de memória e cache) e chega aos Sistemas Operacionais: processos, threads, escalonamento, sincronização, deadlocks, memória virtual, sistemas de arquivos, I/O, virtualização e contêineres. A prática usa C, assembly x86-64 ou RISC-V, simuladores e ferramentas do Linux.",
+    "",
+    "**Fase:** 🟡 Intermediário · **Pré-requisitos:** Cartões 02, 03 e 05 (matemática, Linux e estruturas de dados).",
+    "",
+    "## 🎯 Por que estudar",
+    "- Explica por que um código é lento: falhas de cache, trocas de contexto, chamadas de sistema e paginação.",
+    "- É a base para entender concorrência, contêineres, desempenho, segurança e sistemas distribuídos (Cartões 22, 24, 25, 33 e 34).",
+    "- Bugs difíceis (condições de corrida, vazamentos de memória, deadlocks, travamentos) só são resolvidos por quem entende o SO.",
+    "- Aprender C e um pouco de assembly muda a forma como você enxerga qualquer linguagem de alto nível.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Vagas de backend sênior, SRE, DevOps, plataforma, sistemas embarcados e segurança cobram esses fundamentos.",
+    "- Docker e Kubernetes são construídos sobre recursos do kernel Linux (namespaces e cgroups).",
+    "- A expansão de ARM (Apple Silicon, AWS Graviton) e RISC-V tornou a arquitetura de processadores um tema prático, inclusive para custos de nuvem.",
+    "- Treinar e servir modelos de IA depende de GPUs, memória e paralelismo. Entender hardware virou diferencial em engenharia de ML.",
+    "- É disciplina obrigatória em ADS, Engenharia de Software e Ciência da Computação, e cai no POSCOMP e em concursos de TI.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Explicar como um programa é compilado, carregado e executado pela CPU.",
+    "- Ler e escrever trechos simples de assembly e relacioná-los com código C.",
+    "- Explicar pipeline, hierarquia de memória e cache, e escrever código que aproveita a localidade.",
+    "- Programar em C com ponteiros, alocação dinâmica e ferramentas como gdb e Valgrind.",
+    "- Explicar processos, threads, escalonamento, sincronização e deadlocks, e usar fork, exec e pthreads.",
+    "- Explicar memória virtual, paginação, sistemas de arquivos e I/O.",
+    "- Diagnosticar processos com ps, top, strace, lsof, vmstat e perf.",
+    "- Explicar a diferença entre máquinas virtuais e contêineres e como namespaces e cgroups funcionam.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *Computer Systems: A Programmer's Perspective* (CS:APP), de Bryant e O'Hallaron. É a referência principal.",
+    "- *Organização e Projeto de Computadores*, de Patterson e Hennessy (edição RISC-V).",
+    "- *Operating Systems: Three Easy Pieces* (OSTEP), de Remzi e Andrea Arpaci-Dusseau. É gratuito em ostep.org.",
+    "- *Sistemas Operacionais Modernos*, de Andrew Tanenbaum.",
+    "- *Código: A Linguagem Oculta do Hardware e do Software*, de Charles Petzold.",
+    "- *C: Linguagem de Programação*, de Kernighan e Ritchie (K&R).",
+    "",
+    "**Cursos**",
+    "- Nand2Tetris (nand2tetris.org e Coursera): construa um computador do zero.",
+    "- CS61C, da UC Berkeley (Great Ideas in Computer Architecture).",
+    "- MIT 6.1810 (antigo 6.S081), com o sistema xv6.",
+    "- Sistemas Operacionais, do prof. Carlos Maziero (UFPR), com livro gratuito em português.",
+    "- UNIVESP: disciplinas de Arquitetura de Computadores e Sistemas Operacionais.",
+    "",
+    "**YouTube e ferramentas**",
+    "- Ben Eater (computador de 8 bits em protoboard).",
+    "- Core Dumped (sistemas operacionais com animações).",
+    "- Compiler Explorer (godbolt.org), para ver o assembly gerado.",
+    "- Simuladores RARS (RISC-V) e Logisim Evolution (circuitos).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Não pule o C. Ele é a linguagem dos sistemas operacionais e o melhor jeito de entender memória.",
+    "- Faça os laboratórios. Teoria de SO sem prática some da cabeça em semanas.",
+    "- Use o Compiler Explorer para ligar o código de alto nível ao assembly.",
+    "- Meça antes de concluir. Use perf, time e Valgrind para comprovar hipóteses de desempenho.",
+    "- Não tente decorar todas as instruções do x86. Entenda os padrões: chamadas de função, pilha, laços e acesso à memória.",
+    "- Leia o OSTEP com calma, um capítulo por vez, fazendo os exercícios de simulação."
+   ],
+   "checklists": [
+    {
+     "name": "Representação de Dados em Hardware",
+     "items": [
+      "Revisar binário, hexadecimal e complemento de dois do Cartão 02",
+      "Entender bits, bytes, palavras e o tamanho dos tipos em C",
+      "Entender endianness (little-endian e big-endian) e verificá-la na sua máquina",
+      "Fazer operações bit a bit (AND, OR, XOR, NOT, deslocamentos) em C e Python",
+      "Entender estouro de inteiros com e sem sinal",
+      "Entender o padrão IEEE 754 e representar números de ponto flutuante à mão",
+      "Explicar por que 0.1 + 0.2 não é exatamente 0.3",
+      "Entender a codificação de caracteres ASCII, Unicode e UTF-8 em bytes",
+      "Usar xxd ou hexdump para inspecionar arquivos binários",
+      "Resolver o Data Lab do CS:APP (ou exercícios equivalentes de manipulação de bits)",
+      "Criar o repositório estudos-sistemas para os laboratórios deste cartão"
+     ]
+    },
+    {
+     "name": "Lógica Digital e Circuitos",
+     "items": [
+      "Revisar a álgebra booleana e as tabelas-verdade do Cartão 02",
+      "Entender as portas lógicas AND, OR, NOT, NAND, NOR e XOR",
+      "Montar todas as portas a partir da NAND no simulador",
+      "Construir um meio-somador e um somador completo",
+      "Construir um somador de 8 bits e entender o carry",
+      "Entender multiplexadores e demultiplexadores",
+      "Entender circuitos sequenciais: latches, flip-flops e registradores",
+      "Entender o clock e a temporização",
+      "Construir uma ULA simples",
+      "Fazer os projetos 1 a 3 do Nand2Tetris",
+      "Montar os circuitos no Logisim Evolution"
+     ]
+    },
+    {
+     "name": "Arquitetura da CPU e Conjunto de Instruções",
+     "items": [
+      "Entender a arquitetura de von Neumann e o ciclo busca, decodificação e execução",
+      "Entender registradores, ULA, unidade de controle e barramentos",
+      "Comparar as arquiteturas CISC e RISC",
+      "Conhecer as famílias x86-64, ARM e RISC-V",
+      "Entender o formato das instruções e os modos de endereçamento",
+      "Entender o contador de programa e o registrador de flags",
+      "Fazer os projetos 4 e 5 do Nand2Tetris (linguagem de máquina e CPU)",
+      "Entender o papel do microcódigo",
+      "Entender interrupções e exceções de hardware",
+      "Ler o capítulo sobre ISA do livro de Patterson e Hennessy",
+      "Desenhar o diagrama de blocos de uma CPU simples"
+     ]
+    },
+    {
+     "name": "Programação em C",
+     "items": [
+      "Instalar gcc ou clang e compilar com -Wall -Wextra -g",
+      "Escrever programas com tipos, operadores, controle de fluxo e funções",
+      "Entender ponteiros, aritmética de ponteiros e o operador &",
+      "Entender a relação entre arrays e ponteiros",
+      "Trabalhar com strings em C e entender o terminador nulo",
+      "Usar structs, unions e typedef",
+      "Alocar memória com malloc, calloc, realloc e free",
+      "Entender a diferença entre pilha (stack) e heap",
+      "Depurar com gdb (breakpoints, backtrace, inspeção de variáveis)",
+      "Encontrar vazamentos e acessos inválidos com Valgrind ou AddressSanitizer",
+      "Criar um Makefile para compilar um projeto com vários arquivos",
+      "Implementar em C uma lista ligada e uma tabela hash"
+     ]
+    },
+    {
+     "name": "Assembly e o Modelo de Execução",
+     "items": [
+      "Ver o assembly gerado por funções C simples no Compiler Explorer",
+      "Conhecer os registradores x86-64 (ou RISC-V) e seus usos",
+      "Entender mov, add, sub, cmp, jmp e saltos condicionais",
+      "Entender como laços e condicionais viram saltos",
+      "Entender a pilha de chamadas, call, ret e o quadro de pilha (stack frame)",
+      "Entender a convenção de chamada (parâmetros e retorno em registradores)",
+      "Escrever programas simples em RISC-V no simulador RARS",
+      "Comparar o assembly com -O0 e com -O2 e identificar otimizações",
+      "Entender buffer overflow e por que ele é perigoso",
+      "Resolver as primeiras fases do Bomb Lab do CS:APP",
+      "Explicar, por escrito, o que acontece numa chamada de função"
+     ]
+    },
+    {
+     "name": "Compilação, Ligação e Carregamento",
+     "items": [
+      "Entender as etapas: pré-processamento, compilação, montagem e ligação",
+      "Gerar os arquivos intermediários com gcc -E, -S e -c",
+      "Entender arquivos objeto, tabelas de símbolos e o formato ELF",
+      "Inspecionar binários com objdump, nm e readelf",
+      "Entender bibliotecas estáticas e dinâmicas",
+      "Criar uma biblioteca estática (.a) e uma dinâmica (.so)",
+      "Entender o carregador e o layout do processo na memória (texto, dados, heap, pilha)",
+      "Usar ldd para ver as dependências dinâmicas",
+      "Comparar com compilação JIT (JVM, V8) e interpretação (CPython)",
+      "Ler o capítulo de ligação do CS:APP",
+      "Desenhar o caminho do código-fonte até o processo em execução"
+     ]
+    },
+    {
+     "name": "Desempenho, Pipeline e Paralelismo de Hardware",
+     "items": [
+      "Entender pipeline de instruções e seus estágios",
+      "Entender os conflitos (hazards) de dados, de controle e estruturais",
+      "Entender predição de desvios e o custo de uma predição errada",
+      "Demonstrar o efeito da predição de desvios com um array ordenado e outro desordenado",
+      "Entender execução fora de ordem e superescalar",
+      "Entender instruções SIMD (SSE, AVX, NEON) e vetorização",
+      "Entender processadores multicore e hyperthreading",
+      "Entender a lei de Amdahl e calcular o ganho máximo de paralelizar",
+      "Conhecer a arquitetura de GPUs e por que elas aceleram IA",
+      "Medir desempenho com perf stat (ciclos, instruções, desvios)",
+      "Conhecer as vulnerabilidades Spectre e Meltdown e sua relação com execução especulativa"
+     ]
+    },
+    {
+     "name": "Hierarquia de Memória e Cache",
+     "items": [
+      "Entender a hierarquia: registradores, caches L1, L2 e L3, RAM, SSD e disco",
+      "Memorizar as ordens de grandeza das latências ('Latency Numbers Every Programmer Should Know')",
+      "Entender localidade temporal e espacial",
+      "Entender linhas de cache, mapeamento direto, associativo e associativo por conjunto",
+      "Entender políticas de substituição e de escrita",
+      "Comparar percorrer uma matriz por linhas e por colunas e medir a diferença",
+      "Entender o falso compartilhamento (false sharing) entre núcleos",
+      "Medir falhas de cache com perf",
+      "Entender por que arrays costumam ser mais rápidos que listas ligadas",
+      "Otimizar uma multiplicação de matrizes com blocos (tiling)",
+      "Ler o capítulo de hierarquia de memória do CS:APP"
+     ]
+    },
+    {
+     "name": "Introdução a Sistemas Operacionais e Chamadas de Sistema",
+     "items": [
+      "Entender as funções do SO: abstração, gerência de recursos e proteção",
+      "Entender modo usuário e modo kernel",
+      "Entender chamadas de sistema e como um programa pede algo ao kernel",
+      "Rastrear chamadas de sistema com strace",
+      "Comparar kernels monolíticos, micronúcleos e híbridos",
+      "Entender o processo de boot (firmware, bootloader, kernel, init/systemd)",
+      "Explorar o /proc e o /sys no Linux",
+      "Ler os capítulos introdutórios do OSTEP",
+      "Conhecer a história do Unix, do Linux e do Windows NT",
+      "Compilar e executar o xv6 no QEMU",
+      "Escrever um programa em C que usa open, read, write e close diretamente"
+     ]
+    },
+    {
+     "name": "Processos e Threads",
+     "items": [
+      "Entender o conceito de processo e o bloco de controle de processo (PCB)",
+      "Entender os estados de um processo e as transições",
+      "Criar processos com fork e substituí-los com exec",
+      "Esperar processos filhos com wait e entender processos zumbis e órfãos",
+      "Implementar um mini shell que executa comandos com fork e exec",
+      "Entender troca de contexto e seu custo",
+      "Entender threads e a diferença para processos",
+      "Criar threads com pthreads em C",
+      "Comparar threads de kernel e threads de usuário (green threads, virtual threads, goroutines)",
+      "Entender sinais (SIGINT, SIGTERM, SIGKILL) e tratá-los em C",
+      "Observar processos e threads com ps, top, htop e /proc"
+     ]
+    },
+    {
+     "name": "Escalonamento de CPU",
+     "items": [
+      "Entender os objetivos do escalonamento: vazão, tempo de resposta e justiça",
+      "Estudar os algoritmos FIFO, SJF, STCF e Round Robin",
+      "Calcular tempos de espera e de retorno à mão",
+      "Estudar o escalonamento por prioridades e o problema da inanição",
+      "Estudar a fila multinível com realimentação (MLFQ)",
+      "Conhecer o CFS e o EEVDF do Linux",
+      "Entender o escalonamento em multiprocessadores e a afinidade de CPU",
+      "Usar nice e renice para alterar prioridades",
+      "Fazer os exercícios de simulação de escalonamento do OSTEP",
+      "Implementar em Python um simulador de escalonamento com 3 algoritmos",
+      "Comparar os resultados do simulador num gráfico"
+     ]
+    },
+    {
+     "name": "Sincronização e Deadlocks",
+     "items": [
+      "Entender condições de corrida e seções críticas",
+      "Demonstrar uma condição de corrida com duas threads incrementando um contador",
+      "Usar mutex para proteger a seção crítica",
+      "Entender instruções atômicas (test-and-set, compare-and-swap)",
+      "Usar variáveis de condição",
+      "Usar semáforos",
+      "Implementar o problema do produtor e consumidor",
+      "Estudar o problema dos leitores e escritores e o jantar dos filósofos",
+      "Entender as quatro condições de Coffman para deadlock",
+      "Estudar prevenção, evitação (algoritmo do banqueiro) e detecção de deadlocks",
+      "Provocar um deadlock de propósito e corrigi-lo com ordenação de locks"
+     ]
+    },
+    {
+     "name": "Gerência de Memória e Memória Virtual",
+     "items": [
+      "Entender espaços de endereçamento e endereços virtuais e físicos",
+      "Entender segmentação e fragmentação",
+      "Entender paginação e tabelas de páginas",
+      "Calcular a tradução de endereços à mão",
+      "Entender a TLB e seu impacto no desempenho",
+      "Entender tabelas de páginas multinível",
+      "Entender falta de página (page fault) e swap",
+      "Estudar os algoritmos de substituição FIFO, LRU, Clock e Ótimo",
+      "Entender mmap e copy-on-write",
+      "Entender como funciona um alocador (malloc) e implementar um alocador simples em C",
+      "Observar o uso de memória com free, vmstat e /proc/[pid]/maps"
+     ]
+    },
+    {
+     "name": "Sistemas de Arquivos, I/O e Armazenamento",
+     "items": [
+      "Entender arquivos, diretórios, inodes e descritores de arquivo",
+      "Entender links físicos e simbólicos",
+      "Entender a organização de um sistema de arquivos (blocos, superbloco, bitmaps)",
+      "Comparar ext4, XFS, Btrfs, NTFS e APFS",
+      "Entender journaling e recuperação após falhas",
+      "Entender o cache de páginas e a chamada fsync",
+      "Comparar HDD e SSD e entender IOPS, vazão e latência",
+      "Entender RAID 0, 1, 5 e 10",
+      "Entender I/O bloqueante, não bloqueante e multiplexado (select, poll, epoll, io_uring)",
+      "Usar lsof, df, du, iostat e iotop",
+      "Medir o desempenho de disco com fio ou dd"
+     ]
+    },
+    {
+     "name": "Virtualização e Contêineres",
+     "items": [
+      "Entender virtualização e os hipervisores tipo 1 e tipo 2",
+      "Entender virtualização assistida por hardware (VT-x, AMD-V)",
+      "Criar uma máquina virtual com QEMU/KVM ou VirtualBox",
+      "Entender namespaces do Linux (pid, net, mnt, uts, user)",
+      "Entender cgroups e o controle de CPU e memória",
+      "Criar um processo isolado com unshare",
+      "Entender sistemas de arquivos em camadas (OverlayFS)",
+      "Comparar máquinas virtuais, contêineres e microVMs (Firecracker)",
+      "Construir um contêiner mínimo em Go ou C seguindo o tutorial 'Containers from Scratch'",
+      "Conhecer WebAssembly fora do navegador (WASI)",
+      "Anotar a relação com Docker e Kubernetes para o Cartão 22"
+     ]
+    },
+    {
+     "name": "Projeto Final: Explorando o Sistema de Ponta a Ponta",
+     "items": [
+      "Escolher o projeto principal: mini shell completo, alocador de memória ou simulador de SO",
+      "Implementar o mini shell em C com pipes, redirecionamento e execução em segundo plano",
+      "Adicionar tratamento de sinais e controle de jobs",
+      "Escrever testes automatizados para os comandos",
+      "Verificar vazamentos com Valgrind e corrigir todos",
+      "Concluir os projetos 1 a 6 do Nand2Tetris",
+      "Concluir dois laboratórios do xv6 (por exemplo, chamadas de sistema e paginação)",
+      "Escrever um relatório de desempenho com perf sobre um programa seu",
+      "Escrever um artigo explicando o que acontece quando você digita um comando no terminal",
+      "Documentar tudo no README do repositório estudos-sistemas",
+      "Publicar no GitHub e adicionar ao portfólio"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "🟡 FASE 2 | INTERMEDIÁRIO (06–18)",
+   "name": "10 · Redes de Computadores e Funcionamento da Web",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão explica como os computadores se comunicam e como a web funciona de ponta a ponta. Cobre os modelos OSI e TCP/IP, a camada física e de enlace, endereçamento IP e sub-redes, roteamento, TCP e UDP, DNS, HTTP (1.1, 2 e 3), TLS e HTTPS, além de proxies, balanceadores, CDN, WebSockets e outros protocolos de tempo real. Também aborda programação de sockets, ferramentas de diagnóstico, redes em nuvem e segurança de redes. Termina com um servidor HTTP escrito do zero e um diagnóstico completo de uma aplicação web.",
+    "",
+    "**Fase:** 🟡 Intermediário · **Pré-requisitos:** Cartões 03 (Linux) e 09 (Arquitetura e SO).",
+    "",
+    "## 🎯 Por que estudar",
+    "- Todo sistema moderno é distribuído: frontend, APIs, bancos, filas e serviços de nuvem conversam pela rede.",
+    "- Muitos problemas de produção são de rede: timeouts, DNS, certificados, CORS, latência e perda de pacotes.",
+    "- É a base para backend, APIs, cloud, DevOps, segurança e system design (Cartões 13, 22, 23, 24 e 33).",
+    "- Entender HTTP a fundo melhora o desempenho, o cache e a segurança de qualquer aplicação web.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Vagas de backend, DevOps, SRE, cloud e segurança cobram TCP/IP, DNS, HTTP e TLS em entrevistas.",
+    "- Certificações de cloud (AWS, Azure, GCP) exigem VPC, sub-redes, roteamento e balanceamento.",
+    "- HTTP/3 e QUIC, TLS 1.3, IPv6 e redes de borda (edge) estão em adoção crescente.",
+    "- Arquiteturas zero trust e service mesh tornaram a segurança de rede responsabilidade também do desenvolvedor.",
+    "- A pergunta \"o que acontece quando você digita uma URL no navegador\" continua sendo clássica em entrevistas.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Explicar as camadas dos modelos OSI e TCP/IP e onde cada protocolo atua.",
+    "- Calcular sub-redes (CIDR) em IPv4 e entender IPv6, NAT e roteamento.",
+    "- Explicar o funcionamento do TCP (handshake, controle de fluxo e de congestionamento) e quando usar UDP.",
+    "- Explicar a resolução DNS e configurar registros.",
+    "- Dominar HTTP: métodos, códigos de status, cabeçalhos, cache, cookies, CORS, HTTP/2 e HTTP/3.",
+    "- Explicar TLS e certificados e configurar HTTPS.",
+    "- Programar clientes e servidores com sockets TCP e UDP.",
+    "- Diagnosticar problemas com ping, traceroute, dig, curl, ss, tcpdump e Wireshark.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *Redes de Computadores e a Internet: Uma Abordagem Top-Down*, de Kurose e Ross. É a referência principal.",
+    "- *Redes de Computadores*, de Andrew Tanenbaum.",
+    "- *High Performance Browser Networking*, de Ilya Grigorik. É gratuito em hpbn.co.",
+    "- *HTTP: The Definitive Guide*, de David Gourley e Brian Totty.",
+    "- *TCP/IP Illustrated, Volume 1*, de W. Richard Stevens.",
+    "- *Beej's Guide to Network Programming*. É gratuito.",
+    "",
+    "**Cursos**",
+    "- Computer Networking, de Kurose e Ross, com vídeos gratuitos no site dos autores.",
+    "- Stanford CS144 (Introduction to Computer Networking).",
+    "- Cisco Networking Academy (Introduction to Networks), gratuito.",
+    "- MDN Web Docs: seção sobre HTTP, em português.",
+    "",
+    "**YouTube e ferramentas**",
+    "- Ben Eater (série sobre redes).",
+    "- PowerCert Animated Videos e Practical Networking.",
+    "- Wireshark, tcpdump, curl e dig.",
+    "- Cloudflare Learning Center (cloudflare.com/learning).",
+    "",
+    "**Prática**",
+    "- Laboratórios de Wireshark do livro de Kurose e Ross.",
+    "- Cisco Packet Tracer (simulação de redes).",
+    "- Exercícios de sub-redes em subnettingpractice.com.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Não decore o modelo OSI sem ver os pacotes. Capture tráfego com Wireshark e veja as camadas na prática.",
+    "- Pratique cálculo de sub-redes até ficar automático. Isso aparece direto em cloud.",
+    "- Use curl -v e as DevTools do navegador no dia a dia para enxergar o HTTP de verdade.",
+    "- Lembre que \"é sempre DNS\": quando algo de rede falha sem explicação, comece por ele.",
+    "- Nunca desative a verificação de certificados TLS para \"resolver\" um erro. Descubra a causa.",
+    "- Estude de cima para baixo (aplicação primeiro) se a teoria das camadas inferiores estiver cansativa."
+   ],
+   "checklists": [
+    {
+     "name": "Fundamentos de Redes",
+     "items": [
+      "Entender o que é uma rede, a Internet e a diferença entre LAN, MAN e WAN",
+      "Conhecer as topologias e os dispositivos: placa de rede, switch, roteador, access point e modem",
+      "Entender comutação de circuitos e comutação de pacotes",
+      "Entender latência, largura de banda, vazão, jitter e perda de pacotes",
+      "Calcular atraso de transmissão e de propagação",
+      "Entender o modelo cliente-servidor e o modelo peer-to-peer",
+      "Conhecer o papel do IETF e das RFCs",
+      "Ler o capítulo 1 de Kurose e Ross",
+      "Instalar o Wireshark e capturar o tráfego da sua máquina",
+      "Desenhar o diagrama da rede da sua casa",
+      "Criar o repositório estudos-redes"
+     ]
+    },
+    {
+     "name": "Modelos de Camadas: OSI e TCP/IP",
+     "items": [
+      "Entender por que redes são organizadas em camadas",
+      "Descrever as 7 camadas do modelo OSI e a função de cada uma",
+      "Descrever as 4 camadas do modelo TCP/IP e compará-las com o OSI",
+      "Entender encapsulamento e desencapsulamento",
+      "Relacionar cada protocolo à sua camada (Ethernet, IP, TCP, UDP, HTTP, DNS, TLS)",
+      "Entender os nomes das unidades de dados: quadro, pacote, segmento e mensagem",
+      "Identificar as camadas num pacote capturado no Wireshark",
+      "Entender portas e sockets",
+      "Conhecer as portas mais comuns (22, 53, 80, 443, 5432, 6379)",
+      "Explicar o caminho de uma requisição HTTP descendo e subindo as camadas",
+      "Fazer um resumo visual das camadas"
+     ]
+    },
+    {
+     "name": "Camada Física e de Enlace",
+     "items": [
+      "Entender meios de transmissão: par trançado, fibra óptica e sem fio",
+      "Entender endereços MAC e sua estrutura",
+      "Entender o quadro Ethernet",
+      "Entender como switches aprendem endereços e encaminham quadros",
+      "Entender o protocolo ARP e ver a tabela ARP com ip neigh",
+      "Entender detecção de erros (CRC) e controle de acesso ao meio",
+      "Entender VLANs",
+      "Conhecer os padrões Wi-Fi (802.11) e suas gerações",
+      "Entender o protocolo STP e o problema de loops",
+      "Capturar uma troca ARP no Wireshark",
+      "Simular uma rede com switches no Cisco Packet Tracer"
+     ]
+    },
+    {
+     "name": "Endereçamento IP e Sub-redes",
+     "items": [
+      "Entender a estrutura do endereço IPv4",
+      "Entender máscara de sub-rede e notação CIDR",
+      "Calcular endereço de rede, de broadcast e a faixa de hosts",
+      "Dividir uma rede em sub-redes de tamanhos iguais",
+      "Aplicar VLSM para sub-redes de tamanhos diferentes",
+      "Conhecer os endereços privados (RFC 1918), loopback e link-local",
+      "Entender NAT e PAT e por que existem",
+      "Entender DHCP e capturar uma troca DHCP",
+      "Entender o IPv6: formato, abreviação, tipos de endereço e SLAAC",
+      "Ver os endereços da sua máquina com ip addr",
+      "Resolver 30 exercícios de sub-redes até acertar sem consulta"
+     ]
+    },
+    {
+     "name": "Roteamento e a Camada de Rede",
+     "items": [
+      "Entender o papel do roteador e da tabela de roteamento",
+      "Ver a tabela de roteamento com ip route",
+      "Entender o gateway padrão",
+      "Entender roteamento estático e dinâmico",
+      "Entender os algoritmos de estado de enlace (Dijkstra) e de vetor de distância",
+      "Conhecer os protocolos OSPF e BGP e o papel dos sistemas autônomos",
+      "Entender o TTL e como o traceroute funciona",
+      "Entender o protocolo ICMP",
+      "Entender fragmentação e MTU",
+      "Usar ping e traceroute (ou mtr) para destinos diferentes",
+      "Ler sobre um incidente real de BGP (por exemplo, a queda do Facebook em 2021)"
+     ]
+    },
+    {
+     "name": "Camada de Transporte: TCP e UDP",
+     "items": [
+      "Entender multiplexação por portas",
+      "Entender o UDP e quando ele é a melhor escolha",
+      "Entender o three-way handshake e o encerramento de conexão do TCP",
+      "Capturar um handshake TCP no Wireshark",
+      "Entender números de sequência, confirmações e retransmissão",
+      "Entender controle de fluxo e a janela deslizante",
+      "Entender controle de congestionamento (slow start, AIMD, CUBIC, BBR)",
+      "Entender os estados TCP (TIME_WAIT, CLOSE_WAIT) e vê-los com ss",
+      "Entender o algoritmo de Nagle e o TCP_NODELAY",
+      "Entender o head-of-line blocking",
+      "Ler o capítulo 3 de Kurose e Ross"
+     ]
+    },
+    {
+     "name": "DNS",
+     "items": [
+      "Entender a hierarquia DNS: raiz, TLD, servidores autoritativos e resolvedores",
+      "Entender a resolução recursiva e iterativa",
+      "Conhecer os tipos de registro A, AAAA, CNAME, MX, TXT, NS, SOA e CAA",
+      "Usar dig e nslookup para consultar registros",
+      "Rastrear uma resolução completa com dig +trace",
+      "Entender TTL e o cache de DNS",
+      "Entender o arquivo /etc/hosts e o /etc/resolv.conf",
+      "Conhecer DNS over HTTPS e DNS over TLS",
+      "Entender DNSSEC de forma introdutória",
+      "Conhecer ataques como envenenamento de cache e sequestro de DNS",
+      "Registrar um domínio (ou usar um gratuito) e configurar registros"
+     ]
+    },
+    {
+     "name": "HTTP em Profundidade",
+     "items": [
+      "Entender a estrutura de requisições e respostas HTTP",
+      "Usar os métodos GET, POST, PUT, PATCH, DELETE, HEAD e OPTIONS e entender segurança e idempotência",
+      "Conhecer os códigos de status das famílias 1xx a 5xx",
+      "Conhecer os cabeçalhos principais (Content-Type, Accept, Authorization, User-Agent)",
+      "Fazer requisições com curl -v e analisar cada linha",
+      "Entender cookies, sessões e os atributos Secure, HttpOnly e SameSite",
+      "Entender cache HTTP: Cache-Control, ETag, Last-Modified e requisições condicionais",
+      "Entender CORS e as requisições de preflight",
+      "Entender compressão (gzip, Brotli) e negociação de conteúdo",
+      "Analisar o carregamento de uma página na aba Network das DevTools",
+      "Ler a seção de HTTP da MDN"
+     ]
+    },
+    {
+     "name": "HTTP/2, HTTP/3 e QUIC",
+     "items": [
+      "Entender as limitações do HTTP/1.1",
+      "Entender multiplexação, frames e streams do HTTP/2",
+      "Entender a compressão de cabeçalhos (HPACK)",
+      "Entender o QUIC sobre UDP e como ele resolve o head-of-line blocking",
+      "Entender o HTTP/3 e o estabelecimento de conexão em 0-RTT",
+      "Verificar a versão de HTTP usada por sites com curl e DevTools",
+      "Comparar o desempenho de HTTP/1.1 e HTTP/2 em um teste local",
+      "Entender gRPC sobre HTTP/2",
+      "Ler os capítulos de HTTP/2 do High Performance Browser Networking",
+      "Conhecer as técnicas de otimização que ficaram obsoletas com o HTTP/2",
+      "Fazer um resumo comparativo das três versões"
+     ]
+    },
+    {
+     "name": "TLS, HTTPS e Criptografia Aplicada",
+     "items": [
+      "Revisar criptografia simétrica, assimétrica e funções hash",
+      "Entender certificados digitais, autoridades certificadoras e a cadeia de confiança",
+      "Entender o handshake do TLS 1.3",
+      "Inspecionar certificados com openssl s_client e no navegador",
+      "Entender SNI e ALPN",
+      "Emitir um certificado gratuito com Let's Encrypt (Certbot ou Caddy)",
+      "Configurar HTTPS num servidor web",
+      "Entender HSTS e redirecionamento para HTTPS",
+      "Entender mTLS (autenticação mútua)",
+      "Testar a configuração TLS de um site no SSL Labs",
+      "Entender ataques man-in-the-middle e como o TLS os previne"
+     ]
+    },
+    {
+     "name": "Como a Web Funciona de Ponta a Ponta",
+     "items": [
+      "Escrever, em detalhes, o que acontece quando você digita uma URL e aperta Enter",
+      "Entender a estrutura de uma URL",
+      "Entender o processo de renderização do navegador (DOM, CSSOM, layout, pintura)",
+      "Entender a política de mesma origem",
+      "Conhecer as Web Vitals e como a rede as afeta",
+      "Entender servidores web (Nginx, Apache, Caddy) e servidores de aplicação",
+      "Entender sites estáticos, renderização no servidor e SPAs do ponto de vista da rede",
+      "Entender como funcionam formulários e uploads",
+      "Analisar uma página com o Lighthouse e o WebPageTest",
+      "Ler o repositório 'what-happens-when' no GitHub",
+      "Gravar um vídeo ou escrever um artigo explicando o fluxo completo"
+     ]
+    },
+    {
+     "name": "Proxies, Balanceadores de Carga e CDN",
+     "items": [
+      "Entender proxy direto e proxy reverso",
+      "Configurar o Nginx como proxy reverso para uma aplicação",
+      "Entender balanceamento de carga nas camadas 4 e 7",
+      "Conhecer os algoritmos round robin, menos conexões e hash consistente",
+      "Configurar o balanceamento entre duas instâncias com Nginx ou HAProxy",
+      "Entender health checks e sessões persistentes",
+      "Entender o funcionamento de uma CDN e o cache na borda",
+      "Entender anycast",
+      "Conhecer API gateways e service mesh",
+      "Colocar um site atrás da Cloudflare (plano gratuito)",
+      "Desenhar a arquitetura de rede de uma aplicação web típica"
+     ]
+    },
+    {
+     "name": "Comunicação em Tempo Real e Outros Protocolos",
+     "items": [
+      "Comparar polling, long polling, Server-Sent Events e WebSockets",
+      "Implementar um chat simples com WebSockets",
+      "Implementar notificações com Server-Sent Events",
+      "Conhecer o WebRTC e o papel de STUN e TURN",
+      "Conhecer MQTT para IoT",
+      "Conhecer gRPC e Protocol Buffers",
+      "Conhecer os protocolos SSH, FTP/SFTP, SMTP, IMAP e NTP",
+      "Entender SSH em profundidade: chaves, túneis e encaminhamento de portas",
+      "Criar um túnel SSH para acessar um serviço remoto",
+      "Escolher o protocolo adequado para 5 cenários diferentes",
+      "Anotar os trade-offs de cada abordagem de tempo real"
+     ]
+    },
+    {
+     "name": "Programação de Sockets",
+     "items": [
+      "Entender a API de sockets (socket, bind, listen, accept, connect, send, recv)",
+      "Criar um servidor e um cliente TCP de eco em Python",
+      "Criar um servidor e um cliente UDP",
+      "Tratar vários clientes com threads",
+      "Tratar vários clientes com selectors ou asyncio",
+      "Entender o problema C10K e o modelo orientado a eventos",
+      "Implementar um protocolo de texto próprio com delimitação de mensagens",
+      "Implementar timeouts e reconexão",
+      "Ler os capítulos principais do Beej's Guide to Network Programming",
+      "Reescrever o servidor de eco em C",
+      "Testar os servidores com netcat (nc)"
+     ]
+    },
+    {
+     "name": "Diagnóstico, Segurança de Redes e Redes em Nuvem",
+     "items": [
+      "Usar ping, traceroute, mtr, dig, curl, ss, ip e nc para diagnosticar problemas",
+      "Capturar e filtrar tráfego com tcpdump",
+      "Analisar capturas no Wireshark com filtros de exibição",
+      "Entender firewalls e configurar regras com ufw ou nftables",
+      "Entender VPNs e configurar o WireGuard",
+      "Conhecer ataques comuns: DDoS, spoofing, varredura de portas e MITM",
+      "Usar o nmap apenas na sua própria rede ou em laboratórios autorizados",
+      "Entender VPC, sub-redes públicas e privadas, gateways e grupos de segurança na nuvem",
+      "Entender o modelo zero trust",
+      "Montar um roteiro pessoal de diagnóstico ('não conecta', 'está lento', 'erro de certificado')",
+      "Resolver 3 problemas de rede simulados com o roteiro"
+     ]
+    },
+    {
+     "name": "Projeto Final: Servidor HTTP do Zero e Diagnóstico de Aplicação",
+     "items": [
+      "Implementar um servidor HTTP/1.1 do zero com sockets em Python, Go ou C",
+      "Suportar os métodos GET e POST, cabeçalhos e códigos de status corretos",
+      "Servir arquivos estáticos com o Content-Type correto",
+      "Suportar conexões persistentes (keep-alive) e vários clientes simultâneos",
+      "Adicionar suporte a cache com ETag e respostas 304",
+      "Testar o servidor com curl e com um teste de carga (wrk ou hey)",
+      "Colocar o servidor atrás do Nginx com HTTPS do Let's Encrypt",
+      "Configurar um domínio próprio com registros DNS",
+      "Fazer um relatório de diagnóstico com capturas do Wireshark e análise de desempenho",
+      "Documentar a arquitetura com diagramas no README",
+      "Publicar no GitHub e adicionar ao portfólio"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "🟡 FASE 2 | INTERMEDIÁRIO (06–18)",
+   "name": "11 · Banco de Dados Relacional e SQL",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão ensina a modelar, consultar e administrar bancos de dados relacionais, a base de quase todo sistema de informação. Começa pelos conceitos (modelo relacional, álgebra relacional) e pela modelagem (entidade-relacionamento, normalização). Depois aprofunda SQL: DDL, DML, junções, subconsultas, agregações, CTEs, funções de janela e JSON. Segue para índices, planos de execução, otimização, transações, níveis de isolamento, concorrência, procedures, triggers, segurança, backup, replicação e o uso do banco a partir de aplicações. A prática usa PostgreSQL, com comparações a MySQL, SQL Server e SQLite.",
+    "",
+    "**Fase:** 🟡 Intermediário · **Pré-requisitos:** Cartões 02 (conjuntos e lógica) e 04 (Python).",
+    "",
+    "## 🎯 Por que estudar",
+    "- Dados são o ativo mais valioso de uma empresa, e a maior parte deles vive em bancos relacionais.",
+    "- SQL é usado por desenvolvedores, analistas, cientistas e engenheiros de dados, e até por áreas de negócio.",
+    "- Modelagem ruim e consultas lentas são causas frequentes de sistemas instáveis e caros.",
+    "- É pré-requisito para Backend (13), NoSQL (21), Engenharia de Dados (27) e Ciência de Dados (28).",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- SQL está entre as linguagens mais usadas na pesquisa do Stack Overflow, e o PostgreSQL é o banco mais usado e admirado por desenvolvedores.",
+    "- Praticamente toda vaga de backend, dados e BI exige SQL, e muitas entrevistas incluem consultas ao vivo.",
+    "- O PostgreSQL ganhou ainda mais força com extensões como pgvector (busca vetorial para IA), PostGIS e TimescaleDB.",
+    "- Bancos gerenciados na nuvem (RDS, Aurora, Cloud SQL, Neon, Supabase) aumentaram a demanda por quem entende otimização e custos.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Modelar bancos com diagramas entidade-relacionamento e aplicar normalização até a 3FN e BCNF.",
+    "- Escrever consultas SQL avançadas com junções, subconsultas, CTEs recursivas, funções de janela e JSON.",
+    "- Criar índices adequados e ler planos de execução com EXPLAIN ANALYZE.",
+    "- Explicar ACID, níveis de isolamento, MVCC e bloqueios, e evitar anomalias de concorrência.",
+    "- Criar views, funções, procedures e triggers com critério.",
+    "- Gerenciar usuários, permissões, backup, restauração e replicação.",
+    "- Acessar o banco a partir de Python com segurança, pool de conexões, ORM e migrações.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *Sistemas de Banco de Dados*, de Elmasri e Navathe. É a referência acadêmica.",
+    "- *Sistema de Banco de Dados*, de Silberschatz, Korth e Sudarshan.",
+    "- *Projeto de Banco de Dados*, de Carlos Alberto Heuser. É o clássico brasileiro de modelagem.",
+    "- *SQL Antipatterns*, de Bill Karwin.",
+    "- *Use The Index, Luke!*, de Markus Winand. É gratuito em use-the-index-luke.com.",
+    "- *Designing Data-Intensive Applications*, de Martin Kleppmann (capítulos 2, 3 e 7).",
+    "",
+    "**Documentação e cursos**",
+    "- Documentação oficial do PostgreSQL (postgresql.org/docs), incluindo o tutorial.",
+    "- CMU 15-445 (Intro to Database Systems), de Andy Pavlo, com aulas gratuitas no YouTube.",
+    "- Stanford Databases (edX), de Jennifer Widom.",
+    "- Curso de MySQL do Curso em Vídeo e cursos de SQL da Alura e da DIO.",
+    "",
+    "**Prática**",
+    "- SQLBolt e Select Star SQL (exercícios interativos).",
+    "- pgexercises.com (exercícios em PostgreSQL).",
+    "- LeetCode SQL 50 e HackerRank SQL.",
+    "- Bases de exemplo: Pagila, Northwind e Chinook.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Modele antes de criar tabelas. Mudar o modelo depois com dados em produção é caro.",
+    "- Nunca concatene entrada do usuário em SQL. Use sempre consultas parametrizadas.",
+    "- Não crie índice em toda coluna. Índices aceleram leituras, mas custam em escritas e espaço.",
+    "- Leia o plano de execução antes de \"otimizar no chute\".",
+    "- Cuidado com o problema N+1 ao usar ORMs. Ative o log de SQL durante o desenvolvimento.",
+    "- Entenda NULL: ele não é igual a nada, nem a outro NULL.",
+    "- Teste backup restaurando. Backup que nunca foi restaurado não é backup."
+   ],
+   "checklists": [
+    {
+     "name": "Fundamentos de Bancos de Dados",
+     "items": [
+      "Entender dados, informação e o que é um SGBD",
+      "Comparar armazenamento em arquivos com um SGBD e listar as vantagens",
+      "Entender os níveis de abstração (físico, lógico e visões) e a independência de dados",
+      "Conhecer os tipos de bancos: relacional, documento, chave-valor, colunar, grafo e vetorial",
+      "Conhecer os principais SGBDs relacionais: PostgreSQL, MySQL, SQL Server, Oracle e SQLite",
+      "Instalar o PostgreSQL com Docker",
+      "Instalar um cliente gráfico (DBeaver ou pgAdmin) e usar o psql no terminal",
+      "Conhecer os comandos básicos do psql (\\l, \\c, \\dt, \\d)",
+      "Carregar a base de exemplo Pagila ou Northwind",
+      "Executar as primeiras consultas SELECT",
+      "Criar o repositório estudos-sql"
+     ]
+    },
+    {
+     "name": "Modelo Relacional e Álgebra Relacional",
+     "items": [
+      "Entender relação, tupla, atributo, domínio e grau",
+      "Entender chave candidata, primária, alternativa e estrangeira",
+      "Entender integridade de entidade e integridade referencial",
+      "Conhecer as 12 regras de Codd de forma resumida",
+      "Estudar as operações de seleção, projeção e renomeação",
+      "Estudar união, interseção, diferença e produto cartesiano",
+      "Estudar a junção natural e a divisão",
+      "Escrever expressões de álgebra relacional para 10 consultas",
+      "Traduzir as expressões para SQL",
+      "Relacionar a álgebra relacional com a teoria dos conjuntos do Cartão 02",
+      "Entender o papel do NULL e a lógica de três valores"
+     ]
+    },
+    {
+     "name": "Modelagem Conceitual: Entidade-Relacionamento",
+     "items": [
+      "Entender os níveis de modelagem: conceitual, lógico e físico",
+      "Identificar entidades, atributos e relacionamentos a partir de um texto de requisitos",
+      "Conhecer os tipos de atributos: simples, composto, multivalorado e derivado",
+      "Definir cardinalidades 1:1, 1:N e N:N",
+      "Entender entidades fracas e relacionamentos identificadores",
+      "Modelar generalização e especialização",
+      "Usar a notação de Peter Chen e a notação pé de galinha",
+      "Desenhar diagramas no brModelo, draw.io ou dbdiagram.io",
+      "Modelar o banco de uma clínica, de uma escola e de um e-commerce",
+      "Revisar os modelos procurando ambiguidades",
+      "Ler os capítulos de modelagem do livro de Heuser"
+     ]
+    },
+    {
+     "name": "Modelo Lógico, Normalização e Desnormalização",
+     "items": [
+      "Converter o modelo ER para o modelo relacional (regras de mapeamento)",
+      "Mapear relacionamentos N:N com tabelas associativas",
+      "Entender dependências funcionais",
+      "Aplicar a 1ª forma normal",
+      "Aplicar a 2ª forma normal",
+      "Aplicar a 3ª forma normal",
+      "Entender a forma normal de Boyce-Codd (BCNF)",
+      "Conhecer a 4FN e a 5FN de forma introdutória",
+      "Normalizar uma planilha bagunçada até a 3FN",
+      "Entender quando desnormalizar por desempenho e quais os riscos",
+      "Escolher entre chaves naturais e substitutas (serial, identity, UUID)"
+     ]
+    },
+    {
+     "name": "SQL: DDL e Restrições",
+     "items": [
+      "Criar bancos e esquemas",
+      "Criar tabelas com CREATE TABLE",
+      "Conhecer os tipos do PostgreSQL: inteiros, numeric, text, varchar, boolean, date, timestamptz, uuid e jsonb",
+      "Definir PRIMARY KEY, FOREIGN KEY, UNIQUE, NOT NULL, CHECK e DEFAULT",
+      "Definir ações referenciais ON DELETE e ON UPDATE",
+      "Alterar tabelas com ALTER TABLE",
+      "Remover objetos com DROP e entender CASCADE",
+      "Criar tipos enumerados e domínios",
+      "Usar colunas geradas e identity",
+      "Implementar o modelo do e-commerce em DDL",
+      "Versionar os scripts DDL no Git"
+     ]
+    },
+    {
+     "name": "SQL: DML e Consultas Básicas",
+     "items": [
+      "Inserir dados com INSERT, incluindo várias linhas e RETURNING",
+      "Atualizar com UPDATE e remover com DELETE usando WHERE",
+      "Usar INSERT ... ON CONFLICT (upsert)",
+      "Escrever consultas com SELECT, WHERE, ORDER BY, LIMIT e OFFSET",
+      "Usar operadores AND, OR, NOT, IN, BETWEEN, LIKE e ILIKE",
+      "Tratar NULL com IS NULL, COALESCE e NULLIF",
+      "Usar DISTINCT",
+      "Usar expressões CASE",
+      "Usar funções de texto, numéricas e de data",
+      "Popular o banco do e-commerce com dados realistas (Faker ou generate_series)",
+      "Resolver os exercícios do SQLBolt"
+     ]
+    },
+    {
+     "name": "Junções e Operações de Conjunto",
+     "items": [
+      "Usar INNER JOIN",
+      "Usar LEFT, RIGHT e FULL OUTER JOIN",
+      "Usar CROSS JOIN e entender o produto cartesiano",
+      "Fazer self join (por exemplo, funcionário e gerente)",
+      "Fazer junções com várias tabelas",
+      "Encontrar registros sem correspondência (anti-join)",
+      "Usar UNION, UNION ALL, INTERSECT e EXCEPT",
+      "Usar LATERAL JOIN",
+      "Desenhar diagramas de Venn para cada tipo de junção",
+      "Resolver a seção de junções do pgexercises",
+      "Resolver 10 problemas de junção do LeetCode SQL 50"
+     ]
+    },
+    {
+     "name": "Agregações, Agrupamentos e Subconsultas",
+     "items": [
+      "Usar COUNT, SUM, AVG, MIN e MAX",
+      "Agrupar com GROUP BY",
+      "Filtrar grupos com HAVING",
+      "Usar GROUPING SETS, ROLLUP e CUBE",
+      "Usar FILTER em agregações",
+      "Escrever subconsultas escalares, de linha e de tabela",
+      "Usar subconsultas correlacionadas",
+      "Usar EXISTS e NOT EXISTS",
+      "Comparar IN, EXISTS e JOIN em desempenho e legibilidade",
+      "Gerar um relatório de faturamento por mês, categoria e cliente",
+      "Resolver a seção de agregação do pgexercises"
+     ]
+    },
+    {
+     "name": "SQL Avançado: CTEs, Funções de Janela e JSON",
+     "items": [
+      "Escrever consultas com CTEs (WITH) para organizar consultas longas",
+      "Escrever CTEs recursivas para hierarquias (categorias, organogramas)",
+      "Usar funções de janela: ROW_NUMBER, RANK e DENSE_RANK",
+      "Usar LAG, LEAD, FIRST_VALUE e LAST_VALUE",
+      "Calcular totais acumulados e médias móveis com OVER e frames",
+      "Resolver o problema 'top N por grupo'",
+      "Armazenar e consultar dados com jsonb e seus operadores",
+      "Criar arrays e usar unnest",
+      "Fazer busca textual com tsvector e tsquery",
+      "Conhecer o pgvector para busca vetorial",
+      "Resolver os problemas difíceis do LeetCode SQL 50"
+     ]
+    },
+    {
+     "name": "Índices e Otimização de Consultas",
+     "items": [
+      "Entender como os dados são armazenados em páginas e tabelas heap",
+      "Entender índices B-tree e por que eles aceleram buscas",
+      "Criar índices simples, compostos, únicos, parciais e de expressão",
+      "Entender a ordem das colunas em índices compostos",
+      "Conhecer os índices Hash, GIN, GiST e BRIN e quando usar cada um",
+      "Ler planos de execução com EXPLAIN e EXPLAIN ANALYZE",
+      "Entender Seq Scan, Index Scan, Index Only Scan e Bitmap Scan",
+      "Entender os algoritmos de junção: Nested Loop, Hash Join e Merge Join",
+      "Entender estatísticas, ANALYZE e o planejador baseado em custo",
+      "Encontrar consultas lentas com pg_stat_statements",
+      "Otimizar 5 consultas lentas e medir o ganho",
+      "Ler o site Use The Index, Luke!"
+     ]
+    },
+    {
+     "name": "Transações, Concorrência e Isolamento",
+     "items": [
+      "Entender as propriedades ACID",
+      "Usar BEGIN, COMMIT, ROLLBACK e SAVEPOINT",
+      "Entender as anomalias: leitura suja, leitura não repetível, leitura fantasma e atualização perdida",
+      "Entender os níveis de isolamento Read Committed, Repeatable Read e Serializable",
+      "Reproduzir anomalias com duas sessões do psql",
+      "Entender o MVCC do PostgreSQL",
+      "Entender bloqueios de linha e de tabela e usar SELECT ... FOR UPDATE",
+      "Entender deadlocks no banco e como evitá-los",
+      "Comparar controle otimista (coluna de versão) e pessimista",
+      "Entender o VACUUM e o autovacuum",
+      "Implementar uma transferência bancária segura contra concorrência"
+     ]
+    },
+    {
+     "name": "Views, Funções, Procedures e Triggers",
+     "items": [
+      "Criar views para simplificar consultas",
+      "Criar views materializadas e atualizá-las",
+      "Criar funções em SQL e em PL/pgSQL",
+      "Criar procedures com controle de transação",
+      "Criar triggers para auditoria",
+      "Criar triggers para manter colunas derivadas",
+      "Entender os riscos de colocar regras de negócio no banco",
+      "Comparar regras no banco e na aplicação",
+      "Conhecer o LISTEN e NOTIFY",
+      "Criar uma tabela de auditoria que registra quem alterou o quê",
+      "Testar funções e triggers com dados de exemplo"
+     ]
+    },
+    {
+     "name": "Segurança, Backup e Administração",
+     "items": [
+      "Criar usuários e papéis (roles)",
+      "Conceder e revogar permissões com GRANT e REVOKE",
+      "Aplicar o princípio do menor privilégio",
+      "Usar Row Level Security (RLS)",
+      "Configurar autenticação no pg_hba.conf",
+      "Entender SQL injection e demonstrá-lo num exemplo controlado",
+      "Fazer backup lógico com pg_dump e restaurar com pg_restore",
+      "Entender backup físico, WAL e recuperação a um ponto no tempo (PITR)",
+      "Entender replicação física e lógica",
+      "Monitorar o banco com pg_stat_activity e outras visões de sistema",
+      "Restaurar um backup num banco novo e conferir os dados"
+     ]
+    },
+    {
+     "name": "Bancos de Dados em Aplicações",
+     "items": [
+      "Conectar ao PostgreSQL a partir de Python com psycopg",
+      "Usar consultas parametrizadas sempre",
+      "Configurar um pool de conexões",
+      "Controlar transações a partir do código",
+      "Usar o SQLAlchemy Core e o ORM",
+      "Versionar o esquema com Alembic",
+      "Identificar e corrigir o problema N+1",
+      "Escrever testes de integração com Testcontainers ou um banco de teste",
+      "Conhecer query builders e ORMs de outras linguagens (Prisma, Drizzle, JPA, EF Core)",
+      "Entender o PgBouncer",
+      "Criar uma API simples que lê e grava no banco"
+     ]
+    },
+    {
+     "name": "Outros SGBDs, Escala e Tópicos Avançados",
+     "items": [
+      "Comparar PostgreSQL, MySQL e SQL Server em recursos e sintaxe",
+      "Usar o SQLite e entender quando ele é a melhor escolha",
+      "Entender particionamento de tabelas",
+      "Entender réplicas de leitura e o atraso de replicação",
+      "Entender sharding de forma introdutória",
+      "Conhecer os bancos NewSQL e distribuídos (CockroachDB, YugabyteDB, Spanner)",
+      "Conhecer os bancos gerenciados em nuvem (RDS, Aurora, Cloud SQL, Neon, Supabase)",
+      "Entender OLTP e OLAP e conhecer bancos colunares (DuckDB, ClickHouse)",
+      "Fazer consultas analíticas num arquivo Parquet com DuckDB",
+      "Assistir a 3 aulas do CMU 15-445",
+      "Anotar os temas para aprofundar nos Cartões 21 e 27"
+     ]
+    },
+    {
+     "name": "Projeto Final: Banco de Dados de um Sistema Real",
+     "items": [
+      "Escolher o domínio: e-commerce, clínica, escola, academia ou sistema financeiro",
+      "Levantar os requisitos e as consultas mais importantes",
+      "Criar o modelo conceitual (ER) e o modelo lógico normalizado",
+      "Implementar o DDL com todas as restrições",
+      "Versionar o esquema com migrações (Alembic ou Flyway)",
+      "Popular o banco com pelo menos 100 mil registros realistas",
+      "Escrever 20 consultas de negócio, incluindo CTEs e funções de janela",
+      "Criar índices e documentar os planos de execução antes e depois",
+      "Implementar auditoria com triggers e permissões por papel",
+      "Automatizar backup e testar a restauração",
+      "Documentar no README o diagrama, as decisões e as consultas",
+      "Publicar no GitHub e adicionar ao portfólio"
+     ]
+    }
+   ]
+  }
+ ]
+}

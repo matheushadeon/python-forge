@@ -1,0 +1,1122 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "MANDARIM | CHINESE",
+   "name": "ZH 07 · HSK 5 Intermediário Avançado",
+   "desc": [
+    "## 📌 Resumo",
+    "Quinto nível do mandarim, equivalente ao B2. Cobre o vocabulário e a gramática do HSK 5: textos de opinião, de notícia e de narrativa, as orações complexas e encadeadas, as conjunções e as expressões de coesão (然而, 因此, 从而, 以及 e 与此同时), a linguagem escrita formal (书面语) em comparação com a falada (口语), os chengyu comuns, as partículas e os advérbios de matiz, as construções de ênfase e de retórica, a escrita de textos de 150 a 250 caracteres, a leitura de textos longos sem pinyin, a compreensão de notícias e debates, a apresentação e o debate sobre temas de sociedade, economia, ciência, educação, cultura e história. Prepara para o exame HSK 5 e o HSKK intermediário.",
+    "",
+    "**Nível:** HSK 5 (B2 / intermediário avançado) · **Carga estimada:** 250 a 400 horas guiadas, cerca de 6 a 10 meses com 1 hora por dia · **Pré-requisitos:** HSK 4 concluído",
+    "",
+    "## 🎯 Por que estudar",
+    "- O HSK 5 é o nível em que você lê jornais simples e livros graduados em chinês, e se expressa com certa nuance.",
+    "- É um requisito comum em bolsas e em programas de graduação e de pós-graduação na China. Confirme o requisito de cada programa.",
+    "- A leitura passa a ser a principal fonte de aprendizado.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Mandarim avançado é diferencial em comércio exterior, diplomacia, tecnologia, direito, finanças, tradução, ensino, pesquisa e mídia. Confirme dados atuais em fontes oficiais.",
+    "- Muitas bolsas e universidades chinesas pedem HSK 5 ou superior para cursos em chinês. Os requisitos variam por programa: confirme no edital.",
+    "- O HSK está em transição para o padrão 3.0 (9 níveis, com os níveis 7 a 9 agrupados). Listas, formato e preços variam por versão e região. Confirme no site oficial (chinesetest.cn).",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Ler textos de notícias, ensaios e narrativas graduadas sem apoio de pinyin.",
+    "- Expressar opiniões e argumentos com estruturas variadas.",
+    "- Distinguir a linguagem falada da escrita.",
+    "- Usar chengyu e expressões fixas em contexto.",
+    "- Escrever textos coesos de 150 a 250 caracteres.",
+    "- Fazer o exame HSK 5 com segurança.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Cursos e livros (consulte as edições atuais)**",
+    "- *HSK Standard Course* do nível correspondente, *Boya Chinese*, *Developing Chinese* e *New HSK* (materiais de acordo com o padrão 3.0).",
+    "- Gramáticas: *Chinese: A Comprehensive Grammar* (Ross e Ma) e *Modern Chinese Grammar*.",
+    "- Dicionários: Pleco, Zdic, Baidu Hanyu, *现代汉语词典* e *成语词典*.",
+    "",
+    "**Mídia (nível avançado)**",
+    "- CCTV, Xinhua, People's Daily, BBC 中文, 澎湃新闻, 知乎, B站 e podcasts em chinês.",
+    "- Filmes, séries e programas de debate (consulte a disponibilidade e use legendas em chinês).",
+    "",
+    "**Prática**",
+    "- Anki, Pleco, iTalki, Preply, grupos de leitura e comunidades de estudo.",
+    "- Site oficial do HSK: chinesetest.cn.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Leia todos os dias, mesmo que pouco. O volume de leitura é o que mais move o HSK 5.",
+    "- Aprenda palavras de duas e quatro sílabas pelos caracteres: o significado costuma ser inferível.",
+    "- Estude os sinônimos aproximados (比如 e 例如) e as diferenças de registro.",
+    "- Não decore chengyu como lista: aprenda cada um com história e exemplo.",
+    "- Escreva à mão e digitando, e peça correção.",
+    "- Confirme a versão do HSK e o formato no site oficial."
+   ],
+   "checklists": [
+    {
+     "name": "Revisão do HSK 4, Diagnóstico e Metas do HSK 5",
+     "items": [
+      "Revisar o checkpoint do HSK 4",
+      "Fazer um teste de nível de HSK 5",
+      "Listar as lacunas por habilidade",
+      "Definir a meta de 6 a 10 meses (confirme a lista oficial de palavras e de caracteres do HSK 5)",
+      "Montar o calendário semanal",
+      "Criar o baralho 'ZH HSK 5' no Anki",
+      "Escolher o curso principal e os materiais de apoio",
+      "Confirmar no site oficial a versão do HSK aplicada na sua região",
+      "Definir como vai medir o progresso",
+      "Marcar a revisão após 4 semanas",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Linguagem Escrita (书面语) × Linguagem Falada (口语)",
+     "items": [
+      "Entender a diferença entre registro escrito e falado em chinês",
+      "Listar 60 pares falado–escrito (因为/由于, 但是/然而 e 所以/因此)",
+      "Estudar as palavras monossilábicas formais e os resquícios do chinês clássico (之, 其, 以 e 于)",
+      "Estudar o uso de 的, 地 e 得 em textos formais",
+      "Estudar a pontuação formal e os números em textos escritos",
+      "Estudar o estilo de notícias e de editoriais",
+      "Reescrever 10 textos falados em estilo escrito",
+      "Reescrever 10 textos escritos em estilo falado",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Conectivos e Coesão Textual Avançada",
+     "items": [
+      "Estudar 然而, 因此, 从而 e 以及",
+      "Estudar 与此同时, 此外 e 另外",
+      "Estudar 总之, 总而言之 e 综上所述",
+      "Estudar 首先…其次…最后…",
+      "Estudar 一方面…另一方面… e 相反",
+      "Estudar 例如, 比如 e 以…为例",
+      "Reescrever 5 textos com mais coesão",
+      "Escrever 5 parágrafos usando 8 conectivos",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Pedir correção"
+     ]
+    },
+    {
+     "name": "Estruturas de Ênfase, de Retórica e de Contraste",
+     "items": [
+      "Estudar 难道…吗 e 何必 (pergunta retórica)",
+      "Estudar 连…都/也… e 甚至 (ênfase)",
+      "Estudar 恰恰, 偏偏 e 反而 (contraste)",
+      "Estudar 与其…不如… e 宁可…也不…",
+      "Estudar 不是…而是… e 并不…而是…",
+      "Estudar 之所以…是因为… e 之所以…原因在于…",
+      "Fazer 80 exercícios",
+      "Escrever 15 frases",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Complementos, Estruturas Especiais e Classificadores Avançados",
+     "items": [
+      "Revisar os complementos de resultado, de direção e potenciais",
+      "Estudar os complementos de grau e de estado (得, 个 e 极了)",
+      "Estudar 起来, 下去 e 出来 em usos abstratos",
+      "Estudar os classificadores abstratos e coletivos (一番, 一阵 e 一批)",
+      "Estudar a estrutura V + 了 + 又 + V (看了又看)",
+      "Estudar a reduplicação em estruturas fixas (说来说去)",
+      "Fazer 80 exercícios",
+      "Escrever 15 frases",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Chengyu (成语) do HSK 5 e Expressões Fixas",
+     "items": [
+      "Aprender 60 chengyu comuns (一帆风顺, 半途而废, 实事求是 e 守株待兔)",
+      "Estudar a origem e a história de cada chengyu",
+      "Estudar a gramática do chengyu (função na frase)",
+      "Aprender 30 provérbios (谚语) e 20 expressões coloquiais (惯用语)",
+      "Aprender 20 expressões do tipo 歇后语 (noções)",
+      "Usar 20 chengyu em frases próprias",
+      "Criar 100 cartões",
+      "Fazer um quiz",
+      "Ler 10 textos que usem chengyu",
+      "Registrar os favoritos",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Vocabulário do HSK 5: Plano de Memorização",
+     "items": [
+      "Obter a lista oficial de palavras e de caracteres do HSK 5 no site oficial",
+      "Marcar as palavras e os caracteres que já domina",
+      "Dividir a lista em blocos semanais",
+      "Aprender cada palavra com pinyin, tom, caractere e frase",
+      "Aprender os sinônimos e as colocações",
+      "Escrever os caracteres novos à mão 5 vezes",
+      "Revisar diariamente no Anki (FSRS)",
+      "Fazer um teste de vocabulário a cada 2 semanas",
+      "Registrar as palavras mais difíceis e criar mnemônicos",
+      "Ler textos autênticos para ver o vocabulário em contexto",
+      "Ajustar o ritmo conforme a retenção"
+     ]
+    },
+    {
+     "name": "Sinônimos, Antônimos e Nuances Lexicais",
+     "items": [
+      "Listar 60 pares de sinônimos próximos (帮助/帮忙, 经常/常常 e 以为/认为)",
+      "Estudar as diferenças de registro, de colocação e de conotação",
+      "Estudar os antônimos e os opostos",
+      "Estudar as palavras de duas sílabas com os mesmos caracteres (如 e 如何)",
+      "Usar dicionários de sinônimos (近义词辨析)",
+      "Fazer exercícios de escolha da palavra certa",
+      "Criar 100 cartões",
+      "Fazer um quiz",
+      "Reescrever 5 textos variando o léxico",
+      "Registrar as nuances",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Leitura: Notícias, Ensaios e Narrativas",
+     "items": [
+      "Ler 40 textos de nível HSK 5",
+      "Ler 10 notícias por semana de fontes graduadas e depois autênticas",
+      "Ler 5 ensaios e textos de opinião",
+      "Ler 2 narrativas curtas ou contos graduados",
+      "Treinar a leitura sem pinyin e sem tradução",
+      "Treinar a leitura rápida (skimming e scanning)",
+      "Anotar o vocabulário e as estruturas novas",
+      "Resumir 10 textos em 150 caracteres",
+      "Criar 120 cartões",
+      "Registrar o desempenho",
+      "Discutir um texto com um tutor"
+     ]
+    },
+    {
+     "name": "Leitura: Estratégias do HSK 5",
+     "items": [
+      "Estudar o formato da leitura do HSK 5 no site oficial",
+      "Treinar a leitura de textos longos com tempo",
+      "Treinar a identificação de ideia principal, de detalhes e de inferências",
+      "Treinar a escolha de palavras e de frases para completar textos",
+      "Treinar a ordenação de frases",
+      "Treinar o descarte de distratores",
+      "Fazer 5 simulados de leitura cronometrados",
+      "Corrigir e classificar os erros",
+      "Criar 60 cartões",
+      "Registrar o desempenho",
+      "Revisar as estratégias"
+     ]
+    },
+    {
+     "name": "Escuta: Notícias, Entrevistas e Debates",
+     "items": [
+      "Ouvir 60 áudios de nível HSK 5",
+      "Ouvir 10 boletins de notícias por semana (CCTV e BBC 中文)",
+      "Ouvir 5 entrevistas e debates por semana",
+      "Treinar a escuta de números, de datas e de estatísticas",
+      "Treinar a escuta de falas rápidas e de sotaques regionais",
+      "Fazer ditado de trechos difíceis",
+      "Fazer shadowing de 20 minutos por semana",
+      "Fazer 5 simulados de escuta",
+      "Criar 80 cartões",
+      "Registrar o desempenho",
+      "Revisar os erros"
+     ]
+    },
+    {
+     "name": "Escrita: Ensaio, Resumo e Descrição de Imagens",
+     "items": [
+      "Estudar o formato da escrita do HSK 5 no site oficial",
+      "Estudar a estrutura de um ensaio curto (introdução, desenvolvimento e conclusão)",
+      "Praticar a escrita de um texto a partir de palavras dadas",
+      "Praticar a descrição e o comentário de imagens (看图写作)",
+      "Escrever 12 textos de 150 a 250 caracteres",
+      "Revisar com uma lista de verificação",
+      "Pedir correção de 8 textos",
+      "Reescrever 3 textos após a correção",
+      "Criar 60 cartões de fórmulas",
+      "Registrar os erros recorrentes",
+      "Fazer um simulado de escrita"
+     ]
+    },
+    {
+     "name": "Fala: Opinião, Debate e Apresentação",
+     "items": [
+      "Fazer 25 sessões de conversação",
+      "Preparar 5 apresentações de 3 minutos",
+      "Praticar a defesa de uma opinião com argumentos e exemplos",
+      "Praticar a descrição de uma imagem ou de um gráfico",
+      "Praticar a resposta a perguntas abertas",
+      "Gravar 10 áudios de 3 a 4 minutos",
+      "Praticar a paráfrase quando faltar uma palavra",
+      "Revisar as gravações",
+      "Registrar as expressões novas",
+      "Avaliar a fluência, os tons e a naturalidade",
+      "Corrigir os erros recorrentes"
+     ]
+    },
+    {
+     "name": "Temas: Sociedade, Economia e Política (Vocabulário e Debate)",
+     "items": [
+      "Aprender 150 palavras de sociedade, economia e política",
+      "Ler 10 textos graduados sobre o tema",
+      "Ouvir 5 podcasts ou vídeos sobre o tema",
+      "Aprender a descrever dados, gráficos e tendências",
+      "Aprender a expressar causas, efeitos e soluções",
+      "Escrever 2 textos de 200 caracteres",
+      "Debater um tema com um tutor",
+      "Criar 120 cartões",
+      "Fazer um quiz",
+      "Registrar o vocabulário",
+      "Revisar a cada semana"
+     ]
+    },
+    {
+     "name": "Temas: Ciência, Tecnologia e Meio Ambiente",
+     "items": [
+      "Aprender 150 palavras de ciência, tecnologia e ambiente",
+      "Ler 10 textos graduados sobre o tema",
+      "Ouvir 5 podcasts ou vídeos sobre o tema",
+      "Aprender a explicar processos e a dar definições",
+      "Aprender a descrever problemas e inovações",
+      "Escrever 2 textos de 200 caracteres",
+      "Debater um tema com um tutor",
+      "Criar 120 cartões",
+      "Fazer um quiz",
+      "Registrar o vocabulário",
+      "Revisar a cada semana"
+     ]
+    },
+    {
+     "name": "Temas: Educação, Trabalho, Negócios e Carreira",
+     "items": [
+      "Aprender 150 palavras de educação, trabalho e negócios",
+      "Aprender a escrever e-mails e relatórios formais",
+      "Aprender a falar em reuniões e em apresentações",
+      "Aprender as fórmulas de negociação e de cortesia",
+      "Simular 3 entrevistas de emprego",
+      "Escrever um currículo e uma carta de apresentação em chinês",
+      "Criar 120 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor",
+      "Registrar as fórmulas",
+      "Revisar a cada semana"
+     ]
+    },
+    {
+     "name": "História, Cultura e Literatura Chinesas (Introdução)",
+     "items": [
+      "Estudar as dinastias e os períodos principais",
+      "Estudar os pensadores (孔子, 老子 e 孟子) em linhas gerais",
+      "Ler trechos graduados de clássicos (《论语》 e 《三字经》; com notas)",
+      "Ler 2 contos de autores modernos (鲁迅 e 老舍) com apoio",
+      "Estudar a poesia clássica (唐诗 e 宋词) em nível introdutório",
+      "Estudar o cinema, a música e a cultura popular",
+      "Criar 100 cartões",
+      "Escrever um texto de 200 caracteres",
+      "Fazer um quiz",
+      "Discutir com um tutor",
+      "Registrar as expressões"
+     ]
+    },
+    {
+     "name": "Gramática e Estruturas do HSK 5: Revisão Dirigida",
+     "items": [
+      "Listar as estruturas gramaticais do HSK 5 no material oficial",
+      "Marcar as que já domina e as que erra",
+      "Revisar 把, 被 e os complementos com frases novas",
+      "Revisar as conjunções em pares (虽然…但是… e 不仅…而且…)",
+      "Revisar as partículas e os advérbios de matiz",
+      "Fazer 100 exercícios dirigidos",
+      "Reescrever 20 frases com estruturas mais complexas",
+      "Criar 60 cartões das estruturas difíceis",
+      "Fazer um quiz",
+      "Pedir correção a um tutor",
+      "Registrar a evolução"
+     ]
+    },
+    {
+     "name": "Simulados Completos e Gestão de Tempo",
+     "items": [
+      "Fazer um simulado completo de HSK 5",
+      "Medir o tempo de cada parte",
+      "Corrigir com os critérios oficiais",
+      "Classificar os erros por tipo",
+      "Calcular a pontuação por seção",
+      "Comparar com a linha de base",
+      "Fazer 3 simulados completos",
+      "Treinar a gestão de tempo",
+      "Pedir feedback a um tutor",
+      "Ajustar o plano",
+      "Registrar a evolução"
+     ]
+    },
+    {
+     "name": "Checkpoint HSK 5 e Preparação para o Exame (HSK 5 e HSKK Intermediário)",
+     "items": [
+      "Fazer um simulado completo de HSK 5",
+      "Comparar o resultado com a linha de base",
+      "Listar o que domina e o que falta",
+      "Revisar os cartões do Anki",
+      "Conhecer o formato do HSK 5 e do HSKK intermediário no site oficial",
+      "Confirmar a versão, o preço, as datas e os locais no site oficial",
+      "Confirmar o nível exigido por bolsas, universidades ou empregadores de interesse",
+      "Decidir se vai fazer o exame de HSK 5 ou seguir para o HSK 6",
+      "Montar o plano de revisão",
+      "Comemorar a conclusão",
+      "Planejar o início do HSK 6"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "MANDARIM | CHINESE",
+   "name": "ZH 08 · HSK 6 Avançado",
+   "desc": [
+    "## 📌 Resumo",
+    "Sexto nível do mandarim, equivalente ao C1. Cobre o vocabulário e a gramática do HSK 6: textos longos e densos (jornalísticos, ensaísticos, literários e administrativos), a compreensão de notícias, debates, palestras e programas em ritmo natural, a expressão precisa e formal, a escrita de resumos (缩写) e de ensaios, o uso extenso de chengyu, de expressões fixas e da linguagem escrita formal (书面语), o chinês clássico em citações, os dialetos e sotaques regionais (noções), a nuance de sinônimos e as diferenças de registro. Abrange também a linguagem de mídia, de direito, de economia e de ciência em nível avançado. Prepara para o exame HSK 6 e o HSKK avançado.",
+    "",
+    "**Nível:** HSK 6 (C1 / avançado) · **Carga estimada:** 350 a 550 horas guiadas, cerca de 8 a 14 meses com 1 hora por dia · **Pré-requisitos:** HSK 5 concluído",
+    "",
+    "## 🎯 Por que estudar",
+    "- O HSK 6 é o nível em que você entende quase tudo o que lê e ouve sobre temas gerais.",
+    "- É um requisito comum para estudos de pós-graduação em chinês e para trabalhos em que o chinês é a língua principal. Confirme o requisito de cada programa.",
+    "- A distância entre HSK 5 e HSK 6 é grande: exige volume de leitura e exposição a chinês autêntico.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Mandarim avançado é diferencial em comércio exterior, diplomacia, tecnologia, direito, finanças, tradução, ensino, pesquisa e mídia. Confirme dados atuais em fontes oficiais.",
+    "- Muitas bolsas e universidades chinesas pedem HSK 5 ou superior para cursos em chinês. Os requisitos variam por programa: confirme no edital.",
+    "- O HSK está em transição para o padrão 3.0 (9 níveis, com os níveis 7 a 9 agrupados). Listas, formato e preços variam por versão e região. Confirme no site oficial (chinesetest.cn).",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Entender textos longos e complexos e áudios em ritmo natural.",
+    "- Resumir informações de diferentes fontes.",
+    "- Expressar-se de forma fluente, precisa e formal.",
+    "- Usar chengyu, expressões fixas e a linguagem escrita com naturalidade.",
+    "- Escrever resumos e ensaios de 300 a 600 caracteres.",
+    "- Fazer o exame HSK 6 com segurança.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Cursos e livros (consulte as edições atuais)**",
+    "- *HSK Standard Course* do nível correspondente, *Boya Chinese*, *Developing Chinese* e *New HSK* (materiais de acordo com o padrão 3.0).",
+    "- Gramáticas: *Chinese: A Comprehensive Grammar* (Ross e Ma) e *Modern Chinese Grammar*.",
+    "- Dicionários: Pleco, Zdic, Baidu Hanyu, *现代汉语词典* e *成语词典*.",
+    "",
+    "**Mídia (nível avançado)**",
+    "- CCTV, Xinhua, People's Daily, BBC 中文, 澎湃新闻, 知乎, B站 e podcasts em chinês.",
+    "- Filmes, séries e programas de debate (consulte a disponibilidade e use legendas em chinês).",
+    "",
+    "**Prática**",
+    "- Anki, Pleco, iTalki, Preply, grupos de leitura e comunidades de estudo.",
+    "- Site oficial do HSK: chinesetest.cn.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Leia chinês autêntico todos os dias (notícias, ensaios e literatura).",
+    "- Escute notícias e debates em velocidade natural, sem pinyin nem legendas em português.",
+    "- Treine o resumo: o HSK 6 cobra a redução de um texto longo.",
+    "- Estude as diferenças entre sinônimos: o HSK 6 testa nuance.",
+    "- Aprenda chengyu com contexto e com a origem.",
+    "- Confirme a versão do HSK e o formato no site oficial."
+   ],
+   "checklists": [
+    {
+     "name": "Revisão do HSK 5, Diagnóstico e Metas do HSK 6",
+     "items": [
+      "Revisar o checkpoint do HSK 5",
+      "Fazer um teste de nível de HSK 6",
+      "Listar as lacunas por habilidade",
+      "Definir a meta de 8 a 14 meses (confirme a lista oficial de palavras e de caracteres do HSK 6)",
+      "Montar o calendário semanal",
+      "Criar o baralho 'ZH HSK 6' no Anki",
+      "Escolher os materiais, as fontes e o tutor",
+      "Confirmar no site oficial a versão do HSK aplicada na sua região",
+      "Definir como vai medir o progresso",
+      "Marcar a revisão após 4 semanas",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Vocabulário do HSK 6: Plano de Memorização",
+     "items": [
+      "Obter a lista oficial de palavras e de caracteres do HSK 6 no site oficial",
+      "Marcar as palavras e os caracteres que já domina",
+      "Dividir a lista em blocos semanais",
+      "Aprender cada palavra com pinyin, tom, caractere e frase",
+      "Aprender as colocações e os compostos de quatro caracteres",
+      "Escrever os caracteres novos à mão 5 vezes",
+      "Revisar diariamente no Anki (FSRS)",
+      "Fazer um teste de vocabulário a cada 2 semanas",
+      "Registrar as palavras mais difíceis e criar mnemônicos",
+      "Ler textos autênticos para ver o vocabulário em contexto",
+      "Ajustar o ritmo conforme a retenção"
+     ]
+    },
+    {
+     "name": "Chengyu (成语) Avançados e Expressões Fixas",
+     "items": [
+      "Aprender 100 chengyu de nível avançado",
+      "Estudar a origem histórica e literária de cada um",
+      "Estudar a função gramatical do chengyu na frase",
+      "Aprender 50 provérbios (谚语) e 30 expressões coloquiais (惯用语)",
+      "Aprender 30 歇后语 e expressões de humor",
+      "Aprender as expressões do chinês clássico mais usadas (之乎者也 e 以…为…)",
+      "Usar 30 chengyu em frases e textos próprios",
+      "Criar 150 cartões",
+      "Fazer um quiz",
+      "Registrar os favoritos",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Linguagem Escrita Formal e Chinês Clássico em Citações",
+     "items": [
+      "Estudar as estruturas formais (之, 其, 所, 者 e 以)",
+      "Estudar as palavras formais em contextos administrativos e jurídicos",
+      "Estudar citações de clássicos (《论语》, 《道德经》 e 《孙子兵法》) com notas",
+      "Estudar o paralelismo (对仗) e o ritmo em textos formais",
+      "Estudar a diferença entre o chinês clássico e o moderno",
+      "Ler 20 trechos e as suas explicações",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Praticar a leitura de textos formais",
+      "Registrar as estruturas",
+      "Discutir com um tutor"
+     ]
+    },
+    {
+     "name": "Sinônimos, Nuances e Escolha Lexical Avançada",
+     "items": [
+      "Listar 100 pares de sinônimos próximos de nível avançado",
+      "Estudar as diferenças de registro, de colocação e de conotação",
+      "Estudar as palavras com conotação positiva, negativa ou neutra",
+      "Usar dicionários de sinônimos (近义词辨析)",
+      "Fazer 100 exercícios de escolha da palavra certa",
+      "Reescrever 10 textos variando o léxico",
+      "Criar 120 cartões",
+      "Fazer um quiz",
+      "Registrar as nuances",
+      "Pedir feedback a um nativo",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Gramática Avançada: Estruturas Complexas e Subordinação",
+     "items": [
+      "Revisar as estruturas do HSK 5",
+      "Estudar as orações subordinadas longas e encadeadas",
+      "Estudar as estruturas de condição, concessão e causa em nível avançado",
+      "Estudar a nominalização e as orações relativas longas (的 encadeado)",
+      "Estudar a ordem das palavras em frases muito longas",
+      "Estudar as estruturas de ênfase e de ironia",
+      "Fazer 100 exercícios",
+      "Reescrever 20 frases longas",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Leitura: Imprensa, Ensaio e Textos Administrativos",
+     "items": [
+      "Ler 3 jornais por semana (人民日报, 新华社 e 澎湃新闻)",
+      "Ler 10 editoriais e ensaios",
+      "Ler 5 textos administrativos e comunicados (consulte fontes oficiais)",
+      "Ler 5 textos de divulgação científica",
+      "Treinar a leitura rápida sem pinyin",
+      "Anotar o vocabulário e as estruturas novas",
+      "Resumir 10 textos em 200 caracteres",
+      "Criar 150 cartões",
+      "Registrar o desempenho",
+      "Discutir os textos com um tutor",
+      "Manter a leitura diária"
+     ]
+    },
+    {
+     "name": "Leitura: Literatura Moderna e Contemporânea",
+     "items": [
+      "Ler 3 contos de autores modernos (鲁迅, 老舍 e 沈从文) com apoio",
+      "Ler 3 contos de autores contemporâneos (余华, 莫言 e 刘慈欣) com apoio",
+      "Ler 1 romance curto ou novela adaptada",
+      "Ler 20 poemas modernos e clássicos",
+      "Anotar o vocabulário literário",
+      "Escrever uma resenha de 200 caracteres",
+      "Criar 120 cartões",
+      "Discutir a obra com um tutor",
+      "Fazer um quiz",
+      "Registrar as expressões",
+      "Montar uma lista de leitura de 12 obras"
+     ]
+    },
+    {
+     "name": "Leitura: Estratégias do HSK 6",
+     "items": [
+      "Estudar o formato da leitura do HSK 6 no site oficial",
+      "Treinar a identificação de erros em frases",
+      "Treinar a leitura de textos longos com tempo",
+      "Treinar a escolha de palavras e de frases para completar textos",
+      "Treinar a inferência e a identificação de intenção do autor",
+      "Treinar o descarte de distratores",
+      "Fazer 5 simulados de leitura cronometrados",
+      "Corrigir e classificar os erros",
+      "Criar 60 cartões",
+      "Registrar o desempenho",
+      "Revisar as estratégias"
+     ]
+    },
+    {
+     "name": "Escuta: Notícias, Palestras e Programas de Debate",
+     "items": [
+      "Ouvir 60 áudios de nível HSK 6",
+      "Ouvir notícias diárias (CCTV, BBC 中文 e Xinhua)",
+      "Assistir a 10 palestras e a 10 debates",
+      "Assistir a programas de entrevistas e de variedades",
+      "Treinar a escuta de falas rápidas, de sotaques e de dialetos (noções)",
+      "Fazer ditado de trechos difíceis",
+      "Fazer shadowing de 20 minutos por semana",
+      "Fazer 5 simulados de escuta",
+      "Criar 100 cartões",
+      "Registrar o desempenho",
+      "Revisar os erros"
+     ]
+    },
+    {
+     "name": "Escuta: Humor, Música, Cinema e Cultura Popular",
+     "items": [
+      "Assistir a 5 filmes e a 20 episódios de séries com legenda em chinês",
+      "Assistir a programas de humor e de stand-up (脱口秀)",
+      "Ouvir 20 músicas e ler as letras",
+      "Estudar as gírias da internet (网络用语) e as abreviações",
+      "Estudar o humor e a ironia em chinês",
+      "Fazer sentence mining de 10 frases por episódio",
+      "Criar 100 cartões",
+      "Registrar a compreensão",
+      "Discutir com um nativo",
+      "Fazer um quiz",
+      "Registrar as expressões"
+     ]
+    },
+    {
+     "name": "Escrita: Resumo de um Texto Longo (缩写)",
+     "items": [
+      "Estudar o formato da escrita do HSK 6 no site oficial (leitura de um texto e redução em cerca de 400 caracteres)",
+      "Aprender a identificar a ideia principal e o que é cortável",
+      "Treinar a reescrita com as próprias palavras",
+      "Treinar o cuidado com o tempo de leitura e de escrita",
+      "Fazer 10 resumos de 400 caracteres",
+      "Revisar com uma lista de verificação",
+      "Pedir correção de 8 textos",
+      "Reescrever 3 textos após a correção",
+      "Criar 60 cartões de fórmulas",
+      "Registrar os erros recorrentes",
+      "Fazer um simulado de resumo"
+     ]
+    },
+    {
+     "name": "Escrita: Ensaio Argumentativo e Texto Formal",
+     "items": [
+      "Estudar a estrutura de um ensaio argumentativo em chinês",
+      "Estudar os recursos de coesão e de retórica",
+      "Estudar a escrita de e-mails, relatórios e cartas formais em chinês",
+      "Escrever 6 ensaios de 400 a 600 caracteres",
+      "Escrever 3 textos formais",
+      "Revisar com uma lista de verificação",
+      "Pedir correção de 8 textos",
+      "Reescrever 3 textos após a correção",
+      "Criar 60 cartões",
+      "Registrar os erros recorrentes",
+      "Fazer um simulado de escrita"
+     ]
+    },
+    {
+     "name": "Fala: Debate, Apresentação e Discurso Formal",
+     "items": [
+      "Fazer 30 sessões de conversação",
+      "Preparar 5 apresentações de 5 minutos",
+      "Praticar debates sobre temas controversos",
+      "Praticar a resposta a perguntas abertas e inesperadas",
+      "Praticar o registro formal e o registro coloquial",
+      "Gravar 10 áudios de 5 minutos",
+      "Praticar a paráfrase e a reformulação",
+      "Revisar as gravações",
+      "Registrar as expressões novas",
+      "Avaliar a fluência, os tons e a naturalidade",
+      "Corrigir os erros recorrentes"
+     ]
+    },
+    {
+     "name": "Chinês para Negócios, Direito e Diplomacia (Introdução)",
+     "items": [
+      "Aprender 150 palavras de negócios e de comércio",
+      "Aprender 100 palavras de direito e de contratos (noções)",
+      "Aprender 100 palavras de diplomacia e de política internacional",
+      "Ler 5 documentos de exemplo (consulte fontes oficiais)",
+      "Aprender as fórmulas de cartas e de e-mails formais",
+      "Simular 3 reuniões e 2 negociações",
+      "Criar 120 cartões",
+      "Escrever 2 textos formais",
+      "Fazer um quiz",
+      "Discutir com um profissional da área",
+      "Registrar as fórmulas"
+     ]
+    },
+    {
+     "name": "Chinês Científico e Técnico (Introdução)",
+     "items": [
+      "Escolher uma área (tecnologia, medicina, engenharia ou outra)",
+      "Aprender 150 termos da área",
+      "Ler 10 textos de divulgação da área",
+      "Aprender a descrever processos, dados e resultados",
+      "Estudar os formatos de resumos e de artigos",
+      "Escrever 2 textos de 200 caracteres",
+      "Criar 120 cartões",
+      "Fazer um quiz",
+      "Conversar com 1 profissional da área",
+      "Registrar o glossário",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Cultura, História e Sociedade Chinesas Aprofundadas",
+     "items": [
+      "Estudar a história da China (do antigo à atualidade) com fontes diversas",
+      "Estudar a filosofia (confucionismo, taoismo e legalismo)",
+      "Estudar a sociedade contemporânea (urbanização, educação e economia)",
+      "Estudar a diversidade (etnias, línguas e regiões)",
+      "Estudar Taiwan, Hong Kong e Macau (contextos linguísticos e culturais)",
+      "Estudar a relação Brasil–China",
+      "Ler 10 textos de fontes diferentes",
+      "Escrever 2 ensaios de 400 caracteres",
+      "Criar 120 cartões",
+      "Fazer um quiz",
+      "Discutir com um tutor"
+     ]
+    },
+    {
+     "name": "Análise de Erros, Lacunas e Plano de Correção do HSK 6",
+     "items": [
+      "Reunir 10 textos escritos e 10 áudios gravados",
+      "Classificar os erros por tipo (léxico, gramática, tons e registro)",
+      "Identificar os 15 erros mais frequentes",
+      "Criar exercícios específicos para cada erro",
+      "Criar 80 cartões de erros",
+      "Pedir uma análise de um nativo culto",
+      "Fazer 3 rodadas de reescrita",
+      "Medir a taxa de erros por 100 caracteres",
+      "Comparar com a linha de base",
+      "Atualizar o plano",
+      "Comemorar a redução de erros"
+     ]
+    },
+    {
+     "name": "Simulados Completos e Gestão de Tempo",
+     "items": [
+      "Fazer um simulado completo de HSK 6",
+      "Medir o tempo de cada parte",
+      "Corrigir com os critérios oficiais",
+      "Classificar os erros por tipo",
+      "Calcular a pontuação por seção",
+      "Comparar com a linha de base",
+      "Fazer 3 simulados completos",
+      "Treinar a gestão de tempo",
+      "Pedir feedback a um tutor",
+      "Ajustar o plano",
+      "Registrar a evolução"
+     ]
+    },
+    {
+     "name": "Checkpoint HSK 6 e Preparação para o Exame (HSK 6 e HSKK Avançado)",
+     "items": [
+      "Fazer um simulado completo de HSK 6",
+      "Comparar o resultado com a linha de base",
+      "Listar o que domina e o que falta",
+      "Revisar os cartões do Anki",
+      "Conhecer o formato do HSK 6 e do HSKK avançado no site oficial",
+      "Confirmar a versão, o preço, as datas e os locais no site oficial",
+      "Confirmar o nível exigido por universidades ou empregadores de interesse",
+      "Decidir se vai fazer o exame de HSK 6 ou seguir para o HSK 7–9",
+      "Montar o plano de revisão",
+      "Comemorar a conclusão",
+      "Planejar o início do HSK 7–9"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "MANDARIM | CHINESE",
+   "name": "ZH 09 · HSK 7-9 Domínio Avançado",
+   "desc": [
+    "## 📌 Resumo",
+    "Níveis mais altos do mandarim, equivalentes ao C2 e além. No padrão 3.0 do HSK, os níveis 7 a 9 formam um bloco avançado (o chamado 'nível avançado'), com cerca de 11.000 palavras e 3.000 caracteres, de acordo com o padrão atual. Confirme os números, o formato e a disponibilidade da prova no site oficial. Este cartão cobre o aprendizado de um vocabulário muito amplo, de chinês clássico em nível avançado, de literatura, de história, de filosofia, de linguagem jurídica, de economia, de ciência e de mídia, de dialetos e de variedades (Taiwan, Hong Kong, Singapura e Malásia), de estilo, de retórica, de tradução e de interpretação, de escrita acadêmica, de pesquisa em chinês e do uso profissional pleno. É um caminho de longo prazo: o objetivo é leitura e escrita próximas às de um nativo culto e fala natural em qualquer contexto.",
+    "",
+    "**Nível:** HSK 7–9 (C2 / domínio avançado) · **Carga estimada:** 600 a 1000+ horas guiadas, cerca de 1 a 2 anos ou mais com 1 hora por dia · **Pré-requisitos:** HSK 6 concluído",
+    "",
+    "## 🎯 Por que estudar",
+    "- Este é o nível de quem quer estudar, pesquisar ou trabalhar em chinês de forma plena.",
+    "- Abre carreiras em tradução, interpretação, ensino, diplomacia, pesquisa e comunicação.",
+    "- É também uma conquista pessoal: poucos estrangeiros chegam a este nível.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Mandarim avançado é diferencial em comércio exterior, diplomacia, tecnologia, direito, finanças, tradução, ensino, pesquisa e mídia. Confirme dados atuais em fontes oficiais.",
+    "- Muitas bolsas e universidades chinesas pedem HSK 5 ou superior para cursos em chinês. Os requisitos variam por programa: confirme no edital.",
+    "- O HSK está em transição para o padrão 3.0 (9 níveis, com os níveis 7 a 9 agrupados). Listas, formato e preços variam por versão e região. Confirme no site oficial (chinesetest.cn).",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Ler textos literários, acadêmicos, jurídicos e jornalísticos com facilidade.",
+    "- Entender o humor, a ironia, as alusões e o chinês clássico em citações.",
+    "- Expressar-se com precisão e estilo em fala e escrita.",
+    "- Traduzir e mediar entre português e chinês com qualidade.",
+    "- Pesquisar e escrever textos acadêmicos em chinês.",
+    "- Manter e aprofundar o chinês ao longo da vida.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Cursos e livros (consulte as edições atuais)**",
+    "- *HSK Standard Course* do nível correspondente, *Boya Chinese*, *Developing Chinese* e *New HSK* (materiais de acordo com o padrão 3.0).",
+    "- Gramáticas: *Chinese: A Comprehensive Grammar* (Ross e Ma) e *Modern Chinese Grammar*.",
+    "- Dicionários: Pleco, Zdic, Baidu Hanyu, *现代汉语词典* e *成语词典*.",
+    "",
+    "**Mídia (nível avançado)**",
+    "- CCTV, Xinhua, People's Daily, BBC 中文, 澎湃新闻, 知乎, B站 e podcasts em chinês.",
+    "- Filmes, séries e programas de debate (consulte a disponibilidade e use legendas em chinês).",
+    "",
+    "**Prática**",
+    "- Anki, Pleco, iTalki, Preply, grupos de leitura e comunidades de estudo.",
+    "- Site oficial do HSK: chinesetest.cn.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- O volume de leitura e de escuta é o principal fator: mantenha a prática diária.",
+    "- Aprenda vocabulário de forma temática e com colocações.",
+    "- Estude a escrita formal e o chinês clássico em citações, não só o falado.",
+    "- Considere uma área de especialização (direito, negócios, literatura ou ciência).",
+    "- Busque feedback de especialistas nativos para o estilo e a precisão.",
+    "- Confirme a disponibilidade e o formato dos exames 7–9 no site oficial."
+   ],
+   "checklists": [
+    {
+     "name": "Visão Geral do HSK 7–9 e Plano de Longo Prazo",
+     "items": [
+      "Estudar a estrutura do HSK 3.0 (níveis 1 a 9) no site oficial",
+      "Entender como os níveis 7 a 9 são avaliados e a disponibilidade no seu país",
+      "Fazer um teste de nível de HSK 6 e comparar com os descritores de 7–9",
+      "Definir o objetivo (pesquisa, tradução, carreira ou domínio pessoal)",
+      "Definir as metas de 6, 12 e 24 meses",
+      "Montar o calendário semanal",
+      "Criar o baralho 'ZH HSK 7-9' no Anki",
+      "Escolher o tutor especializado",
+      "Definir como vai medir o progresso",
+      "Marcar a revisão a cada 3 meses",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Vocabulário Avançado: Plano de Memorização",
+     "items": [
+      "Obter a lista oficial de palavras e de caracteres de HSK 7–9 no site oficial",
+      "Marcar as palavras e os caracteres que já domina",
+      "Dividir a lista em blocos semanais temáticos",
+      "Aprender cada palavra com pinyin, tom, caractere, colocações e frase",
+      "Estudar a formação das palavras e as famílias de caracteres",
+      "Escrever os caracteres raros à mão (opcional)",
+      "Revisar diariamente no Anki (FSRS)",
+      "Fazer um teste de vocabulário a cada mês",
+      "Registrar as palavras mais difíceis e criar mnemônicos",
+      "Ler textos autênticos para ver o vocabulário em contexto",
+      "Ajustar o ritmo conforme a retenção"
+     ]
+    },
+    {
+     "name": "Chengyu, Provérbios e Expressões: Domínio Amplo",
+     "items": [
+      "Aprender 200 chengyu adicionais com a origem e o uso",
+      "Aprender 100 provérbios (谚语) e 60 歇后语",
+      "Aprender as alusões históricas e literárias (典故)",
+      "Estudar as variações de uso e as armadilhas semânticas",
+      "Usar 50 chengyu em textos e falas próprios",
+      "Estudar a gíria da internet (网络用语) atual",
+      "Criar 200 cartões",
+      "Fazer um quiz",
+      "Ler 10 textos densos com chengyu",
+      "Registrar os favoritos",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Chinês Clássico (文言文): Fundamentos para Leitura",
+     "items": [
+      "Entender a relação entre o chinês clássico e o moderno",
+      "Estudar a gramática básica do chinês clássico (partículas e estruturas)",
+      "Aprender 150 caracteres e palavras clássicas comuns",
+      "Ler 20 trechos curtos com notas (《论语》, 《孟子》 e 《庄子》)",
+      "Ler 10 poemas clássicos (唐诗) com notas",
+      "Estudar o paralelismo e a métrica",
+      "Usar dicionários de chinês clássico (Zdic e 古汉语词典)",
+      "Criar 120 cartões",
+      "Fazer um quiz",
+      "Discutir com um tutor",
+      "Registrar as estruturas"
+     ]
+    },
+    {
+     "name": "Leitura Literária: Clássicos Chineses",
+     "items": [
+      "Ler trechos de romances clássicos (《红楼梦》, 《西游记》, 《三国演义》 e 《水浒传》) com notas",
+      "Ler 20 poemas das dinastias Tang e Song",
+      "Estudar os gêneros (诗, 词, 曲 e 小说)",
+      "Anotar o vocabulário e as alusões",
+      "Escrever 3 resenhas de 300 caracteres",
+      "Discutir as obras com um tutor ou clube",
+      "Criar 120 cartões",
+      "Fazer um quiz",
+      "Montar uma lista de leitura de 10 obras",
+      "Registrar as impressões",
+      "Comemorar cada obra concluída"
+     ]
+    },
+    {
+     "name": "Leitura Literária: Do Século XX à Literatura Contemporânea",
+     "items": [
+      "Ler obras de 鲁迅, 老舍, 巴金, 沈从文 e 张爱玲 (com apoio)",
+      "Ler obras de 余华, 莫言, 苏童 e 王安忆 (com apoio)",
+      "Ler ficção científica (刘慈欣) e literatura de internet (网络文学; noções)",
+      "Ler 3 romances curtos ou novelas na íntegra",
+      "Estudar o estilo e a voz de cada autor",
+      "Escrever 3 resenhas de 300 caracteres",
+      "Discutir com um tutor ou clube",
+      "Criar 120 cartões",
+      "Fazer um quiz",
+      "Registrar as expressões",
+      "Manter a leitura de 1 obra por mês"
+     ]
+    },
+    {
+     "name": "Leitura Acadêmica, Jurídica e Científica",
+     "items": [
+      "Ler 10 artigos acadêmicos de uma área",
+      "Ler 5 textos jurídicos ou normativos (consulte fontes oficiais)",
+      "Ler 5 textos científicos e técnicos",
+      "Estudar a estrutura e o vocabulário de cada gênero",
+      "Resumir 10 textos em 300 caracteres",
+      "Anotar as colocações e o jargão",
+      "Criar 150 cartões",
+      "Discutir um texto com um especialista",
+      "Montar um glossário",
+      "Registrar o desempenho",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Leitura de Mídia e de Opinião: Imprensa, Redes e Plataformas",
+     "items": [
+      "Ler 3 jornais por semana (人民日报, 新华社 e 澎湃新闻)",
+      "Ler editoriais e colunas de opinião",
+      "Ler publicações em redes (微博, 知乎 e B站)",
+      "Estudar o estilo de títulos, de manchetes e de slogans",
+      "Estudar o discurso político e os termos de uso institucional (confira o contexto e as fontes)",
+      "Comparar a cobertura de uma mesma notícia em fontes diferentes",
+      "Escrever um comentário crítico de 300 caracteres",
+      "Criar 120 cartões",
+      "Fazer um quiz",
+      "Discutir com um tutor",
+      "Registrar as expressões"
+     ]
+    },
+    {
+     "name": "Escuta Avançada: Palestras, Documentários e Dialetos",
+     "items": [
+      "Assistir a 50 palestras e documentários em chinês",
+      "Ouvir 20 horas de podcasts avançados",
+      "Treinar a escuta de dialetos e de sotaques (Taiwan, Cantão, Sichuan e Xangai; noções)",
+      "Treinar a escuta de falas rápidas e de sobreposição",
+      "Fazer ditado de trechos difíceis",
+      "Fazer shadowing de 30 minutos por semana",
+      "Resumir 20 áudios em 300 caracteres",
+      "Criar 100 cartões",
+      "Registrar a compreensão",
+      "Discutir com um nativo",
+      "Revisar os erros"
+     ]
+    },
+    {
+     "name": "Fala Avançada: Debate, Discurso e Registros",
+     "items": [
+      "Fazer 40 sessões de conversação com nativos cultos",
+      "Preparar 5 discursos de 8 minutos",
+      "Praticar debates formais e informais",
+      "Praticar a adaptação de registro (formal, neutro e coloquial)",
+      "Praticar a ironia, o humor e as alusões",
+      "Gravar 10 áudios de 5 a 8 minutos",
+      "Revisar as gravações",
+      "Receber feedback de um especialista",
+      "Registrar as expressões novas",
+      "Corrigir os erros recorrentes",
+      "Avaliar a naturalidade"
+     ]
+    },
+    {
+     "name": "Escrita Avançada: Ensaio, Crítica e Estilo",
+     "items": [
+      "Estudar a estrutura de ensaios e de críticas em chinês",
+      "Estudar o estilo de 5 autores e imitar",
+      "Estudar a coesão, o ritmo e o paralelismo",
+      "Escrever 6 ensaios de 600 a 1000 caracteres",
+      "Escrever 3 críticas (livro, filme ou artigo)",
+      "Pedir correção de um revisor nativo",
+      "Reescrever 3 textos após a correção",
+      "Criar 60 cartões",
+      "Registrar os padrões de estilo",
+      "Registrar os erros recorrentes",
+      "Publicar 1 texto em um blog ou comunidade"
+     ]
+    },
+    {
+     "name": "Escrita Acadêmica e Pesquisa em Chinês",
+     "items": [
+      "Estudar a estrutura de um artigo acadêmico em chinês",
+      "Estudar a citação, as referências e o estilo acadêmico",
+      "Pesquisar fontes em chinês (CNKI e Baidu Scholar; consulte a disponibilidade)",
+      "Escrever um resumo (摘要) de 300 caracteres",
+      "Escrever 1 artigo curto de 2000 caracteres",
+      "Receber feedback de um especialista",
+      "Estudar o vocabulário acadêmico",
+      "Criar 100 cartões",
+      "Fazer um quiz",
+      "Registrar as lições",
+      "Planejar o próximo artigo"
+     ]
+    },
+    {
+     "name": "Tradução: Português ↔ Chinês",
+     "items": [
+      "Estudar as teorias e as estratégias de tradução (noções)",
+      "Traduzir 10 textos de chinês para português",
+      "Traduzir 10 textos de português para chinês",
+      "Estudar os problemas de tradução (chengyu, referências culturais e registro)",
+      "Comparar com traduções publicadas",
+      "Pedir feedback a um tradutor profissional",
+      "Montar um portfólio de traduções",
+      "Criar 100 cartões",
+      "Registrar os desafios",
+      "Fazer um quiz",
+      "Avaliar o interesse em seguir na área"
+     ]
+    },
+    {
+     "name": "Interpretação e Mediação Intercultural",
+     "items": [
+      "Estudar os tipos de interpretação (consecutiva e simultânea)",
+      "Praticar a interpretação consecutiva com 20 textos",
+      "Praticar as técnicas de anotação",
+      "Praticar o shadowing e a paráfrase",
+      "Estudar o vocabulário de reuniões e de negociações",
+      "Praticar a mediação cultural (explicar contextos)",
+      "Gravar e analisar as interpretações",
+      "Receber feedback de um intérprete",
+      "Criar 80 cartões",
+      "Registrar os desafios",
+      "Avaliar o interesse em seguir na área"
+     ]
+    },
+    {
+     "name": "Chinês Profissional: Negócios, Direito, Finanças e Diplomacia",
+     "items": [
+      "Escolher uma área e definir o vocabulário-alvo (300 termos)",
+      "Ler 20 documentos reais da área (consulte fontes oficiais)",
+      "Aprender as fórmulas de contratos, de cartas e de e-mails formais",
+      "Aprender a participar de reuniões e de negociações",
+      "Simular 5 reuniões e 3 negociações",
+      "Escrever 5 textos profissionais",
+      "Criar 150 cartões",
+      "Conversar com 3 profissionais da área",
+      "Fazer um quiz",
+      "Registrar o glossário",
+      "Atualizar o CV e o LinkedIn em chinês"
+     ]
+    },
+    {
+     "name": "Variedades do Chinês: Taiwan, Hong Kong, Singapura e Diáspora",
+     "items": [
+      "Estudar as diferenças entre o mandarim da China continental, de Taiwan e de Singapura",
+      "Estudar o chinês tradicional e o vocabulário de Taiwan (comparação)",
+      "Estudar o cantonês em nível de noções (Hong Kong e Guangdong)",
+      "Estudar os dialetos principais (吴语, 闽南语 e 客家话; noções)",
+      "Ouvir exemplos de cada variedade",
+      "Aprender 100 diferenças de vocabulário",
+      "Ler 5 textos em chinês tradicional",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Conversar com falantes de cada variedade",
+      "Registrar o que aprendeu"
+     ]
+    },
+    {
+     "name": "Cultura, Filosofia e História em Profundidade",
+     "items": [
+      "Estudar a filosofia chinesa (confucionismo, taoismo, mohismo e legalismo)",
+      "Estudar a história da China por períodos com fontes diversas",
+      "Estudar a arte, a caligrafia, a pintura e a música",
+      "Estudar o cinema chinês e a cultura popular contemporânea",
+      "Estudar a sociedade, a economia e a política contemporâneas com fontes diversas",
+      "Ler 10 textos de referência em chinês",
+      "Escrever 2 ensaios de 600 caracteres",
+      "Criar 150 cartões",
+      "Fazer um quiz",
+      "Discutir com um especialista",
+      "Registrar as lições"
+     ]
+    },
+    {
+     "name": "Caligrafia e Escrita à Mão: Aprofundamento (Opcional)",
+     "items": [
+      "Estudar a história e os estilos de caligrafia (楷书, 行书 e 草书)",
+      "Escolher o material (pincel, tinta e papel)",
+      "Praticar os traços básicos com pincel",
+      "Praticar 50 caracteres em 楷书",
+      "Copiar um poema por semana",
+      "Estudar o equilíbrio e a composição",
+      "Receber feedback de um professor",
+      "Criar 40 cartões",
+      "Registrar a prática",
+      "Fotografar a evolução",
+      "Decidir quanto tempo vai dedicar"
+     ]
+    },
+    {
+     "name": "Simulados, Exames e Certificação de Nível Avançado",
+     "items": [
+      "Estudar o formato do HSK 7–9 e do HSKK avançado no site oficial",
+      "Confirmar a disponibilidade e o formato da prova na sua região",
+      "Fazer um simulado completo de nível avançado",
+      "Medir o tempo de cada parte",
+      "Corrigir com os critérios oficiais",
+      "Classificar os erros",
+      "Comparar com a linha de base",
+      "Pedir feedback a um tutor",
+      "Ajustar o plano",
+      "Registrar a evolução",
+      "Decidir se vai fazer o exame"
+     ]
+    },
+    {
+     "name": "Checkpoint HSK 7–9 e Plano de Manutenção",
+     "items": [
+      "Refazer o teste de nível e comparar com a linha de base",
+      "Contar o vocabulário e os caracteres que domina",
+      "Revisar os cartões do Anki",
+      "Listar o que melhorou e o que falta",
+      "Definir as áreas prioritárias",
+      "Definir a rotina de manutenção (leitura, escuta, fala e escrita)",
+      "Planejar uma reavaliação a cada 6 meses",
+      "Registrar as conquistas",
+      "Compartilhar o progresso com um tutor",
+      "Comemorar a conclusão",
+      "Planejar a transição para o cartão de Fluência e Manutenção (ZH 17)"
+     ]
+    }
+   ]
+  }
+ ]
+}

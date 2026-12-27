@@ -1,0 +1,1181 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "MANDARIM | CHINESE",
+   "name": "ZH 10 · Módulo: Listening",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de compreensão oral (listening) do mandarim para brasileiros. Cobre o ouvido de tons e de iniciais, a escuta intensiva e extensiva, o shadowing, o ditado em pinyin e em caracteres, o sentence mining, as estratégias por nível (HSK 1 a 9) e por gênero (diálogos, notícias, podcasts, séries, filmes, música, palestras, rádio, vídeos curtos e mensagens de voz), os sotaques e os dialetos, a fala rápida e a conectada (com erhua e reduções), o humor e a gíria da internet, os números e as datas, a escuta para o HSK, a escuta em reuniões e em viagens, ferramentas e rotinas, e o uso de IA com critério.",
+    "",
+    "**Nível:** Transversal (HSK 1 a HSK 9) · **Carga estimada:** 3 a 5 horas semanais de escuta ativa e passiva · **Pré-requisitos:** recomendado: noções de pinyin e de tons (ZH 01)",
+    "",
+    "## 🎯 Por que estudar",
+    "- O mandarim falado é rápido e cheio de reduções, e os tons mudam na fala conectada. Treinar a escuta real evita o choque na China.",
+    "- Ouvir bem é a base de falar com os tons certos.",
+    "- A escuta costuma ser a habilidade mais difícil no início e muitas vezes a que mais atrasa a fluência.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Compreensão oral, fala e leitura em mandarim pesam em negócios com a China, em tecnologia, em turismo, em ensino, em tradução e em relações Brasil–China. Confirme dados atuais em fontes oficiais.",
+    "- O HSK avalia escuta e leitura em todos os níveis, e o HSKK avalia a fala. Confirme formatos e critérios atuais no site oficial (chinesetest.cn).",
+    "- Horas e prazos são estimativas. Os formatos do HSK variam por versão (2.0 ou 3.0) e por região.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Reconhecer os tons e os sons do mandarim na fala natural.",
+    "- Entender diálogos, notícias, podcasts e vídeos em diferentes velocidades e sotaques.",
+    "- Usar estratégias de escuta ativa e de inferência.",
+    "- Entender conversas ao telefone e por mensagens de voz.",
+    "- Treinar para as provas de escuta do HSK.",
+    "- Construir uma rotina sustentável de escuta.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Material graduado**",
+    "- Chinese Pod, Mandarin Corner, Yoyo Chinese, Hello Chinese, Du Chinese e Chinese Zero to Hero.",
+    "- Áudios dos livros *HSK Standard Course* e de *Integrated Chinese* (consulte as edições atuais).",
+    "",
+    "**Material autêntico**",
+    "- CCTV, BBC 中文, Xinhua, 喜马拉雅 (Ximalaya), 小宇宙 (podcasts), B站 e Douyin/TikTok.",
+    "- Séries e filmes chineses com legendas em chinês (consulte a disponibilidade).",
+    "",
+    "**Ferramentas**",
+    "- Pleco, Language Reactor, Anki, YouGlish (consulte a cobertura do chinês) e aplicativos de ditado (use com critério).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Comece por conteúdo que você entende em 80 a 90% e aumente a dificuldade aos poucos.",
+    "- Use legendas em chinês (caracteres) e depois sem legendas. Pinyin ajuda no início, mas vire a página cedo.",
+    "- A mudança de tom na fala conectada (3º tom e 不/一) confunde: ouça muitos exemplos.",
+    "- Escute ativamente: pare, repita e anote. Só escutar passivamente ajuda pouco.",
+    "- Treine com sotaques variados: a maioria dos chineses não fala o mandarim 'de livro'.",
+    "- Faça sentence mining: transforme o que ouve em cartões."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Plano de Escuta",
+     "items": [
+      "Fazer um teste de escuta de nível (HSK 1 a 6)",
+      "Registrar a percentagem de compreensão em 3 áudios",
+      "Listar as situações em que mais tem dificuldade",
+      "Definir as metas de 3 e de 6 meses",
+      "Definir as horas semanais de escuta",
+      "Escolher 5 fontes de áudio principais",
+      "Criar a planilha de escuta (data, fonte, nível e percentual)",
+      "Criar o baralho 'ZH Listening' no Anki",
+      "Definir a rotina diária",
+      "Marcar a reavaliação a cada 4 semanas",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Como Funciona a Escuta em Mandarim: Sons, Tons e Sentido",
+     "items": [
+      "Entender as etapas (percepção, segmentação, reconhecimento e interpretação)",
+      "Entender o papel dos tons na compreensão de palavras",
+      "Entender a quantidade de homófonos em mandarim e o papel do contexto",
+      "Entender por que a fala parece rápida",
+      "Estudar o papel da memória de trabalho",
+      "Estudar as estratégias de predição",
+      "Identificar o seu ponto de falha principal",
+      "Escolher estratégias para cada falha",
+      "Criar 30 cartões",
+      "Registrar as lições",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Ouvido de Tons: Percepção em Palavras e em Frases",
+     "items": [
+      "Treinar a discriminação dos 4 tons em sílabas isoladas",
+      "Treinar a discriminação dos tons em palavras de 2 sílabas",
+      "Treinar a percepção do 3º tom e da sua mudança",
+      "Treinar a percepção do tom neutro",
+      "Treinar a percepção de 不 e 一 com mudança de tom",
+      "Fazer 20 pares mínimos de tons por dia",
+      "Fazer ditados de tons em pinyin",
+      "Criar 60 cartões com áudio",
+      "Registrar a taxa de acerto",
+      "Repetir a cada 2 semanas",
+      "Ouvir 10 minutos de mandarim por dia"
+     ]
+    },
+    {
+     "name": "Ouvido de Iniciais e Finais Difíceis",
+     "items": [
+      "Treinar a percepção de b/p, d/t e g/k (aspirado e não aspirado)",
+      "Treinar a percepção de z/c/s e zh/ch/sh",
+      "Treinar a percepção de j/q/x",
+      "Treinar a percepção de an/ang, en/eng e in/ing",
+      "Treinar a percepção de ü e de u",
+      "Treinar a percepção do erhua (儿化)",
+      "Fazer 20 pares mínimos por dia",
+      "Fazer ditados de sílabas",
+      "Criar 60 cartões",
+      "Registrar a taxa de acerto",
+      "Repetir a cada 2 semanas"
+     ]
+    },
+    {
+     "name": "Escuta Intensiva: Ouvir, Parar, Repetir e Anotar",
+     "items": [
+      "Escolher 5 áudios curtos de 1 a 3 minutos",
+      "Ouvir uma primeira vez sem ler",
+      "Anotar o que entendeu",
+      "Ouvir segmentos de 10 a 20 segundos repetidamente",
+      "Transcrever o que ouviu em pinyin ou em caracteres",
+      "Comparar com a transcrição oficial",
+      "Marcar as palavras e os tons que falhou",
+      "Criar cartões com as frases",
+      "Repetir o áudio sem a transcrição",
+      "Registrar o progresso",
+      "Fazer 3 áudios por semana"
+     ]
+    },
+    {
+     "name": "Escuta Extensiva: Volume, Constância e Prazer",
+     "items": [
+      "Definir 30 a 60 minutos por dia de escuta extensiva",
+      "Escolher conteúdos de que gosta",
+      "Escolher conteúdos de nível 'i+1' (quase tudo compreensível)",
+      "Escutar durante deslocamentos e tarefas",
+      "Não parar para consultar o dicionário a todo momento",
+      "Anotar só as palavras que se repetem",
+      "Variar os gêneros e os falantes",
+      "Registrar as horas",
+      "Avaliar a compreensão a cada semana",
+      "Aumentar a dificuldade a cada mês",
+      "Manter a constância por 90 dias"
+     ]
+    },
+    {
+     "name": "Ditado e Transcrição em Pinyin e em Caracteres",
+     "items": [
+      "Escolher 10 áudios curtos de nível adequado",
+      "Fazer ditado de palavras em pinyin com tons",
+      "Fazer ditado de frases em pinyin",
+      "Fazer ditado de frases em caracteres",
+      "Comparar com a transcrição e marcar os erros",
+      "Classificar os erros (tom, inicial, final e vocabulário)",
+      "Criar cartões com os erros",
+      "Repetir o ditado após 1 semana",
+      "Registrar a taxa de acerto",
+      "Fazer 3 ditados por semana",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Shadowing Aplicado à Escuta",
+     "items": [
+      "Escolher 10 áudios de 1 a 2 minutos",
+      "Fazer shadowing com a transcrição",
+      "Fazer shadowing sem a transcrição",
+      "Imitar o ritmo, os tons e a entonação",
+      "Aumentar a velocidade gradualmente",
+      "Gravar o shadowing e comparar",
+      "Fazer 10 minutos por dia",
+      "Criar cartões com as frases mais difíceis",
+      "Registrar a evolução",
+      "Trocar os áudios a cada 2 semanas",
+      "Avaliar a eficácia"
+     ]
+    },
+    {
+     "name": "Sentence Mining e Anki para Escuta",
+     "items": [
+      "Escolher o formato do cartão (áudio, caracteres, pinyin e tradução)",
+      "Extrair 10 frases por semana de fontes reais",
+      "Criar cartões com áudio",
+      "Criar cartões de cloze com áudio",
+      "Criar cartões de escuta (ouvir e identificar)",
+      "Revisar diariamente os cartões",
+      "Adicionar o contexto e a fonte",
+      "Remover os cartões ruins",
+      "Ajustar as configurações do FSRS",
+      "Registrar a retenção",
+      "Revisar o método a cada mês"
+     ]
+    },
+    {
+     "name": "Escuta por Nível: HSK 1 e 2",
+     "items": [
+      "Ouvir 30 áudios de nível HSK 1 (diálogos curtos)",
+      "Ouvir 30 áudios de nível HSK 2",
+      "Praticar a escuta de números, de horas e de preços",
+      "Praticar a escuta de datas e de dias da semana",
+      "Praticar a escuta de instruções e de direções",
+      "Usar o contexto e as palavras-chave",
+      "Fazer 3 simulados de HSK 1 e 2",
+      "Anotar as palavras novas",
+      "Criar 80 cartões",
+      "Registrar o desempenho",
+      "Subir de nível quando a compreensão passar de 85%"
+     ]
+    },
+    {
+     "name": "Escuta por Nível: HSK 3 e 4",
+     "items": [
+      "Ouvir 30 áudios de nível HSK 3",
+      "Ouvir 30 áudios de nível HSK 4",
+      "Praticar a escuta de diálogos mais longos",
+      "Praticar a escuta de notícias graduadas",
+      "Praticar a escuta de narrativas e de relatos",
+      "Treinar a inferência de vocabulário",
+      "Fazer 3 simulados de HSK 3 e 4",
+      "Anotar as expressões novas",
+      "Criar 80 cartões",
+      "Registrar o desempenho",
+      "Subir de nível quando a compreensão passar de 85%"
+     ]
+    },
+    {
+     "name": "Escuta por Nível: HSK 5 e 6",
+     "items": [
+      "Ouvir 30 áudios de nível HSK 5",
+      "Ouvir 30 áudios de nível HSK 6",
+      "Praticar a escuta de notícias reais (CCTV e BBC 中文)",
+      "Praticar a escuta de entrevistas e de debates",
+      "Praticar a escuta de palestras e de aulas",
+      "Praticar a escuta de ironia e de implícitos",
+      "Fazer 3 simulados de HSK 5 e 6",
+      "Anotar as nuances",
+      "Criar 100 cartões",
+      "Registrar o desempenho",
+      "Manter a escuta diária"
+     ]
+    },
+    {
+     "name": "Escuta Avançada: Nível HSK 7–9",
+     "items": [
+      "Ouvir 30 áudios de nível avançado (palestras e documentários)",
+      "Ouvir podcasts avançados (小宇宙 e 喜马拉雅)",
+      "Assistir a debates e a programas de variedades",
+      "Treinar a escuta de fala rápida e de sobreposição de vozes",
+      "Treinar a escuta de humor, de ironia e de alusões",
+      "Fazer ditado de trechos difíceis",
+      "Resumir 10 áudios em 200 caracteres",
+      "Criar 100 cartões",
+      "Registrar a compreensão",
+      "Discutir com um nativo",
+      "Manter a exposição diária"
+     ]
+    },
+    {
+     "name": "Notícias, Rádio e Mídia",
+     "items": [
+      "Escolher 3 fontes (CCTV, BBC 中文 e Xinhua)",
+      "Ouvir 10 minutos de notícias por dia",
+      "Ler a transcrição, quando existir",
+      "Aprender o vocabulário de notícias",
+      "Resumir uma notícia por dia em 2 frases",
+      "Acompanhar um tema por 2 semanas",
+      "Ouvir a mesma notícia em duas fontes",
+      "Criar 60 cartões",
+      "Registrar a compreensão",
+      "Discutir uma notícia com um tutor",
+      "Manter a rotina por 8 semanas"
+     ]
+    },
+    {
+     "name": "Podcasts, Palestras e Aulas",
+     "items": [
+      "Escolher 5 podcasts de interesse e de nível adequado",
+      "Ouvir 3 episódios por semana",
+      "Anotar o vocabulário e as ideias principais",
+      "Fazer um resumo de cada episódio em 100 caracteres",
+      "Assistir a 5 palestras (TEDx e universidades)",
+      "Praticar a velocidade 1,0 e depois 1,25",
+      "Treinar a escuta sem pausas",
+      "Criar 60 cartões",
+      "Registrar a compreensão",
+      "Discutir um episódio com um tutor",
+      "Manter a rotina"
+     ]
+    },
+    {
+     "name": "Séries, Filmes, Vídeos Curtos e Variedades",
+     "items": [
+      "Escolher 3 séries e 5 filmes chineses",
+      "Assistir com legendas em chinês",
+      "Assistir sem legendas depois de 2 vezes",
+      "Fazer sentence mining de 10 frases por episódio",
+      "Anotar as expressões coloquiais e a gíria",
+      "Assistir a vídeos curtos (Douyin e B站) e a vlogs",
+      "Assistir a 20 episódios",
+      "Criar 100 cartões",
+      "Registrar a compreensão",
+      "Discutir uma série com um tutor",
+      "Manter a rotina"
+     ]
+    },
+    {
+     "name": "Música, Humor e Cultura Popular",
+     "items": [
+      "Escolher 20 músicas chinesas de estilos variados (华语流行)",
+      "Ler a letra e ouvir 5 vezes",
+      "Cantar 5 músicas em voz alta",
+      "Assistir a 5 programas de humor e de variedades",
+      "Estudar a gíria da internet (网络用语)",
+      "Estudar as expressões e os memes comuns",
+      "Criar 80 cartões",
+      "Registrar a compreensão",
+      "Discutir uma música com um nativo",
+      "Montar uma playlist por nível",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Sotaques, Dialetos e Falantes Não Nativos",
+     "items": [
+      "Ouvir amostras do mandarim padrão (北京, 普通话 de locutores)",
+      "Ouvir amostras de sotaques do sul (广东, 四川 e 台湾)",
+      "Ouvir o mandarim de Taiwan e de Singapura",
+      "Identificar as diferenças de iniciais (z/zh e s/sh) e de tons",
+      "Estudar o vocabulário regional comum",
+      "Ouvir falantes estrangeiros de mandarim",
+      "Criar 60 cartões",
+      "Registrar a compreensão",
+      "Discutir as diferenças com um nativo",
+      "Fazer um quiz de variedades",
+      "Manter a exposição"
+     ]
+    },
+    {
+     "name": "Fala Rápida, Conectada e Reduzida",
+     "items": [
+      "Estudar as reduções comuns (不知道 → 不造 e 什么 → 啥)",
+      "Estudar a mudança de tom em fala conectada",
+      "Estudar o erhua e a fala de Pequim",
+      "Ouvir 20 trechos de fala rápida",
+      "Fazer ditado de trechos reduzidos",
+      "Praticar a escuta em velocidade 1,25",
+      "Treinar a escuta de marcadores do discurso (那个, 就是 e 然后)",
+      "Fazer shadowing de fala rápida",
+      "Criar 60 cartões",
+      "Registrar a compreensão",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Telefone, Mensagens de Voz e Reuniões",
+     "items": [
+      "Praticar a escuta de chamadas gravadas",
+      "Praticar a escuta de mensagens de voz (微信 voice)",
+      "Praticar a escuta de reuniões e de apresentações",
+      "Aprender as fórmulas de telefone e de reunião",
+      "Treinar a anotação enquanto escuta",
+      "Treinar a confirmação de dados (números e nomes)",
+      "Treinar a solicitação de repetição e de esclarecimento",
+      "Fazer 5 simulações com um tutor",
+      "Criar 60 cartões",
+      "Registrar o desempenho",
+      "Manter a prática"
+     ]
+    },
+    {
+     "name": "Escuta para o HSK",
+     "items": [
+      "Estudar o formato da prova de escuta do HSK no site oficial",
+      "Treinar a leitura das perguntas antes do áudio",
+      "Treinar a marcação de palavras-chave",
+      "Treinar a gestão do tempo e das repetições",
+      "Fazer 5 provas de escuta de anos anteriores",
+      "Corrigir e classificar os erros",
+      "Treinar a escuta com ruído",
+      "Fazer um simulado completo",
+      "Criar 60 cartões",
+      "Registrar o desempenho",
+      "Ajustar o plano"
+     ]
+    },
+    {
+     "name": "Ferramentas, IA e Recursos",
+     "items": [
+      "Testar o Language Reactor e o Pleco",
+      "Usar a transcrição automática para conferir",
+      "Usar a IA para gerar áudios de treino (com critério)",
+      "Usar a IA para criar perguntas de compreensão",
+      "Não confiar apenas em transcrições automáticas (erros de tom e de caractere)",
+      "Conferir tudo com fontes oficiais",
+      "Escolher as ferramentas que realmente ajudam",
+      "Descartar as que não ajudam",
+      "Registrar o que funcionou",
+      "Revisar a cada mês",
+      "Manter sempre o contato com nativos"
+     ]
+    },
+    {
+     "name": "Checkpoint de Escuta e Plano de Manutenção",
+     "items": [
+      "Refazer o teste de escuta da linha de base",
+      "Comparar o percentual de compreensão",
+      "Revisar os cartões do Anki",
+      "Listar o que melhorou e o que falta",
+      "Definir os gêneros prioritários",
+      "Definir a rotina de manutenção",
+      "Planejar uma reavaliação a cada 3 meses",
+      "Atualizar a lista de fontes",
+      "Registrar as conquistas",
+      "Compartilhar o progresso com um tutor",
+      "Comemorar a conclusão"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "MANDARIM | CHINESE",
+   "name": "ZH 11 · Módulo: Speaking",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de expressão oral (speaking) do mandarim para brasileiros. Cobre a quebra do bloqueio de fala, os tons na fala contínua, o uso de blocos prontos e fórmulas de conversação, a fala solo (monólogo e diário em áudio), a conversação com tutor e parceiros de intercâmbio, os role-plays de situações reais (restaurante, compras, transporte, hotel, saúde e serviços), a gestão de tempo e de pausas, a paráfrase quando falta uma palavra, o registro formal e informal, a fala profissional (reuniões, entrevistas e apresentações), o debate, o storytelling, a fala no HSKK (iniciante, intermediário e avançado), a correção de erros recorrentes, a pronúncia aplicada e a fluência.",
+    "",
+    "**Nível:** Transversal (HSK 1 a HSK 9) · **Carga estimada:** 3 a 5 horas semanais de fala ativa (tutor, parceiro e solo) · **Pré-requisitos:** recomendado: noções de pinyin e de tons (ZH 01)",
+    "",
+    "## 🎯 Por que estudar",
+    "- Falar é o que mais trava o aprendiz de mandarim: o medo de errar os tons bloqueia mais do que a gramática.",
+    "- O mandarim tem gramática simples, então a fala depende mais de vocabulário, tons e prática do que de regras.",
+    "- A fala é avaliada no HSKK e em entrevistas de trabalho.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Compreensão oral, fala e leitura em mandarim pesam em negócios com a China, em tecnologia, em turismo, em ensino, em tradução e em relações Brasil–China. Confirme dados atuais em fontes oficiais.",
+    "- O HSK avalia escuta e leitura em todos os níveis, e o HSKK avalia a fala. Confirme formatos e critérios atuais no site oficial (chinesetest.cn).",
+    "- Horas e prazos são estimativas. Os formatos do HSK variam por versão (2.0 ou 3.0) e por região.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Manter uma conversa em mandarim com fluência crescente.",
+    "- Produzir os tons com precisão na fala contínua.",
+    "- Usar blocos prontos e paráfrase para não travar.",
+    "- Falar em contextos formais e informais.",
+    "- Apresentar, argumentar e contar histórias.",
+    "- Fazer o HSKK com segurança.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Prática com pessoas**",
+    "- iTalki, Preply, Tandem, HelloTalk, Meetup e grupos de intercâmbio.",
+    "- Institutos Confúcio e escolas de idiomas com aulas de conversação (consulte a oferta atual).",
+    "",
+    "**Prática solo**",
+    "- Diário em áudio, shadowing, leitura em voz alta, gravações e comparação.",
+    "- Aplicativos de gravação e de transcrição para autoanálise.",
+    "",
+    "**Materiais (consulte as edições atuais)**",
+    "- *HSKK Preparation Course*, *Developing Chinese: Speaking* e *Conversational Chinese 301*.",
+    "- Roteiros de role-play, listas de perguntas e cartões de conversação.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Fale desde o primeiro dia, mesmo com poucas palavras. A fluência vem da prática.",
+    "- Priorize a comunicação e depois a precisão: errar um tom raramente impede a compreensão, mas errar sempre acumula hábitos.",
+    "- Evite falar em 'pinyin mental': pense em palavras inteiras com o tom.",
+    "- Aceite a correção: peça ao tutor que anote os erros e revise depois.",
+    "- Grave-se e ouça. A autoanálise acelera o progresso.",
+    "- Use a paráfrase quando faltar uma palavra, em vez de calar ou de trocar para o português."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Plano de Fala",
+     "items": [
+      "Gravar 2 minutos de fala livre ou leitura e analisar",
+      "Fazer uma conversa de 10 minutos com um tutor e pedir um diagnóstico",
+      "Listar as situações em que mais trava",
+      "Definir as metas de 3 e de 6 meses (por exemplo, 15 minutos de conversa sem travar)",
+      "Definir as horas semanais de fala",
+      "Escolher o tutor e os parceiros",
+      "Criar a planilha de fala (data, tema e erros)",
+      "Criar o baralho 'ZH Speaking' no Anki",
+      "Definir a rotina diária de 10 a 15 minutos",
+      "Marcar a reavaliação a cada 4 semanas",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Superar o Bloqueio e o Medo de Errar os Tons",
+     "items": [
+      "Identificar as crenças que travam (perfeccionismo e vergonha)",
+      "Estudar a diferença entre erro de tom e falha de comunicação",
+      "Praticar a fala em ambiente seguro (sozinho e com tutor)",
+      "Começar com frases curtas e aumentar aos poucos",
+      "Praticar a respiração e a postura antes de falar",
+      "Aceitar a pausa e o 'ehm' (嗯 e 那个) como naturais",
+      "Definir a regra de 'falar primeiro, corrigir depois'",
+      "Comemorar cada conversa concluída",
+      "Registrar o que bloqueia",
+      "Reavaliar a cada 4 semanas",
+      "Pedir apoio ao tutor"
+     ]
+    },
+    {
+     "name": "Tons na Fala Contínua: Sandhi, Neutro e Entonação",
+     "items": [
+      "Revisar a mudança do 3º tom e de 不 e 一",
+      "Treinar a leitura em voz alta de 30 frases com marcação de tons",
+      "Treinar o tom neutro em partículas e em palavras leves",
+      "Treinar a entonação de perguntas e de afirmações",
+      "Treinar o ritmo das frases e as pausas",
+      "Gravar e comparar com o áudio nativo",
+      "Fazer shadowing de 10 diálogos",
+      "Criar 60 cartões",
+      "Corrigir com um tutor",
+      "Registrar as dificuldades",
+      "Revisar a cada 2 semanas"
+     ]
+    },
+    {
+     "name": "Blocos Prontos e Fórmulas de Conversação",
+     "items": [
+      "Criar uma lista de 100 blocos úteis (我觉得…, 对不起, 请问…, 我不太明白 e 能再说一遍吗)",
+      "Aprender as fórmulas de abertura e de fechamento",
+      "Aprender as fórmulas para ganhar tempo (嗯, 让我想想 e 这个嘛)",
+      "Aprender as fórmulas para pedir repetição e esclarecimento",
+      "Aprender as fórmulas para concordar e discordar",
+      "Aprender as fórmulas para se corrigir (我是说 e 不对)",
+      "Criar 100 cartões",
+      "Usar 10 fórmulas novas por semana",
+      "Fazer 5 role-plays",
+      "Registrar as fórmulas mais úteis",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Paráfrase e Estratégias de Compensação",
+     "items": [
+      "Estudar a paráfrase (descrever a palavra que falta)",
+      "Estudar as palavras de reserva (这个, 那个, 东西 e 事儿)",
+      "Estudar como pedir a palavra ao interlocutor (这个用中文怎么说)",
+      "Treinar a descrição de 30 objetos sem dizer o nome",
+      "Treinar a explicação de 10 conceitos de forma simples",
+      "Evitar trocar para o português",
+      "Praticar com um tutor",
+      "Criar 60 cartões",
+      "Fazer um jogo de adivinhação",
+      "Registrar as estratégias",
+      "Avaliar a evolução"
+     ]
+    },
+    {
+     "name": "Fala Solo: Diário em Áudio e Monólogo",
+     "items": [
+      "Gravar 3 minutos por dia falando do seu dia",
+      "Descrever o que vê pela janela ou na rua",
+      "Narrar uma rotina em voz alta",
+      "Falar sobre um tema aleatório por 2 minutos",
+      "Falar sozinho enquanto cozinha ou caminha",
+      "Ouvir as gravações e anotar os erros",
+      "Regravar com as correções",
+      "Aumentar a duração gradualmente",
+      "Registrar o progresso",
+      "Criar 40 cartões com as frases",
+      "Manter a prática por 8 semanas"
+     ]
+    },
+    {
+     "name": "Conversação com Tutor: Estrutura da Aula",
+     "items": [
+      "Escolher um tutor com foco em conversação",
+      "Definir os objetivos da aula",
+      "Combinar o formato (conversa livre e temática)",
+      "Pedir que o tutor anote os erros e as palavras novas",
+      "Revisar as anotações após a aula",
+      "Criar cartões com as correções",
+      "Preparar 3 temas por aula",
+      "Fazer 2 aulas por semana",
+      "Avaliar o tutor a cada 4 aulas",
+      "Registrar o progresso",
+      "Ajustar o plano"
+     ]
+    },
+    {
+     "name": "Parceiros de Intercâmbio e Comunidades de Fala",
+     "items": [
+      "Escolher 2 plataformas (Tandem, HelloTalk ou Meetup)",
+      "Montar um perfil e encontrar 3 parceiros",
+      "Definir o formato (50% mandarim e 50% português)",
+      "Preparar perguntas e temas",
+      "Fazer 2 sessões por semana",
+      "Pedir correção gentil dos tons e das palavras",
+      "Participar de 1 grupo de conversação",
+      "Registrar as palavras novas",
+      "Criar cartões",
+      "Avaliar os parceiros a cada mês",
+      "Manter a constância"
+     ]
+    },
+    {
+     "name": "Apresentações Pessoais e Conversa Social",
+     "items": [
+      "Preparar uma apresentação de 1 minuto",
+      "Preparar uma apresentação de 3 minutos",
+      "Preparar respostas para 30 perguntas pessoais (你做什么工作 e 你是哪国人)",
+      "Aprender a puxar assunto e a manter a conversa",
+      "Aprender a falar de família, de trabalho e de hobbies",
+      "Aprender a elogiar, a agradecer e a se desculpar",
+      "Aprender a encerrar a conversa com educação",
+      "Fazer 5 role-plays",
+      "Criar 60 cartões",
+      "Gravar e analisar",
+      "Praticar com um nativo"
+     ]
+    },
+    {
+     "name": "Role-plays: Restaurante, Compras, Transporte e Serviços",
+     "items": [
+      "Fazer um role-play de restaurante e de pedido de comida",
+      "Fazer um role-play de compras e de pechincha (讨价还价)",
+      "Fazer um role-play de transporte e de direções",
+      "Fazer um role-play de hotel e de check-in",
+      "Fazer um role-play de banco, correio e serviços",
+      "Fazer um role-play de saúde e farmácia",
+      "Fazer um role-play de imprevistos e reclamações",
+      "Gravar e analisar",
+      "Criar 80 cartões",
+      "Avaliar o desempenho",
+      "Repetir os mais difíceis"
+     ]
+    },
+    {
+     "name": "Contar Histórias e Experiências",
+     "items": [
+      "Estruturar uma história (cenário, evento e conclusão)",
+      "Praticar 了 e 过 e os marcadores de tempo",
+      "Praticar os marcadores de narração (然后, 后来, 结果 e 突然)",
+      "Contar 10 histórias pessoais de 2 minutos",
+      "Contar 5 histórias engraçadas",
+      "Reformular histórias de filmes e de livros",
+      "Gravar e analisar",
+      "Criar 60 cartões",
+      "Pedir feedback",
+      "Registrar os erros",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Opinião, Argumentação e Debate",
+     "items": [
+      "Aprender as fórmulas para opinar e argumentar (我认为… e 在我看来…)",
+      "Estruturar uma opinião (posição, razão e exemplo)",
+      "Praticar a concessão e o contra-argumento (虽然…但是… e 不过)",
+      "Escolher 10 temas de debate",
+      "Fazer 5 debates com um tutor",
+      "Treinar o uso de conectivos na fala",
+      "Gravar e analisar",
+      "Criar 60 cartões",
+      "Pedir feedback",
+      "Registrar os erros",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Registro Formal e Informal e Cortesia",
+     "items": [
+      "Estudar o uso de 你 e 您 e as formas de tratamento",
+      "Estudar as fórmulas de cortesia (请, 麻烦你 e 不好意思)",
+      "Estudar a polidez indireta e a atenuação",
+      "Estudar a fala em ambientes de trabalho",
+      "Estudar a fala entre amigos e a gíria",
+      "Fazer role-plays formais e informais",
+      "Gravar e analisar",
+      "Criar 60 cartões",
+      "Pedir feedback",
+      "Registrar as diferenças",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Fala Profissional: Reuniões, Entrevistas e Apresentações",
+     "items": [
+      "Aprender o vocabulário de reunião e de projeto",
+      "Preparar uma apresentação de 5 minutos",
+      "Preparar respostas para 20 perguntas de entrevista",
+      "Treinar a fala sobre a sua experiência e as suas conquistas",
+      "Treinar a gestão de perguntas após a apresentação",
+      "Fazer 3 simulações de entrevista",
+      "Fazer 3 simulações de reunião",
+      "Gravar e analisar",
+      "Criar 80 cartões",
+      "Pedir feedback",
+      "Registrar os modelos"
+     ]
+    },
+    {
+     "name": "Fluência: Ritmo, Pausas e Marcadores do Discurso",
+     "items": [
+      "Estudar os marcadores do discurso (就是, 那个, 然后 e 其实)",
+      "Estudar as pausas naturais e o ritmo",
+      "Treinar a fala sem travar por 3 e depois por 5 minutos",
+      "Treinar a respiração e a projeção da voz",
+      "Treinar a velocidade e a clareza",
+      "Eliminar os 'ehm' em excesso",
+      "Praticar com temporizador",
+      "Gravar e analisar",
+      "Criar 40 cartões",
+      "Registrar a evolução",
+      "Avaliar a fluência"
+     ]
+    },
+    {
+     "name": "Pronúncia Aplicada à Fala: Iniciais, Finais e Tons",
+     "items": [
+      "Revisar os 5 sons que mais precisam de ajuste (zh/ch/sh, j/q/x, ü e finais nasais)",
+      "Revisar as consoantes aspiradas na fala espontânea",
+      "Revisar os tons em palavras novas",
+      "Revisar a entonação em frases longas",
+      "Fazer shadowing de 10 minutos por dia",
+      "Gravar e comparar com nativos",
+      "Pedir feedback de pronúncia",
+      "Corrigir as palavras mais erradas",
+      "Criar 60 cartões",
+      "Registrar a evolução",
+      "Avaliar a clareza"
+     ]
+    },
+    {
+     "name": "Gramática na Fala: Ordem, Partículas e Complementos",
+     "items": [
+      "Listar os 15 erros gramaticais mais frequentes na sua fala",
+      "Treinar a ordem das palavras (tempo e lugar antes do verbo)",
+      "Treinar 了, 过, 在 e 着 na fala",
+      "Treinar os classificadores na fala",
+      "Treinar os complementos (得, 完 e 到)",
+      "Treinar 把 e 被 na fala",
+      "Fazer 60 exercícios orais de substituição",
+      "Gravar e analisar",
+      "Criar 80 cartões",
+      "Pedir correção",
+      "Registrar a evolução"
+     ]
+    },
+    {
+     "name": "Interferência do Português: Erros Comuns de Brasileiros na Fala",
+     "items": [
+      "Listar os erros típicos (tons planos, aspiração e 'r' brasileiro)",
+      "Listar as vogais nasalizadas indevidas",
+      "Listar a troca de s/sh e de z/zh",
+      "Estudar a falta de classificadores e de partículas",
+      "Estudar a influência da ordem das palavras do português",
+      "Criar 80 cartões de pares de erro e de correção",
+      "Pedir a um nativo que aponte os erros",
+      "Gravar e analisar",
+      "Registrar os 10 erros mais frequentes",
+      "Reavaliar a cada 4 semanas",
+      "Praticar 10 minutos por dia"
+     ]
+    },
+    {
+     "name": "Fala no HSKK: Iniciante, Intermediário e Avançado",
+     "items": [
+      "Estudar o formato do HSKK no site oficial (repetição, descrição de imagem e resposta a perguntas)",
+      "Estudar os critérios de avaliação (pronúncia, fluência, vocabulário e gramática)",
+      "Treinar as tarefas típicas de cada nível",
+      "Fazer 5 simulações com um tutor",
+      "Treinar a gestão do tempo de fala",
+      "Gravar e analisar as simulações",
+      "Treinar as fórmulas de abertura e de fechamento",
+      "Criar 60 cartões de fórmulas",
+      "Registrar o desempenho",
+      "Fazer um simulado final",
+      "Ajustar o plano"
+     ]
+    },
+    {
+     "name": "Fala Criativa: Humor, Ironia e Linguagem Natural",
+     "items": [
+      "Aprender 50 expressões coloquiais de uso comum",
+      "Aprender 30 gírias e interjeições (哇, 哎呀 e 真的假的)",
+      "Treinar o uso natural de marcadores informais",
+      "Treinar a ironia e o humor leve",
+      "Contar 5 piadas curtas",
+      "Imitar o estilo de falantes nativos",
+      "Gravar e analisar",
+      "Criar 60 cartões",
+      "Pedir feedback de um nativo",
+      "Registrar as expressões novas",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Checkpoint de Fala e Plano de Manutenção",
+     "items": [
+      "Regravar os 2 minutos da linha de base",
+      "Fazer uma nova conversa de 10 minutos com o tutor",
+      "Comparar a fluência, a correção e o alcance",
+      "Revisar os cartões do Anki",
+      "Listar o que melhorou e o que falta",
+      "Definir os 3 pontos prioritários",
+      "Definir a rotina de manutenção (2 sessões por semana)",
+      "Planejar uma reavaliação a cada 3 meses",
+      "Registrar as conquistas",
+      "Compartilhar o progresso com o tutor",
+      "Comemorar a conclusão"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "MANDARIM | CHINESE",
+   "name": "ZH 12 · Módulo: Reading",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de leitura (reading) do mandarim para brasileiros. Cobre a leitura de caracteres simplificados (e noções de tradicionais), a leitura intensiva e extensiva, as estratégias (skimming, scanning, inferência pelos componentes e pelo contexto), a leitura por nível (HSK 1 a 9) e por gênero (mensagens, placas, cardápios, notícias, redes sociais, histórias, ensaios, literatura, textos acadêmicos, jurídicos e administrativos e chinês clássico em citações), o vocabulário em contexto, o uso do dicionário (Pleco e leitor de câmera), a leitura sem pinyin, a velocidade, a leitura para o HSK e a manutenção do hábito.",
+    "",
+    "**Nível:** Transversal (HSK 1 a HSK 9) · **Carga estimada:** 3 a 5 horas semanais de leitura ativa e extensiva · **Pré-requisitos:** recomendado: noções de pinyin e de caracteres (ZH 01 e ZH 02)",
+    "",
+    "## 🎯 Por que estudar",
+    "- A leitura em chinês é a maior barreira para o estrangeiro e também a maior fonte de vocabulário.",
+    "- Ler muito é o que consolida os caracteres, mais do que decorar listas.",
+    "- É a base para a escrita e para a compreensão de documentos reais.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Compreensão oral, fala e leitura em mandarim pesam em negócios com a China, em tecnologia, em turismo, em ensino, em tradução e em relações Brasil–China. Confirme dados atuais em fontes oficiais.",
+    "- O HSK avalia escuta e leitura em todos os níveis, e o HSKK avalia a fala. Confirme formatos e critérios atuais no site oficial (chinesetest.cn).",
+    "- Horas e prazos são estimativas. Os formatos do HSK variam por versão (2.0 ou 3.0) e por região.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Ler textos de diferentes gêneros e níveis em caracteres com compreensão.",
+    "- Usar estratégias de leitura (skimming, scanning e inferência).",
+    "- Ler textos longos com constância e prazer.",
+    "- Usar dicionários e leitores de câmera de forma eficiente.",
+    "- Ler documentos administrativos e profissionais.",
+    "- Fazer provas de leitura do HSK com segurança.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Material graduado**",
+    "- Leitores graduados (Mandarin Companion, Chinese Breeze, Sinolingua e Peking University Press; consulte as edições atuais).",
+    "- Du Chinese, The Chairman's Bao e Hello Chinese (textos graduados).",
+    "",
+    "**Material autêntico**",
+    "- 人民日报, 新华社, 澎湃新闻, 知乎, 微博, 豆瓣 e Wikipedia chinesa.",
+    "- Literatura (鲁迅, 老舍, 余华, 莫言 e 刘慈欣) e textos clássicos com notas.",
+    "",
+    "**Ferramentas**",
+    "- Pleco (leitor de câmera e de tela), Zhongwen (extensão), Language Reactor, Anki e Zdic.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Não pare em cada caractere desconhecido: infira pelo contexto e pelo componente fonético primeiro.",
+    "- Use o pinyin como apoio no início e retire-o aos poucos.",
+    "- Leia muito de textos de nível 'i+1' e alguns textos curtos e difíceis com intensidade.",
+    "- Anote o vocabulário em contexto, não caracteres isolados.",
+    "- Use o leitor de câmera do Pleco para sinais, embalagens e cardápios reais.",
+    "- Registre as horas e as páginas lidas para manter a constância."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Plano de Leitura",
+     "items": [
+      "Fazer um teste de leitura de nível (HSK 1 a 6)",
+      "Ler 3 textos de níveis diferentes e medir a compreensão",
+      "Listar o que mais gostaria de ler (notícias, ficção e trabalho)",
+      "Definir as metas de 3 e de 6 meses (textos, caracteres e horas)",
+      "Escolher 5 fontes de leitura principais",
+      "Criar a planilha de leitura (data, texto, nível e palavras novas)",
+      "Criar o baralho 'ZH Reading' no Anki",
+      "Definir a rotina diária de 20 a 30 minutos",
+      "Marcar a reavaliação a cada 4 semanas",
+      "Definir o ritmo (1 livro graduado por mês)",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Como Funciona a Leitura em Chinês",
+     "items": [
+      "Entender o papel dos caracteres, dos componentes e das palavras",
+      "Entender como se segmentam as palavras (não há espaços)",
+      "Entender o papel do vocabulário e da cobertura (95 a 98%)",
+      "Entender a diferença entre leitura intensiva e extensiva",
+      "Entender o papel do contexto e do conhecimento de mundo",
+      "Entender a relação entre leitura e vocabulário falado",
+      "Identificar o seu ponto de falha principal",
+      "Escolher estratégias para cada falha",
+      "Criar 30 cartões",
+      "Registrar as lições",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Reconhecimento de Caracteres: Componentes, Radicais e Padrões",
+     "items": [
+      "Revisar os 40 radicais mais frequentes",
+      "Treinar a identificação do componente semântico e do fonético",
+      "Treinar a inferência do significado pelo radical",
+      "Treinar a inferência da pronúncia pelo componente fonético (com cautela)",
+      "Treinar a distinção de caracteres parecidos",
+      "Praticar a leitura de 100 caracteres por semana em contexto",
+      "Criar 100 cartões",
+      "Fazer um quiz",
+      "Registrar os caracteres difíceis",
+      "Revisar a cada 2 semanas",
+      "Corrigir com um tutor"
+     ]
+    },
+    {
+     "name": "Segmentação de Palavras e Estrutura da Frase",
+     "items": [
+      "Treinar a identificação de palavras em frases sem espaços",
+      "Treinar a identificação do sujeito, do verbo e do objeto",
+      "Treinar a identificação de 的 e das orações relativas",
+      "Treinar a identificação de classificadores e de partículas",
+      "Treinar a identificação de conjunções em pares",
+      "Analisar 30 frases longas",
+      "Reescrever 10 frases em frases mais curtas",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar as estruturas difíceis",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Leitura Intensiva: Ler, Anotar e Analisar",
+     "items": [
+      "Escolher 5 textos curtos de nível adequado",
+      "Ler uma primeira vez para a ideia geral",
+      "Ler uma segunda vez marcando os caracteres e as palavras novas",
+      "Analisar as estruturas gramaticais difíceis",
+      "Resumir o texto em 50 caracteres",
+      "Traduzir (mentalmente ou por escrito) as frases difíceis",
+      "Criar cartões com as frases",
+      "Reler após 1 semana",
+      "Registrar o progresso",
+      "Fazer 3 textos por semana",
+      "Avaliar a evolução"
+     ]
+    },
+    {
+     "name": "Leitura Extensiva: Volume, Prazer e Constância",
+     "items": [
+      "Definir 30 a 60 minutos por dia",
+      "Escolher textos que interessam e de nível 'i+1'",
+      "Ler sem parar para consultar o dicionário o tempo todo",
+      "Anotar só os caracteres e as palavras que se repetem",
+      "Variar os gêneros e os autores",
+      "Ler em dispositivos com dicionário integrado",
+      "Registrar as páginas e as horas",
+      "Avaliar a compreensão a cada semana",
+      "Aumentar a dificuldade a cada mês",
+      "Manter a constância por 90 dias",
+      "Comemorar cada livro concluído"
+     ]
+    },
+    {
+     "name": "Dicionários, Pleco e Leitor de Câmera",
+     "items": [
+      "Configurar o Pleco (dicionários, leitor de tela e de câmera)",
+      "Aprender a buscar por pinyin, por radical e por desenho",
+      "Aprender a usar o leitor de câmera para sinais e cardápios",
+      "Aprender a ler as entradas (classificadores e exemplos)",
+      "Aprender a usar Zdic e Baidu Hanyu",
+      "Aprender a usar extensões de leitura (Zhongwen)",
+      "Limitar as consultas durante a leitura extensiva",
+      "Criar cartões a partir do Pleco",
+      "Registrar as ferramentas úteis",
+      "Revisar o método a cada mês",
+      "Praticar por 2 semanas"
+     ]
+    },
+    {
+     "name": "Estratégias: Skimming, Scanning e Inferência",
+     "items": [
+      "Treinar o skimming (ideia geral em 1 minuto)",
+      "Treinar o scanning (buscar informações específicas)",
+      "Treinar a leitura de títulos, de legendas e de parágrafos iniciais",
+      "Treinar a inferência de palavras pelo contexto e pelos caracteres",
+      "Treinar a identificação de palavras-chave",
+      "Treinar a identificação da estrutura do texto",
+      "Fazer 20 exercícios com tempo",
+      "Criar 40 cartões",
+      "Registrar a velocidade e a compreensão",
+      "Fazer um simulado",
+      "Revisar as estratégias"
+     ]
+    },
+    {
+     "name": "Leitura por Nível: HSK 1 e 2",
+     "items": [
+      "Ler 30 textos de nível HSK 1 (mensagens, cartazes e diálogos)",
+      "Ler 30 textos de nível HSK 2 (e-mails, anúncios e notícias simples)",
+      "Ler 3 leitores graduados de nível 1 e 2",
+      "Praticar a leitura de cardápios, de placas e de horários",
+      "Anotar as palavras novas",
+      "Usar o contexto e as imagens",
+      "Fazer 3 simulados de leitura",
+      "Criar 80 cartões",
+      "Registrar o desempenho",
+      "Subir de nível quando a compreensão passar de 90%",
+      "Ler em voz alta 5 textos"
+     ]
+    },
+    {
+     "name": "Leitura por Nível: HSK 3 e 4",
+     "items": [
+      "Ler 30 textos de nível HSK 3 (artigos e narrativas)",
+      "Ler 30 textos de nível HSK 4 (reportagens e textos de opinião)",
+      "Ler 3 leitores graduados de nível 3 e 4",
+      "Praticar a leitura de textos de opinião",
+      "Treinar a inferência de vocabulário",
+      "Identificar a tese e os argumentos",
+      "Fazer 3 simulados de leitura",
+      "Criar 80 cartões",
+      "Registrar o desempenho",
+      "Subir de nível quando a compreensão passar de 90%",
+      "Resumir 5 textos em 100 caracteres"
+     ]
+    },
+    {
+     "name": "Leitura por Nível: HSK 5 e 6",
+     "items": [
+      "Ler 30 textos de nível HSK 5 (ensaios e artigos)",
+      "Ler 30 textos de nível HSK 6 (textos longos e densos)",
+      "Ler 3 livros graduados ou adaptados",
+      "Praticar a leitura de textos com ironia e implícitos",
+      "Praticar a leitura de textos densos e longos",
+      "Identificar o estilo e o tom",
+      "Fazer 3 simulados de leitura",
+      "Criar 100 cartões",
+      "Registrar o desempenho",
+      "Manter a leitura diária",
+      "Resumir 5 textos em 200 caracteres"
+     ]
+    },
+    {
+     "name": "Leitura Avançada: Nível HSK 7–9",
+     "items": [
+      "Ler 20 textos densos (ensaios, crítica e literatura)",
+      "Ler 3 obras de ficção na íntegra",
+      "Ler textos acadêmicos de uma área",
+      "Ler textos com chinês clássico e citações (com notas)",
+      "Praticar a leitura crítica",
+      "Anotar o vocabulário e as alusões",
+      "Resumir 10 textos em 300 caracteres",
+      "Criar 120 cartões",
+      "Registrar o desempenho",
+      "Discutir os textos com um tutor",
+      "Manter a leitura diária"
+     ]
+    },
+    {
+     "name": "Notícias, Mídia e Redes Sociais",
+     "items": [
+      "Escolher 3 fontes (人民日报, 澎湃新闻 e 新华社)",
+      "Ler 1 notícia por dia",
+      "Aprender o vocabulário de notícias",
+      "Estudar o estilo dos títulos jornalísticos",
+      "Ler publicações de redes (微博, 知乎 e 豆瓣)",
+      "Estudar a gíria da internet (网络用语)",
+      "Resumir 10 notícias em 60 caracteres",
+      "Comparar a mesma notícia em duas fontes",
+      "Criar 60 cartões",
+      "Discutir uma notícia com um tutor",
+      "Manter a rotina por 8 semanas"
+     ]
+    },
+    {
+     "name": "Textos do Cotidiano: Mensagens, Anúncios, Placas e Aplicativos",
+     "items": [
+      "Ler 20 mensagens de WeChat",
+      "Ler 20 anúncios de aluguel, de emprego e de venda",
+      "Ler 20 avisos e placas (estações, aeroportos e shoppings)",
+      "Ler 20 cardápios e embalagens",
+      "Aprender as abreviações e os termos comuns (微信, 支付宝 e 外卖)",
+      "Aprender o vocabulário de formulários",
+      "Praticar a leitura de contratos simples e de contas",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Registrar as expressões",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Literatura: Contos, Romances e Poesia",
+     "items": [
+      "Escolher 5 contos de autores chineses",
+      "Escolher 1 romance graduado ou curto",
+      "Ler 10 páginas por dia",
+      "Anotar as palavras e as frases favoritas",
+      "Ler 20 poemas (唐诗, 宋词 e poesia moderna) com notas",
+      "Escrever uma resenha de 150 caracteres",
+      "Discutir a obra com um tutor ou um clube",
+      "Criar 100 cartões",
+      "Registrar as impressões",
+      "Montar uma lista de 12 livros",
+      "Comemorar cada livro concluído"
+     ]
+    },
+    {
+     "name": "Textos Acadêmicos, Jurídicos e Administrativos",
+     "items": [
+      "Ler 10 artigos acadêmicos de nível avançado",
+      "Ler 5 textos jurídicos ou normativos (consulte fontes oficiais)",
+      "Ler 5 comunicados e documentos administrativos",
+      "Estudar a estrutura e o vocabulário de cada gênero",
+      "Resumir 10 textos em 200 caracteres",
+      "Anotar as colocações e o jargão",
+      "Criar 120 cartões",
+      "Discutir um texto com um especialista",
+      "Montar um glossário",
+      "Registrar o desempenho",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Chinês Clássico em Citações e Chengyu em Contexto",
+     "items": [
+      "Aprender a reconhecer citações clássicas em textos modernos",
+      "Estudar 100 chengyu em textos reais",
+      "Estudar as partículas clássicas mais comuns (之, 其, 者, 也 e 以)",
+      "Ler 20 trechos de clássicos com notas",
+      "Usar dicionários de chinês clássico (Zdic)",
+      "Criar 100 cartões",
+      "Fazer um quiz",
+      "Discutir com um tutor",
+      "Registrar as estruturas",
+      "Revisar a cada mês",
+      "Ler 5 textos que usem citações"
+     ]
+    },
+    {
+     "name": "Vocabulário Aprendido pela Leitura e Revisão Espaçada",
+     "items": [
+      "Definir o critério para transformar uma palavra lida em cartão (repetição em 2 textos)",
+      "Criar cartões de cloze a partir de frases dos textos",
+      "Incluir a fonte do texto no cartão",
+      "Limitar a 10 a 15 cartões novos por semana",
+      "Revisar diariamente no Anki (FSRS)",
+      "Reler os textos antigos após 1 mês e medir a compreensão",
+      "Marcar as palavras que reaparecem e as que não reaparecem",
+      "Eliminar os cartões de palavras raras demais",
+      "Registrar o vocabulário novo por semana",
+      "Medir a cobertura de vocabulário em textos novos",
+      "Ajustar o método a cada mês"
+     ]
+    },
+    {
+     "name": "Leitura para o HSK",
+     "items": [
+      "Estudar o formato da prova de leitura do HSK no site oficial",
+      "Treinar a leitura das perguntas antes do texto",
+      "Treinar a marcação de palavras-chave",
+      "Treinar a gestão do tempo",
+      "Fazer 5 provas de anos anteriores",
+      "Corrigir e classificar os erros",
+      "Treinar a identificação de distratores",
+      "Fazer um simulado completo",
+      "Criar 60 cartões",
+      "Registrar o desempenho",
+      "Ajustar o plano"
+     ]
+    },
+    {
+     "name": "Checkpoint de Leitura e Plano de Manutenção",
+     "items": [
+      "Refazer o teste de leitura da linha de base",
+      "Comparar a compreensão e a velocidade",
+      "Revisar os cartões do Anki",
+      "Listar o que melhorou e o que falta",
+      "Definir os gêneros prioritários",
+      "Definir a rotina de manutenção",
+      "Planejar uma reavaliação a cada 3 meses",
+      "Atualizar a lista de leitura",
+      "Registrar as conquistas",
+      "Compartilhar o progresso com um tutor",
+      "Comemorar a conclusão"
+     ]
+    }
+   ]
+  }
+ ]
+}

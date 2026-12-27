@@ -1,0 +1,1173 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "SPANISH",
+   "name": "ES 07 · Módulo: Pronúncia e Fonética",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo transversal de pronúncia e fonética do espanhol para falantes de português brasileiro. Cobre o sistema vocálico (cinco vogais puras), os consoantes e suas variantes (j, g, ll, y, ñ, r, rr, z, c, s, d, b/v, h), ditongos, tritongos e hiatos, sílaba e acento, sinalefa, entonação, ritmo silábico, variação regional (seseo, distinción, yeísmo, aspiração do s, voseo rioplatense) e a correção dos erros típicos do 'portuñol'. Trabalha percepção (ouvir a diferença), produção (gravar e comparar), ferramentas (IPA, Forvo, shadowing, gravações) e um plano de manutenção. Pode ser feito em paralelo aos cartões de nível, de preferência já no A1.",
+    "",
+    "**Nível:** transversal (A1 a C2) · **Carga estimada:** 10 a 15 minutos por dia em paralelo aos níveis, ao longo de 3 a 6 meses · **Pré-requisitos:** nenhum.",
+    "",
+    "## 🎯 Por que estudar",
+    "- A proximidade com o português engana: o ouvido aceita sons 'quase iguais', e o brasileiro fala espanhol com a fonologia do português sem perceber.",
+    "- Pronúncia ruim fossiliza cedo. Corrigir no A1 custa muito menos do que no B2.",
+    "- Boa pronúncia melhora a compreensão auditiva e a confiança para falar.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Em atendimento, vendas, ensino e reuniões, a clareza de pronúncia pesa tanto quanto a gramática.",
+    "- Provas orais como o DELE e o SIELE avaliam pronúncia e entonação dentro da fluência. Confirme os critérios nos sites oficiais.",
+    "- Quem fala com sotaque brasileiro intenso e 'portuñol' tende a ser percebido como de nível inferior ao real.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Produzir as 5 vogais puras, sem ditongar nem reduzir as átonas.",
+    "- Dominar j, ll/y, ñ, r/rr, z/c, d e s sem interferência do português.",
+    "- Acentuar corretamente e ler em voz alta com ritmo silábico.",
+    "- Usar entonação adequada em perguntas, ênfase e listas.",
+    "- Reconhecer e produzir ao menos uma variedade de referência, e entender as outras.",
+    "- Autocorrigir-se com gravações e ferramentas.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências oficiais**",
+    "- RAE e ASALE: *Nueva gramática de la lengua española: Fonética y fonología* e *Ortografía de la lengua española*.",
+    "- Instituto Cervantes: *Plan Curricular* (componente de pronúncia e prosódia).",
+    "",
+    "**Livros e cursos**",
+    "- *Pronunciación del español* e *Fonética* da série Difusión (por exemplo, *Dame Fonética*, consulte a edição atual).",
+    "- *Introducción a la fonética del español* (consulte manuais universitários de fonética).",
+    "- *Pronúncia do Espanhol para Brasileiros* (livros e materiais didáticos brasileiros de fonética contrastiva, consulte a edição atual).",
+    "",
+    "**Ferramentas gratuitas**",
+    "- Forvo (áudios nativos por região), WordReference (áudio) e SpanishDict.",
+    "- Tabela do IPA e simuladores (por exemplo, sites de fonética do espanhol de universidades).",
+    "- Easy Spanish, Español con Juan, Dreaming Spanish e Notes in Spanish para ouvir variedades.",
+    "- Praat ou Audacity (gravação e comparação de ondas e entonação).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Grave-se sempre. Você não ouve o seu sotaque enquanto fala.",
+    "- No espanhol as vogais não ditongam: 'casa' não vira 'cásʌ'.",
+    "- O 'd' entre vogais é suave, e o 'd' final não é /dʒ/ como em 'cidade'.",
+    "- O 'r' simples não é o 'r' do carioca, e o 'j' não é o 'j' do português.",
+    "- Escolha uma variedade-alvo e mantenha a consistência, sem 'misturar' sem critério."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Gravação de Linha de Base",
+     "items": [
+      "Gravar 1 minuto lendo um texto simples em espanhol e guardar como linha de base",
+      "Gravar 1 minuto de fala livre sobre você e guardar",
+      "Gravar a leitura de 30 palavras difíceis (jamón, carro, perro, trabajo, llave)",
+      "Pedir a um tutor ou nativo que aponte os 5 maiores desvios",
+      "Escolher a variedade-alvo (peninsular, mexicana, rioplatense ou neutra) e justificar",
+      "Listar os 10 sons que mais te desafiam",
+      "Criar a pasta 'Pronúncia' com gravações por data",
+      "Definir a meta (10 minutos por dia durante 12 semanas)",
+      "Criar a planilha de acompanhamento (som, data, nota de 1 a 5)",
+      "Instalar o Audacity ou outro gravador e testar o microfone",
+      "Combinar sessões quinzenais de feedback com um tutor nativo"
+     ]
+    },
+    {
+     "name": "Alfabeto, Nomes das Letras e Soletração",
+     "items": [
+      "Aprender o alfabeto e o nome de cada letra em espanhol",
+      "Distinguir os nomes: be/uve, ge/jota, i/i griega, ve doble, equis",
+      "Soletrar o seu nome e o sobrenome sem hesitar",
+      "Soletrar um e-mail com arroba, punto e guion bajo",
+      "Soletrar 20 nomes próprios ouvidos em áudio",
+      "Aprender os dígrafos ch, ll e rr e a letra ñ",
+      "Treinar o ditado de letras com um colega",
+      "Soletrar siglas (ONU, UE, DNI, CPF)",
+      "Gravar o alfabeto completo e comparar com o modelo",
+      "Criar 30 cartões de soletração",
+      "Fazer um quiz de letras e sons"
+     ]
+    },
+    {
+     "name": "Vogais Puras: a, e, i, o, u",
+     "items": [
+      "Aprender que o espanhol tem 5 vogais, cada uma com um só som",
+      "Treinar a vogal /a/ aberta e estável em 20 palavras",
+      "Treinar /e/ e /o/ sem ditongar para /ej/ e /ow/ em 30 palavras",
+      "Treinar /i/ e /u/ curtas e nítidas em 20 palavras",
+      "Treinar a não-redução das vogais átonas (final de 'casa', 'leche', 'tiempo')",
+      "Treinar a pronúncia do 'e' e do 'o' finais sem soar /i/ e /u/",
+      "Evitar a nasalização das vogais antes de m e n",
+      "Praticar pares mínimos (peso/piso, poso/puso, solo/sulo)",
+      "Gravar 30 palavras e comparar com o Forvo",
+      "Fazer shadowing de 10 frases curtas com vogais",
+      "Fazer um quiz auditivo de vogais"
+     ]
+    },
+    {
+     "name": "Ditongos, Tritongos e Hiatos",
+     "items": [
+      "Aprender os ditongos crescentes (ia, ie, io, ua, ue, uo)",
+      "Aprender os ditongos decrescentes (ai, ei, oi, au, eu)",
+      "Aprender os tritongos (estudiáis, Uruguay, buey)",
+      "Aprender o hiato (país, día, maíz, reír) e o acento que o marca",
+      "Diferenciar ditongo e hiato em 30 palavras",
+      "Treinar a pronúncia em 30 palavras (aire, causa, pueblo, vacío)",
+      "Treinar a pronúncia dos ditongos sem 'abrir' como no português",
+      "Gravar 20 palavras e comparar",
+      "Fazer um ditado de 15 palavras com ditongos",
+      "Criar 30 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Consoantes Oclusivas e Fricativas: p, t, k, b, d, g",
+     "items": [
+      "Aprender as oclusivas /p t k/ sem aspiração e sem vogal de apoio",
+      "Treinar /p t k/ em 30 palavras (pan, tarde, casa, queso)",
+      "Aprender /b d g/ iniciais (oclusivas) e intervocálicas (aproximantes)",
+      "Treinar o 'b' e o 'v' como o mesmo som em 20 palavras (vaca, beber)",
+      "Treinar o 'd' suave entre vogais (nada, cada, todo)",
+      "Treinar o 'd' final fraco ou ausente (verdad, Madrid)",
+      "Treinar o 'g' suave entre vogais (lago, amigo)",
+      "Evitar a africação do 't' e do 'd' antes de /i/ (como em 'tia' e 'dia' no português)",
+      "Gravar 30 palavras e comparar com nativos",
+      "Fazer um quiz auditivo",
+      "Criar 30 cartões"
+     ]
+    },
+    {
+     "name": "O 'J', o 'G' e o 'X'",
+     "items": [
+      "Aprender o som /x/ de 'j' e de 'g' antes de e/i",
+      "Treinar 'j' em 30 palavras (jamón, trabajo, ojo, caja)",
+      "Treinar 'ge' e 'gi' (gente, gigante, general)",
+      "Diferenciar 'ga, go, gu' (/g/) de 'ge, gi' (/x/)",
+      "Aprender 'gue', 'gui' e 'güe', 'güi' (guerra, guitarra, pingüino, vergüenza)",
+      "Aprender 'x' (México, texto, examen) e as variantes regionais",
+      "Evitar o 'j' do português /ʒ/ e a pronúncia do 'g' como /ʒ/",
+      "Gravar 30 palavras e comparar",
+      "Fazer um quiz",
+      "Criar 30 cartões",
+      "Fazer um ditado de 15 palavras"
+     ]
+    },
+    {
+     "name": "LL, Y e o Yeísmo",
+     "items": [
+      "Aprender os usos de 'll' e 'y' e a conjunção 'y'",
+      "Aprender o yeísmo (ll = y) como norma na maior parte do mundo hispânico",
+      "Aprender o 'ʃ' rioplatense (calle, yo, lluvia) como variante",
+      "Treinar 'll' e 'y' em 30 palavras (calle, llave, yo, playa)",
+      "Evitar o 'lh' do português para 'll'",
+      "Diferenciar 'y' semivocal (hay, muy, rey) de 'y' consonantal",
+      "Treinar a conjunção 'y' (e) entre palavras",
+      "Gravar 30 palavras e comparar",
+      "Fazer um quiz",
+      "Criar 30 cartões",
+      "Ouvir 5 áudios de variedades diferentes e identificar o yeísmo"
+     ]
+    },
+    {
+     "name": "Ñ, CH e Nasais",
+     "items": [
+      "Aprender o som /ɲ/ de 'ñ' (año, niño, español)",
+      "Treinar 'ñ' em 30 palavras",
+      "Evitar trocar 'ñ' por 'nh' ou por 'n + i'",
+      "Aprender o som /tʃ/ de 'ch' (mucho, noche, chico)",
+      "Treinar 'ch' em 20 palavras",
+      "Aprender a assimilação das nasais (n antes de b/p vira m, n antes de k vira ŋ)",
+      "Treinar 'en bici', 'un pan', 'banco', 'tengo'",
+      "Gravar 30 palavras e comparar",
+      "Fazer um quiz",
+      "Criar 30 cartões",
+      "Fazer um ditado"
+     ]
+    },
+    {
+     "name": "R Simples e RR Múltiplo",
+     "items": [
+      "Aprender a diferença entre 'r' simples /ɾ/ e 'rr' múltiplo /r/",
+      "Treinar o 'r' simples (caro, pero, mira, para)",
+      "Treinar o 'rr' (carro, perro, correr) e o 'r' inicial (rosa, rápido)",
+      "Treinar o 'r' depois de n, l e s (enredo, alrededor, israelí)",
+      "Treinar a vibração com exercícios (tr, dr, 'tdr' rápido) para aprender o múltiplo",
+      "Treinar o 'r' final (hablar, mujer, calor) sem 'rr' do português",
+      "Treinar os trava-línguas (tres tristes tigres, erre con erre cigarro)",
+      "Evitar o 'r' fricativo do português (carioca, paulista caipira)",
+      "Gravar 30 palavras e comparar",
+      "Fazer um quiz de pares mínimos (caro/carro, pero/perro, ahora/ahorra)",
+      "Criar 30 cartões"
+     ]
+    },
+    {
+     "name": "Z, C e S: Seseo e Distinción",
+     "items": [
+      "Aprender a 'distinción' peninsular (z e ce/ci = /θ/, s = /s/)",
+      "Aprender o 'seseo' (z, ce, ci e s = /s/) na América Latina e nas Canárias",
+      "Escolher a norma da sua variedade-alvo",
+      "Treinar /θ/ (zapato, cielo, cena) para entender a variedade peninsular",
+      "Treinar o 's' no início, no meio e no fim das palavras",
+      "Aprender a aspiração e a perda do 's' final (Caribe, Chile, Andaluzia)",
+      "Evitar sonorizar o 's' entre vogais como /z/ (casa, mesa, rosa)",
+      "Evitar o 's' chiado final do português carioca (mas, dos)",
+      "Gravar 30 palavras e comparar",
+      "Fazer um quiz",
+      "Criar 30 cartões"
+     ]
+    },
+    {
+     "name": "F, L, M, N e H Muda",
+     "items": [
+      "Treinar /f/ (fiesta, familia) e evitar confusão com /x/ em palavras de origem árabe",
+      "Aprender o 'l' do espanhol (claro, sem velarizar) e treinar o 'l' final (sal, papel)",
+      "Evitar o 'l' vocalizado do português /w/ (mal, sol)",
+      "Treinar /m/ e /n/ finais sem nasalizar a vogal anterior",
+      "Aprender que a 'h' é muda e treinar 30 palavras (hola, hombre, hacer)",
+      "Aprender as exceções de 'h' aspirada em palavras de origem estrangeira (hámster) e em regiões",
+      "Treinar a 'h' entre 'c' e 'h' (ch) como um som próprio",
+      "Gravar 30 palavras",
+      "Fazer um ditado de 15 palavras",
+      "Criar 30 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Sílabas, Acento Tônico e Acentuação Gráfica",
+     "items": [
+      "Aprender a dividir sílabas em espanhol",
+      "Aprender as palavras agudas, graves e esdrújulas",
+      "Aprender a regra geral de acentuação gráfica",
+      "Aprender os acentos diacríticos (sí/si, tú/tu, qué/que, él/el, más/mas)",
+      "Treinar o acento tônico em 50 palavras",
+      "Aprender os pares com mudança de sentido (término/termino/terminó, papa/papá)",
+      "Aprender a acentuação de interrogativos e exclamativos",
+      "Fazer 5 ditados e corrigir as tildes",
+      "Ouvir 20 palavras e marcar a sílaba tônica",
+      "Criar 40 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Sinalefa, Ligações e Ritmo Silábico",
+     "items": [
+      "Aprender o ritmo silábico do espanhol (diferente do ritmo acentual do português e do inglês)",
+      "Aprender a sinalefa (junção de vogais entre palavras: 'mi amigo' = mia-mi-go)",
+      "Aprender a ligação de consoante final com vogal inicial (los amigos = lo-sa-mi-gos)",
+      "Aprender as fusões comuns (de hecho, para el, a ella)",
+      "Treinar 30 frases com sinalefa em voz alta",
+      "Fazer shadowing de 10 minutos com áudios de ritmo natural",
+      "Comparar o seu ritmo com o do nativo em gravações",
+      "Marcar as sinalefas em 5 textos curtos",
+      "Treinar poemas curtos para sentir o ritmo",
+      "Criar 30 cartões de frases",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Entonação e Prosódia",
+     "items": [
+      "Aprender os padrões de entonação de afirmação, pergunta e exclamação",
+      "Aprender a entonação de perguntas com e sem pronome interrogativo",
+      "Aprender a entonação de listas e de enumerações",
+      "Aprender a entonação de ênfase, ironia, dúvida e cortesia",
+      "Treinar 40 frases com a curva de entonação correta",
+      "Comparar a entonação do espanhol e do português em perguntas",
+      "Fazer shadowing de diálogos curtos com marcação de entonação",
+      "Gravar 20 frases e comparar com o modelo",
+      "Analisar a entonação em 3 áudios de variedades diferentes",
+      "Criar 30 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Pares Mínimos e Treino de Percepção Auditiva",
+     "items": [
+      "Listar 60 pares mínimos úteis (pero/perro, casa/caza, vaca/baca, seso/sexo)",
+      "Treinar a percepção de pares em exercícios de A/B",
+      "Treinar a percepção de pares em exercícios de A/B/X",
+      "Fazer ditados de palavras isoladas e frases com pares",
+      "Gravar os pares e comparar",
+      "Treinar com o Forvo as palavras que mais confunde",
+      "Fazer 3 sessões de percepção com um tutor",
+      "Criar 60 cartões de áudio no Anki",
+      "Fazer um quiz de percepção",
+      "Registrar os pares em que mais erra",
+      "Reforçar os pares difíceis por 2 semanas"
+     ]
+    },
+    {
+     "name": "Shadowing e Treino de Imitação",
+     "items": [
+      "Escolher 5 áudios curtos (1 a 2 minutos) de nativos da variedade-alvo",
+      "Ler a transcrição e marcar pausas, acentos e ligações",
+      "Fazer shadowing em 5 passes (ouvir, ler junto, repetir, repetir sem texto e gravar)",
+      "Comparar a sua gravação com o original",
+      "Registrar os 3 pontos de melhora por áudio",
+      "Fazer shadowing de 10 minutos por dia durante 4 semanas",
+      "Aumentar a velocidade gradualmente",
+      "Trocar de áudio a cada semana para variar o ritmo",
+      "Fazer shadowing de um diálogo de série",
+      "Gravar um áudio final comparando com a linha de base",
+      "Guardar as gravações por data"
+     ]
+    },
+    {
+     "name": "Leitura em Voz Alta, Trava-línguas e Poemas",
+     "items": [
+      "Ler em voz alta 10 minutos por dia durante 4 semanas",
+      "Ler 10 trava-línguas com velocidade crescente",
+      "Ler 5 poemas curtos e analisar o ritmo",
+      "Ler um conto curto em voz alta e gravar",
+      "Ler diálogos com personagens diferentes",
+      "Ler notícias em voz alta com entonação neutra",
+      "Ler um texto formal e um informal e comparar",
+      "Gravar uma leitura expressiva de 2 minutos",
+      "Pedir feedback de um nativo",
+      "Registrar os erros recorrentes",
+      "Reler os textos após 2 semanas"
+     ]
+    },
+    {
+     "name": "Variedades: Peninsular, Mexicana, Rioplatense, Andina, Caribenha e Chilena",
+     "items": [
+      "Ouvir 2 horas de cada variedade principal",
+      "Anotar os traços fonéticos de cada variedade (seseo, yeísmo, aspiração do s, 'll' rioplatense)",
+      "Anotar as diferenças de entonação (rioplatense, mexicana, caribenha)",
+      "Aprender 20 palavras que mudam de pronúncia por região",
+      "Treinar a compreensão de cada variedade com ditados",
+      "Imitar o sotaque de cada variedade por 1 minuto, em modo de treino",
+      "Escolher a variedade de produção e manter a consistência",
+      "Aprender o voseo (vos tenés, vos sos) e a pronúncia rioplatense",
+      "Criar 40 cartões de variantes",
+      "Fazer um quiz de variedades",
+      "Registrar o que mais se aproxima do seu ouvido"
+     ]
+    },
+    {
+     "name": "Erros Típicos do Brasileiro: Portuñol e Correção",
+     "items": [
+      "Listar os 20 erros fonéticos mais comuns de brasileiros em espanhol",
+      "Corrigir a nasalização das vogais e dos ditongos",
+      "Corrigir a africação de t e d antes de i",
+      "Corrigir a vocalização do 'l' final",
+      "Corrigir a redução de vogais átonas finais",
+      "Corrigir o 'r' fricativo e o 'rr' fraco",
+      "Corrigir o 'j' e o 'g' com som de /ʒ/",
+      "Corrigir o 's' sonoro entre vogais e o 's' chiado final",
+      "Fazer uma lista pessoal dos 10 erros que mais comete",
+      "Criar exercícios dirigidos para cada erro",
+      "Revisar as gravações a cada 2 semanas"
+     ]
+    },
+    {
+     "name": "Ferramentas: IPA, Gravação e Análise de Voz",
+     "items": [
+      "Aprender os símbolos do IPA usados no espanhol (θ, x, ɲ, ɾ, r, ʝ)",
+      "Consultar a transcrição fonética no DLE ou em dicionários de pronúncia",
+      "Usar o Forvo para 100 palavras difíceis",
+      "Usar o Audacity ou Praat para ver a forma de onda e o pitch de 5 frases",
+      "Comparar o seu pitch e o do nativo em perguntas",
+      "Usar um app de reconhecimento de voz em espanhol e anotar os erros",
+      "Usar um tutor de IA para feedback, confrontando com nativos",
+      "Montar um kit de ferramentas de pronúncia",
+      "Documentar o passo a passo do seu treino",
+      "Revisar as ferramentas a cada 4 semanas",
+      "Registrar o que realmente funciona para você"
+     ]
+    },
+    {
+     "name": "Revisão, Checkpoint e Plano de Manutenção",
+     "items": [
+      "Gravar de novo o texto e a fala livre da linha de base e comparar",
+      "Pedir um feedback final a um nativo",
+      "Fazer um teste de percepção de pares mínimos com meta de 90%",
+      "Preencher a grade de sons (domina, em progresso e difícil)",
+      "Revisar os 10 sons que mais precisam de reforço",
+      "Montar um plano de manutenção (shadowing 2 vezes por semana)",
+      "Definir uma checagem trimestral com gravação",
+      "Fazer uma leitura expressiva de 3 minutos para o portfólio",
+      "Registrar as conquistas na planilha",
+      "Planejar a integração com os módulos de Listening e Speaking",
+      "Compartilhar o plano com o tutor"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "SPANISH",
+   "name": "ES 08 · Módulo: Listening (Compreensão Auditiva)",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de compreensão auditiva do espanhol, do A1 ao C2. Organizado por faixas de nível, cobre input compreensível, escuta intensiva e extensiva, ditado, shadowing, notas durante a escuta, treino de velocidade, escuta de variedades (Espanha, México, Argentina, Colômbia, Chile e Caribe), fala natural com reduções, sinalefas e aspiração do s, notícias, podcasts, palestras, séries e filmes, escuta para provas (DELE e SIELE) e estratégias de manutenção. Traz o desafio específico do falante de português: entender rápido demais porque 'parece igual', sem perceber o que de fato foi dito.",
+    "",
+    "**Nível:** transversal (A1 a C2) · **Carga estimada:** 30 a 60 minutos por dia, o ano todo · **Pré-requisitos:** nenhum, pode começar no A1.",
+    "",
+    "## 🎯 Por que estudar",
+    "- A escuta é a habilidade que mais evolui com volume de input e mais sofre com a ilusão de compreensão que o português provoca.",
+    "- Entender sotaques e velocidade reais é o que separa quem 'sabe a gramática' de quem 'entende gente de verdade'.",
+    "- É a base para conversar, assistir a séries, trabalhar em reuniões e passar nas provas.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Reuniões, atendimento e vendas em espanhol exigem escuta rápida e precisa, em várias variedades.",
+    "- As provas DELE e SIELE têm uma seção de compreensão auditiva com peso relevante. Confirme o formato atual nos sites oficiais.",
+    "- Conteúdo em espanhol (podcasts, YouTube, séries e cursos) cresce e depende de escuta confortável.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Entender conversas cotidianas, notícias, aulas e reuniões em ritmo natural.",
+    "- Entender várias variedades regionais sem perder o fio.",
+    "- Tomar notas durante a escuta e resumir o conteúdo.",
+    "- Perceber tom, ironia, humor e implícitos.",
+    "- Assistir a séries e filmes sem legenda.",
+    "- Atingir a pontuação-alvo na seção de escuta do DELE ou do SIELE.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Input compreensível por nível**",
+    "- Dreaming Spanish (do zero ao avançado), Easy Spanish, Notes in Spanish, Español con Juan e Hoy Hablamos.",
+    "- Coffee Break Spanish e SpanishPod101 (consulte o nível indicado).",
+    "",
+    "**Intermediário e avançado**",
+    "- Radio Ambulante (com transcrição), RTVE Play e RNE, BBC Mundo, DW em espanhol e France 24 em espanhol.",
+    "- Podcasts temáticos de diferentes países; palestras de universidades hispânicas e TED en español.",
+    "- Séries e filmes em espanhol com legenda em espanhol (Netflix, RTVE e Prime).",
+    "",
+    "**Ferramentas**",
+    "- LingQ, Language Reactor e Yomitan/legendas (para marcar palavras).",
+    "- Anki para frases ouvidas e ditados.",
+    "- Modelos de prova do DELE (Instituto Cervantes) para treino cronometrado.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Compreender 'o assunto' não é compreender o texto. Verifique com ditado e resumo.",
+    "- Exponha-se a variedades diferentes desde o B1, não só à da sua preferência.",
+    "- Use legendas em espanhol, nunca em português, a partir do B1.",
+    "- Priorize volume. Duas horas por dia de input compreensível valem mais que 20 minutos de exercícios.",
+    "- Registre as palavras que você ouviu e não reconheceu: elas viram o seu vocabulário prioritário."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Rotina de Escuta",
+     "items": [
+      "Fazer um teste de escuta de espanhol e registrar o resultado",
+      "Definir o nível atual de escuta (A1 a C2) e a meta de 6 meses",
+      "Escolher 3 fontes principais de input para o seu nível",
+      "Definir a meta de volume (30 a 60 minutos por dia)",
+      "Criar a planilha de horas de escuta",
+      "Montar um caderno de 'o que entendi e o que não entendi'",
+      "Criar o baralho de frases ouvidas no Anki",
+      "Definir os horários fixos de escuta (deslocamento, academia e refeições)",
+      "Instalar o Language Reactor ou ferramenta de legendas duplas",
+      "Salvar 10 canais e podcasts em uma lista",
+      "Fazer uma escuta de linha de base e gravar o seu percentual de compreensão"
+     ]
+    },
+    {
+     "name": "Princípios: Input Compreensível, Intensivo e Extensivo",
+     "items": [
+      "Estudar o conceito de input compreensível (i + 1)",
+      "Diferenciar escuta intensiva (trecho curto, detalhada) e extensiva (volume, prazer)",
+      "Estudar o papel da repetição e do espaçamento",
+      "Estudar a diferença entre ouvir ativamente e passivamente",
+      "Estudar o papel das legendas (nenhuma, no idioma e em português)",
+      "Definir as proporções (70% extensiva e 30% intensiva no início)",
+      "Estudar a ilusão de compreensão do falante de português",
+      "Montar um protocolo de escuta intensiva de 5 passos",
+      "Montar um protocolo de escuta extensiva",
+      "Aplicar os protocolos em 3 áudios",
+      "Registrar o que funcionou melhor"
+     ]
+    },
+    {
+     "name": "Escuta A1: Primeiros Sons e Frases Curtas",
+     "items": [
+      "Ouvir 30 áudios de nível A1 (cumprimentos, números e dados pessoais)",
+      "Assistir a 20 vídeos do Dreaming Spanish de nível 'superbeginner'",
+      "Fazer 10 ditados de frases de 5 a 7 palavras",
+      "Fazer 10 ditados de números, horas e datas",
+      "Treinar a escuta de nomes soletrados",
+      "Ouvir 10 diálogos de cumprimentos e apresentações",
+      "Responder a perguntas simples de compreensão",
+      "Fazer shadowing de 10 frases curtas por dia",
+      "Criar 30 cartões de áudio",
+      "Registrar as palavras novas",
+      "Fazer um teste de escuta do DELE A1"
+     ]
+    },
+    {
+     "name": "Escuta A2: Diálogos do Dia a Dia",
+     "items": [
+      "Ouvir 40 áudios de nível A2 (compras, viagens, rotina e saúde)",
+      "Assistir a 30 vídeos do Dreaming Spanish de nível 'beginner'",
+      "Assistir a 10 episódios do Easy Spanish com legenda em espanhol",
+      "Fazer 15 ditados de frases de 8 a 12 palavras",
+      "Treinar a escuta de preços, horas, direções e horários",
+      "Treinar a escuta do passado (indefinido e imperfecto)",
+      "Responder a perguntas de múltipla escolha de compreensão",
+      "Fazer shadowing de 10 minutos por dia durante 2 semanas",
+      "Criar 50 cartões de áudio",
+      "Registrar as palavras novas",
+      "Fazer um teste de escuta do DELE A2"
+     ]
+    },
+    {
+     "name": "Escuta B1: Conversas, Notícias Simples e Relatos",
+     "items": [
+      "Ouvir 50 áudios de nível B1",
+      "Assistir a 50 vídeos do Dreaming Spanish de nível 'intermediate'",
+      "Ouvir 10 episódios do Hoy Hablamos e do Notes in Spanish",
+      "Ouvir 10 notícias lentas (News in Slow Spanish) e resumir",
+      "Fazer 15 ditados de trechos de 20 a 30 palavras",
+      "Treinar a escuta de subjuntivo e de condicionais",
+      "Treinar a escuta de relatos pessoais",
+      "Fazer shadowing de 10 minutos por dia durante 3 semanas",
+      "Criar 60 cartões de áudio",
+      "Registrar as palavras novas",
+      "Fazer um teste de escuta do DELE B1"
+     ]
+    },
+    {
+     "name": "Escuta B2: Podcasts, Debates e Séries com Legenda",
+     "items": [
+      "Ouvir 60 áudios de nível B2",
+      "Ouvir 20 episódios do Radio Ambulante com transcrição",
+      "Assistir a 10 notícias da RTVE ou da BBC Mundo e resumir",
+      "Assistir a 20 episódios de séries com legenda em espanhol",
+      "Ouvir 5 debates e anotar os argumentos",
+      "Fazer 20 ditados de trechos de 30 a 40 palavras",
+      "Treinar a escuta de ironia e de humor",
+      "Fazer shadowing de 15 minutos por dia durante 4 semanas",
+      "Criar 80 cartões de áudio",
+      "Registrar as palavras novas",
+      "Fazer um teste de escuta do DELE B2"
+     ]
+    },
+    {
+     "name": "Escuta C1: Palestras, Entrevistas e Séries sem Legenda",
+     "items": [
+      "Ouvir 30 palestras e entrevistas de 20 a 40 minutos",
+      "Assistir a 20 episódios de séries sem legenda",
+      "Ouvir 20 episódios de podcasts nativos sem transcrição",
+      "Fazer 20 ditados de trechos de 40 a 60 palavras",
+      "Treinar a escuta de fala rápida, sobreposição e interrupções",
+      "Treinar a percepção de implícitos e de tom",
+      "Tomar notas durante 10 palestras e reconstruir o conteúdo",
+      "Resumir 10 áudios em 8 frases",
+      "Criar 80 cartões de áudio",
+      "Registrar as palavras novas",
+      "Fazer um teste de escuta do DELE C1"
+     ]
+    },
+    {
+     "name": "Escuta C2: Compreensão Total e Variedades Extremas",
+     "items": [
+      "Ouvir 30 horas de materiais sem apoio (rádio, conferências e debates)",
+      "Assistir a filmes e séries de várias regiões sem legenda",
+      "Ouvir dialetos difíceis (andaluz, caribenho, chileno e rioplatense rápido)",
+      "Ouvir linguagem jurídica, acadêmica e literária lida em voz alta",
+      "Treinar a escuta de gírias e de humor local",
+      "Fazer 20 ditados de trechos de 60 a 80 palavras",
+      "Resumir áudios longos em 10 frases",
+      "Criar 60 cartões de áudio",
+      "Registrar as palavras novas",
+      "Fazer um teste de escuta do DELE C2",
+      "Registrar o percentual de compreensão"
+     ]
+    },
+    {
+     "name": "Ditado e Transcrição Intensiva",
+     "items": [
+      "Estudar o método de ditado em 4 passos (ouvir, escrever, conferir e analisar)",
+      "Fazer 5 ditados por semana de trechos de 20 a 60 palavras",
+      "Conferir com a transcrição e marcar os erros",
+      "Classificar os erros (som, vocabulário, gramática e atenção)",
+      "Repetir os ditados dos trechos em que errou mais",
+      "Fazer ditado de números, nomes e siglas",
+      "Fazer ditado de trechos com reduções e sinalefa",
+      "Criar cartões das palavras que não ouviu",
+      "Registrar o seu percentual de acerto por semana",
+      "Fazer um ditado final e comparar com o inicial",
+      "Compartilhar os erros com o tutor"
+     ]
+    },
+    {
+     "name": "Shadowing e Escuta Ativa",
+     "items": [
+      "Escolher 5 áudios de 1 a 2 minutos do seu nível",
+      "Fazer shadowing em 5 passes e gravar",
+      "Comparar a gravação com o original e anotar 3 pontos",
+      "Fazer shadowing de 10 minutos por dia durante 4 semanas",
+      "Fazer shadowing de um diálogo de série",
+      "Aumentar a velocidade de 0,8x a 1,2x gradualmente",
+      "Fazer shadowing com legenda e depois sem legenda",
+      "Usar o shadowing para fixar expressões e conectores",
+      "Registrar o seu progresso",
+      "Trocar de áudio semanalmente",
+      "Fazer um shadowing final e comparar com o inicial"
+     ]
+    },
+    {
+     "name": "Tomada de Notas e Resumo",
+     "items": [
+      "Estudar técnicas de notas (palavras-chave, mapas e abreviações)",
+      "Criar um conjunto de abreviações em espanhol",
+      "Tomar notas durante 5 áudios curtos",
+      "Tomar notas durante 5 áudios de 5 a 10 minutos",
+      "Tomar notas durante 3 palestras de 20 minutos",
+      "Reconstruir o conteúdo a partir das notas",
+      "Escrever um resumo de 80 a 150 palavras por áudio",
+      "Gravar um resumo oral de 2 minutos",
+      "Comparar o resumo com a transcrição",
+      "Pedir feedback de um tutor",
+      "Registrar o seu progresso"
+     ]
+    },
+    {
+     "name": "Fala Natural: Reduções, Sinalefa e Aspiração do S",
+     "items": [
+      "Estudar as reduções da fala espontânea (pa', pa'l, to', na', ¿qué tal?)",
+      "Estudar a sinalefa e as ligações entre palavras",
+      "Estudar a aspiração e a perda do 's' final",
+      "Estudar a queda do 'd' final e do 'd' intervocálico",
+      "Estudar as contrações coloquiais (ta, pa, vamo')",
+      "Ouvir 20 trechos com reduções e transcrever",
+      "Comparar a fala cuidada e a fala espontânea",
+      "Praticar a escuta de 5 programas de rádio",
+      "Criar 60 cartões de reduções",
+      "Registrar os padrões de cada variedade",
+      "Fazer um quiz de reduções"
+     ]
+    },
+    {
+     "name": "Escuta de Variedades: Espanha, México, Argentina, Colômbia, Chile e Caribe",
+     "items": [
+      "Ouvir 5 horas de cada variedade principal",
+      "Anotar as diferenças de pronúncia, ritmo e vocabulário",
+      "Aprender 20 palavras que mudam por região (coger, guagua, carro, chévere)",
+      "Assistir a 3 episódios de série de cada região",
+      "Ouvir 3 podcasts de cada região",
+      "Fazer ditados de cada variedade",
+      "Estudar o voseo rioplatense e centro-americano na escuta",
+      "Estudar o ritmo rápido do Caribe e a aspiração do s",
+      "Estudar o sotaque chileno e a velocidade",
+      "Registrar a variedade em que tem mais dificuldade",
+      "Reforçar a variedade difícil por 4 semanas"
+     ]
+    },
+    {
+     "name": "Notícias, Rádio e Mídia",
+     "items": [
+      "Ouvir 20 notícias de rádio de países diferentes",
+      "Assistir a 20 telejornais da RTVE, DW e France 24 em espanhol",
+      "Resumir 10 notícias em 5 frases",
+      "Ouvir 5 entrevistas políticas e anotar os argumentos",
+      "Ouvir 5 programas de economia e anotar o vocabulário",
+      "Aprender o vocabulário de notícias (suceso, rueda de prensa, comicios)",
+      "Fazer ditado de manchetes",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar as fontes preferidas",
+      "Acompanhar as notícias por 4 semanas"
+     ]
+    },
+    {
+     "name": "Podcasts, YouTube e Conteúdo Autêntico",
+     "items": [
+      "Selecionar 10 podcasts de temas do seu interesse",
+      "Selecionar 10 canais de YouTube em espanhol de diferentes países",
+      "Ouvir 5 episódios de cada por semana",
+      "Usar a velocidade 1,0x e subir para 1,25x gradualmente",
+      "Anotar as expressões e as gírias novas",
+      "Fazer a escuta extensiva por 30 minutos por dia",
+      "Criar 50 cartões de frases ouvidas",
+      "Fazer um quiz de vocabulário",
+      "Registrar a quantidade de horas por semana",
+      "Pedir recomendações a nativos",
+      "Revisar a lista a cada 4 semanas"
+     ]
+    },
+    {
+     "name": "Séries, Filmes e Música",
+     "items": [
+      "Escolher 3 séries e 3 filmes do seu nível e interesse",
+      "Assistir com legenda em espanhol e depois sem legenda",
+      "Fazer sentence mining de 10 frases por episódio",
+      "Assistir a um episódio duas vezes (com e sem legenda)",
+      "Anotar as gírias e as expressões",
+      "Ouvir 20 músicas e ler as letras",
+      "Cantar 5 músicas em voz alta",
+      "Fazer um quiz de frases de filmes",
+      "Registrar as séries assistidas",
+      "Participar de um clube de filme em espanhol",
+      "Discutir um episódio com um tutor"
+     ]
+    },
+    {
+     "name": "Escuta para Provas: DELE e SIELE",
+     "items": [
+      "Estudar o formato de escuta do DELE do seu nível no site oficial",
+      "Estudar o formato de escuta do SIELE",
+      "Fazer 3 provas de escuta cronometradas",
+      "Estudar as estratégias (ler as perguntas antes, antecipar e marcar palavras-chave)",
+      "Treinar a escuta com ruído e com uma única repetição",
+      "Treinar a escuta com leitura rápida das alternativas",
+      "Corrigir os simulados e classificar os erros",
+      "Fazer um simulado completo de escuta",
+      "Revisar os distratores mais comuns",
+      "Registrar o seu percentual de acerto",
+      "Consultar as datas e a inscrição no site oficial"
+     ]
+    },
+    {
+     "name": "Escuta Profissional: Reuniões, Apresentações e Ligações",
+     "items": [
+      "Assistir a 10 reuniões e apresentações corporativas em espanhol",
+      "Ouvir 5 ligações de atendimento e anotar as frases",
+      "Aprender 60 expressões de reunião (tomo nota, quedamos así, retomemos)",
+      "Treinar a escuta de números, prazos e valores",
+      "Treinar a escuta de nomes e de siglas",
+      "Fazer um role-play de escuta de reunião com resumo",
+      "Escrever uma ata de 100 palavras a partir de um áudio",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar a escuta de variedades em contexto profissional",
+      "Registrar o vocabulário da sua área"
+     ]
+    },
+    {
+     "name": "Falsos Amigos e Armadilhas da Escuta para Brasileiros",
+     "items": [
+      "Listar as palavras que 'parecem' do português mas significam outra coisa",
+      "Treinar a escuta de falsos amigos em contexto (embarazada, exquisito, oficina)",
+      "Treinar a escuta de palavras parecidas com sons diferentes (caro/carro, pero/perro)",
+      "Treinar a escuta das conjunções e preposições rápidas",
+      "Treinar a escuta de pronomes clíticos (se lo dije, dímelo)",
+      "Treinar a escuta de números (cincuenta, quinientos, setecientos)",
+      "Ouvir 20 frases e escrever o significado real",
+      "Criar 60 cartões de armadilhas auditivas",
+      "Fazer um quiz",
+      "Registrar os 10 erros que mais comete",
+      "Reforçar por 2 semanas"
+     ]
+    },
+    {
+     "name": "Estratégias de Compreensão e Inferência",
+     "items": [
+      "Estudar as estratégias de antecipação (tema, contexto e palavras-chave)",
+      "Estudar a escuta de cima para baixo e de baixo para cima",
+      "Treinar a inferência do significado pelo contexto",
+      "Treinar a compreensão de partes sem entender todas as palavras",
+      "Treinar a compreensão de ironia e de sentido figurado",
+      "Treinar a identificação da ideia principal e dos detalhes",
+      "Treinar a identificação do tom e da intenção do falante",
+      "Fazer 20 exercícios de inferência",
+      "Registrar as suas estratégias favoritas",
+      "Pedir feedback de um tutor",
+      "Aplicar as estratégias em 5 áudios novos"
+     ]
+    },
+    {
+     "name": "Manutenção, Métricas e Checkpoint",
+     "items": [
+      "Fazer um teste de escuta e comparar com a linha de base",
+      "Calcular as horas totais de escuta",
+      "Calcular o percentual de compreensão em áudios novos",
+      "Revisar o caderno de 'o que não entendi'",
+      "Revisar os cartões de áudio do Anki",
+      "Escolher os 5 gargalos principais",
+      "Montar um plano de manutenção (30 minutos por dia)",
+      "Definir uma checagem trimestral",
+      "Registrar as conquistas na planilha",
+      "Fazer um simulado de escuta do DELE do seu nível",
+      "Planejar a integração com Speaking e Reading"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "SPANISH",
+   "name": "ES 09 · Módulo: Speaking (Conversação e Fala)",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de conversação e fala do espanhol, do A1 ao C2. Cobre o treino de fala por faixas de nível, role-plays, monólogos, descrição, narração, debate, apresentações, entrevistas, reuniões, conversa informal, estratégias de comunicação (parafrasear, ganhar tempo, pedir repetição, reparar erros), fluência e naturalidade (muletillas, conectores), correção de erros típicos do brasileiro (portuñol, interferência), registros (tú, usted e vos), o uso de tutores, intercâmbio de idiomas e comunidades, gravação e autoavaliação, e preparação para a prova oral do DELE e do SIELE. O foco é falar muito, com correção e sem medo de errar.",
+    "",
+    "**Nível:** transversal (A1 a C2) · **Carga estimada:** 3 a 5 horas semanais de fala ativa · **Pré-requisitos:** nenhum, pode começar no A1.",
+    "",
+    "## 🎯 Por que estudar",
+    "- Falar é a habilidade que mais depende de prática ativa. Estudar gramática não basta.",
+    "- Para brasileiros, o risco é o 'portuñol' confortável: falar sem ser corrigido e fossilizar erros.",
+    "- A fala é a habilidade mais valorizada no mercado e a que mais abre portas pessoais e profissionais.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Vendas, atendimento, ensino, turismo, comércio exterior e liderança exigem fala fluente e clara.",
+    "- A prova oral do DELE e do SIELE tem peso importante. Confirme o formato nos sites oficiais.",
+    "- Entrevistas, reuniões e negociações em espanhol são hoje comuns em empresas com operação na América Latina e na Espanha.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Manter conversas informais e profissionais com naturalidade.",
+    "- Narrar, descrever, argumentar e fazer apresentações.",
+    "- Usar estratégias para contornar lacunas de vocabulário.",
+    "- Ajustar o registro (tú, usted e vos) e o vocabulário ao interlocutor.",
+    "- Falar com pronúncia clara e sem 'portuñol'.",
+    "- Atingir a pontuação-alvo na prova oral do DELE ou do SIELE.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Tutores e prática**",
+    "- Plataformas de aulas particulares (iTalki, Preply, Cambly) e de troca de idiomas (Tandem, HelloTalk).",
+    "- Meetups e grupos de conversação (consulte comunidades locais e online).",
+    "- Clubes de conversação em centros culturais (Instituto Cervantes, casas de cultura hispânicas).",
+    "",
+    "**Materiais**",
+    "- *Aula Internacional* (Difusión) e *Nuevo Prisma* (Edinumen) para atividades de fala por nível.",
+    "- *Gramática de uso del español* (SM) para dúvidas.",
+    "- *Diálogos* e *Expresiones coloquiales* em livros de conversação por nível.",
+    "- Instituto Cervantes: modelos de prova oral do DELE.",
+    "",
+    "**Ferramentas gratuitas**",
+    "- Anki para frases-modelo e Forvo para pronúncia.",
+    "- Gravador do celular, Audacity e transcrição automática para autoavaliação.",
+    "- Easy Spanish e Español con Juan para modelos de fala.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Fale desde o primeiro dia. A fluência vem do volume de produção, não só de estudo.",
+    "- Aceite errar: corrija depois, não durante a fala.",
+    "- Grave-se e escute com critério. Peça correção de um nativo.",
+    "- Evite misturar português e espanhol por conforto. Em caso de lacuna, parafraseie em espanhol.",
+    "- Aprenda 'blocos' prontos (chunks) em vez de palavras soltas."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Rotina de Fala",
+     "items": [
+      "Fazer uma conversa de 10 minutos com um tutor para avaliar o nível de fala",
+      "Gravar 2 minutos de fala livre como linha de base",
+      "Definir o nível atual de fala (A1 a C2) e a meta de 6 meses",
+      "Definir a meta de volume (3 a 5 horas semanais de fala ativa)",
+      "Escolher um tutor, um parceiro de intercâmbio e um grupo de conversação",
+      "Agendar as sessões fixas da semana",
+      "Criar a planilha de horas de fala",
+      "Criar um caderno 'Frases que usei e frases que me faltaram'",
+      "Criar o baralho de chunks no Anki",
+      "Definir um objetivo de conversa por semana",
+      "Registrar as suas inseguranças na fala e como vai trabalhá-las"
+     ]
+    },
+    {
+     "name": "Mentalidade, Ansiedade e Cultura do Erro",
+     "items": [
+      "Estudar o filtro afetivo e o efeito da ansiedade na fala",
+      "Definir a regra 'comunicar primeiro, corrigir depois'",
+      "Estudar a diferença entre erro de produção e erro de competência",
+      "Listar as 5 situações em que mais trava e planejar o enfrentamento",
+      "Praticar a exposição gradual (sozinho, tutor e grupo)",
+      "Fazer uma conversa curta por dia com um parceiro",
+      "Registrar as vitórias semanais",
+      "Aprender 20 frases para pedir ajuda, repetição e esclarecimento",
+      "Praticar frases para lidar com lacunas (¿Cómo se dice…?, o sea…)",
+      "Pedir feedback positivo e negativo ao tutor",
+      "Revisar a mentalidade a cada 4 semanas"
+     ]
+    },
+    {
+     "name": "Fala A1: Apresentações, Rotina e Pedidos Básicos",
+     "items": [
+      "Apresentar-se em 1 minuto (nome, origem, profissão e idade)",
+      "Falar sobre a família em 8 frases",
+      "Descrever a rotina diária em 8 frases",
+      "Fazer e responder a 20 perguntas básicas",
+      "Fazer um role-play de cumprimentos",
+      "Fazer um role-play de pedido no restaurante",
+      "Fazer um role-play de compra simples",
+      "Falar números, horas, datas e preços em voz alta",
+      "Fazer 3 conversas de 15 minutos com um tutor",
+      "Fazer shadowing de 10 frases curtas por dia",
+      "Fazer a simulação da prova oral do DELE A1"
+     ]
+    },
+    {
+     "name": "Fala A2: Passado, Planos e Situações Práticas",
+     "items": [
+      "Contar o que fez no fim de semana por 2 minutos",
+      "Contar uma viagem recente por 2 minutos",
+      "Falar sobre planos futuros por 2 minutos",
+      "Fazer um role-play de hotel, transporte e direções",
+      "Fazer um role-play de consulta médica simples",
+      "Fazer um role-play de convite e resposta",
+      "Fazer 5 conversas de 20 minutos com um tutor",
+      "Descrever uma foto por 1 minuto",
+      "Aprender 30 muletillas e conectores básicos",
+      "Gravar e analisar uma conversa",
+      "Fazer a simulação da prova oral do DELE A2"
+     ]
+    },
+    {
+     "name": "Fala B1: Experiências, Opiniões e Hipóteses",
+     "items": [
+      "Contar uma experiência pessoal por 3 minutos",
+      "Dar uma opinião e justificá-la em 2 minutos",
+      "Falar sobre hipóteses (si pudiera…) por 2 minutos",
+      "Fazer um role-play de situação de trabalho",
+      "Fazer um role-play de reclamação",
+      "Fazer 8 conversas de 30 minutos com um tutor",
+      "Descrever uma foto por 1 minuto e discutir por mais 2",
+      "Praticar o subjuntivo em fala espontânea",
+      "Aprender 40 expressões de opinião e de reação",
+      "Gravar e analisar 3 conversas",
+      "Fazer a simulação da prova oral do DELE B1"
+     ]
+    },
+    {
+     "name": "Fala B2: Debates, Argumentação e Entrevistas",
+     "items": [
+      "Preparar 5 temas de debate e posições",
+      "Debater 5 temas por 10 minutos com um tutor",
+      "Fazer um monólogo de 4 minutos com argumentos",
+      "Fazer uma entrevista de emprego simulada em espanhol",
+      "Fazer um role-play de negociação",
+      "Fazer 10 conversas de 40 minutos com um tutor",
+      "Aprender 50 fórmulas de argumentação e de concessão",
+      "Praticar a reformulação e a autocorreção",
+      "Gravar e analisar 3 debates",
+      "Pedir feedback sobre o registro e o léxico",
+      "Fazer a simulação da prova oral do DELE B2"
+     ]
+    },
+    {
+     "name": "Fala C1: Apresentações, Reuniões e Fala Espontânea",
+     "items": [
+      "Fazer 3 apresentações de 5 a 10 minutos",
+      "Participar de 5 reuniões simuladas com negociação",
+      "Improvisar 5 minutos sobre temas sorteados",
+      "Fazer 2 entrevistas de emprego avançadas",
+      "Fazer 10 conversas de 40 a 60 minutos com um tutor",
+      "Treinar o humor, a ironia e a ênfase",
+      "Treinar a hierarquia de registros (tú, usted e vos)",
+      "Aprender 60 expressões de apresentação e de transição",
+      "Gravar e analisar 3 apresentações",
+      "Pedir feedback de um nativo culto",
+      "Fazer a simulação da prova oral do DELE C1"
+     ]
+    },
+    {
+     "name": "Fala C2: Maestria, Precisão e Estilo Oral",
+     "items": [
+      "Fazer 5 exposições de 10 minutos sobre temas complexos",
+      "Improvisar 10 minutos sobre temas abstratos",
+      "Participar de 3 debates formais",
+      "Fazer uma conferência de 15 minutos gravada",
+      "Fazer 10 conversas de 60 minutos com nativos cultos",
+      "Treinar a precisão lexical e o matiz",
+      "Treinar a autocorreção e a reformulação elegante",
+      "Treinar o humor e a ironia em contexto",
+      "Gravar e analisar 3 exposições",
+      "Pedir feedback de dois nativos cultos",
+      "Fazer a simulação da prova oral do DELE C2"
+     ]
+    },
+    {
+     "name": "Role-plays: Situações do Dia a Dia",
+     "items": [
+      "Montar 20 cenários (restaurante, hotel, banco, aeroporto, médico, loja e polícia)",
+      "Fazer cada role-play 2 vezes (papel de cliente e de atendente)",
+      "Gravar 5 role-plays e analisar",
+      "Aprender 100 frases-modelo de situações práticas",
+      "Praticar com um tutor 5 role-plays difíceis",
+      "Praticar role-plays com problemas e imprevistos",
+      "Criar 60 cartões de frases-modelo",
+      "Fazer um quiz",
+      "Registrar as frases que mais usou",
+      "Reforçar os cenários em que travou",
+      "Fazer um role-play final improvisado"
+     ]
+    },
+    {
+     "name": "Monólogo, Descrição e Narração",
+     "items": [
+      "Estudar a estrutura de descrição (visão geral, detalhes e impressão)",
+      "Estudar a estrutura de narração (cenário, fatos, clímax e fim)",
+      "Descrever 10 fotos por 1 a 2 minutos",
+      "Narrar 10 histórias por 2 a 3 minutos",
+      "Falar sobre 10 temas por 2 minutos sem preparação",
+      "Gravar e analisar 5 monólogos",
+      "Aprender 40 conectores de narração e de descrição",
+      "Praticar os tempos do passado em fala",
+      "Pedir feedback",
+      "Criar 40 cartões",
+      "Registrar o tempo de fala sem pausa"
+     ]
+    },
+    {
+     "name": "Conversa Informal, Humor e Vida Social",
+     "items": [
+      "Aprender 60 expressões de conversa informal (¿Qué tal?, ¿Qué te cuentas?)",
+      "Aprender 40 expressões de reação (¡no me digas!, ¡qué fuerte!)",
+      "Aprender 30 gírias comuns da sua variedade-alvo",
+      "Praticar o small talk (clima, fim de semana e esportes)",
+      "Praticar convites, recusas e desculpas",
+      "Contar 3 anedotas e piadas",
+      "Participar de 3 encontros de conversação",
+      "Gravar 2 conversas informais e analisar",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar as expressões que usou"
+     ]
+    },
+    {
+     "name": "Fala Profissional: Reuniões, Apresentações e Negociações",
+     "items": [
+      "Aprender 80 expressões de reunião e de apresentação",
+      "Preparar uma apresentação de 5 minutos sobre o seu trabalho",
+      "Participar de 3 reuniões simuladas",
+      "Fazer uma negociação simulada de preço e de prazos",
+      "Fazer 3 simulações de entrevista de emprego",
+      "Fazer 3 ligações profissionais simuladas",
+      "Treinar a fala de números, prazos e valores",
+      "Gravar e analisar as simulações",
+      "Criar 60 cartões",
+      "Pedir feedback de um profissional hispânico",
+      "Escrever um resumo pós-reunião em espanhol"
+     ]
+    },
+    {
+     "name": "Debate, Argumentação e Persuasão Oral",
+     "items": [
+      "Estudar a estrutura de argumentação oral",
+      "Aprender 50 fórmulas de concordância, discordância e concessão",
+      "Preparar 10 posições sobre temas atuais",
+      "Debater 5 temas por 15 minutos",
+      "Praticar a refutação educada",
+      "Praticar a ênfase e a pausa",
+      "Gravar e analisar 3 debates",
+      "Ouvir 2 debates de nativos e anotar as técnicas",
+      "Pedir feedback",
+      "Criar 40 cartões",
+      "Registrar os pontos fortes e fracos"
+     ]
+    },
+    {
+     "name": "Estratégias de Comunicação: Parafrasear, Ganhar Tempo e Reparar",
+     "items": [
+      "Aprender 30 fórmulas para ganhar tempo (a ver, pues, déjame pensar, cómo te diría)",
+      "Aprender 30 fórmulas para pedir repetição e esclarecimento",
+      "Aprender 20 fórmulas para parafrasear (o sea, es decir, algo así como)",
+      "Aprender 20 fórmulas para corrigir-se (perdón, quería decir)",
+      "Praticar a descrição de palavras que não sabe",
+      "Praticar o uso de gestos e de exemplos",
+      "Fazer um jogo de 'descreva sem dizer a palavra'",
+      "Fazer um role-play com lacunas de vocabulário",
+      "Criar 40 cartões",
+      "Registrar as estratégias que mais usou",
+      "Aplicar as estratégias em 3 conversas"
+     ]
+    },
+    {
+     "name": "Fluência, Naturalidade e Muletillas",
+     "items": [
+      "Estudar a diferença entre fluência e correção",
+      "Aprender 50 muletillas e conectores naturais",
+      "Praticar a velocidade com trava-línguas e leitura em voz alta",
+      "Praticar a fala sem pausa por 2 minutos",
+      "Praticar a fala com timer e ritmo",
+      "Fazer shadowing de 15 minutos por dia",
+      "Gravar e analisar a velocidade e as pausas",
+      "Reduzir as pausas longas e os 'hum' em português",
+      "Criar 40 cartões",
+      "Registrar o tempo de fala contínua",
+      "Pedir feedback"
+     ]
+    },
+    {
+     "name": "Pronúncia na Fala e Correção de Erros Típicos",
+     "items": [
+      "Aplicar os sons do módulo de Pronúncia na fala espontânea",
+      "Treinar j, ll, ñ, r, rr, z e d em frases e em conversas",
+      "Corrigir o 'portuñol' na fala (muito, não, mas, ainda)",
+      "Corrigir as preposições e os gêneros mais comuns",
+      "Corrigir o uso de 'tú', 'usted' e 'vos'",
+      "Gravar 5 conversas e anotar 5 erros por conversa",
+      "Criar exercícios de correção",
+      "Pedir correção em tempo real ao tutor",
+      "Reler as correções após 2 semanas",
+      "Criar 60 cartões de erros",
+      "Registrar a evolução"
+     ]
+    },
+    {
+     "name": "Registro, Cortesia e Variedades na Fala",
+     "items": [
+      "Estudar o uso de 'tú', 'usted', 'vos' e 'vosotros' em cada país",
+      "Estudar fórmulas de cortesia em espanhol (perdone, si no es molestia)",
+      "Estudar as diferenças de formalidade em cada cultura",
+      "Estudar as diferenças lexicais regionais na fala",
+      "Escolher a variedade de produção",
+      "Praticar a fala formal e a informal sobre o mesmo tema",
+      "Fazer um role-play com um interlocutor formal",
+      "Fazer um role-play com um amigo",
+      "Criar 40 cartões",
+      "Registrar as diferenças",
+      "Pedir feedback de nativos de países diferentes"
+     ]
+    },
+    {
+     "name": "Tutores, Intercâmbio e Comunidades",
+     "items": [
+      "Escolher um tutor profissional e agendar sessões semanais",
+      "Escolher 2 parceiros de intercâmbio (português por espanhol)",
+      "Participar de um grupo de conversação online",
+      "Participar de um evento presencial ou de um meetup",
+      "Preparar um roteiro para cada sessão (temas, perguntas e vocabulário)",
+      "Gravar as sessões com permissão",
+      "Revisar as sessões e anotar as correções",
+      "Pedir ao tutor um foco por semana",
+      "Registrar as horas de fala por semana",
+      "Avaliar a cada 4 semanas se o tutor atende",
+      "Trocar de parceiro quando necessário"
+     ]
+    },
+    {
+     "name": "Gravação, Autoavaliação e Feedback",
+     "items": [
+      "Gravar um áudio de 3 minutos por semana",
+      "Transcrever 1 minuto da gravação e marcar os erros",
+      "Avaliar a gravação com uma grade (pronúncia, fluência, gramática, léxico e coesão)",
+      "Comparar as gravações a cada 4 semanas",
+      "Enviar 2 gravações por mês para um tutor corrigir",
+      "Usar ferramentas de transcrição automática para detectar erros",
+      "Criar cartões das correções",
+      "Registrar a evolução na planilha",
+      "Revisar os 10 erros mais frequentes a cada mês",
+      "Compartilhar a grade com o tutor",
+      "Definir as metas do mês seguinte"
+     ]
+    },
+    {
+     "name": "Preparação para a Prova Oral do DELE e do SIELE",
+     "items": [
+      "Estudar o formato da prova oral do seu nível no site oficial",
+      "Estudar os critérios de avaliação (adequação, fluência, correção e coerência)",
+      "Fazer 3 simulações de prova oral com tutor",
+      "Treinar as tarefas (monólogo, descrição, conversa e interação)",
+      "Treinar o gerenciamento de tempo",
+      "Treinar o uso de conectores e de léxico variado",
+      "Gravar e analisar 3 simulações",
+      "Corrigir os pontos fracos",
+      "Fazer um simulado completo",
+      "Registrar o seu desempenho",
+      "Consultar as datas e a inscrição no site oficial"
+     ]
+    },
+    {
+     "name": "Checkpoint, Métricas e Manutenção",
+     "items": [
+      "Fazer uma conversa de 20 a 30 minutos com um tutor e comparar com a linha de base",
+      "Gravar 3 minutos de fala livre e comparar com a gravação inicial",
+      "Calcular as horas totais de fala",
+      "Preencher a grade de autoavaliação por habilidade",
+      "Escolher os 5 gargalos principais",
+      "Montar um plano de manutenção (2 sessões por semana)",
+      "Definir uma checagem trimestral",
+      "Registrar as conquistas",
+      "Revisar os cartões de chunks do Anki",
+      "Planejar a integração com Reading, Writing e Vocabulário",
+      "Compartilhar o plano com o tutor"
+     ]
+    }
+   ]
+  }
+ ]
+}

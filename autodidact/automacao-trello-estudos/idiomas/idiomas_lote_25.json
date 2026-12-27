@@ -1,0 +1,1214 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "MANDARIM | CHINESE",
+   "name": "ZH 13 · Módulo: Writing (Redação e Digitação)",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de escrita (writing) do mandarim para brasileiros, com foco em redação e digitação. Cobre a escrita à mão (caracteres, traços, ordem e caderno quadriculado), a digitação em pinyin e a escolha de caracteres, a pontuação chinesa, a escrita de frases e de parágrafos, a coesão e os conectivos, a escrita por nível (HSK 1 a 9) e por gênero (mensagens e WeChat, e-mails formais e informais, cartas, currículo, relatos, descrição de imagens, resenhas, ensaios, textos argumentativos, relatórios e textos acadêmicos), os modelos e fórmulas, o diário, o processo de escrita (planejar, redigir, revisar e reescrever), a correção e o feedback, os erros de interferência do português e a escrita para o HSK.",
+    "",
+    "**Nível:** Transversal (HSK 1 a HSK 9) · **Carga estimada:** 3 a 5 horas semanais de escrita com correção · **Pré-requisitos:** recomendado: HSK 1 e noções de caracteres (ZH 02)",
+    "",
+    "## 🎯 Por que estudar",
+    "- Escrever força a precisão e consolida os caracteres e a gramática.",
+    "- A escrita é exigida em estudo, trabalho, comunicação online (WeChat e e-mail) e exames.",
+    "- Hoje quase tudo é digitado: dominar a digitação em pinyin é tão importante quanto escrever à mão.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- A China é um dos maiores parceiros comerciais do Brasil. Há demanda por mandarim em comércio exterior, tecnologia, indústria, turismo, ensino, tradução e relações Brasil–China. Confirme dados atuais em fontes oficiais.",
+    "- O HSK avalia a escrita a partir do nível 3 (padrão 2.0: nível 3 em diante). Formatos variam por versão (2.0 ou 3.0) e por região: confirme no site oficial (chinesetest.cn).",
+    "- Horas e prazos são estimativas. Preços, datas e formatos de exames mudam: confirme sempre nos sites oficiais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Escrever à mão os caracteres mais frequentes com a ordem correta dos traços.",
+    "- Digitar em chinês com rapidez e escolher o caractere certo.",
+    "- Escrever textos claros de diferentes gêneros e adaptar o registro.",
+    "- Planejar, redigir, revisar e reescrever com método.",
+    "- Usar pontuação, conectivos e organização textual.",
+    "- Fazer as provas de escrita do HSK com segurança.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências**",
+    "- Pleco, Zdic, Baidu Hanyu, MDBG e o *现代汉语词典*.",
+    "- Corretores e checagem (use com critério) e a Wikipedia chinesa para modelos de estilo.",
+    "",
+    "**Materiais (consulte as edições atuais)**",
+    "- *HSK Standard Course* (cadernos de escrita), *Developing Chinese: Writing* e *Chinese Writing Made Easy*.",
+    "- Modelos de redação do HSK nos sites oficiais e coletâneas de e-mails e de cartas.",
+    "",
+    "**Prática**",
+    "- Diário, WeChat com tutores e parceiros (Tandem e HelloTalk), tutores com correção (iTalki e Preply) e comunidades de escrita.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Escreva à mão para memorizar e digite para comunicar: treine as duas coisas.",
+    "- Cuidado com homófonos na digitação: escolher o caractere errado é um erro comum.",
+    "- Cuidado com a ordem das palavras do português: em chinês tempo e lugar vêm antes do verbo.",
+    "- Escreva todos os dias, mesmo 3 a 5 frases. Volume e correção juntos geram progresso.",
+    "- Releia em voz alta: erros de ritmo e de concordância (classificadores) aparecem.",
+    "- Peça correção de nativo e reescreva. Só corrigir sem reescrever ensina pouco."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Plano de Escrita",
+     "items": [
+      "Escrever um texto de 50 caracteres sobre você (sem consulta)",
+      "Pedir uma correção de um tutor ou nativo",
+      "Listar os erros mais frequentes",
+      "Definir as metas de 3 e de 6 meses (por exemplo, mensagem de 100 caracteres sem erros)",
+      "Definir a rotina de escrita (10 a 20 minutos por dia)",
+      "Escolher o tutor ou o parceiro de correção",
+      "Criar a planilha de escrita (data, gênero e erros)",
+      "Criar o baralho 'ZH Writing' no Anki",
+      "Marcar a reavaliação a cada 4 semanas",
+      "Definir os gêneros prioritários",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Escrita à Mão: Traços, Ordem e Caderno Quadriculado",
+     "items": [
+      "Revisar os traços básicos e a ordem dos traços",
+      "Escolher o caderno quadriculado (田字格) e a caneta",
+      "Escrever 10 caracteres por dia seguindo a ordem",
+      "Praticar o equilíbrio e a proporção do caractere",
+      "Copiar um texto curto por semana",
+      "Comparar a sua escrita com a de um modelo",
+      "Usar o Hanzi Writer ou o Skritter como apoio",
+      "Fotografar e pedir feedback",
+      "Criar 40 cartões",
+      "Registrar a prática",
+      "Decidir o nível de escrita à mão que deseja manter"
+     ]
+    },
+    {
+     "name": "Digitação em Pinyin: Velocidade, Precisão e Escolha do Caractere",
+     "items": [
+      "Configurar o teclado de pinyin no celular e no computador",
+      "Aprender a digitar sílabas com a tecla de número ou de espaço",
+      "Aprender a digitar palavras e frases completas",
+      "Aprender a digitar o ü (v ou ü)",
+      "Aprender a escolher entre homófonos (他/她 e 在/再)",
+      "Praticar a digitação com 30 frases por semana",
+      "Usar a digitação por iniciais (abreviada) como recurso",
+      "Treinar a digitação sem olhar o pinyin na tela",
+      "Medir a velocidade e o erro",
+      "Registrar os homófonos que confunde",
+      "Avaliar a evolução a cada 4 semanas"
+     ]
+    },
+    {
+     "name": "Amnésia de Caracteres e Equilíbrio entre Digitar e Escrever",
+     "items": [
+      "Entender o fenômeno da 'amnésia de caracteres' (提笔忘字)",
+      "Listar os caracteres que reconhece mas não consegue escrever",
+      "Definir o conjunto que quer manter escrito à mão",
+      "Fazer um teste de escrita sem consultar",
+      "Criar cartões de escrita (ouvir e escrever)",
+      "Reservar 10 minutos por semana de escrita à mão",
+      "Usar o reconhecimento de escrita do celular",
+      "Registrar a taxa de acerto",
+      "Revisar a cada 4 semanas",
+      "Ajustar a rotina",
+      "Decidir o equilíbrio ideal para o seu objetivo"
+     ]
+    },
+    {
+     "name": "Pontuação, Formato e Convenções Chinesas",
+     "items": [
+      "Estudar a pontuação chinesa (，。！？、；：)",
+      "Estudar as aspas (“ ” e 「 」) e os parênteses",
+      "Estudar o título (《》) e as reticências (……)",
+      "Estudar o ponto final em forma de círculo (。) e a largura dos sinais",
+      "Estudar a escrita de números (algarismos e numerais chineses)",
+      "Estudar o formato de datas, de endereços e de nomes",
+      "Estudar o recuo de parágrafo (dois caracteres)",
+      "Fazer 60 exercícios",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Registrar os erros"
+     ]
+    },
+    {
+     "name": "Frases Simples e Compostas (HSK 1 e 2)",
+     "items": [
+      "Escrever 50 frases simples sobre você",
+      "Escrever 30 frases com 和, 但是, 因为 e 所以",
+      "Estudar a ordem das palavras (tempo e lugar antes do verbo)",
+      "Estudar a negação e a pergunta",
+      "Escrever um texto de 40 caracteres sobre a rotina",
+      "Escrever um texto de 60 caracteres sobre a família",
+      "Corrigir com um tutor",
+      "Reescrever com as correções",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar os erros"
+     ]
+    },
+    {
+     "name": "Parágrafo, Coesão e Conectivos",
+     "items": [
+      "Estudar a estrutura do parágrafo (ideia principal e apoio)",
+      "Estudar os conectivos de adição, contraste e causa",
+      "Estudar os conectivos de consequência e finalidade",
+      "Estudar os conectivos de tempo e de sequência",
+      "Estudar o uso de pronomes e de omissão do sujeito",
+      "Reescrever 5 textos com mais coesão",
+      "Escrever 5 parágrafos de 80 caracteres",
+      "Fazer 60 exercícios",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Pedir correção"
+     ]
+    },
+    {
+     "name": "Mensagens, WeChat e Textos Curtos",
+     "items": [
+      "Escrever 10 mensagens informais",
+      "Escrever 5 cartões (aniversário e agradecimento)",
+      "Escrever 5 convites e respostas",
+      "Escrever 5 avisos e bilhetes",
+      "Aprender as abreviações e os emojis comuns do WeChat",
+      "Aprender as fórmulas de abertura e de despedida",
+      "Corrigir com um nativo",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar as fórmulas",
+      "Praticar por 4 semanas"
+     ]
+    },
+    {
+     "name": "E-mails Informais e Cartas Pessoais",
+     "items": [
+      "Estudar a estrutura (saudação, corpo e despedida)",
+      "Estudar o tom e o vocabulário informais",
+      "Escrever 6 e-mails de 80 a 120 caracteres",
+      "Escrever 2 cartas pessoais",
+      "Estudar as fórmulas de abertura (亲爱的…)",
+      "Estudar as fórmulas de despedida (祝好 e 保重)",
+      "Corrigir com um nativo",
+      "Reescrever com as correções",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar os erros"
+     ]
+    },
+    {
+     "name": "E-mails Formais e Correspondência Profissional",
+     "items": [
+      "Estudar a estrutura (assunto, saudação, corpo e fecho)",
+      "Estudar as fórmulas de cortesia (您好, 此致敬礼 e 顺祝商祺)",
+      "Estudar o uso de 您 e o registro formal",
+      "Escrever 8 e-mails formais (pedido, reclamação e resposta)",
+      "Escrever 2 cartas formais",
+      "Aprender os modelos de pedido de informação",
+      "Aprender os modelos de reclamação e de solicitação",
+      "Corrigir com um nativo",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Registrar os modelos"
+     ]
+    },
+    {
+     "name": "Currículo, Carta de Apresentação e Perfil Profissional",
+     "items": [
+      "Estudar o formato de currículo chinês (简历)",
+      "Escrever o seu currículo em chinês",
+      "Escrever uma carta de apresentação de 200 caracteres",
+      "Escrever um perfil profissional em chinês",
+      "Aprender o vocabulário de experiência e de competências",
+      "Aprender as fórmulas de candidatura",
+      "Corrigir com um nativo",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Registrar os modelos",
+      "Atualizar a cada 6 meses"
+     ]
+    },
+    {
+     "name": "Narrativa e Relatos no Passado",
+     "items": [
+      "Revisar 了, 过 e os marcadores de tempo",
+      "Estudar a estrutura narrativa (cenário, evento e fim)",
+      "Escrever 5 relatos de 80 a 100 caracteres",
+      "Escrever 2 relatos de 150 caracteres",
+      "Estudar os marcadores de narração (然后, 后来, 结果 e 突然)",
+      "Estudar a escrita de diário (日记)",
+      "Corrigir com um nativo",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar os erros",
+      "Reescrever com as correções"
+     ]
+    },
+    {
+     "name": "Descrição de Pessoas, Lugares, Objetos e Imagens",
+     "items": [
+      "Aprender 100 palavras de descrição",
+      "Estudar a ordem dos modificadores com 的",
+      "Estudar as comparações e as metáforas simples",
+      "Escrever 5 descrições de pessoas",
+      "Escrever 5 descrições de lugares",
+      "Escrever 5 descrições de imagens (看图写话)",
+      "Estudar a descrição em textos literários",
+      "Corrigir com um nativo",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar o vocabulário"
+     ]
+    },
+    {
+     "name": "Organizar Frases e Completar Textos (Formatos do HSK)",
+     "items": [
+      "Estudar o formato da escrita do HSK no site oficial",
+      "Treinar a ordenação de palavras em frases",
+      "Treinar a escrita de uma frase com palavras dadas",
+      "Treinar o preenchimento de caracteres e de pinyin (níveis iniciais)",
+      "Treinar a descrição de imagens com palavras dadas",
+      "Fazer 5 provas cronometradas",
+      "Corrigir com os critérios oficiais",
+      "Pedir correção de um tutor",
+      "Criar 60 cartões de fórmulas",
+      "Registrar o desempenho",
+      "Fazer um simulado final"
+     ]
+    },
+    {
+     "name": "Resenhas, Resumos e Paráfrases",
+     "items": [
+      "Estudar a estrutura do resumo (ideia principal e pontos de apoio)",
+      "Estudar a paráfrase e as formas de citar",
+      "Resumir 10 textos em 80 a 150 caracteres",
+      "Escrever 3 resenhas de filmes ou livros",
+      "Aprender o vocabulário de avaliação",
+      "Estudar como evitar o plágio",
+      "Corrigir com um nativo",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar os erros",
+      "Reescrever com as correções"
+     ]
+    },
+    {
+     "name": "Texto de Opinião e Ensaio Argumentativo",
+     "items": [
+      "Estudar a estrutura (tese, argumentos, contra-argumentos e conclusão)",
+      "Estudar as fórmulas de opinião e de concessão",
+      "Estudar o uso de chengyu e de expressões fixas em ensaios",
+      "Escrever 6 textos de 200 a 300 caracteres",
+      "Escrever 2 ensaios de 400 caracteres",
+      "Estudar o uso de dados e de exemplos",
+      "Corrigir com um nativo",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Registrar os erros",
+      "Reescrever com as correções"
+     ]
+    },
+    {
+     "name": "Relatórios, Atas e Textos Profissionais",
+     "items": [
+      "Estudar a estrutura de relatórios e de atas",
+      "Estudar o vocabulário de reunião e de projeto",
+      "Escrever 3 relatórios curtos",
+      "Escrever 3 atas ou resumos de reunião",
+      "Escrever 1 proposta de projeto",
+      "Estudar a linguagem clara e objetiva",
+      "Corrigir com um profissional ou nativo",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Registrar os modelos",
+      "Reescrever com as correções"
+     ]
+    },
+    {
+     "name": "Escrita Acadêmica: Resumo, Citações e Estilo",
+     "items": [
+      "Estudar a estrutura de ensaios e de artigos acadêmicos em chinês",
+      "Estudar a citação, a paráfrase e as referências",
+      "Estudar o vocabulário acadêmico e a linguagem formal (书面语)",
+      "Escrever 2 textos acadêmicos de 500 caracteres",
+      "Escrever 1 resumo de artigo (摘要)",
+      "Estudar a impessoalidade e a nominalização",
+      "Corrigir com um especialista",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Registrar os erros",
+      "Reescrever com as correções"
+     ]
+    },
+    {
+     "name": "Diário, Blog e Escrita Regular",
+     "items": [
+      "Escolher um formato (diário, blog ou notas)",
+      "Escrever 3 a 5 frases por dia por 30 dias",
+      "Escrever 1 texto semanal de 100 a 200 caracteres",
+      "Publicar 4 textos em um blog ou em uma comunidade (微博 e 豆瓣)",
+      "Pedir comentários e correções",
+      "Usar as palavras novas da semana",
+      "Revisar os textos antigos",
+      "Registrar a evolução",
+      "Criar cartões com as correções",
+      "Manter a prática por 12 semanas",
+      "Comemorar cada marco"
+     ]
+    },
+    {
+     "name": "Processo de Escrita: Planejar, Redigir, Revisar e Reescrever",
+     "items": [
+      "Planejar em 5 minutos (ideias e estrutura)",
+      "Redigir sem parar para corrigir",
+      "Revisar o conteúdo e a organização",
+      "Revisar a gramática, a pontuação e os caracteres",
+      "Reler em voz alta",
+      "Usar uma lista de verificação de erros pessoais",
+      "Usar um corretor com critério e conferir cada sugestão",
+      "Reescrever após a correção do tutor",
+      "Medir o tempo de cada etapa",
+      "Registrar a evolução",
+      "Ajustar o processo"
+     ]
+    },
+    {
+     "name": "Interferência do Português: Erros Comuns na Escrita",
+     "items": [
+      "Listar os 15 erros de interferência mais frequentes",
+      "Estudar a ordem das palavras (tempo e lugar antes do verbo)",
+      "Estudar o uso de classificadores e de partículas (的, 了 e 吗)",
+      "Estudar a falta de 是 antes de adjetivos e o uso de 很",
+      "Estudar o uso de 在 e de 有 em descrições",
+      "Estudar os calques comuns do português",
+      "Criar 100 cartões de pares de erro e de correção",
+      "Pedir a um nativo que aponte os calques",
+      "Revisar os seus textos antigos",
+      "Registrar os erros",
+      "Reavaliar a cada 4 semanas"
+     ]
+    },
+    {
+     "name": "Checkpoint de Escrita e Plano de Manutenção",
+     "items": [
+      "Reescrever o texto da linha de base",
+      "Comparar o antes e o depois",
+      "Medir a taxa de erros por 100 caracteres",
+      "Revisar os cartões do Anki",
+      "Listar o que melhorou e o que falta",
+      "Definir os gêneros prioritários",
+      "Definir a rotina de manutenção",
+      "Planejar uma reavaliação a cada 3 meses",
+      "Registrar as conquistas",
+      "Compartilhar o progresso com um tutor",
+      "Comemorar a conclusão"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "MANDARIM | CHINESE",
+   "name": "ZH 14 · Módulo: Vocabulário, Chengyu e Memorização",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de vocabulário, chengyu e memorização do mandarim para brasileiros. Cobre o aprendizado por frequência e por listas do HSK, por temas, por famílias de caracteres e de palavras, a formação de palavras (compostos e afixos), os classificadores, os homófonos e os sinônimos, as colocações e as expressões fixas, os chengyu (成语), os provérbios (谚语), os 歇后语, a gíria da internet, a gíria e o registro, as técnicas de memória (repetição espaçada com Anki e FSRS, mnemônicos, palácio da memória e histórias), a criação de bons cartões, o sentence mining, a leitura e a escuta como fontes, o vocabulário por nível e por área e a medição do vocabulário.",
+    "",
+    "**Nível:** Transversal (HSK 1 a HSK 9) · **Carga estimada:** 20 a 30 minutos por dia, mais sessões temáticas · **Pré-requisitos:** recomendado: noções de pinyin e de caracteres (ZH 01 e ZH 02)",
+    "",
+    "## 🎯 Por que estudar",
+    "- O vocabulário é a base da compreensão. Em chinês, cada palavra exige reconhecer caracteres, tom e uso.",
+    "- Os chengyu e as expressões fixas são marca de nível avançado e aparecem muito em textos e no HSK.",
+    "- Sem sistema de revisão, o vocabulário se perde. A repetição espaçada resolve isso.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- A China é um dos maiores parceiros comerciais do Brasil. Há demanda por mandarim em comércio exterior, tecnologia, indústria, turismo, ensino, tradução e relações Brasil–China. Confirme dados atuais em fontes oficiais.",
+    "- O HSK avalia a escrita a partir do nível 3 (padrão 2.0: nível 3 em diante). Formatos variam por versão (2.0 ou 3.0) e por região: confirme no site oficial (chinesetest.cn).",
+    "- Horas e prazos são estimativas. Preços, datas e formatos de exames mudam: confirme sempre nos sites oficiais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Aprender e reter vocabulário com método e constância.",
+    "- Usar o Anki e o FSRS de forma eficiente.",
+    "- Aprender palavras em contexto, com tom, colocações e classificadores.",
+    "- Aproveitar os componentes dos caracteres para inferir palavras novas.",
+    "- Usar chengyu e expressões fixas com propriedade.",
+    "- Medir e acompanhar o tamanho do vocabulário.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Listas e dicionários**",
+    "- Listas oficiais do HSK (no site oficial), listas de frequência (BCC, SUBTLEX-CH e Jun Da), Pleco, Zdic, Baidu Hanyu e MDBG.",
+    "- *成语词典*, *现代汉语词典* e dicionários de colocações e de sinônimos (近义词辨析).",
+    "",
+    "**Ferramentas**",
+    "- Anki (com FSRS), Pleco (flashcards), Skritter, Hanzi Writer e Hello Chinese.",
+    "- Reverso Context, Tatoeba e Linguee para exemplos (consulte a cobertura do chinês).",
+    "",
+    "**Materiais (consulte as edições atuais)**",
+    "- *HSK Vocabulary* dos níveis correspondentes, *成语故事* (histórias de chengyu) e *Fluent Forever* (Gabriel Wyner) para métodos de memorização.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Aprenda palavras em frases e com o tom, não só o caractere ou o pinyin.",
+    "- Aprenda os classificadores junto com os substantivos.",
+    "- Cuidado com os homófonos: o mesmo pinyin pode ter dezenas de significados.",
+    "- Faça poucos cartões e bons, em vez de muitos cartões ruins.",
+    "- Revise todos os dias: 10 minutos diários valem mais do que 2 horas por semana.",
+    "- Use a palavra: falar e escrever fixam mais do que apenas ler."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Plano de Vocabulário",
+     "items": [
+      "Fazer um teste de tamanho de vocabulário (consulte ferramentas online)",
+      "Listar os temas em que mais sente falta de palavras",
+      "Definir as metas de 3 e de 6 meses (por exemplo, 600 e 1200 palavras)",
+      "Definir o ritmo (5 a 10 palavras novas por dia)",
+      "Escolher as fontes principais (listas do HSK, leitura e escuta)",
+      "Criar a planilha de vocabulário",
+      "Instalar o Anki e criar os baralhos por nível",
+      "Definir a rotina de revisão diária",
+      "Marcar a reavaliação a cada 4 semanas",
+      "Definir as áreas prioritárias",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Como a Memória Funciona: Esquecimento e Repetição Espaçada",
+     "items": [
+      "Estudar a curva do esquecimento",
+      "Estudar a repetição espaçada e o efeito de teste",
+      "Estudar o papel do sono e da emoção na memória",
+      "Estudar a diferença entre memória de curto e de longo prazo",
+      "Estudar o efeito do contexto e da associação",
+      "Estudar o intervalo ideal de revisão",
+      "Estudar os erros comuns de memorização",
+      "Planejar a sua rotina de revisão",
+      "Criar 30 cartões",
+      "Registrar as lições",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Anki e FSRS: Configuração e Uso Eficiente",
+     "items": [
+      "Instalar o Anki no computador e no celular",
+      "Entender os tipos de nota (básico, cloze e reverso)",
+      "Entender o FSRS e ativar a configuração recomendada",
+      "Definir a retenção-alvo (por exemplo, 90%)",
+      "Definir o limite de cartões novos por dia",
+      "Configurar o áudio, as imagens e as fontes de caracteres",
+      "Aprender a usar etiquetas e baralhos",
+      "Aprender a lidar com cartões problemáticos (leeches)",
+      "Fazer backup do baralho",
+      "Registrar as configurações",
+      "Revisar a configuração a cada trimestre"
+     ]
+    },
+    {
+     "name": "Como Criar Cartões Bons para o Chinês",
+     "items": [
+      "Aprender os princípios (um fato por cartão e contexto claro)",
+      "Criar cartões com caractere, pinyin com tom, áudio e frase",
+      "Incluir o classificador dos substantivos",
+      "Criar cartões de cloze com frases reais",
+      "Criar cartões de produção (do português para o chinês)",
+      "Evitar cartões com várias respostas",
+      "Revisar os cartões que falham",
+      "Reescrever os cartões ruins",
+      "Criar 100 cartões de exemplo",
+      "Pedir feedback a um tutor",
+      "Registrar o seu modelo de cartão"
+     ]
+    },
+    {
+     "name": "Listas de Frequência e Vocabulário Essencial",
+     "items": [
+      "Estudar as listas de frequência (as 500, 1000, 2000 e 5000 mais comuns)",
+      "Escolher a lista de acordo com o seu nível",
+      "Aprender as 100 primeiras palavras",
+      "Aprender as palavras 101 a 500",
+      "Aprender as palavras 501 a 1000",
+      "Aprender as palavras 1001 a 2000",
+      "Aprender as palavras 2001 a 5000",
+      "Usar frases reais para cada palavra",
+      "Medir a cobertura em textos reais",
+      "Registrar o progresso",
+      "Ajustar o ritmo"
+     ]
+    },
+    {
+     "name": "Formação de Palavras: Compostos, Afixos e Famílias de Caracteres",
+     "items": [
+      "Entender como se formam as palavras (2 caracteres em média)",
+      "Estudar os padrões de composição (verbo + objeto, modificador + núcleo e coordenação)",
+      "Estudar os afixos produtivos (子, 儿, 头, 者, 性, 化 e 家)",
+      "Estudar as famílias de palavras com o mesmo caractere",
+      "Aprender 100 palavras compostas",
+      "Inferir o significado de palavras novas pelos caracteres",
+      "Estudar as palavras de 3 e de 4 caracteres",
+      "Criar 100 cartões",
+      "Fazer um quiz",
+      "Registrar as famílias de palavras",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Classificadores (量词) e Substantivos",
+     "items": [
+      "Revisar os classificadores do HSK 1 a 3",
+      "Aprender 60 classificadores nominais (个, 本, 张, 件, 条, 只, 台 e 位)",
+      "Aprender os classificadores verbais (次, 遍, 趟 e 回)",
+      "Aprender os classificadores coletivos e de medida (群, 双, 套 e 公斤)",
+      "Aprender 100 substantivos com o classificador correto",
+      "Estudar os classificadores abstratos (一番, 一阵 e 一批)",
+      "Fazer 100 exercícios",
+      "Criar 100 cartões",
+      "Fazer um quiz",
+      "Registrar os erros",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Homófonos, Palavras Parecidas e Armadilhas",
+     "items": [
+      "Listar 60 palavras com o mesmo pinyin e tom (他/她/它, 在/再 e 做/作)",
+      "Listar 40 pares de palavras com tons diferentes",
+      "Listar os caracteres parecidos (己/已/巳 e 未/末)",
+      "Estudar os falsos amigos entre chinês e outras línguas que conhece",
+      "Estudar os pares de palavras parecidas (的/得/地 e 和/跟/与)",
+      "Criar 100 cartões de contraste",
+      "Fazer um quiz",
+      "Ler 10 textos e marcar as armadilhas",
+      "Pedir a um nativo que aponte os seus erros",
+      "Registrar os que mais erra",
+      "Revisar a cada 2 semanas"
+     ]
+    },
+    {
+     "name": "Colocações e Combinações de Palavras",
+     "items": [
+      "Entender o que são colocações",
+      "Aprender 100 colocações verbo + objeto (吃饭, 打电话 e 做决定)",
+      "Aprender 60 colocações adjetivo + substantivo",
+      "Aprender 60 colocações com verbos leves (打, 做, 搞 e 弄)",
+      "Usar dicionários de colocações",
+      "Anotar as colocações durante a leitura",
+      "Criar 100 cartões de cloze",
+      "Fazer um quiz",
+      "Usar 10 colocações novas por semana",
+      "Registrar os erros",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Sinônimos, Antônimos e Nuances (近义词辨析)",
+     "items": [
+      "Listar 60 pares de sinônimos próximos (帮助/帮忙 e 以为/认为)",
+      "Estudar as diferenças de registro, de colocação e de conotação",
+      "Estudar os antônimos e os opostos",
+      "Estudar as palavras monossilábicas e as dissilábicas equivalentes",
+      "Usar dicionários de sinônimos",
+      "Fazer exercícios de escolha da palavra certa",
+      "Criar 100 cartões",
+      "Fazer um quiz",
+      "Reescrever 5 textos variando o léxico",
+      "Registrar as nuances",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Chengyu (成语) Essenciais e Suas Histórias",
+     "items": [
+      "Entender o que são chengyu e a sua estrutura (4 caracteres)",
+      "Aprender 50 chengyu mais comuns (一举两得, 马马虎虎 e 画蛇添足)",
+      "Estudar a história por trás de cada chengyu (成语故事)",
+      "Estudar a função gramatical do chengyu na frase",
+      "Estudar a pronúncia e a escrita de cada um",
+      "Usar 20 chengyu em frases próprias",
+      "Criar 100 cartões",
+      "Fazer um quiz",
+      "Ler 10 textos que usem chengyu",
+      "Registrar os favoritos",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Chengyu Avançados, Provérbios e 歇后语",
+     "items": [
+      "Aprender 100 chengyu adicionais de nível avançado",
+      "Aprender 60 provérbios (谚语) e 30 expressões coloquiais (惯用语)",
+      "Aprender 30 歇后语 (expressões de duas partes)",
+      "Estudar as alusões históricas e literárias (典故)",
+      "Estudar as armadilhas semânticas e de uso",
+      "Usar 30 expressões em textos e falas próprios",
+      "Criar 150 cartões",
+      "Fazer um quiz",
+      "Ler 10 textos densos com chengyu",
+      "Registrar os favoritos",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Gíria, Registro e Linguagem da Internet",
+     "items": [
+      "Aprender 60 gírias e expressões coloquiais",
+      "Aprender 40 termos da internet (网络用语) e memes",
+      "Aprender as abreviações e os números (666 e 520)",
+      "Estudar a diferença entre registro formal, neutro e coloquial",
+      "Estudar a gíria por região e por faixa etária",
+      "Ouvir 10 exemplos em vídeos e em redes",
+      "Criar 100 cartões",
+      "Fazer um quiz",
+      "Usar 10 expressões em conversas",
+      "Registrar as favoritas",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Técnicas de Memória: Mnemônicos, Imagens e Palácio da Memória",
+     "items": [
+      "Estudar a técnica de imagens e de associações",
+      "Estudar a técnica do palácio da memória",
+      "Estudar a técnica das palavras-chave e das histórias de caracteres",
+      "Criar 30 mnemônicos para palavras e caracteres difíceis",
+      "Criar um palácio da memória para 50 palavras",
+      "Usar a emoção e o humor",
+      "Combinar com o Anki",
+      "Avaliar a retenção de cada técnica",
+      "Descartar as que não ajudam",
+      "Registrar as favoritas",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Vocabulário Temático: Vida Cotidiana",
+     "items": [
+      "Aprender 100 palavras de casa e de família",
+      "Aprender 100 palavras de comida e de bebida",
+      "Aprender 100 palavras de roupas e de compras",
+      "Aprender 100 palavras de cidade e de transporte",
+      "Aprender 100 palavras de corpo e de saúde",
+      "Aprender 100 palavras de tempo e de clima",
+      "Usar as palavras em frases",
+      "Criar 300 cartões",
+      "Fazer um quiz",
+      "Registrar o progresso",
+      "Revisar a cada semana"
+     ]
+    },
+    {
+     "name": "Vocabulário Temático: Trabalho, Estudo, Tecnologia e Negócios",
+     "items": [
+      "Aprender 100 palavras de trabalho e de negócios",
+      "Aprender 100 palavras de estudo e de educação",
+      "Aprender 100 palavras de tecnologia e de internet",
+      "Aprender 100 palavras de finanças e de economia",
+      "Aprender 100 palavras de direito e de burocracia",
+      "Usar as palavras em frases",
+      "Criar 300 cartões",
+      "Fazer um quiz",
+      "Ler 5 textos de cada tema",
+      "Registrar o progresso",
+      "Revisar a cada semana"
+     ]
+    },
+    {
+     "name": "Vocabulário Temático: Cultura, Sociedade e Meio Ambiente",
+     "items": [
+      "Aprender 100 palavras de arte e de literatura",
+      "Aprender 100 palavras de política e de sociedade",
+      "Aprender 100 palavras de meio ambiente e de ciência",
+      "Aprender 100 palavras de esporte e de lazer",
+      "Aprender 100 palavras de história e de geografia",
+      "Usar as palavras em frases",
+      "Criar 300 cartões",
+      "Fazer um quiz",
+      "Ler 5 textos de cada tema",
+      "Registrar o progresso",
+      "Revisar a cada semana"
+     ]
+    },
+    {
+     "name": "Vocabulário por Nível HSK: 1 a 4",
+     "items": [
+      "Obter as listas oficiais do HSK 1 a 4 no site oficial",
+      "Marcar as palavras que já domina",
+      "Aprender as palavras do HSK 1 (blocos semanais)",
+      "Aprender as palavras do HSK 2 (blocos semanais)",
+      "Aprender as palavras do HSK 3 (blocos semanais)",
+      "Aprender as palavras do HSK 4 (blocos semanais)",
+      "Fazer um teste de vocabulário por nível",
+      "Revisar as palavras mais difíceis",
+      "Registrar o progresso",
+      "Ajustar o ritmo",
+      "Comemorar cada marco"
+     ]
+    },
+    {
+     "name": "Vocabulário por Nível HSK: 5 a 9",
+     "items": [
+      "Obter as listas oficiais do HSK 5 a 9 no site oficial",
+      "Marcar as palavras que já domina",
+      "Aprender as palavras do HSK 5 (blocos semanais)",
+      "Aprender as palavras do HSK 6 (blocos semanais)",
+      "Aprender as palavras do HSK 7–9 por temas (blocos semanais)",
+      "Estudar os termos literários, jurídicos e técnicos",
+      "Fazer um teste de vocabulário por nível",
+      "Revisar as palavras mais difíceis",
+      "Registrar o progresso",
+      "Ajustar o ritmo",
+      "Comemorar cada marco"
+     ]
+    },
+    {
+     "name": "Checkpoint de Vocabulário e Plano de Manutenção",
+     "items": [
+      "Refazer o teste de vocabulário da linha de base",
+      "Comparar o tamanho do vocabulário",
+      "Revisar as estatísticas do Anki (retenção e cartões problemáticos)",
+      "Listar o que melhorou e o que falta",
+      "Definir os temas prioritários",
+      "Definir a rotina de manutenção (10 minutos por dia)",
+      "Planejar uma reavaliação a cada 3 meses",
+      "Fazer backup do baralho",
+      "Registrar as conquistas",
+      "Compartilhar o progresso com um tutor",
+      "Comemorar a conclusão"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "MANDARIM | CHINESE",
+   "name": "ZH 15 · Módulo: Cultura e Imersão",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de cultura e imersão no mundo chinês, do HSK 1 ao 9. Cobre a China, as suas regiões e os seus povos (han e minorias étnicas), Taiwan, Hong Kong, Macau, Singapura e a diáspora, a história (das dinastias à atualidade, com fontes diversas), a filosofia (confucionismo, taoismo e budismo), as festas e tradições (Festival da Primavera, Meio Outono e outros), a gastronomia regional, a música, o cinema e as séries, a literatura, as artes (caligrafia, pintura e ópera), a medicina e o chá, os esportes, o humor, a etiqueta e o comportamento (guanxi, mianzi, hierarquia, presentes e mesa), o mundo digital chinês (WeChat, Alipay, Douyin, Taobao e Baidu), as diferenças regionais, o Brasil e a China (comércio, imigração e relações), a imersão em casa, comunidades e eventos (Institutos Confúcio, consulados e centros culturais), viagem, estudo e intercâmbio e projetos culturais finais. Evita estereótipos e valoriza a diversidade interna da China e do mundo de língua chinesa.",
+    "",
+    "**Nível:** Transversal (HSK 1 a HSK 9) · **Carga estimada:** 3 a 5 horas semanais de consumo e prática cultural · **Pré-requisitos:** nenhum, pode começar no HSK 1",
+    "",
+    "## 🎯 Por que estudar",
+    "- A língua vive na cultura. Sem referências culturais, é difícil entender humor, alusões, etiqueta e chengyu.",
+    "- A etiqueta e o relacionamento (guanxi e mianzi) pesam muito em negócios e em convivência na China.",
+    "- A imersão em casa é a forma mais acessível de aumentar o input e manter a motivação.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Em negócios, a competência intercultural (relacionamento, hierarquia, presentes e refeições) pesa tanto quanto a língua. Pesquise sempre o contexto específico.",
+    "- Conhecer cultura e história facilita networking, vendas, turismo, ensino, tradução e carreiras culturais e diplomáticas.",
+    "- Dados sobre economia, comércio e relações Brasil–China mudam. Confirme em fontes oficiais (por exemplo, o Ministério das Relações Exteriores, o Itamaraty e o Escritório Nacional de Estatísticas da China).",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Conhecer as principais características históricas, geográficas e culturais da China e do mundo de língua chinesa.",
+    "- Entender referências culturais, humor e alusões comuns.",
+    "- Adequar o comportamento e a linguagem a cada contexto (formalidade, mesa e presentes).",
+    "- Usar as principais plataformas digitais chinesas.",
+    "- Manter um ambiente diário de imersão em mandarim.",
+    "- Planejar uma viagem ou um intercâmbio com autonomia.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências e cursos**",
+    "- Institutos Confúcio (consulte a oferta atual), a Embaixada e os consulados da China no Brasil, o Itamaraty e a Câmara de Comércio Brasil–China.",
+    "- Chinese Culture Center, TED, cursos abertos (Coursera e edX; consulte a oferta atual) e canais de cultura.",
+    "",
+    "**Mídia**",
+    "- CCTV, CGTN, BBC 中文, 澎湃新闻, 豆瓣 (livros, filmes e músicas) e B站.",
+    "- Filmes e séries chineses (consulte a disponibilidade).",
+    "- Podcasts de cultura e de história chinesas.",
+    "",
+    "**Literatura e artes**",
+    "- 鲁迅, 老舍, 余华, 莫言, 刘慈欣, 张爱玲, 沈从文 e clássicos (红楼梦, 西游记, 三国演义 e 水浒传) em traduções ou graduados.",
+    "- Museus virtuais (Palace Museum, Shanghai Museum e National Museum of China).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Evite estereótipos ('os chineses são…'): a China é enorme, com muitas regiões, etnias, línguas e realidades.",
+    "- Aprenda a etiqueta de cada contexto (formalidade, presentes, mesa e hierarquia).",
+    "- Procure fontes diversas sobre história e política contemporâneas, e distinga fatos de narrativas.",
+    "- Cuidado com a gíria e com o humor: variam por região e por geração.",
+    "- Crie um ambiente de imersão: celular, redes, playlists e podcasts em mandarim.",
+    "- Participe, não só consuma: converse, comente e escreva sobre o que consumiu."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Plano de Imersão Cultural",
+     "items": [
+      "Listar os seus interesses culturais (música, cinema, culinária, história e tecnologia)",
+      "Definir as regiões e as cidades da China que mais te interessam",
+      "Definir a meta cultural de 6 meses",
+      "Criar a planilha de consumo cultural (data, obra e palavras novas)",
+      "Criar a pasta 'Cultura chinesa' com notas e links",
+      "Definir a meta de horas de imersão por semana",
+      "Listar 5 perguntas culturais que quer responder",
+      "Escolher 3 fontes de mídia principais",
+      "Criar o baralho 'ZH Cultura' no Anki",
+      "Registrar o seu repertório cultural de linha de base",
+      "Marcar uma revisão mensal"
+     ]
+    },
+    {
+     "name": "Mapa do Mundo Chinês: China, Taiwan, Hong Kong, Macau e Singapura",
+     "items": [
+      "Localizar no mapa as províncias, as regiões autônomas e as cidades principais da China",
+      "Estudar as regiões (norte, sul, leste, oeste e nordeste)",
+      "Estudar Taiwan, Hong Kong e Macau (contextos históricos e linguísticos)",
+      "Estudar Singapura, a Malásia e a diáspora chinesa",
+      "Estudar a população, as capitais e a diversidade",
+      "Estudar os rios, as montanhas, os desertos e os climas",
+      "Estudar os sítios do Patrimônio Mundial da UNESCO na China",
+      "Fazer um quiz de mapas",
+      "Criar 60 cartões",
+      "Escrever um texto de 100 caracteres sobre a região favorita",
+      "Registrar o que mais te surpreendeu"
+     ]
+    },
+    {
+     "name": "Povos, Línguas e Dialetos da China",
+     "items": [
+      "Estudar a diversidade étnica (han e 55 minorias oficialmente reconhecidas)",
+      "Estudar os grupos de línguas (mandarim, cantonês, wu, min, hakka e outros)",
+      "Estudar as línguas minoritárias (tibetano, uigur, mongol e outras)",
+      "Estudar o mandarim padrão (普通话) e a sua difusão",
+      "Estudar a diferença entre língua e dialeto na China",
+      "Ouvir exemplos de cada variedade",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Conversar com falantes de variedades",
+      "Escrever um texto de 150 caracteres",
+      "Registrar o que aprendeu"
+     ]
+    },
+    {
+     "name": "História da China: Antiguidade até a Era Imperial",
+     "items": [
+      "Estudar as origens (Xia, Shang e Zhou) e o período dos Estados Combatentes",
+      "Estudar a unificação com Qin e a dinastia Han",
+      "Estudar a Era das Três Reinos, Sui e Tang",
+      "Estudar Song, Yuan (mongóis) e Ming",
+      "Estudar Qing e a expansão do império",
+      "Estudar a Rota da Seda e o comércio",
+      "Fazer uma linha do tempo em chinês",
+      "Criar 60 cartões de termos históricos",
+      "Assistir a 2 documentários e resumir em 150 caracteres",
+      "Fazer um quiz",
+      "Discutir com um tutor"
+     ]
+    },
+    {
+     "name": "História da China: Séculos XIX a XXI (com Fontes Diversas)",
+     "items": [
+      "Estudar as Guerras do Ópio e o declínio da dinastia Qing",
+      "Estudar a República da China e a era dos senhores da guerra",
+      "Estudar a guerra contra o Japão e a guerra civil",
+      "Estudar a fundação da República Popular da China (1949)",
+      "Estudar as reformas e abertura (1978) e o desenvolvimento econômico",
+      "Estudar a China atual e as discussões contemporâneas, com fontes diversas",
+      "Estudar a história de Taiwan, de Hong Kong e de Macau",
+      "Criar 60 cartões",
+      "Escrever um texto de 200 caracteres",
+      "Fazer um quiz",
+      "Discutir com um tutor"
+     ]
+    },
+    {
+     "name": "Filosofia e Religião: Confucionismo, Taoismo e Budismo",
+     "items": [
+      "Estudar o confucionismo (孔子, 《论语》 e valores)",
+      "Estudar o taoismo (老子, 庄子 e 道)",
+      "Estudar o budismo na China (chan/zen)",
+      "Estudar o legalismo, o mohismo e outras escolas",
+      "Estudar a religião popular e as tradições locais",
+      "Estudar a influência no pensamento e na sociedade contemporâneos",
+      "Ler 10 trechos graduados com notas",
+      "Criar 60 cartões",
+      "Escrever um texto de 150 caracteres",
+      "Fazer um quiz",
+      "Discutir com um tutor"
+     ]
+    },
+    {
+     "name": "Festas, Tradições e Calendário Lunar",
+     "items": [
+      "Estudar o calendário lunar e os 24 termos solares (二十四节气)",
+      "Estudar o Festival da Primavera (春节) e o Ano Novo Chinês",
+      "Estudar o Festival das Lanternas, o Qingming e o Festival dos Barcos-Dragão",
+      "Estudar o Festival do Meio Outono, o Duplo Nono e o Duplo Sétimo",
+      "Estudar o Dia Nacional e os feriados oficiais",
+      "Estudar as tradições (hongbao, fogos e dísticos)",
+      "Aprender 60 palavras e expressões de festas",
+      "Escrever um texto de 150 caracteres",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Assistir a um vídeo de cada festa"
+     ]
+    },
+    {
+     "name": "Zodíaco, Números, Cores e Simbologia",
+     "items": [
+      "Estudar os 12 animais do zodíaco chinês e a sua origem",
+      "Estudar os números de sorte e de azar (8, 4 e 9)",
+      "Estudar o significado das cores (vermelho, amarelo e branco)",
+      "Estudar os símbolos (dragão, fênix, peixe e bambu)",
+      "Estudar o feng shui em nível introdutório",
+      "Estudar os presentes e os tabus (relógios e crisântemos)",
+      "Estudar os trocadilhos e os homófonos de sorte",
+      "Criar 60 cartões",
+      "Escrever um texto de 150 caracteres",
+      "Fazer um quiz",
+      "Discutir com um nativo"
+     ]
+    },
+    {
+     "name": "Gastronomia: Cozinhas Regionais, Chá e Etiqueta à Mesa",
+     "items": [
+      "Estudar as 8 grandes cozinhas (川, 粤, 鲁, 苏, 浙, 闽, 湘 e 徽)",
+      "Estudar a cozinha do norte (massas e pratos de trigo) e do sul (arroz)",
+      "Estudar o chá (绿茶, 乌龙 e 普洱) e a cerimônia do chá",
+      "Estudar o yum cha (饮茶), o hot pot e a comida de rua",
+      "Estudar a estrutura das refeições e a mesa redonda",
+      "Estudar a etiqueta à mesa (pauzinhos, brindes e quem paga)",
+      "Aprender 100 palavras de comida e de culinária",
+      "Cozinhar 3 receitas lendo em chinês",
+      "Ler 3 cardápios reais e anotar os caracteres",
+      "Criar 60 cartões",
+      "Escrever uma receita de 100 caracteres"
+     ]
+    },
+    {
+     "name": "Música: Tradicional, Pop e Rock Chineses",
+     "items": [
+      "Conhecer os instrumentos tradicionais (二胡, 古筝 e 琵琶)",
+      "Conhecer a ópera de Pequim e a ópera cantonesa",
+      "Conhecer o C-pop e o Mandopop (邓丽君, 周杰伦 e 王菲)",
+      "Conhecer o rock, o hip-hop e a música independente chinesas",
+      "Ler as letras de 20 músicas e anotar o vocabulário",
+      "Cantar 5 músicas em voz alta",
+      "Montar uma playlist por nível de dificuldade",
+      "Criar 60 cartões de frases de músicas",
+      "Fazer um quiz",
+      "Escrever uma crítica de 100 caracteres",
+      "Assistir a 2 shows ou documentários"
+     ]
+    },
+    {
+     "name": "Cinema, Séries e Entretenimento",
+     "items": [
+      "Conhecer os cinemas da China, de Hong Kong e de Taiwan (张艺谋, 王家卫 e 李安)",
+      "Assistir a 5 filmes com legendas em chinês",
+      "Assistir a 20 episódios de séries chinesas (华语剧)",
+      "Fazer sentence mining de 10 frases por episódio",
+      "Estudar o wuxia, o kung-fu e a ficção científica (《流浪地球》)",
+      "Estudar o cinema de animação e os programas de variedades",
+      "Escrever uma crítica de 150 caracteres",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Discutir um filme com um tutor",
+      "Registrar o seu top 10 pessoal"
+     ]
+    },
+    {
+     "name": "Literatura e Poesia",
+     "items": [
+      "Conhecer a periodização (clássica, moderna e contemporânea)",
+      "Ler trechos graduados de poemas das dinastias Tang e Song",
+      "Ler 3 contos de autores modernos (鲁迅 e 老舍)",
+      "Ler 1 romance curto de um autor contemporâneo (余华 ou 刘慈欣) com apoio",
+      "Conhecer os quatro grandes romances clássicos",
+      "Conhecer a literatura de internet (网络文学) em nível introdutório",
+      "Escrever uma resenha de 150 caracteres",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Montar uma lista de leitura de 12 obras",
+      "Discutir uma obra com um tutor"
+     ]
+    },
+    {
+     "name": "Artes: Caligrafia, Pintura, Arquitetura e Museus",
+     "items": [
+      "Conhecer a caligrafia (书法) e os seus estilos",
+      "Conhecer a pintura de paisagens (山水画) e de tinta e água",
+      "Conhecer a arquitetura (Cidade Proibida, jardins de Suzhou e Grande Muralha)",
+      "Conhecer a porcelana, a seda e o jade",
+      "Visitar virtualmente 3 museus",
+      "Aprender 60 palavras de arte",
+      "Conhecer a arte contemporânea chinesa",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Escrever um texto de 150 caracteres sobre um artista",
+      "Discutir uma obra com um tutor"
+     ]
+    },
+    {
+     "name": "Medicina Tradicional, Artes Marciais e Bem-estar",
+     "items": [
+      "Estudar a medicina tradicional chinesa em nível introdutório (中医) com visão crítica",
+      "Estudar a acupuntura, a fitoterapia e o qi (气) como conceitos culturais",
+      "Estudar o tai chi (太极拳), o qigong e o kung fu (功夫)",
+      "Estudar o wushu e a história das artes marciais",
+      "Estudar os hábitos de saúde e a culinária medicinal",
+      "Aprender 60 palavras de saúde e de bem-estar",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Assistir a 2 vídeos e resumir",
+      "Escrever um texto de 120 caracteres",
+      "Discutir com um nativo"
+     ]
+    },
+    {
+     "name": "Esportes, Humor e Cultura Popular",
+     "items": [
+      "Conhecer o tênis de mesa, o badminton e o basquete",
+      "Conhecer o futebol e os jogos olímpicos",
+      "Aprender 60 palavras de esportes",
+      "Estudar o humor (相声 e stand-up) e os jogos de palavras",
+      "Assistir a 3 programas de humor",
+      "Estudar a cultura popular (games, anime e influenciadores)",
+      "Fazer um quiz",
+      "Criar 60 cartões",
+      "Discutir um jogo ou programa com um nativo",
+      "Escrever um comentário de 100 caracteres",
+      "Acompanhar uma partida em mandarim"
+     ]
+    },
+    {
+     "name": "Etiqueta, Relacionamento e Competência Intercultural (关系 e 面子)",
+     "items": [
+      "Estudar as formas de saudação e de apresentação",
+      "Estudar o guanxi (关系) e o mianzi (面子)",
+      "Estudar a hierarquia, o respeito e a forma de tratamento",
+      "Estudar os presentes (o que dar e o que evitar) e os hongbao",
+      "Estudar a etiqueta à mesa, os brindes e quem paga",
+      "Estudar a pontualidade, a negociação e as reuniões",
+      "Estudar os tabus e os assuntos delicados",
+      "Criar 60 cartões",
+      "Fazer um role-play de situação intercultural",
+      "Registrar as diferenças em relação ao Brasil",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Mundo Digital Chinês: WeChat, Alipay, Douyin, Taobao e Baidu",
+     "items": [
+      "Estudar o ecossistema digital chinês e as suas diferenças em relação ao Ocidente",
+      "Conhecer o WeChat (微信), o WeChat Pay e o Alipay (支付宝)",
+      "Conhecer o Douyin, o Xiaohongshu, o Bilibili e o Weibo",
+      "Conhecer o Taobao, o JD.com, o Meituan e o Didi",
+      "Conhecer o Baidu, o Baidu Maps e os aplicativos de tradução",
+      "Aprender o vocabulário digital (扫码, 转账 e 外卖)",
+      "Estudar a privacidade, a segurança e as regras de uso (fontes oficiais)",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar os aplicativos úteis",
+      "Confirmar as regras de uso para estrangeiros em fontes oficiais"
+     ]
+    },
+    {
+     "name": "Cidades, Regiões e Diferenças Internas",
+     "items": [
+      "Estudar Pequim, Xangai, Cantão e Shenzhen",
+      "Estudar Chengdu, Xi'an, Hangzhou e Chongqing",
+      "Estudar as diferenças entre norte e sul",
+      "Estudar as diferenças entre cidades grandes e zonas rurais",
+      "Estudar o sotaque e o vocabulário de cada região",
+      "Estudar o urbanismo, o transporte e a vida cotidiana",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Escrever um texto de 200 caracteres comparando duas cidades",
+      "Ouvir 3 horas de cada variedade",
+      "Debater o tema com um tutor"
+     ]
+    },
+    {
+     "name": "Brasil e China: Comércio, Imigração e Relações",
+     "items": [
+      "Estudar a história das relações entre o Brasil e a China",
+      "Estudar o comércio bilateral (soja, minério e petróleo) em linhas gerais",
+      "Estudar a imigração chinesa no Brasil (Liberdade e comunidades)",
+      "Estudar a cooperação (tecnologia, educação e BRICS)",
+      "Estudar os falsos estereótipos mútuos",
+      "Estudar as oportunidades de bolsas e de intercâmbio (consulte fontes oficiais)",
+      "Ouvir 3 entrevistas de brasileiros que vivem na China",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Escrever um texto de 200 caracteres",
+      "Confirmar os dados em fontes oficiais"
+     ]
+    },
+    {
+     "name": "Imersão em Casa: Ambiente Digital e Rotina",
+     "items": [
+      "Mudar o idioma do celular, dos aplicativos e das redes para o chinês",
+      "Seguir 20 contas e canais em chinês",
+      "Criar playlists e feeds de podcasts",
+      "Definir uma rotina de imersão (manhã, deslocamento e noite)",
+      "Assistir a uma série por semana em chinês",
+      "Ler notícias em chinês por 15 minutos por dia",
+      "Escrever o diário, a lista de compras e as notas em chinês",
+      "Pensar e falar sozinho em mandarim por 10 minutos por dia",
+      "Registrar as horas de imersão por semana",
+      "Avaliar o ambiente a cada 4 semanas",
+      "Ajustar a rotina"
+     ]
+    },
+    {
+     "name": "Comunidades, Eventos e Intercâmbio Linguístico",
+     "items": [
+      "Entrar em 3 comunidades online (Reddit, Discord e Facebook)",
+      "Participar de 1 grupo de conversação semanal",
+      "Participar de eventos de institutos Confúcio, de consulados e de centros culturais",
+      "Participar das celebrações do Ano Novo Chinês e do Meio Outono",
+      "Encontrar 2 parceiros de intercâmbio (português por mandarim)",
+      "Participar de um meetup ou festival chinês",
+      "Fazer voluntariado ou projeto com falantes de chinês",
+      "Criar uma rede de contatos de nativos",
+      "Registrar as interações",
+      "Compartilhar um projeto com a comunidade",
+      "Manter a participação por 3 meses"
+     ]
+    },
+    {
+     "name": "Viagem, Intercâmbio e Estudo na China, em Taiwan e em Singapura",
+     "items": [
+      "Escolher um destino e uma variedade para visitar",
+      "Pesquisar o roteiro, o visto e os custos (fontes oficiais)",
+      "Pesquisar cursos de imersão e universidades (consulte fontes oficiais)",
+      "Pesquisar bolsas e programas (Chinese Government Scholarship e Instituto Confúcio; confirme no site oficial)",
+      "Planejar o vocabulário de viagem (hospedagem, transporte e emergências)",
+      "Aprender a usar os pagamentos móveis e os aplicativos de transporte",
+      "Fazer um role-play de situações de viagem",
+      "Montar um diário de viagem em chinês",
+      "Registrar o aprendizado cultural",
+      "Escrever um relato de 200 caracteres",
+      "Planejar a próxima viagem"
+     ]
+    },
+    {
+     "name": "Projeto Cultural Final",
+     "items": [
+      "Escolher um projeto (ensaio, vídeo, podcast, blog ou apresentação) sobre um tema cultural",
+      "Definir o escopo, o público e o cronograma de 4 semanas",
+      "Pesquisar 5 fontes em chinês",
+      "Entrevistar 1 nativo sobre o tema",
+      "Escrever ou gravar o primeiro rascunho",
+      "Receber feedback de 2 leitores nativos",
+      "Revisar o estilo, o léxico e a precisão cultural",
+      "Publicar ou apresentar o projeto",
+      "Compartilhar com uma comunidade de língua chinesa",
+      "Fazer uma autoavaliação",
+      "Registrar as lições aprendidas"
+     ]
+    },
+    {
+     "name": "Revisão, Checkpoint e Plano de Manutenção Cultural",
+     "items": [
+      "Revisar o consumo cultural do período e as horas",
+      "Revisar os cartões culturais do Anki",
+      "Refazer o quiz geral de cultura e comparar",
+      "Escolher os 5 temas que mais gostou",
+      "Escolher os 5 temas que mais faltam",
+      "Montar um plano de manutenção (2 itens culturais por semana)",
+      "Definir uma checagem trimestral",
+      "Registrar as conquistas",
+      "Planejar a integração com Fluência e Manutenção",
+      "Compartilhar o plano com o tutor",
+      "Atualizar a lista de leitura e de filmes"
+     ]
+    }
+   ]
+  }
+ ]
+}

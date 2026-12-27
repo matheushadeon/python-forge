@@ -1,0 +1,970 @@
+{
+ "board": "ESTUDANDO PROGRAMAÇÃO",
+ "cards": [
+  {
+   "list": "🟡 FASE 2 | INTERMEDIÁRIO (06–18)",
+   "name": "06 · Programação Orientada a Objetos (POO)",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão aprofunda a Programação Orientada a Objetos (POO), o paradigma dominante em sistemas corporativos. Vai além da sintaxe de classes: abstração, encapsulamento, herança, polimorfismo, interfaces, composição, modelagem de domínio, igualdade e identidade de objetos, tratamento de erros orientado a objetos e uma introdução aos princípios SOLID e aos padrões de projeto. Compara a POO com o paradigma funcional e termina com um sistema de domínio completo modelado e testado. Os exemplos usam Python, com comparações pontuais com Java e TypeScript.",
+    "",
+    "**Fase:** 🟡 Intermediário · **Pré-requisitos:** Cartões 04 (Python) e 05 (Estruturas de Dados).",
+    "",
+    "## 🎯 Por que estudar",
+    "- A maioria dos frameworks e sistemas corporativos (Spring, .NET, Django, NestJS, Angular) é construída com POO.",
+    "- Modelar bem os objetos do domínio é o que deixa um sistema fácil de entender, testar e evoluir.",
+    "- Conceitos como interfaces, composição e polimorfismo são a base de Design Patterns, SOLID, Clean Architecture e DDD (Cartões 15, 19 e 20).",
+    "- Conhecer também o paradigma funcional ajuda a escolher a ferramenta certa e a escrever código com menos efeitos colaterais.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Java, C#, Python, TypeScript e Kotlin, linguagens com forte uso de POO, dominam as vagas de backend e as aplicações corporativas.",
+    "- Entrevistas de nível pleno cobram modelagem orientada a objetos (\"modele um estacionamento\", \"modele um sistema de biblioteca\").",
+    "- Code reviews avaliam acoplamento, coesão e uso correto de herança e composição.",
+    "- Com a IA gerando código, cresce o valor de quem projeta boas abstrações e sabe revisar o design proposto.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Explicar e aplicar os quatro pilares da POO com exemplos próprios.",
+    "- Projetar classes coesas, com invariantes protegidas e interfaces pequenas.",
+    "- Escolher entre herança e composição com argumentos técnicos.",
+    "- Usar classes abstratas, protocolos e interfaces para desacoplar código.",
+    "- Implementar métodos especiais (igualdade, hash, ordenação, representação, iteração).",
+    "- Modelar um domínio com entidades, objetos de valor e diagramas de classes UML.",
+    "- Aplicar os princípios SOLID em nível introdutório e reconhecer padrões básicos (Strategy, Factory, Observer).",
+    "- Combinar POO com técnicas funcionais (funções puras, imutabilidade, funções de ordem superior).",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *Python Fluente*, de Luciano Ramalho (capítulos sobre o modelo de dados e classes).",
+    "- *Use a Cabeça! Programação Orientada a Objetos*, de Brett McLaughlin, Gary Pollice e David West.",
+    "- *Object-Oriented Software Construction*, de Bertrand Meyer. É a referência clássica.",
+    "- *Practical Object-Oriented Design* (POODR), de Sandi Metz.",
+    "- *Domain-Driven Design Destilado*, de Vaughn Vernon (introdução à modelagem de domínio).",
+    "",
+    "**Cursos**",
+    "- Curso de POO em Java e Python da Alura ou da DIO.",
+    "- CS50's Introduction to Programming with Python (aula de POO), de Harvard.",
+    "- Real Python: trilha de Object-Oriented Programming.",
+    "",
+    "**Artigos e referências**",
+    "- Documentação oficial do Python: Data Model (métodos especiais) e o módulo abc.",
+    "- Refactoring Guru (refactoring.guru), com padrões explicados em português.",
+    "- Artigos de Martin Fowler sobre Anemic Domain Model e Tell, Don't Ask.",
+    "",
+    "**Prática**",
+    "- Exercism (trilha de Python, exercícios com classes).",
+    "- Katas de modelagem: Bowling Game, Gilded Rose e Parking Lot.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Prefira composição a herança. Hierarquias profundas ficam frágeis e difíceis de mudar.",
+    "- Classes que só têm dados e getters/setters (modelo anêmico) desperdiçam a POO. Coloque o comportamento perto dos dados.",
+    "- Não crie interfaces e abstrações \"para o futuro\". Abstraia quando houver pelo menos dois usos reais.",
+    "- Uma classe com nomes como Manager, Helper ou Utils normalmente faz coisas demais.",
+    "- Desenhe o modelo (papel ou UML) antes de programar e revise as responsabilidades em voz alta.",
+    "- Escreva testes desde o início. Classes difíceis de testar quase sempre estão mal projetadas."
+   ],
+   "checklists": [
+    {
+     "name": "Paradigmas de Programação e Fundamentos da POO",
+     "items": [
+      "Comparar os paradigmas imperativo, procedural, orientado a objetos, funcional e declarativo",
+      "Reescrever um script procedural do Cartão 04 identificando dados e comportamentos que andam juntos",
+      "Definir classe, objeto, atributo, método e estado com exemplos próprios",
+      "Entender que em Python tudo é objeto, inclusive funções e classes",
+      "Explicar os quatro pilares: abstração, encapsulamento, herança e polimorfismo",
+      "Ler o capítulo de classes do Tutorial oficial do Python",
+      "Assistir a uma aula introdutória de POO (CS50P ou Curso em Vídeo)",
+      "Comparar a sintaxe de uma classe simples em Python, Java e TypeScript",
+      "Listar 5 objetos do mundo real com seus atributos e comportamentos",
+      "Criar o repositório estudos-poo para os exercícios deste cartão",
+      "Escrever um resumo de uma página sobre os pilares com suas palavras"
+     ]
+    },
+    {
+     "name": "Classes, Objetos e Ciclo de Vida",
+     "items": [
+      "Criar classes com __init__ e validar parâmetros no construtor",
+      "Diferenciar atributos de instância e de classe e demonstrar a armadilha do atributo de classe mutável",
+      "Criar métodos de instância, de classe (@classmethod) e estáticos (@staticmethod)",
+      "Usar @classmethod como construtor alternativo (por exemplo, from_dict)",
+      "Entender o ciclo de vida do objeto: criação, referências e coleta de lixo",
+      "Entender identidade (id, is) e igualdade (==)",
+      "Inspecionar objetos com vars(), dir() e __dict__",
+      "Usar __slots__ e medir a economia de memória",
+      "Modelar uma classe Produto com nome, preço e estoque e regras de validação",
+      "Modelar uma classe Carrinho que agrega produtos e calcula o total",
+      "Escrever testes com pytest para as duas classes"
+     ]
+    },
+    {
+     "name": "Encapsulamento e Invariantes",
+     "items": [
+      "Entender encapsulamento como proteção de regras, e não só como esconder atributos",
+      "Usar as convenções _protegido e __privado e entender o name mangling",
+      "Criar propriedades com @property e setters com validação",
+      "Definir invariantes de uma classe e garanti-las em todos os métodos",
+      "Aplicar o princípio Tell, Don't Ask em um exemplo",
+      "Aplicar a Lei de Deméter e identificar cadeias como a.b.c.d()",
+      "Retornar cópias ou visões imutáveis de coleções internas",
+      "Comparar com os modificadores private, protected e public de Java",
+      "Refatorar uma classe ContaBancaria anêmica para conter suas regras de saque e depósito",
+      "Garantir que o saldo nunca fique negativo sem limite autorizado",
+      "Cobrir as invariantes com testes"
+     ]
+    },
+    {
+     "name": "Herança",
+     "items": [
+      "Criar uma hierarquia simples com classe base e subclasses",
+      "Sobrescrever métodos e chamar a implementação da base com super()",
+      "Entender a relação 'é um' e quando ela realmente se aplica",
+      "Entender herança múltipla e a ordem de resolução de métodos (MRO)",
+      "Usar mixins de forma controlada",
+      "Analisar o problema do quadrado e do retângulo e o Princípio de Substituição de Liskov",
+      "Identificar o problema da classe base frágil",
+      "Usar isinstance() e issubclass() com moderação",
+      "Herdar de tipos embutidos com collections.UserDict ou UserList",
+      "Modelar funcionários (CLT, PJ, estagiário) com cálculo de pagamento diferente",
+      "Avaliar se a hierarquia criada faz sentido ou se composição seria melhor"
+     ]
+    },
+    {
+     "name": "Polimorfismo e Duck Typing",
+     "items": [
+      "Definir polimorfismo de subtipo com um exemplo de formas geométricas",
+      "Substituir cadeias de if/elif por chamada polimórfica",
+      "Entender duck typing e o estilo 'se anda como pato'",
+      "Usar typing.Protocol para tipagem estrutural",
+      "Entender sobrecarga de operadores (__add__, __mul__, __len__, __getitem__)",
+      "Usar functools.singledispatch para polimorfismo por tipo de argumento",
+      "Comparar com sobrecarga de métodos em Java",
+      "Criar uma classe Vetor2D com operadores aritméticos",
+      "Criar exportadores (CSV, JSON, XML) com a mesma interface",
+      "Escrever uma função que funciona com qualquer exportador sem conhecer a classe concreta",
+      "Testar todos os exportadores com testes parametrizados"
+     ]
+    },
+    {
+     "name": "Abstração, Classes Abstratas e Interfaces",
+     "items": [
+      "Entender abstração como foco no essencial e ocultação de detalhes",
+      "Criar classes abstratas com o módulo abc e @abstractmethod",
+      "Comparar classes abstratas, Protocol e interfaces de Java e TypeScript",
+      "Projetar interfaces pequenas e específicas (segregação de interfaces)",
+      "Programar para a interface, não para a implementação",
+      "Criar a interface RepositorioDeTarefas com implementações em memória e em JSON",
+      "Trocar a implementação sem alterar o código que a usa",
+      "Entender contratos: pré-condições, pós-condições e invariantes",
+      "Documentar contratos nas docstrings",
+      "Criar uma implementação falsa (fake) para usar nos testes",
+      "Revisar o projeto e remover abstrações que não têm dois usos reais"
+     ]
+    },
+    {
+     "name": "Composição, Agregação e Associações",
+     "items": [
+      "Diferenciar associação, agregação e composição",
+      "Entender a relação 'tem um' e a delegação",
+      "Reescrever a hierarquia de funcionários usando composição (estratégia de pagamento)",
+      "Aplicar injeção de dependências pelo construtor",
+      "Entender acoplamento e coesão e medir de forma qualitativa",
+      "Evitar dependências circulares entre classes e módulos",
+      "Modelar associações 1:1, 1:N e N:N em código",
+      "Implementar navegação bidirecional mantendo a consistência",
+      "Modelar um sistema de biblioteca com Livro, Exemplar, Leitor e Empréstimo",
+      "Trocar dependências reais por fakes nos testes",
+      "Comparar a versão com herança e a versão com composição e anotar os prós e contras"
+     ]
+    },
+    {
+     "name": "Métodos Especiais e o Modelo de Dados do Python",
+     "items": [
+      "Implementar __repr__ e __str__ seguindo as boas práticas",
+      "Implementar __eq__ e __hash__ de forma consistente",
+      "Usar functools.total_ordering para ordenação",
+      "Implementar __len__, __getitem__ e __contains__ para criar uma coleção própria",
+      "Implementar __iter__ para tornar a classe iterável",
+      "Implementar __enter__ e __exit__ para usar a classe com with",
+      "Implementar __call__ para objetos chamáveis",
+      "Implementar __bool__ e entender a truthiness de objetos",
+      "Ler o capítulo Data Model da documentação oficial",
+      "Criar uma classe Baralho que funciona com len, in, for, sorted e random.choice",
+      "Testar todos os métodos especiais implementados"
+     ]
+    },
+    {
+     "name": "Dataclasses, Objetos de Valor e Imutabilidade",
+     "items": [
+      "Criar classes com @dataclass e entender o código que ela gera",
+      "Usar field(default_factory=...) para valores padrão mutáveis",
+      "Usar __post_init__ para validação",
+      "Criar objetos imutáveis com frozen=True",
+      "Comparar dataclass, NamedTuple, TypedDict e classe comum",
+      "Entender a diferença entre entidade (identidade) e objeto de valor (atributos)",
+      "Modelar objetos de valor Dinheiro, Email e CPF com validação",
+      "Evitar a obsessão por tipos primitivos (Primitive Obsession)",
+      "Usar Enum para estados e categorias",
+      "Conhecer as bibliotecas attrs e Pydantic e quando usar cada uma",
+      "Refatorar o sistema de biblioteca usando objetos de valor"
+     ]
+    },
+    {
+     "name": "Exceções e Tratamento de Erros Orientado a Objetos",
+     "items": [
+      "Criar uma hierarquia de exceções do domínio herdando de uma exceção base",
+      "Diferenciar erros de domínio, de validação e de infraestrutura",
+      "Lançar exceções nos métodos que violam regras de negócio",
+      "Converter exceções de infraestrutura em exceções do domínio",
+      "Decidir entre lançar exceção ou retornar um resultado",
+      "Conhecer o padrão Result (sucesso ou erro) como alternativa",
+      "Incluir contexto útil nas mensagens de erro",
+      "Garantir que objetos não fiquem em estado inválido após uma exceção",
+      "Usar context managers para liberar recursos",
+      "Testar cada exceção com pytest.raises e match",
+      "Documentar as exceções que cada método pode lançar"
+     ]
+    },
+    {
+     "name": "Modelagem com UML: Diagramas de Classes",
+     "items": [
+      "Aprender a notação de classes: nome, atributos, métodos e visibilidade",
+      "Representar herança, realização de interface, associação, agregação e composição",
+      "Representar multiplicidade nas associações",
+      "Instalar e usar Mermaid ou PlantUML para escrever diagramas como código",
+      "Desenhar o diagrama de classes do sistema de biblioteca",
+      "Gerar um diagrama a partir de código existente com pyreverse (pylint)",
+      "Comparar o diagrama gerado com o desenhado e discutir as diferenças",
+      "Desenhar um diagrama de sequência para o fluxo de empréstimo",
+      "Entender quando o UML ajuda e quando vira burocracia",
+      "Incluir os diagramas no README usando Mermaid",
+      "Revisar o modelo com um colega ou comunidade e anotar o feedback"
+     ]
+    },
+    {
+     "name": "Modelagem de Domínio na Prática",
+     "items": [
+      "Ler o problema e extrair substantivos (candidatos a classes) e verbos (candidatos a métodos)",
+      "Usar cartões CRC (classe, responsabilidade, colaboradores)",
+      "Identificar entidades, objetos de valor e serviços",
+      "Definir uma linguagem ubíqua: os mesmos termos no código e na conversa com o negócio",
+      "Modelar um estacionamento com vagas, veículos, tickets e tarifas",
+      "Modelar um sistema de pedidos com itens, pagamento e estados do pedido",
+      "Implementar uma máquina de estados para o pedido",
+      "Evitar o modelo anêmico colocando regras nas entidades",
+      "Resolver 3 problemas de 'object-oriented design' de entrevista",
+      "Explicar em voz alta, em 10 minutos, o modelo de um dos problemas",
+      "Escrever testes que descrevem as regras de negócio em linguagem do domínio"
+     ]
+    },
+    {
+     "name": "Introdução aos Princípios SOLID",
+     "items": [
+      "Estudar o Princípio da Responsabilidade Única (SRP) e refatorar uma classe que faz demais",
+      "Estudar o Princípio Aberto-Fechado (OCP) e estender comportamento sem alterar código",
+      "Estudar o Princípio de Substituição de Liskov (LSP) e encontrar uma violação",
+      "Estudar o Princípio de Segregação de Interfaces (ISP) e dividir uma interface grande",
+      "Estudar o Princípio de Inversão de Dependência (DIP) e inverter uma dependência concreta",
+      "Entender também DRY, KISS e YAGNI",
+      "Entender os conceitos de alta coesão e baixo acoplamento (GRASP)",
+      "Ler os artigos originais de Robert C. Martin sobre SOLID",
+      "Revisar os projetos do cartão e anotar as violações encontradas",
+      "Refatorar ao menos duas violações e manter os testes passando",
+      "Anotar dúvidas para aprofundar no Cartão 19 (Design Patterns e SOLID)"
+     ]
+    },
+    {
+     "name": "Primeiros Padrões de Projeto",
+     "items": [
+      "Entender o que são padrões de projeto e o livro do GoF",
+      "Implementar o padrão Strategy (cálculo de frete ou de desconto)",
+      "Implementar o padrão Factory Method",
+      "Implementar o padrão Observer (notificações de eventos)",
+      "Implementar o padrão Adapter para integrar uma API externa",
+      "Implementar o padrão Decorator e compará-lo com os decoradores de Python",
+      "Implementar o padrão Template Method",
+      "Entender o Singleton e por que ele costuma ser um antipadrão",
+      "Estudar cada padrão no Refactoring Guru",
+      "Identificar padrões usados na biblioteca padrão e em frameworks conhecidos",
+      "Aplicar dois padrões em um projeto do cartão onde realmente façam sentido"
+     ]
+    },
+    {
+     "name": "POO e Programação Funcional",
+     "items": [
+      "Entender funções puras, efeitos colaterais e transparência referencial",
+      "Preferir dados imutáveis e retornar novos objetos em vez de alterar",
+      "Usar funções de ordem superior: map, filter, reduce e functools.partial",
+      "Substituir classes de um único método por funções",
+      "Implementar o padrão Strategy usando funções em vez de classes",
+      "Entender o estilo 'núcleo funcional, casca imperativa'",
+      "Separar regras de negócio puras do código de entrada e saída",
+      "Comparar com o estilo funcional de JavaScript e de Kotlin",
+      "Conhecer a ideia de tipos algébricos com dataclasses e match/case",
+      "Refatorar um módulo para um estilo mais funcional e comparar a facilidade de teste",
+      "Escrever um resumo de quando usar cada paradigma"
+     ]
+    },
+    {
+     "name": "Projeto Final: Sistema de Domínio Orientado a Objetos",
+     "items": [
+      "Escolher o domínio: biblioteca, clínica, academia, e-commerce ou reservas de salas",
+      "Escrever as regras de negócio e os casos de uso principais",
+      "Fazer a modelagem com cartões CRC e diagrama de classes em Mermaid",
+      "Implementar entidades, objetos de valor e exceções do domínio",
+      "Implementar repositórios com interface e duas implementações (memória e SQLite)",
+      "Aplicar injeção de dependências e pelo menos dois padrões de projeto",
+      "Criar uma interface de linha de comando que usa o domínio",
+      "Escrever testes de unidade das regras e testes de integração dos repositórios",
+      "Atingir 85% ou mais de cobertura",
+      "Configurar ruff, mypy e GitHub Actions",
+      "Escrever no README as decisões de design e os trade-offs escolhidos",
+      "Publicar no GitHub e adicionar ao portfólio"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "🟡 FASE 2 | INTERMEDIÁRIO (06–18)",
+   "name": "07 · JavaScript e TypeScript",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão cobre JavaScript, a linguagem da web, e TypeScript, sua versão tipada que virou padrão em projetos profissionais. Começa pelos fundamentos da linguagem, segue pelo funcionamento do motor (escopo, closures, this, protótipos, event loop), programação assíncrona com Promises e async/await, módulos, manipulação do DOM e Node.js. Depois entra em TypeScript: tipos, genéricos, tipos utilitários, narrowing e configuração. Termina com um projeto fullstack simples em TypeScript, testado e publicado.",
+    "",
+    "**Fase:** 🟡 Intermediário · **Pré-requisitos:** Cartões 03, 04 e 06 (Git, Python e POO). Os Cartões 12 (Frontend) e 13 (Backend) dependem deste.",
+    "",
+    "## 🎯 Por que estudar",
+    "- JavaScript é a única linguagem que roda nativamente em todos os navegadores. Sem ele não existe frontend moderno.",
+    "- Com Node.js, Deno e Bun, a mesma linguagem serve para backend, ferramentas de linha de comando e serverless.",
+    "- TypeScript adiciona tipos que pegam erros cedo, documentam o código e melhoram o autocompletar das IDEs e da IA.",
+    "- Entender o event loop e a programação assíncrona é essencial para qualquer sistema que faz I/O.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- JavaScript é a linguagem mais usada por mais de uma década na pesquisa do Stack Overflow, e TypeScript está entre as mais desejadas.",
+    "- No GitHub Octoverse, TypeScript está entre as linguagens que mais crescem, e em 2025 ficou no topo da plataforma.",
+    "- React, Next.js, Angular, Vue, NestJS e Express dominam as vagas de frontend e fullstack, quase sempre com TypeScript.",
+    "- Vagas fullstack exigem JS/TS de ponta a ponta: frontend, APIs, testes e infraestrutura serverless.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Escrever JavaScript moderno (ES2015+) com fluência: let/const, arrow functions, desestruturação, spread, classes e módulos.",
+    "- Explicar escopo, hoisting, closures, this, protótipos e o event loop.",
+    "- Escrever código assíncrono correto com Promises, async/await e tratamento de erros.",
+    "- Manipular o DOM, tratar eventos e consumir APIs com fetch.",
+    "- Criar scripts e servidores simples com Node.js e npm.",
+    "- Tipar aplicações com TypeScript: interfaces, uniões, genéricos, tipos utilitários e narrowing.",
+    "- Configurar um projeto TypeScript com tsconfig estrito, ESLint, Prettier e Vitest.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Documentação oficial**",
+    "- MDN Web Docs (developer.mozilla.org), em português. É a referência principal de JavaScript.",
+    "- The TypeScript Handbook (typescriptlang.org/docs).",
+    "- Documentação do Node.js (nodejs.org/docs).",
+    "",
+    "**Livros**",
+    "- *Eloquent JavaScript*, de Marijn Haverbeke. É gratuito.",
+    "- Série *You Don't Know JS Yet*, de Kyle Simpson. É gratuita no GitHub.",
+    "- *JavaScript: O Guia Definitivo*, de David Flanagan.",
+    "- *Programming TypeScript*, de Boris Cherny.",
+    "- *Effective TypeScript*, de Dan Vanderkam.",
+    "",
+    "**Cursos**",
+    "- javascript.info (The Modern JavaScript Tutorial), com tradução para o português.",
+    "- The Odin Project (trilha Full Stack JavaScript). É gratuito.",
+    "- Curso de JavaScript do Curso em Vídeo, de Gustavo Guanabara.",
+    "- Total TypeScript, de Matt Pocock (tutoriais gratuitos).",
+    "",
+    "**YouTube e prática**",
+    "- Filipe Deschamps e Rocketseat (em português).",
+    "- Palestra \"What the heck is the event loop anyway?\", de Philip Roberts.",
+    "- Exercism (trilhas de JavaScript e TypeScript) e Type Challenges (github.com/type-challenges).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Use sempre === em vez de ==, e const por padrão. Evite var.",
+    "- Entenda o event loop antes de usar frameworks. A maioria dos bugs assíncronos vem daí.",
+    "- Não use any em TypeScript para \"fazer compilar\". Prefira unknown e narrowing.",
+    "- Ative o modo strict do TypeScript desde o primeiro dia.",
+    "- Cuidado com this em callbacks e com a mutação acidental de objetos e arrays.",
+    "- Aprenda JavaScript puro antes de React. Framework sem base vira decoreba.",
+    "- Lembre que os tipos do TypeScript somem em tempo de execução. Valide dados externos com Zod ou similar."
+   ],
+   "checklists": [
+    {
+     "name": "Ambiente e Primeiros Passos em JavaScript",
+     "items": [
+      "Instalar o Node.js LTS com um gerenciador de versões (nvm, fnm ou Volta)",
+      "Executar código no console do navegador (DevTools) e no REPL do Node",
+      "Criar um arquivo .js e executá-lo com node",
+      "Criar uma página HTML que carrega um script e ver a saída no console",
+      "Instalar as extensões ESLint e Prettier no VS Code",
+      "Conhecer a história do JavaScript, o ECMAScript e o TC39",
+      "Entender a diferença entre o JavaScript do navegador e o do Node.js",
+      "Criar o projeto com npm init e entender o package.json",
+      "Instalar um pacote com npm e entender node_modules e o package-lock.json",
+      "Criar o repositório estudos-js-ts no GitHub",
+      "Ler a introdução do javascript.info"
+     ]
+    },
+    {
+     "name": "Fundamentos da Linguagem",
+     "items": [
+      "Declarar variáveis com let e const e entender por que evitar var",
+      "Conhecer os tipos primitivos: string, number, bigint, boolean, undefined, null e symbol",
+      "Entender a coerção de tipos e as surpresas de == comparado a ===",
+      "Identificar valores truthy e falsy",
+      "Usar template literals",
+      "Usar operadores lógicos, ?? (coalescência nula) e ?. (encadeamento opcional)",
+      "Escrever condicionais, switch e laços for, while, for...of e for...in",
+      "Entender a diferença entre for...of e for...in",
+      "Usar typeof e Number.isNaN corretamente",
+      "Refazer em JavaScript 10 exercícios do Cartão 01",
+      "Resolver 10 exercícios da trilha de JavaScript do Exercism"
+     ]
+    },
+    {
+     "name": "Funções, Escopo e Closures",
+     "items": [
+      "Criar declarações de função, expressões de função e arrow functions",
+      "Usar parâmetros padrão e parâmetros rest",
+      "Entender escopo global, de função e de bloco",
+      "Entender o hoisting de variáveis e de funções e a zona morta temporal",
+      "Entender closures e criar um contador privado",
+      "Usar closures para criar fábricas de funções",
+      "Entender funções de ordem superior e callbacks",
+      "Implementar debounce e throttle do zero",
+      "Entender IIFE e por que ela foi substituída por módulos",
+      "Implementar memoização com closures",
+      "Explicar closures por escrito com um exemplo próprio"
+     ]
+    },
+    {
+     "name": "Objetos, Arrays e Desestruturação",
+     "items": [
+      "Criar objetos literais, acessar propriedades com ponto e colchetes",
+      "Usar a sintaxe abreviada de propriedades e métodos e as propriedades computadas",
+      "Usar desestruturação de objetos e de arrays com valores padrão",
+      "Usar o operador spread para copiar e mesclar objetos e arrays",
+      "Entender cópia rasa e cópia profunda (structuredClone)",
+      "Usar Object.keys, Object.values, Object.entries e Object.fromEntries",
+      "Praticar os métodos de array map, filter, reduce, find, some, every e flatMap",
+      "Conhecer os métodos não mutáveis toSorted, toReversed e with",
+      "Usar Map e Set e entender quando preferi-los a objetos",
+      "Entender JSON.stringify e JSON.parse",
+      "Transformar um conjunto de dados de pedidos com map, filter e reduce"
+     ]
+    },
+    {
+     "name": "this, Protótipos e Classes",
+     "items": [
+      "Entender as regras de this: chamada simples, método, new e chamada explícita",
+      "Usar call, apply e bind",
+      "Entender por que arrow functions não têm this próprio",
+      "Entender a cadeia de protótipos e Object.create",
+      "Criar classes com constructor, métodos, getters e setters",
+      "Usar herança com extends e super",
+      "Usar campos e métodos privados (#)",
+      "Usar membros estáticos",
+      "Comparar as classes de JavaScript com as de Python e Java",
+      "Reimplementar em JavaScript o sistema de domínio do Cartão 06 (versão simplificada)",
+      "Resolver bugs de this perdido em callbacks"
+     ]
+    },
+    {
+     "name": "Event Loop e Programação Assíncrona",
+     "items": [
+      "Assistir à palestra de Philip Roberts sobre o event loop",
+      "Entender a pilha de chamadas, a fila de tarefas e a fila de microtarefas",
+      "Prever a ordem de saída de exemplos com setTimeout, Promise e código síncrono",
+      "Escrever código com callbacks e identificar o 'callback hell'",
+      "Criar e consumir Promises com then, catch e finally",
+      "Usar Promise.all, Promise.allSettled, Promise.race e Promise.any",
+      "Reescrever código com async/await",
+      "Tratar erros assíncronos com try/catch",
+      "Executar tarefas em paralelo em vez de em sequência e medir a diferença",
+      "Cancelar requisições com AbortController",
+      "Implementar uma função de retry com backoff exponencial"
+     ]
+    },
+    {
+     "name": "Módulos e Ferramentas do Ecossistema",
+     "items": [
+      "Entender ES Modules (import e export) e CommonJS (require)",
+      "Usar exportações nomeadas e padrão",
+      "Configurar \"type\": \"module\" no package.json",
+      "Entender o papel de bundlers e criar um projeto com Vite",
+      "Conhecer npm, pnpm e yarn e criar scripts no package.json",
+      "Entender o versionamento semântico (semver) e os símbolos ^ e ~",
+      "Configurar ESLint e Prettier no projeto",
+      "Auditar dependências com npm audit",
+      "Entender transpilação e o papel do Babel e do esbuild",
+      "Publicar um pacote simples no npm (ou simular com npm pack)",
+      "Documentar no README os scripts do projeto"
+     ]
+    },
+    {
+     "name": "DOM, Eventos e APIs do Navegador",
+     "items": [
+      "Selecionar elementos com querySelector e querySelectorAll",
+      "Criar, alterar e remover elementos",
+      "Alterar classes, atributos e estilos",
+      "Tratar eventos com addEventListener",
+      "Entender propagação, captura e delegação de eventos",
+      "Validar formulários com JavaScript",
+      "Consumir uma API pública com fetch e exibir os dados",
+      "Tratar estados de carregamento e de erro na interface",
+      "Usar localStorage e sessionStorage",
+      "Entender CORS de forma introdutória",
+      "Criar uma lista de tarefas web com persistência no localStorage"
+     ]
+    },
+    {
+     "name": "Node.js no Backend",
+     "items": [
+      "Entender a arquitetura do Node.js (V8, libuv e event loop)",
+      "Usar os módulos fs/promises, path e os",
+      "Ler variáveis de ambiente com process.env e arquivos .env",
+      "Ler argumentos de linha de comando com process.argv",
+      "Criar um servidor HTTP com o módulo http",
+      "Entender streams e processar um arquivo grande em partes",
+      "Criar uma API REST simples com Express ou Fastify",
+      "Tratar erros e retornar os códigos de status corretos",
+      "Conhecer Deno e Bun e comparar com o Node.js",
+      "Criar uma ferramenta de linha de comando em Node.js",
+      "Criar a API de tarefas com rotas para criar, listar, atualizar e remover"
+     ]
+    },
+    {
+     "name": "Fundamentos de TypeScript",
+     "items": [
+      "Entender o que é o TypeScript e como ele compila para JavaScript",
+      "Instalar o TypeScript e criar o tsconfig.json com strict ativado",
+      "Usar anotações de tipo em variáveis, parâmetros e retornos",
+      "Entender a inferência de tipos",
+      "Usar arrays, tuplas e enums (e alternativas com objetos as const)",
+      "Criar tipos com type e com interface e comparar os dois",
+      "Usar propriedades opcionais e readonly",
+      "Entender any, unknown, never e void",
+      "Usar tipos literais e uniões",
+      "Executar TypeScript diretamente com tsx ou com o Node.js mais recente",
+      "Converter para TypeScript um projeto JavaScript dos passos anteriores"
+     ]
+    },
+    {
+     "name": "Narrowing, Uniões Discriminadas e Tipos Avançados",
+     "items": [
+      "Fazer narrowing com typeof, instanceof e in",
+      "Criar type guards personalizados (x is Tipo)",
+      "Criar uniões discriminadas para representar estados",
+      "Garantir a verificação exaustiva com never",
+      "Usar tipos de interseção",
+      "Usar keyof, typeof e tipos de acesso indexado",
+      "Criar mapped types",
+      "Criar conditional types e usar infer",
+      "Usar template literal types",
+      "Modelar os estados de uma requisição (carregando, sucesso, erro) com união discriminada",
+      "Resolver 5 desafios fáceis do Type Challenges"
+     ]
+    },
+    {
+     "name": "Genéricos e Tipos Utilitários",
+     "items": [
+      "Criar funções genéricas",
+      "Criar interfaces e classes genéricas",
+      "Usar restrições de genéricos com extends",
+      "Usar Partial, Required, Readonly e Record",
+      "Usar Pick, Omit, Exclude e Extract",
+      "Usar ReturnType, Parameters e Awaited",
+      "Criar um tipo genérico Result<T, E>",
+      "Criar um repositório genérico Repository<T>",
+      "Tipar funções assíncronas e Promises",
+      "Escrever tipos para uma resposta de API e reaproveitá-los",
+      "Resolver 5 desafios médios do Type Challenges"
+     ]
+    },
+    {
+     "name": "TypeScript na Prática: Configuração, Validação e Qualidade",
+     "items": [
+      "Entender as opções principais do tsconfig (target, module, strict, noUncheckedIndexedAccess)",
+      "Usar arquivos de declaração e os pacotes @types",
+      "Configurar ESLint com typescript-eslint",
+      "Validar dados externos em tempo de execução com Zod",
+      "Inferir os tipos do TypeScript a partir dos esquemas do Zod",
+      "Configurar aliases de caminho (paths)",
+      "Gerar o build com tsc e com tsup ou esbuild",
+      "Organizar um monorepo simples com workspaces do npm ou pnpm",
+      "Configurar o modo de verificação no editor e no CI",
+      "Eliminar todos os any de um projeto",
+      "Escrever um guia curto de convenções de TypeScript para os seus projetos"
+     ]
+    },
+    {
+     "name": "Testes em JavaScript e TypeScript",
+     "items": [
+      "Instalar e configurar o Vitest (ou Jest)",
+      "Escrever testes com describe, it e expect",
+      "Testar funções assíncronas",
+      "Usar mocks, spies e fake timers",
+      "Testar código que faz requisições com MSW (Mock Service Worker)",
+      "Medir a cobertura de testes",
+      "Testar manipulação do DOM com Testing Library e jsdom",
+      "Testar uma API Express com Supertest",
+      "Praticar TDD num exercício pequeno",
+      "Configurar o GitHub Actions para rodar lint, verificação de tipos e testes",
+      "Atingir 80% ou mais de cobertura num projeto do cartão"
+     ]
+    },
+    {
+     "name": "JavaScript Moderno e Boas Práticas",
+     "items": [
+      "Revisar as novidades do ECMAScript de 2015 a 2025",
+      "Usar iteradores e geradores em JavaScript",
+      "Usar Symbol e os protocolos de iteração",
+      "Usar Proxy e Reflect em um exemplo simples",
+      "Entender a coleta de lixo, vazamentos de memória e WeakMap",
+      "Medir desempenho com performance.now e com o DevTools",
+      "Entender Web Workers para tarefas pesadas no navegador",
+      "Conhecer as funcionalidades novas como Object.groupBy e Array.fromAsync",
+      "Ler o guia de estilo do Airbnb ou do Google para JavaScript",
+      "Ler os livros 1 e 2 da série You Don't Know JS Yet",
+      "Revisar e refatorar o código JS mais antigo do repositório"
+     ]
+    },
+    {
+     "name": "Projeto Final: Aplicação Fullstack em TypeScript",
+     "items": [
+      "Escolher o tema: rastreador de gastos, catálogo de filmes ou encurtador de links",
+      "Escrever os requisitos e definir o contrato da API",
+      "Criar um monorepo com as pastas api e web e tipos compartilhados",
+      "Implementar a API com Node.js, Express ou Fastify, TypeScript e Zod",
+      "Persistir os dados em arquivo JSON ou SQLite",
+      "Implementar o frontend com TypeScript puro e Vite (sem framework)",
+      "Consumir a API com fetch e tratar carregamento e erros",
+      "Escrever testes da API e do frontend com Vitest",
+      "Configurar ESLint, Prettier e GitHub Actions",
+      "Publicar o frontend no GitHub Pages ou Vercel e a API no Render ou Railway",
+      "Escrever um README com arquitetura, instruções e demonstração",
+      "Adicionar o projeto ao portfólio"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "🟡 FASE 2 | INTERMEDIÁRIO (06–18)",
+   "name": "08 · Linguagem de Programação II: Java ou C#",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão ensina uma segunda linguagem de tipagem estática voltada ao mundo corporativo. A trilha principal é Java, com a JVM, o ecossistema Maven/Gradle e o Spring Boot. Quem preferir C# segue a mesma sequência com .NET e ASP.NET Core: cada Macro Passo tem conteúdo equivalente e as fontes de C# estão listadas abaixo. O cartão cobre tipos, POO na linguagem, coleções e genéricos, exceções, streams e lambdas, I/O, concorrência básica, build, testes, acesso a banco de dados e uma API REST com o framework principal.",
+    "",
+    "**Fase:** 🟡 Intermediário · **Pré-requisitos:** Cartões 04, 05 e 06 (Python, Estruturas de Dados e POO).",
+    "",
+    "## 🎯 Por que estudar",
+    "- Bancos, seguradoras, varejo, governo e grandes empresas rodam sistemas críticos em Java e C#.",
+    "- A tipagem estática e o compilador ensinam disciplina de tipos, contratos e design que melhoram seu código em qualquer linguagem.",
+    "- A JVM e o .NET são plataformas maduras, com ótimo desempenho, observabilidade e ferramentas.",
+    "- Saber uma linguagem dinâmica (Python) e uma estática corporativa deixa seu perfil muito mais completo.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Java e C# estão sempre entre as 5 linguagens do índice TIOBE e têm grande volume de vagas no Brasil, especialmente em backend.",
+    "- Spring Boot é o framework backend mais pedido em vagas Java. ASP.NET Core domina o ecossistema Microsoft.",
+    "- Java 21 e 25 (LTS) trouxeram virtual threads, records, pattern matching e sealed classes. O .NET 8 e 10 (LTS) trouxeram ganhos grandes de desempenho e suporte nativo à nuvem.",
+    "- Modernizar sistemas legados e migrá-los para a nuvem é uma demanda constante e bem paga.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Entender como a JVM (ou o CLR) compila, carrega e executa código.",
+    "- Escrever código idiomático em Java moderno (ou C#), com records, enums, sealed classes e pattern matching.",
+    "- Usar coleções e genéricos com a complexidade correta.",
+    "- Programar no estilo funcional com lambdas e a Stream API (ou LINQ).",
+    "- Tratar exceções e trabalhar com arquivos e datas.",
+    "- Criar projetos com Maven ou Gradle (ou dotnet CLI) e escrever testes com JUnit 5 e Mockito (ou xUnit e Moq).",
+    "- Acessar bancos de dados com JDBC e JPA/Hibernate (ou ADO.NET e Entity Framework Core).",
+    "- Construir uma API REST com Spring Boot (ou ASP.NET Core), com validação, testes e Docker.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Java**",
+    "- Documentação oficial: dev.java (Learn) e a especificação da API do JDK.",
+    "- *Java Efetivo*, de Joshua Bloch (3ª edição). É leitura obrigatória.",
+    "- *Use a Cabeça! Java*, de Kathy Sierra e Bert Bates (3ª edição).",
+    "- *Modern Java in Action*, de Raoul-Gabriel Urma, Mario Fusco e Alan Mycroft.",
+    "- *Spring Boot in Action* e os guias oficiais em spring.io/guides.",
+    "- Cursos: MOOC Java Programming, da Universidade de Helsinque (gratuito); Alura; Curso de Java do Nélio Alves (Udemy).",
+    "",
+    "**C# (trilha alternativa)**",
+    "- Documentação oficial: learn.microsoft.com/dotnet, com tutoriais em português.",
+    "- *C# 12 and .NET 8: Modern Cross-Platform Development*, de Mark J. Price.",
+    "- *C# in Depth*, de Jon Skeet.",
+    "- *Pro ASP.NET Core*, de Adam Freeman.",
+    "- Cursos: Microsoft Learn (trilhas de C# e ASP.NET Core) e balta.io, em português.",
+    "",
+    "**YouTube e prática**",
+    "- Michelle Brito e Giuliana Bezerra (Java e Spring, em português).",
+    "- Amigoscode e Dan Vega (Java e Spring); Nick Chapsas (C#).",
+    "- Exercism (trilhas de Java e C#) e HackerRank.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Escolha uma das duas linguagens e vá até o fim. Fazer as duas ao mesmo tempo dilui o aprendizado.",
+    "- Aprenda a linguagem antes do framework. Spring sem base em Java vira \"mágica\" difícil de depurar.",
+    "- Use a versão LTS mais recente. Muito conteúdo antigo ensina Java 8 ou .NET Framework.",
+    "- Cuidado com NullPointerException (ou NullReferenceException). Use Optional (ou tipos anuláveis) com critério.",
+    "- Entenda == comparado a equals() e a regra do equals com hashCode.",
+    "- Use a IDE (IntelliJ IDEA ou Rider/Visual Studio) a seu favor: refatorações, depurador e inspeções."
+   ],
+   "checklists": [
+    {
+     "name": "Ambiente, JVM e Primeiro Programa",
+     "items": [
+      "Instalar o JDK LTS mais recente com SDKMAN! (ou o SDK do .NET na trilha C#)",
+      "Instalar o IntelliJ IDEA Community (ou Rider, Visual Studio ou VS Code com C# Dev Kit)",
+      "Entender JDK, JRE, JVM, bytecode e o compilador JIT (ou CLR, IL e JIT no .NET)",
+      "Escrever, compilar com javac e executar com java o primeiro programa",
+      "Executar um arquivo único diretamente com java Arquivo.java",
+      "Usar o JShell para testar expressões (ou dotnet-script / Polyglot Notebooks)",
+      "Entender a estrutura de pacotes e diretórios",
+      "Usar o depurador da IDE com breakpoints",
+      "Ler a seção Getting Started do dev.java (ou do Microsoft Learn)",
+      "Criar o repositório estudos-java (ou estudos-csharp)",
+      "Comparar o processo de execução com o do Python"
+     ]
+    },
+    {
+     "name": "Sintaxe, Tipos e Controle de Fluxo",
+     "items": [
+      "Conhecer os tipos primitivos e seus tamanhos (int, long, double, boolean, char)",
+      "Entender tipos primitivos e tipos por referência e o autoboxing",
+      "Usar var para inferência local de tipos",
+      "Entender conversões implícitas, casts e estouro de inteiros",
+      "Usar BigDecimal para valores monetários (decimal em C#)",
+      "Escrever if, switch clássico e switch expressions",
+      "Escrever laços for, enhanced for, while e do-while",
+      "Usar arrays unidimensionais e multidimensionais",
+      "Ler entrada do teclado com Scanner (ou Console.ReadLine)",
+      "Refazer em Java 10 exercícios do Cartão 01",
+      "Resolver 10 exercícios da trilha de Java (ou C#) do Exercism"
+     ]
+    },
+    {
+     "name": "Strings, Datas e a Biblioteca Padrão",
+     "items": [
+      "Entender a imutabilidade de String e o pool de strings",
+      "Usar StringBuilder para concatenação em laços",
+      "Praticar os métodos de String: split, substring, strip, contains, format e repeat",
+      "Usar text blocks para textos de várias linhas",
+      "Usar a API java.time: LocalDate, LocalDateTime, ZonedDateTime, Duration e Period",
+      "Formatar e converter datas com DateTimeFormatter",
+      "Usar a classe Math e a classe Random",
+      "Usar expressões regulares com Pattern e Matcher",
+      "Entender == comparado a equals() em strings",
+      "Calcular idade, dias úteis e prazos com java.time",
+      "Comparar com as APIs equivalentes do .NET (DateTime, DateOnly, TimeSpan)"
+     ]
+    },
+    {
+     "name": "POO em Java",
+     "items": [
+      "Criar classes com construtores, sobrecarga de construtores e this",
+      "Usar os modificadores de acesso private, protected, package-private e public",
+      "Implementar getters e setters apenas quando necessário",
+      "Usar static e final corretamente",
+      "Usar herança com extends, super e @Override",
+      "Criar classes abstratas e interfaces com métodos default",
+      "Implementar equals, hashCode e toString seguindo o contrato",
+      "Entender classes internas, aninhadas e anônimas",
+      "Entender imutabilidade e criar uma classe imutável",
+      "Ler os itens sobre classes e interfaces do livro Java Efetivo",
+      "Reimplementar em Java o sistema de domínio do Cartão 06"
+     ]
+    },
+    {
+     "name": "Java Moderno: Records, Enums, Sealed e Pattern Matching",
+     "items": [
+      "Criar records e entender o que eles geram automaticamente",
+      "Adicionar validação em construtores compactos de records",
+      "Criar enums com atributos, construtores e métodos",
+      "Usar EnumMap e EnumSet",
+      "Criar sealed interfaces e classes para hierarquias fechadas",
+      "Usar pattern matching com instanceof",
+      "Usar pattern matching em switch com record patterns",
+      "Combinar sealed e switch para obter verificação exaustiva",
+      "Comparar com records, enums e pattern matching do C#",
+      "Modelar os estados de um pedido com sealed interface e records",
+      "Revisar as novidades das versões LTS mais recentes do Java"
+     ]
+    },
+    {
+     "name": "Coleções e Genéricos",
+     "items": [
+      "Conhecer a hierarquia do Collections Framework (Collection, List, Set, Queue, Map)",
+      "Usar ArrayList e LinkedList e comparar as complexidades",
+      "Usar HashSet, LinkedHashSet e TreeSet",
+      "Usar HashMap, LinkedHashMap e TreeMap",
+      "Usar ArrayDeque como pilha e fila e PriorityQueue como heap",
+      "Ordenar com Comparable e Comparator (comparing, thenComparing)",
+      "Criar coleções imutáveis com List.of, Set.of e Map.of",
+      "Criar classes e métodos genéricos",
+      "Entender wildcards (? extends, ? super) e o princípio PECS",
+      "Entender o apagamento de tipos (type erasure) e compará-lo com os genéricos do C#",
+      "Refazer 5 problemas do Cartão 05 usando as coleções de Java"
+     ]
+    },
+    {
+     "name": "Exceções e Tratamento de Erros",
+     "items": [
+      "Entender a hierarquia Throwable, Error, Exception e RuntimeException",
+      "Diferenciar exceções verificadas (checked) e não verificadas",
+      "Usar try, catch, finally e multi-catch",
+      "Usar try-with-resources com AutoCloseable",
+      "Criar exceções personalizadas do domínio",
+      "Encadear exceções preservando a causa",
+      "Usar Optional para representar ausência de valor e evitar seu uso em atributos",
+      "Entender e prevenir NullPointerException",
+      "Conhecer as anotações de nulidade (JSpecify) e os tipos anuláveis do C#",
+      "Registrar erros com SLF4J e Logback",
+      "Ler os itens sobre exceções do livro Java Efetivo"
+     ]
+    },
+    {
+     "name": "Lambdas, Interfaces Funcionais e Stream API",
+     "items": [
+      "Entender interfaces funcionais e escrever lambdas",
+      "Usar Function, Predicate, Consumer, Supplier e BiFunction",
+      "Usar referências a métodos",
+      "Criar pipelines com stream, filter, map e collect",
+      "Usar reduce, sum, average, min e max",
+      "Agrupar dados com Collectors.groupingBy e partitioningBy",
+      "Usar flatMap para achatar coleções",
+      "Entender avaliação preguiçosa e operações terminais",
+      "Conhecer os streams paralelos e seus riscos",
+      "Comparar a Stream API com o LINQ do C#",
+      "Gerar um relatório de vendas por categoria e mês usando streams"
+     ]
+    },
+    {
+     "name": "Arquivos, I/O e Serialização",
+     "items": [
+      "Usar java.nio.file: Path, Paths e Files",
+      "Ler e gravar arquivos de texto com Files.readAllLines, lines e write",
+      "Processar arquivos grandes com BufferedReader e streams",
+      "Definir o charset UTF-8 explicitamente",
+      "Ler e gravar CSV de forma manual e com uma biblioteca (OpenCSV ou Apache Commons CSV)",
+      "Serializar e desserializar JSON com Jackson (ou System.Text.Json no C#)",
+      "Mapear records para JSON",
+      "Ler arquivos de configuração .properties",
+      "Percorrer diretórios com Files.walk",
+      "Consumir uma API HTTP com java.net.http.HttpClient (ou HttpClient no .NET)",
+      "Criar um importador de CSV para JSON com validação"
+     ]
+    },
+    {
+     "name": "Build, Dependências e Estrutura de Projeto",
+     "items": [
+      "Entender o papel de ferramentas de build",
+      "Criar um projeto com Maven e entender o pom.xml",
+      "Entender o ciclo de vida do Maven (compile, test, package, install)",
+      "Criar o mesmo projeto com Gradle (Kotlin DSL) e comparar",
+      "Adicionar e atualizar dependências e entender escopos (compile, test, runtime)",
+      "Gerar um JAR executável",
+      "Usar o Maven Wrapper ou o Gradle Wrapper",
+      "Organizar o projeto em src/main e src/test",
+      "Configurar Checkstyle ou Spotless para padronizar o código",
+      "Na trilha C#, usar dotnet new, dotnet add package, soluções (.sln) e projetos (.csproj)",
+      "Configurar o GitHub Actions para compilar e testar"
+     ]
+    },
+    {
+     "name": "Testes com JUnit 5 e Mockito",
+     "items": [
+      "Escrever testes com JUnit 5 (@Test, assertions, @DisplayName)",
+      "Usar @BeforeEach, @AfterEach e o ciclo de vida dos testes",
+      "Escrever testes parametrizados com @ParameterizedTest",
+      "Usar AssertJ para asserções mais legíveis",
+      "Testar exceções com assertThrows",
+      "Criar mocks e stubs com Mockito",
+      "Verificar interações com verify",
+      "Medir a cobertura com JaCoCo",
+      "Praticar TDD num kata (Bowling Game ou String Calculator)",
+      "Na trilha C#, fazer o mesmo com xUnit, FluentAssertions e Moq ou NSubstitute",
+      "Atingir 80% ou mais de cobertura no sistema de domínio"
+     ]
+    },
+    {
+     "name": "Concorrência Básica e Virtual Threads",
+     "items": [
+      "Entender processos, threads e o problema de condições de corrida",
+      "Criar threads e usar ExecutorService",
+      "Usar synchronized, locks e variáveis atômicas",
+      "Usar coleções concorrentes (ConcurrentHashMap)",
+      "Usar CompletableFuture para tarefas assíncronas",
+      "Usar virtual threads (Java 21+) e comparar com threads de plataforma",
+      "Conhecer structured concurrency",
+      "Na trilha C#, usar Task, async/await e Parallel",
+      "Demonstrar uma condição de corrida e corrigi-la",
+      "Fazer requisições HTTP em paralelo e medir o ganho",
+      "Anotar dúvidas para o Cartão 25 (Concorrência e Assíncrono)"
+     ]
+    },
+    {
+     "name": "Acesso a Banco de Dados: JDBC e JPA",
+     "items": [
+      "Subir um PostgreSQL com Docker",
+      "Conectar com JDBC, executar consultas e usar PreparedStatement",
+      "Entender SQL injection e como PreparedStatement o previne",
+      "Controlar transações com commit e rollback",
+      "Entender o que é ORM e o mapeamento objeto-relacional",
+      "Mapear entidades com JPA e Hibernate (@Entity, @Id, @OneToMany, @ManyToOne)",
+      "Entender o ciclo de vida das entidades e o contexto de persistência",
+      "Identificar e resolver o problema N+1",
+      "Versionar o esquema com Flyway ou Liquibase",
+      "Na trilha C#, fazer o mesmo com Entity Framework Core e migrations",
+      "Persistir o sistema de domínio no PostgreSQL"
+     ]
+    },
+    {
+     "name": "Spring Boot: Fundamentos",
+     "items": [
+      "Criar um projeto no Spring Initializr",
+      "Entender inversão de controle e injeção de dependências no Spring",
+      "Usar @Component, @Service, @Repository e @Configuration",
+      "Configurar a aplicação com application.yml e perfis",
+      "Criar controllers REST com @RestController e @RequestMapping",
+      "Usar Spring Data JPA com repositórios",
+      "Validar entradas com Bean Validation (@Valid, @NotBlank)",
+      "Tratar erros globalmente com @ControllerAdvice e Problem Details",
+      "Usar o Spring Boot Actuator para health checks e métricas",
+      "Na trilha C#, fazer o mesmo com ASP.NET Core (Minimal APIs ou controllers) e EF Core",
+      "Seguir 3 guias oficiais de spring.io/guides"
+     ]
+    },
+    {
+     "name": "Spring Boot: Testes, Documentação e Empacotamento",
+     "items": [
+      "Escrever testes de fatia com @WebMvcTest e @DataJpaTest",
+      "Escrever testes de integração com @SpringBootTest",
+      "Usar Testcontainers para testar com PostgreSQL real",
+      "Documentar a API com springdoc-openapi (Swagger UI)",
+      "Adicionar paginação e ordenação aos endpoints",
+      "Usar DTOs e mapear entidades com MapStruct ou mapeamento manual",
+      "Proteger a API com Spring Security básico",
+      "Criar um Dockerfile e rodar a aplicação com Docker Compose",
+      "Conhecer GraalVM Native Image e o ganho no tempo de inicialização",
+      "Na trilha C#, usar WebApplicationFactory, Testcontainers e Swashbuckle ou Scalar",
+      "Configurar o GitHub Actions para rodar os testes de integração"
+     ]
+    },
+    {
+     "name": "Projeto Final: API REST Corporativa",
+     "items": [
+      "Escolher o domínio: gestão de pedidos, controle de estoque, agendamentos ou biblioteca",
+      "Escrever os requisitos e o contrato da API",
+      "Modelar o domínio com records, enums e sealed interfaces",
+      "Implementar a API com Spring Boot (ou ASP.NET Core) e PostgreSQL",
+      "Versionar o banco com Flyway (ou EF Core Migrations)",
+      "Implementar validação, tratamento global de erros e paginação",
+      "Documentar a API com OpenAPI",
+      "Escrever testes unitários e de integração com Testcontainers",
+      "Atingir 80% ou mais de cobertura",
+      "Empacotar com Docker e Docker Compose",
+      "Configurar o CI no GitHub Actions",
+      "Escrever um README com arquitetura, endpoints e instruções",
+      "Publicar no GitHub e adicionar ao portfólio"
+     ]
+    }
+   ]
+  }
+ ]
+}

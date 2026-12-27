@@ -1,0 +1,1168 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "MANDARIM | CHINESE",
+   "name": "ZH 01 · Pinyin e Tons",
+   "desc": [
+    "## 📌 Resumo",
+    "Primeiro módulo do mandarim para brasileiros: o sistema de pronúncia (pinyin) e os quatro tons mais o tom neutro. Cobre as iniciais (incluindo as aspiradas e não aspiradas, as retroflexas zh, ch, sh, r e as palatais j, q, x), as finais (simples, compostas, nasais e a letra ü), as sílabas e a ortografia do pinyin, os tons e a mudança de tom (o terceiro tom, o 不 e o 一), o tom neutro, o erhua (儿化), o ritmo e a entonação, os pares mínimos, a pronúncia aplicada a palavras e a frases, a digitação em pinyin, o zhuyin (bopomofo, noções para Taiwan), a escuta e a gravação, e a correção das interferências do português. É a base de toda a comunicação oral em mandarim: um erro de tom muda o significado.",
+    "",
+    "**Nível:** Pré-A1 / A1 (fundamento) · **Carga estimada:** 30 a 60 horas guiadas, cerca de 4 a 8 semanas com 1 hora por dia · **Pré-requisitos:** nenhum",
+    "",
+    "## 🎯 Por que estudar",
+    "- O mandarim é uma língua tonal: o tom faz parte da palavra. mā (mãe), má (cânhamo), mǎ (cavalo) e mà (ofender) são palavras diferentes.",
+    "- A pronúncia correta desde o início evita fossilizar erros difíceis de corrigir depois.",
+    "- O pinyin é a ponte para aprender caracteres, digitar e usar dicionários.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- A China é uma das maiores economias do mundo e o maior parceiro comercial do Brasil. O mandarim (putonghua) é a língua oficial da China continental e de Taiwan (guoyu), e uma das línguas oficiais de Singapura. Confirme dados atuais em fontes oficiais.",
+    "- Há demanda por profissionais com mandarim em comércio exterior, tecnologia, indústria, agronegócio, logística, turismo, diplomacia, ensino e tradução.",
+    "- Horas e prazos são estimativas. Formatos, versões e preços do HSK mudam: confirme sempre no site oficial (Chinese Test e Centro de Educação e Cooperação Linguística).",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Pronunciar as iniciais e as finais do mandarim com clareza.",
+    "- Produzir e distinguir os quatro tons e o tom neutro.",
+    "- Aplicar as regras de mudança de tom.",
+    "- Ler e escrever em pinyin com os sinais de tom.",
+    "- Digitar em chinês usando o pinyin.",
+    "- Autocorrigir-se com gravações e feedback.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Material e referências (consulte as edições atuais)**",
+    "- *Pinyin Chart* e tabelas de sílabas; Pleco (dicionário com áudio), MDBG e Chinese Pod.",
+    "- *Chinese Pronunciation* e *Pronúncia do chinês* (materiais de pinyin e de tons).",
+    "- Aplicativos de tons e de pinyin (Chinese Tone Gym e Pinyin Trainer; consulte a disponibilidade).",
+    "",
+    "**Áudio**",
+    "- Forvo, Pleco, YouTube (canais de pronúncia em mandarim) e áudios de nativos.",
+    "- Tutores de pronúncia (iTalki e Preply).",
+    "",
+    "**Ferramentas**",
+    "- Anki (com áudio), teclado de pinyin no celular e no computador.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Treine os tons sempre dentro de palavras e frases, não só isolados.",
+    "- A diferença entre 'x', 'sh' e 's' e entre 'j', 'zh' e 'z' é difícil para brasileiros: pratique com pares mínimos.",
+    "- Cuidado com as vogais: 'u' depois de j, q, x e y é na verdade 'ü'.",
+    "- Aspirado e não aspirado (p/b, t/d, k/g) é o contraste que muda o som, e não sonoro/surdo como no português.",
+    "- Ouça nativos todos os dias e grave a sua voz.",
+    "- Não pule esta etapa: a maioria dos problemas de comunicação no início vem de tons e iniciais mal produzidos."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Plano de Pronúncia",
+     "items": [
+      "Gravar 20 palavras simples em chinês lidas de uma lista (mesmo sem entender)",
+      "Fazer um teste de percepção de tons (online) e registrar o resultado",
+      "Listar os sons que mais te desafiam",
+      "Definir as metas de 4 e de 8 semanas",
+      "Definir a rotina de 30 a 60 minutos por dia",
+      "Escolher o tutor de pronúncia ou o parceiro",
+      "Instalar o Pleco e o Anki",
+      "Criar o baralho 'ZH Pinyin' no Anki com áudio",
+      "Criar a pasta de gravações datadas",
+      "Marcar a reavaliação a cada 2 semanas",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Visão Geral do Mandarim: Língua, Escrita e Pronúncia",
+     "items": [
+      "Entender o que é o mandarim (putonghua), o cantonês e as outras variedades do chinês",
+      "Entender a diferença entre fala e escrita (caracteres e pinyin)",
+      "Entender o que é o pinyin e o que são os tons",
+      "Entender que o mandarim tem pouca morfologia e ordem das palavras fixa",
+      "Entender a diferença entre chinês simplificado e tradicional",
+      "Entender o que é o HSK e o HSKK (visão geral)",
+      "Entender a diferença entre pinyin e zhuyin (Taiwan)",
+      "Listar as metas de longo prazo",
+      "Criar 20 cartões",
+      "Registrar as dúvidas",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Ouvido Fonético: Perceber os Sons Antes de Produzir",
+     "items": [
+      "Ouvir 20 pares mínimos por dia (por exemplo, sān/shān e xī/shī)",
+      "Fazer testes de discriminação auditiva (igual ou diferente)",
+      "Treinar a escuta de iniciais aspiradas e não aspiradas",
+      "Treinar a escuta de zh/ch/sh/r e z/c/s",
+      "Treinar a escuta de j/q/x",
+      "Treinar a escuta dos quatro tons",
+      "Fazer ditados de sílabas em pinyin",
+      "Criar 60 cartões de pares mínimos",
+      "Registrar a taxa de acerto",
+      "Repetir os testes a cada 2 semanas",
+      "Ouvir 10 minutos de mandarim por dia"
+     ]
+    },
+    {
+     "name": "Iniciais Labiais e Dentais: b, p, m, f, d, t, n, l",
+     "items": [
+      "Estudar b e p (não aspirado e aspirado)",
+      "Estudar d e t (não aspirado e aspirado)",
+      "Estudar m, f, n e l",
+      "Entender a diferença entre sonoro/surdo e aspirado/não aspirado",
+      "Treinar a aspiração com um papel na frente da boca",
+      "Treinar 60 sílabas com essas iniciais",
+      "Gravar e comparar com o áudio nativo",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Corrigir com um tutor",
+      "Registrar as dificuldades"
+     ]
+    },
+    {
+     "name": "Iniciais Velares e Sibilantes: g, k, h, z, c, s",
+     "items": [
+      "Estudar g e k (não aspirado e aspirado)",
+      "Estudar h (som fricativo mais posterior que o 'h' do português)",
+      "Estudar z e c (africadas dentais)",
+      "Estudar s",
+      "Treinar a aspiração em k e c",
+      "Treinar 60 sílabas com essas iniciais",
+      "Gravar e comparar com o áudio nativo",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Corrigir com um tutor",
+      "Registrar as dificuldades"
+     ]
+    },
+    {
+     "name": "Iniciais Retroflexas: zh, ch, sh, r",
+     "items": [
+      "Estudar a posição da língua nas retroflexas (ponta da língua virada para trás)",
+      "Estudar zh e ch (não aspirado e aspirado)",
+      "Estudar sh e r",
+      "Comparar zh/ch/sh com z/c/s",
+      "Treinar 60 sílabas com as retroflexas",
+      "Treinar trava-línguas simples (si shi shi, shi shi si)",
+      "Gravar e comparar com o áudio nativo",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Corrigir com um tutor",
+      "Registrar as dificuldades"
+     ]
+    },
+    {
+     "name": "Iniciais Palatais: j, q, x e o Som de Y e W",
+     "items": [
+      "Estudar j e q (não aspirado e aspirado)",
+      "Estudar x",
+      "Entender que j, q e x só aparecem antes de i e ü",
+      "Estudar y e w como semivogais e regras de escrita",
+      "Comparar j/q/x com zh/ch/sh e z/c/s",
+      "Treinar 60 sílabas",
+      "Gravar e comparar com o áudio nativo",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Corrigir com um tutor",
+      "Registrar as dificuldades"
+     ]
+    },
+    {
+     "name": "Finais Simples: a, o, e, i, u, ü",
+     "items": [
+      "Estudar a, o e e (o 'e' do mandarim é diferente do português)",
+      "Estudar i, incluindo o i especial depois de z, c, s e zh, ch, sh, r",
+      "Estudar u e ü",
+      "Entender a regra do ü depois de j, q, x e y (escrito u)",
+      "Entender o ü depois de n e l (escrito ü)",
+      "Treinar 60 sílabas",
+      "Treinar a posição dos lábios",
+      "Gravar e comparar com o áudio nativo",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Corrigir com um tutor"
+     ]
+    },
+    {
+     "name": "Finais Compostas: ai, ei, ao, ou, ia, ie, ua, uo, üe e Outras",
+     "items": [
+      "Estudar ai, ei, ao e ou",
+      "Estudar ia, ie, iao e iu (iou)",
+      "Estudar ua, uo, uai e ui (uei)",
+      "Estudar üe",
+      "Entender as formas abreviadas na escrita (iu, ui e un)",
+      "Treinar 60 sílabas",
+      "Gravar e comparar com o áudio nativo",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Corrigir com um tutor",
+      "Registrar as dificuldades"
+     ]
+    },
+    {
+     "name": "Finais Nasais: an, en, ang, eng, ong e Combinações",
+     "items": [
+      "Estudar an, en, in, un e ün (nasal alveolar)",
+      "Estudar ang, eng, ing e ong (nasal velar)",
+      "Entender a diferença entre -n e -ng e treinar a distinção",
+      "Estudar ian, uan, üan e as combinações",
+      "Estudar iang, uang e iong",
+      "Treinar 80 sílabas",
+      "Fazer pares mínimos (an/ang e in/ing)",
+      "Gravar e comparar com o áudio nativo",
+      "Criar 60 cartões",
+      "Corrigir com um tutor",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "A Tabela de Sílabas do Pinyin e Regras de Ortografia",
+     "items": [
+      "Estudar a tabela completa das sílabas",
+      "Entender quais combinações existem e quais não existem",
+      "Estudar a regra do i, u e ü depois de y e w",
+      "Estudar o apóstrofo de separação (Xī'ān)",
+      "Estudar a escrita das marcas de tom (posição do sinal)",
+      "Estudar a escrita das palavras em pinyin (junto ou separado)",
+      "Estudar a escrita de nomes próprios e de maiúsculas",
+      "Ler 100 sílabas aleatórias em voz alta",
+      "Fazer um quiz",
+      "Criar 40 cartões",
+      "Registrar as dúvidas"
+     ]
+    },
+    {
+     "name": "Os Quatro Tons: Percepção e Produção",
+     "items": [
+      "Estudar o 1º tom (alto e plano), o 2º (ascendente), o 3º (descendente-ascendente) e o 4º (descendente)",
+      "Estudar o contorno de cada tom em uma escala de 1 a 5",
+      "Treinar cada tom com gestos de mão",
+      "Treinar a produção de cada tom em 20 sílabas",
+      "Treinar a alternância dos tons (1-2-3-4 e 4-3-2-1)",
+      "Gravar e comparar com o áudio nativo",
+      "Fazer testes de discriminação de tons",
+      "Criar 60 cartões com áudio",
+      "Corrigir com um tutor",
+      "Registrar a taxa de acerto",
+      "Repetir a cada 2 semanas"
+     ]
+    },
+    {
+     "name": "Combinações de Tons em Palavras de Duas Sílabas",
+     "items": [
+      "Estudar as 16 combinações de tons em palavras de duas sílabas",
+      "Treinar 5 palavras de cada combinação",
+      "Prestar atenção especial às combinações com o 3º tom",
+      "Treinar a entonação de frases curtas",
+      "Praticar com cartões de áudio",
+      "Gravar e comparar com o áudio nativo",
+      "Fazer um quiz de tons",
+      "Corrigir com um tutor",
+      "Criar 80 cartões",
+      "Registrar as dificuldades",
+      "Revisar a cada 2 semanas"
+     ]
+    },
+    {
+     "name": "Mudança de Tom: Terceiro Tom, 不 (bù) e 一 (yī)",
+     "items": [
+      "Estudar a regra do 3º tom antes do 3º tom (vira 2º: nǐ hǎo → ní hǎo)",
+      "Estudar o 3º tom meio (half third) antes de outros tons",
+      "Estudar a mudança do 不 (bù → bú antes do 4º tom)",
+      "Estudar a mudança do 一 (yī → yí antes do 4º e yì antes dos outros)",
+      "Estudar casos de 3º tom em sequência (três ou mais)",
+      "Entender que o pinyin escrito geralmente mostra o tom original",
+      "Treinar 60 exemplos",
+      "Gravar e comparar com o áudio nativo",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Corrigir com um tutor"
+     ]
+    },
+    {
+     "name": "Tom Neutro, Palavras Leves e Erhua (儿化)",
+     "items": [
+      "Estudar o tom neutro (sem marca de tom, curto e leve)",
+      "Estudar partículas e sufixos neutros (的, 了, 吗, 呢, 吧 e 子)",
+      "Estudar palavras com a segunda sílaba neutra (妈妈 e 谢谢)",
+      "Estudar o erhua (儿化) e a variação regional (norte × sul)",
+      "Ouvir 20 exemplos de erhua",
+      "Treinar 40 palavras",
+      "Gravar e comparar com o áudio nativo",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Corrigir com um tutor",
+      "Registrar as dificuldades"
+     ]
+    },
+    {
+     "name": "Ritmo, Acento e Entonação",
+     "items": [
+      "Estudar o ritmo silábico do mandarim",
+      "Estudar a entonação de afirmações e de perguntas",
+      "Estudar a entonação de perguntas com 吗 e de perguntas abertas",
+      "Estudar a ênfase e o foco",
+      "Estudar como a entonação interage com os tons",
+      "Treinar a leitura em voz alta de 20 frases",
+      "Fazer shadowing de 10 diálogos curtos",
+      "Gravar e comparar com o áudio nativo",
+      "Criar 40 cartões",
+      "Corrigir com um tutor",
+      "Registrar as dificuldades"
+     ]
+    },
+    {
+     "name": "Pares Mínimos, Trava-línguas e Treino Dirigido",
+     "items": [
+      "Montar uma lista de 50 pares mínimos de iniciais",
+      "Montar uma lista de 50 pares mínimos de finais",
+      "Montar uma lista de 50 pares mínimos de tons",
+      "Treinar 10 pares por dia",
+      "Treinar trava-línguas simples (绕口令)",
+      "Treinar a velocidade gradualmente",
+      "Gravar e comparar com o áudio nativo",
+      "Criar 100 cartões com áudio",
+      "Fazer um quiz",
+      "Corrigir com um tutor",
+      "Registrar a evolução"
+     ]
+    },
+    {
+     "name": "Interferências do Português: Erros Comuns de Brasileiros",
+     "items": [
+      "Listar os erros típicos (tons planos, s/sh trocados, vogais nasalizadas e 'r' brasileiro)",
+      "Listar as confusões de aspirado e não aspirado (p/b, t/d e k/g)",
+      "Listar as confusões entre j/zh/z e q/ch/c",
+      "Listar as confusões entre an/ang e in/ing",
+      "Listar a pronúncia errada do ü e do e",
+      "Estudar o som do 'r' retroflexo do mandarim",
+      "Criar exercícios dirigidos para cada erro",
+      "Pedir correção a um nativo",
+      "Criar 80 cartões de correção",
+      "Registrar os 10 erros mais frequentes",
+      "Reavaliar a cada 2 semanas"
+     ]
+    },
+    {
+     "name": "Digitação em Pinyin, Zhuyin e Ferramentas",
+     "items": [
+      "Instalar o teclado de pinyin no celular e no computador",
+      "Aprender a digitar sílabas e escolher os caracteres",
+      "Aprender a digitar palavras e frases",
+      "Aprender a digitar o ü (v ou ü)",
+      "Conhecer o zhuyin (bopomofo) e o seu uso em Taiwan",
+      "Usar o Pleco para buscar por pinyin e por desenho",
+      "Praticar a digitação com 20 frases",
+      "Usar o reconhecimento de voz para checar os tons (com critério)",
+      "Registrar as ferramentas úteis",
+      "Fazer um quiz",
+      "Praticar por 2 semanas"
+     ]
+    },
+    {
+     "name": "Pronúncia Aplicada a Palavras e Frases do Dia a Dia",
+     "items": [
+      "Aprender 50 palavras básicas (cumprimentos, números e família) com a pronúncia correta",
+      "Ler em voz alta 30 frases simples",
+      "Fazer shadowing de 10 diálogos",
+      "Praticar apresentações simples (我叫… e 我是…)",
+      "Praticar cumprimentos e despedidas",
+      "Praticar números de 1 a 100",
+      "Gravar e comparar com o áudio nativo",
+      "Criar 80 cartões",
+      "Corrigir com um tutor",
+      "Fazer um quiz",
+      "Registrar a evolução"
+     ]
+    },
+    {
+     "name": "Feedback, Gravação e Autocorreção",
+     "items": [
+      "Escolher um tutor de pronúncia (iTalki ou Preply)",
+      "Fazer 4 sessões de feedback ao longo de 8 semanas",
+      "Gravar 1 minuto por semana e comparar com a linha de base",
+      "Usar aplicativos de reconhecimento de voz com critério",
+      "Pedir feedback a 2 nativos",
+      "Registrar as sugestões",
+      "Aplicar as sugestões nos treinos",
+      "Avaliar a eficácia de cada ferramenta",
+      "Descartar as que não ajudam",
+      "Manter um ciclo mensal de feedback",
+      "Registrar a evolução"
+     ]
+    },
+    {
+     "name": "Checkpoint de Pinyin e Tons e Transição para o HSK 1",
+     "items": [
+      "Regravar as 20 palavras da linha de base",
+      "Fazer um teste de percepção de tons e comparar",
+      "Revisar os 10 sons mais difíceis",
+      "Pedir uma avaliação final de um tutor ou nativo",
+      "Listar o que melhorou e o que falta",
+      "Definir os 3 sons ou tons prioritários",
+      "Definir a rotina de manutenção de 10 minutos por dia",
+      "Atualizar o baralho do Anki",
+      "Registrar as conquistas",
+      "Comemorar a conclusão",
+      "Planejar o início de ZH 02 e ZH 03"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "MANDARIM | CHINESE",
+   "name": "ZH 02 · Hanzi, Radicais e Traços",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de caracteres chineses (hanzi) para brasileiros. Cobre a estrutura da escrita chinesa, o chinês simplificado e o tradicional, os traços básicos e a ordem dos traços, os componentes e os radicais (部首, com base nos 214 radicais Kangxi e nos radicais mais frequentes), a estrutura dos caracteres (esquerda-direita, cima-baixo e envolvente), os tipos de caracteres (pictográficos, ideográficos, compostos semânticos e fonético-semânticos), a etimologia útil para memorizar, os caracteres mais frequentes, a escrita à mão, os métodos de memorização (Anki, associações e histórias), a leitura e o reconhecimento, a digitação, os dicionários (por radical, por pinyin e por desenho), as palavras compostas, as armadilhas de caracteres parecidos, e a conexão com o HSK (caracteres por nível). Mostra um caminho realista: aprender caracteres em contexto, com frequência e com revisão espaçada.",
+    "",
+    "**Nível:** Pré-A1 / A1 (fundamento) · **Carga estimada:** 40 a 80 horas guiadas, em paralelo ao HSK 1 e HSK 2 · **Pré-requisitos:** recomendado: noções de pinyin",
+    "",
+    "## 🎯 Por que estudar",
+    "- Os caracteres são a barreira mais visível do chinês, mas são aprendidos por padrões: componentes, radicais e contexto.",
+    "- Ler chinês exige reconhecer centenas e depois milhares de caracteres. Um método eficiente evita desânimo.",
+    "- A escrita à mão ajuda a memorizar, mesmo que você digite no dia a dia.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- A China é uma das maiores economias do mundo e o maior parceiro comercial do Brasil. O mandarim (putonghua) é a língua oficial da China continental e de Taiwan (guoyu), e uma das línguas oficiais de Singapura. Confirme dados atuais em fontes oficiais.",
+    "- Há demanda por profissionais com mandarim em comércio exterior, tecnologia, indústria, agronegócio, logística, turismo, diplomacia, ensino e tradução.",
+    "- Horas e prazos são estimativas. Formatos, versões e preços do HSK mudam: confirme sempre no site oficial (Chinese Test e Centro de Educação e Cooperação Linguística).",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Reconhecer e escrever os caracteres mais frequentes com a ordem correta dos traços.",
+    "- Usar os radicais e os componentes para aprender e procurar caracteres.",
+    "- Distinguir caracteres parecidos.",
+    "- Ler textos simples em caracteres simplificados.",
+    "- Digitar e escrever à mão com segurança.",
+    "- Usar um sistema de revisão para reter os caracteres.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Material e referências (consulte as edições atuais)**",
+    "- *Chinese Characters: A Learner's Handbook* e *Reading and Writing Chinese* (William McNaughton e Li Ying).",
+    "- *Chinese Made Easy*, *Integrated Chinese* e *HSK Standard Course* (cadernos de caracteres).",
+    "- Dicionários: Pleco, MDBG, Zdic, Hanzi Writer e Wiktionary.",
+    "",
+    "**Ferramentas**",
+    "- Anki (baralhos de hanzi e de HSK), Skritter e Hanzi Writer (ordem dos traços), Pleco (desenho e leitor de câmera).",
+    "- Chineasy e outros métodos visuais (com critério).",
+    "",
+    "**Prática**",
+    "- Cadernos quadriculados (田字格), caligrafia e leitura de textos graduados.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Aprenda os caracteres em palavras e em frases, não isolados.",
+    "- A ordem dos traços não é decorativa: ela ajuda a escrever e a reconhecer.",
+    "- Não tente aprender todos os radicais de uma vez: comece pelos mais frequentes.",
+    "- Cuidado com caracteres parecidos (己/已/巳, 未/末 e 日/曰).",
+    "- Use a revisão espaçada: sem ela, os caracteres se perdem.",
+    "- Aprenda primeiro os simplificados; o tradicional vem depois, se for útil."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Plano de Caracteres",
+     "items": [
+      "Entender o seu objetivo (ler, escrever à mão, digitar ou tudo)",
+      "Fazer um teste de reconhecimento de 50 caracteres comuns",
+      "Definir a meta de 3 e de 6 meses (por exemplo, 300 e 600 caracteres)",
+      "Definir o ritmo (5 a 10 caracteres novos por dia ou 20 por semana)",
+      "Escolher o método principal (Anki, Skritter ou cadernos)",
+      "Criar o baralho 'ZH Hanzi' no Anki",
+      "Escolher o curso de apoio",
+      "Comprar ou imprimir um caderno quadriculado",
+      "Definir a rotina diária de 20 a 30 minutos",
+      "Marcar a reavaliação a cada 4 semanas",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Como a Escrita Chinesa Funciona",
+     "items": [
+      "Entender que o chinês usa caracteres (logográficos), e não um alfabeto",
+      "Entender que cada caractere representa uma sílaba e geralmente um morfema",
+      "Entender o que é uma palavra em chinês (1 a 4 caracteres) e o que é um caractere",
+      "Entender o papel do contexto na leitura",
+      "Entender como se lê e se escreve (esquerda para a direita e de cima para baixo)",
+      "Entender a pontuação chinesa (，。！？、《》)",
+      "Entender o número total de caracteres e a frequência de uso",
+      "Entender o que são os 3500 caracteres de uso geral",
+      "Criar 20 cartões",
+      "Registrar as dúvidas",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Chinês Simplificado e Tradicional: Diferenças e Escolha",
+     "items": [
+      "Entender a origem da simplificação (década de 1950)",
+      "Entender onde se usa cada forma (China continental e Singapura × Taiwan, Hong Kong e Macau)",
+      "Comparar 30 pares simplificado–tradicional (爱/愛 e 国/國)",
+      "Entender as regras de simplificação (redução de traços e substituição)",
+      "Decidir qual aprender primeiro (normalmente o simplificado) e por quê",
+      "Entender como ler o tradicional depois",
+      "Usar o Pleco para alternar entre as formas",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Registrar a decisão",
+      "Revisar a cada 3 meses"
+     ]
+    },
+    {
+     "name": "Os Traços Básicos (笔画)",
+     "items": [
+      "Aprender os traços básicos (一 丨 丿 丶 乛 e variantes)",
+      "Aprender o nome de cada traço em chinês e em pinyin",
+      "Aprender os traços compostos (折 e 钩)",
+      "Praticar cada traço em um caderno quadriculado",
+      "Estudar a direção e a pressão de cada traço",
+      "Aprender a contar os traços de um caractere",
+      "Escrever 30 caracteres simples",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Corrigir com um tutor",
+      "Registrar as dificuldades"
+     ]
+    },
+    {
+     "name": "Ordem dos Traços e Regras de Escrita",
+     "items": [
+      "Aprender a regra: de cima para baixo",
+      "Aprender a regra: da esquerda para a direita",
+      "Aprender a regra: horizontal antes de vertical (十)",
+      "Aprender a regra: o meio antes dos lados (小)",
+      "Aprender a regra: de fora para dentro e fechar a caixa por último (国)",
+      "Aprender a regra: o traço que atravessa por último (中 e 女)",
+      "Praticar a ordem com Hanzi Writer ou Skritter",
+      "Escrever 60 caracteres seguindo a ordem",
+      "Criar 40 cartões",
+      "Corrigir com um tutor",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Componentes e Estrutura dos Caracteres",
+     "items": [
+      "Entender o que é um componente",
+      "Estudar as estruturas (esquerda-direita, cima-baixo, envolvente e inclusa)",
+      "Decompor 50 caracteres em componentes",
+      "Reconhecer componentes que se repetem",
+      "Estudar as proporções e o equilíbrio do caractere",
+      "Praticar a escrita em quadrados 田字格",
+      "Escrever 60 caracteres",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Corrigir com um tutor",
+      "Registrar as dificuldades"
+     ]
+    },
+    {
+     "name": "Radicais (部首): Os Mais Frequentes",
+     "items": [
+      "Entender o que é um radical e o seu papel no dicionário",
+      "Estudar os 214 radicais Kangxi em visão geral",
+      "Aprender os 40 radicais mais frequentes (人 口 水 木 手 心 日 月 女 子 e outros)",
+      "Aprender as formas variantes (氵 de 水, 忄 de 心 e 扌 de 手)",
+      "Reconhecer o radical em 100 caracteres",
+      "Usar o radical para inferir o significado",
+      "Criar 80 cartões de radicais",
+      "Fazer um quiz",
+      "Procurar 20 caracteres no dicionário por radical",
+      "Corrigir com um tutor",
+      "Registrar as dificuldades"
+     ]
+    },
+    {
+     "name": "Tipos de Caracteres: Pictogramas, Ideogramas e Compostos",
+     "items": [
+      "Estudar os pictogramas (日 月 山 水 人)",
+      "Estudar os ideogramas (一 二 三 上 下)",
+      "Estudar os compostos semânticos (明 好 休)",
+      "Estudar os compostos fonético-semânticos (que formam cerca de 80% dos caracteres)",
+      "Aprender a reconhecer o componente fonético e o semântico",
+      "Analisar 40 caracteres por tipo",
+      "Usar a etimologia como apoio à memória (com critério)",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar as descobertas",
+      "Discutir com um tutor"
+     ]
+    },
+    {
+     "name": "Aprender Caracteres em Palavras: Os 100 Primeiros",
+     "items": [
+      "Escolher os 100 caracteres mais frequentes (我 你 他 的 是 不 了 人 在 有 etc.)",
+      "Aprender cada caractere com pinyin, tom e significado",
+      "Aprender 3 palavras com cada caractere",
+      "Escrever cada caractere 5 vezes",
+      "Usar o caractere em 2 frases",
+      "Criar cartões com áudio e exemplo",
+      "Revisar diariamente no Anki",
+      "Fazer um quiz a cada 20 caracteres",
+      "Ler 10 textos curtos com esses caracteres",
+      "Corrigir com um tutor",
+      "Registrar o progresso"
+     ]
+    },
+    {
+     "name": "Os Caracteres 101 a 300",
+     "items": [
+      "Escolher os caracteres 101 a 300 (alinhados ao HSK 1 e 2)",
+      "Aprender cada caractere com pinyin, tom e significado",
+      "Aprender 3 palavras com cada caractere",
+      "Escrever cada caractere 5 vezes",
+      "Usar o caractere em frases",
+      "Criar cartões com áudio e exemplo",
+      "Revisar diariamente no Anki",
+      "Fazer um quiz a cada 20 caracteres",
+      "Ler 10 textos curtos",
+      "Corrigir com um tutor",
+      "Registrar o progresso"
+     ]
+    },
+    {
+     "name": "Caracteres 301 a 600 (HSK 3)",
+     "items": [
+      "Escolher os caracteres 301 a 600 (alinhados ao HSK 3)",
+      "Aprender cada caractere com pinyin, tom e significado",
+      "Aprender as palavras compostas mais comuns",
+      "Escrever os caracteres com a ordem correta",
+      "Usar os caracteres em frases",
+      "Criar cartões com áudio e exemplo",
+      "Revisar diariamente no Anki",
+      "Fazer um quiz a cada 30 caracteres",
+      "Ler 10 textos curtos",
+      "Corrigir com um tutor",
+      "Registrar o progresso"
+     ]
+    },
+    {
+     "name": "Caracteres Parecidos e Armadilhas Visuais",
+     "items": [
+      "Listar 40 pares de caracteres parecidos (己/已/巳, 未/末, 日/曰 e 土/士)",
+      "Estudar as diferenças de traços e de proporção",
+      "Estudar os pares com pronúncia parecida",
+      "Criar 80 cartões de contraste",
+      "Fazer um quiz",
+      "Procurar os pares em textos reais",
+      "Escrever os pares lado a lado",
+      "Corrigir com um tutor",
+      "Registrar os que mais erra",
+      "Revisar a cada 2 semanas",
+      "Usar histórias para distinguir"
+     ]
+    },
+    {
+     "name": "Escrita à Mão: Caligrafia Básica e Prática Diária",
+     "items": [
+      "Escolher o caderno quadriculado e a caneta",
+      "Praticar 10 minutos por dia de escrita à mão",
+      "Escrever os caracteres novos 5 a 10 vezes",
+      "Escrever frases completas",
+      "Copiar um texto curto por semana",
+      "Estudar a diferença entre a escrita impressa e a manuscrita",
+      "Estudar a escrita cursiva (introdução, sem exigir)",
+      "Pedir feedback a um tutor",
+      "Fotografar e comparar a evolução",
+      "Registrar a prática",
+      "Decidir o nível de escrita à mão que deseja manter"
+     ]
+    },
+    {
+     "name": "Leitura de Caracteres: Reconhecimento e Velocidade",
+     "items": [
+      "Ler 20 textos curtos de nível iniciante em caracteres",
+      "Ler as frases sem pinyin",
+      "Usar o pinyin como apoio e retirá-lo aos poucos",
+      "Treinar o reconhecimento rápido (flashcards cronometrados)",
+      "Usar o Pleco como leitor de câmera para sinais reais",
+      "Ler placas, cardápios e embalagens",
+      "Anotar os caracteres desconhecidos",
+      "Criar 60 cartões",
+      "Fazer 3 simulados de leitura",
+      "Registrar o progresso",
+      "Corrigir com um tutor"
+     ]
+    },
+    {
+     "name": "Dicionários e Busca de Caracteres",
+     "items": [
+      "Aprender a buscar por pinyin no Pleco e no MDBG",
+      "Aprender a buscar por radical e por número de traços",
+      "Aprender a buscar por desenho (reconhecimento de escrita)",
+      "Aprender a buscar com a câmera",
+      "Aprender a ler uma entrada (pinyin, tons, classificadores e exemplos)",
+      "Aprender a usar dicionários monolíngues simples (Baidu Hanyu e Zdic)",
+      "Praticar a busca com 30 caracteres",
+      "Registrar as ferramentas úteis",
+      "Criar 30 cartões",
+      "Fazer um quiz",
+      "Revisar o método a cada mês"
+     ]
+    },
+    {
+     "name": "Palavras Compostas e Famílias de Palavras",
+     "items": [
+      "Entender como as palavras são formadas (2 caracteres em média)",
+      "Estudar os compostos mais comuns (电话, 电脑, 学生 e 老师)",
+      "Estudar os padrões de composição (verbo + objeto, modificador + núcleo e coordenação)",
+      "Estudar os sufixos produtivos (子, 儿, 们, 家 e 员)",
+      "Aprender 100 palavras compostas",
+      "Inferir o significado de palavras novas pelos caracteres",
+      "Criar 100 cartões",
+      "Fazer um quiz",
+      "Registrar as famílias de palavras",
+      "Revisar a cada mês",
+      "Praticar em frases"
+     ]
+    },
+    {
+     "name": "Anki, Skritter e Revisão Espaçada para Caracteres",
+     "items": [
+      "Configurar o Anki com FSRS e a retenção-alvo",
+      "Escolher o formato do cartão (caractere → pinyin e significado; significado → caractere)",
+      "Criar cartões com áudio e ordem dos traços",
+      "Criar cartões de palavras e de frases com o caractere",
+      "Definir o limite de novos por dia (5 a 15)",
+      "Revisar diariamente",
+      "Usar o Skritter para escrita (opcional)",
+      "Eliminar cartões ruins",
+      "Registrar a retenção",
+      "Fazer backup do baralho",
+      "Ajustar o método a cada trimestre"
+     ]
+    },
+    {
+     "name": "Digitação, Escrita Digital e Reconhecimento de Escrita",
+     "items": [
+      "Praticar a digitação por pinyin com 30 frases por semana",
+      "Praticar a escolha do caractere certo entre homófonos",
+      "Praticar a digitação de palavras e de frases completas",
+      "Usar o teclado de escrita à mão como apoio",
+      "Estudar os métodos alternativos (Wubi e Cangjie; apenas conhecer)",
+      "Escrever mensagens em chinês com amigos ou tutores",
+      "Evitar a perda da escrita à mão (amnésia de caracteres)",
+      "Criar 40 cartões",
+      "Registrar o progresso",
+      "Avaliar o equilíbrio entre digitar e escrever à mão",
+      "Ajustar a rotina"
+     ]
+    },
+    {
+     "name": "Caracteres por Nível HSK e Plano de Longo Prazo",
+     "items": [
+      "Entender a relação entre caracteres e níveis do HSK (por exemplo, cerca de 300 no HSK 1–2 e 600 no HSK 3 no padrão 3.0; confirme no site oficial)",
+      "Listar os caracteres de cada nível",
+      "Marcar os que já domina",
+      "Definir o plano de 12 meses (HSK 1 a 4)",
+      "Planejar os caracteres por semana",
+      "Planejar as revisões",
+      "Planejar o uso de textos graduados",
+      "Registrar o plano",
+      "Compartilhar com um tutor",
+      "Ajustar a cada trimestre",
+      "Confirmar as listas oficiais atuais"
+     ]
+    },
+    {
+     "name": "Checkpoint de Caracteres e Transição para os Níveis HSK",
+     "items": [
+      "Refazer o teste de reconhecimento da linha de base",
+      "Contar os caracteres que domina (reconhecer e escrever)",
+      "Revisar os cartões do Anki",
+      "Listar o que melhorou e o que falta",
+      "Definir os radicais prioritários",
+      "Definir a rotina de manutenção",
+      "Planejar o avanço para o HSK 2 e o HSK 3",
+      "Registrar as conquistas",
+      "Compartilhar o progresso com um tutor",
+      "Comemorar a conclusão",
+      "Planejar a manutenção contínua"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "MANDARIM | CHINESE",
+   "name": "ZH 03 · HSK 1 Iniciante",
+   "desc": [
+    "## 📌 Resumo",
+    "Primeiro nível do mandarim para brasileiros, equivalente ao A1. Cobre a gramática e o vocabulário básicos do HSK 1: cumprimentos, apresentações, números, datas e horas, família, pronomes, a frase com 是 (shì) e 有 (yǒu), negação com 不 e 没, perguntas com 吗, 呢 e palavras interrogativas, classificadores (量词), preposições de lugar, 在, 的, 了 (introdução), verbos modais básicos (想, 要, 会, 能), comida, compras, dinheiro, lugares, transporte, clima, hobbies e rotina. Inclui pinyin e caracteres, escuta, fala, leitura e escrita, e uma introdução ao exame HSK 1 e ao HSKK iniciante. Atenção: o HSK passa por uma reforma (padrão 3.0, com 9 níveis). A quantidade de palavras e de caracteres e o formato variam conforme a versão. Confirme sempre no site oficial qual versão é aplicada na sua região e no seu centro de provas.",
+    "",
+    "**Nível:** HSK 1 (A1 / iniciante) · **Carga estimada:** 80 a 120 horas guiadas, cerca de 2 a 3 meses com 1 hora por dia · **Pré-requisitos:** ZH 01 (Pinyin e Tons) e, em paralelo, ZH 02 (Hanzi)",
+    "",
+    "## 🎯 Por que estudar",
+    "- Em poucas semanas já é possível se apresentar, pedir comida, comprar e perguntar o básico em mandarim.",
+    "- O HSK é o exame mais reconhecido de chinês para estudo, trabalho e bolsas.",
+    "- A gramática do mandarim é simples (sem conjugação nem gênero), o que ajuda no início.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- A China é uma das maiores economias do mundo e o maior parceiro comercial do Brasil. O mandarim (putonghua) é a língua oficial da China continental e de Taiwan (guoyu), e uma das línguas oficiais de Singapura. Confirme dados atuais em fontes oficiais.",
+    "- Há demanda por profissionais com mandarim em comércio exterior, tecnologia, indústria, agronegócio, logística, turismo, diplomacia, ensino e tradução.",
+    "- Horas e prazos são estimativas. Formatos, versões e preços do HSK mudam: confirme sempre no site oficial (Chinese Test e Centro de Educação e Cooperação Linguística).",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Cumprimentar, apresentar-se e falar de família e rotina.",
+    "- Usar números, datas, horas e preços.",
+    "- Formar frases com 是, 有, 在 e verbos modais básicos.",
+    "- Fazer e responder perguntas simples.",
+    "- Reconhecer os caracteres e as palavras do nível.",
+    "- Entender textos e diálogos muito simples.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Cursos e livros (consulte as edições atuais)**",
+    "- *HSK Standard Course 1* (e o padrão 3.0 correspondente), *Integrated Chinese 1*, *Chinese Made Easy* e *New Practical Chinese Reader 1*.",
+    "- *Boya Chinese* e *Hello Chinese* (aplicativo).",
+    "- Dicionários: Pleco e MDBG.",
+    "",
+    "**Mídia**",
+    "- Chinese Pod, Mandarin Corner, Yoyo Chinese, Chinese Zero to Hero (consulte a oferta atual).",
+    "- Canais de YouTube para iniciantes.",
+    "",
+    "**Prática**",
+    "- Anki, Pleco, Hello Chinese, iTalki, Preply, Tandem e HelloTalk.",
+    "- Site oficial do HSK (Chinese Test): chinesetest.cn.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Pinyin sem tons não basta: aprenda cada palavra com o tom.",
+    "- Aprenda os classificadores (个, 本 e 杯) junto com os substantivos.",
+    "- Não traduza ao pé da letra: o mandarim tem ordem própria (tempo antes do verbo e lugar antes do verbo).",
+    "- O 了 não é 'passado': é aspecto. Estude com calma.",
+    "- Aprenda caracteres e pinyin ao mesmo tempo, mas dê prioridade à comunicação.",
+    "- Confirme a versão do HSK e o formato no site oficial antes de se inscrever."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Plano do HSK 1",
+     "items": [
+      "Fazer um teste de nível inicial (para registrar a linha de base)",
+      "Definir o motivo (viagem, trabalho, estudo ou prazer)",
+      "Definir a meta de 3 meses (por exemplo, 300 palavras e 150 caracteres)",
+      "Definir o tempo diário de estudo (30 a 60 minutos)",
+      "Escolher o curso principal e um material de apoio",
+      "Criar o baralho 'ZH HSK 1' no Anki",
+      "Instalar o Pleco e um aplicativo de apoio",
+      "Montar o calendário semanal",
+      "Confirmar no site oficial qual versão do HSK (2.0 ou 3.0) será aplicada",
+      "Marcar a primeira revisão após 4 semanas",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Cumprimentos, Apresentações e Cortesia",
+     "items": [
+      "Aprender os cumprimentos (你好, 您好, 早上好 e 晚上好)",
+      "Aprender as despedidas (再见 e 明天见)",
+      "Aprender a se apresentar (我叫…, 我是… e 我来自…)",
+      "Aprender a perguntar o nome (你叫什么名字)",
+      "Aprender as expressões de cortesia (谢谢, 不客气, 对不起 e 没关系)",
+      "Aprender a diferença entre 你 e 您",
+      "Aprender os pedidos simples (请, 请问 e 麻烦你)",
+      "Fazer 5 diálogos",
+      "Gravar uma apresentação de 1 minuto",
+      "Criar 50 cartões",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Pronomes, Possessivos e Partículas 的 e 们",
+     "items": [
+      "Aprender os pronomes pessoais (我, 你, 他, 她 e 它)",
+      "Aprender os plurais com 们 (我们, 你们 e 他们)",
+      "Aprender os pronomes demonstrativos (这, 那, 这个 e 那个)",
+      "Aprender os possessivos com 的 (我的, 你的 e 他的)",
+      "Aprender quando omitir 的 (我妈妈 e 我朋友)",
+      "Aprender os interrogativos básicos (谁, 什么, 哪 e 哪儿)",
+      "Fazer 60 exercícios",
+      "Escrever 15 frases",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "O Verbo 是 (shì) e a Negação 不 (bù)",
+     "items": [
+      "Estudar a estrutura A 是 B (我是学生)",
+      "Estudar a negação com 不是",
+      "Estudar a pergunta com 吗 (你是学生吗)",
+      "Estudar a pergunta afirmativa-negativa (是不是)",
+      "Estudar a resposta curta (是 e 不是)",
+      "Estudar os adjetivos e a ausência de 是 antes de adjetivos (我很好)",
+      "Estudar a mudança de tom do 不",
+      "Fazer 60 exercícios",
+      "Escrever 15 frases",
+      "Criar 40 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "O Verbo 有 (yǒu) e a Negação 没 (méi)",
+     "items": [
+      "Estudar a estrutura A 有 B (我有一本书)",
+      "Estudar a negação com 没有",
+      "Estudar a pergunta com 有没有 e com 吗",
+      "Estudar a diferença entre 不 e 没",
+      "Estudar o uso para existência (这里有…)",
+      "Estudar o uso para família e posses",
+      "Fazer 60 exercícios",
+      "Escrever 15 frases",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Números, Dinheiro e Preços",
+     "items": [
+      "Aprender os números de 0 a 10",
+      "Aprender os números de 11 a 100",
+      "Aprender 百 e 千 e os números até 1000",
+      "Aprender 两 e 二 (quando usar cada um)",
+      "Aprender o dinheiro (元/块, 角/毛 e 分)",
+      "Aprender a perguntar o preço (多少钱 e 几块)",
+      "Aprender os números de telefone (1 lido como yāo)",
+      "Fazer 60 exercícios",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Classificadores (量词) e Substantivos",
+     "items": [
+      "Entender o que são classificadores",
+      "Aprender 个 (o geral) e a estrutura número + classificador + substantivo",
+      "Aprender 本, 杯, 张, 件, 只, 条 e 口 (os mais comuns do HSK 1)",
+      "Aprender 一些 e 几 + classificador",
+      "Aprender os demonstrativos + classificador (这个 e 那本)",
+      "Aprender 20 substantivos com o classificador correto",
+      "Fazer 60 exercícios",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Escrever 15 frases",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Datas, Dias da Semana, Horas e Tempo",
+     "items": [
+      "Aprender os dias da semana (星期一… e 星期天/日)",
+      "Aprender os meses e as datas (月 e 号/日)",
+      "Aprender as horas (点, 分 e 半)",
+      "Aprender a perguntar a hora e a data (几点 e 几月几号)",
+      "Aprender hoje, amanhã e ontem (今天, 明天 e 昨天)",
+      "Aprender manhã, tarde e noite (上午, 下午 e 晚上)",
+      "Aprender a ordem: tempo antes do verbo",
+      "Fazer 60 exercícios",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar com a sua agenda"
+     ]
+    },
+    {
+     "name": "Família, Pessoas e Profissões",
+     "items": [
+      "Aprender 40 palavras de família e de pessoas",
+      "Aprender os termos de parentesco (爸爸, 妈妈, 哥哥, 姐姐, 弟弟 e 妹妹)",
+      "Aprender as profissões básicas (老师, 学生, 医生 e 工作)",
+      "Aprender as nacionalidades (中国人 e 巴西人)",
+      "Aprender a idade (几岁 e 多大)",
+      "Descrever a sua família em 60 caracteres ou palavras",
+      "Fazer 5 diálogos",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor",
+      "Gravar o áudio"
+     ]
+    },
+    {
+     "name": "Perguntas: 吗, 呢, 什么, 谁, 哪, 几, 多少 e 怎么",
+     "items": [
+      "Estudar a pergunta com 吗 (sim ou não)",
+      "Estudar a pergunta com 呢 (e você?)",
+      "Estudar 什么, 谁, 哪 e 哪儿",
+      "Estudar 几 e 多少",
+      "Estudar 怎么 e 怎么样",
+      "Estudar a posição das palavras interrogativas (no lugar da resposta)",
+      "Fazer 10 mini-entrevistas",
+      "Fazer 60 exercícios",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Verbos Básicos e Ordem das Palavras",
+     "items": [
+      "Aprender 40 verbos básicos (吃, 喝, 去, 来, 看, 听, 说, 读, 写 e 买)",
+      "Estudar a ordem sujeito + verbo + objeto",
+      "Estudar a posição do tempo e do lugar",
+      "Estudar a estrutura de 想 (querer) e 要",
+      "Estudar a estrutura de 会 e 能 (noções)",
+      "Estudar 喜欢 + verbo ou substantivo",
+      "Fazer 80 exercícios",
+      "Escrever 20 frases",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Preposição 在 e Palavras de Lugar",
+     "items": [
+      "Estudar 在 como verbo (他在家)",
+      "Estudar 在 como preposição (在家吃饭)",
+      "Estudar as palavras de lugar (这儿, 那儿, 里, 上, 下, 前 e 后)",
+      "Aprender 40 palavras de lugares (学校, 商店, 医院 e 饭店)",
+      "Aprender a perguntar onde fica (在哪儿)",
+      "Aprender direções básicas",
+      "Fazer 60 exercícios",
+      "Escrever 15 frases",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Introdução ao 了 (le) e ao Aspecto",
+     "items": [
+      "Entender que 了 marca aspecto (ação completa ou mudança de estado), e não 'passado'",
+      "Estudar o 了 após verbo (我吃了)",
+      "Estudar o 了 no fim da frase (下雨了)",
+      "Estudar a negação com 没(有) para ações passadas",
+      "Estudar a diferença entre 了 e 过 (noções)",
+      "Estudar frases com 了 em situações do dia a dia",
+      "Fazer 60 exercícios",
+      "Escrever 15 frases",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Comida, Bebida e Restaurante",
+     "items": [
+      "Aprender 80 palavras de comida e de bebida",
+      "Aprender a pedir comida (我要… e 来一个…)",
+      "Aprender a perguntar o que há no cardápio",
+      "Aprender 好吃, 好喝 e 太…了",
+      "Aprender a pagar (买单 e 多少钱)",
+      "Aprender os costumes à mesa (筷子 e compartilhar pratos)",
+      "Fazer 5 diálogos",
+      "Fazer um role-play de restaurante",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Ler 2 cardápios simples"
+     ]
+    },
+    {
+     "name": "Compras, Roupas e Cores",
+     "items": [
+      "Aprender 60 palavras de roupas e de lojas",
+      "Aprender as cores (红, 黄, 蓝, 白, 黑 e 绿)",
+      "Aprender a perguntar o preço e o tamanho",
+      "Aprender 太贵了, 便宜 e 可以",
+      "Aprender a pedir desconto simples",
+      "Aprender 买 e 卖",
+      "Fazer 5 diálogos",
+      "Fazer um role-play de compra",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Cidade, Transporte e Direções Básicas",
+     "items": [
+      "Aprender 60 palavras de cidade e de transporte",
+      "Aprender 坐, 开 e 骑 (verbos de transporte)",
+      "Aprender 出租车, 地铁, 飞机 e 火车",
+      "Aprender a perguntar o caminho (怎么走)",
+      "Aprender as direções (左, 右 e 一直走)",
+      "Aprender 去 + lugar",
+      "Fazer 5 diálogos",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor",
+      "Fazer um role-play"
+     ]
+    },
+    {
+     "name": "Clima, Estações e Corpo",
+     "items": [
+      "Aprender as palavras de clima (天气, 下雨, 热 e 冷)",
+      "Aprender as estações (春, 夏, 秋 e 冬)",
+      "Aprender as partes do corpo (头, 手 e 脚)",
+      "Aprender a dizer que está doente (我不舒服)",
+      "Aprender 怎么样 para perguntar sobre o tempo",
+      "Aprender 很 e 太 para intensidade",
+      "Fazer 3 diálogos",
+      "Criar 60 cartões",
+      "Escrever um texto curto",
+      "Fazer um quiz",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Hobbies, Rotina e Verbos Modais 想, 要, 会 e 能",
+     "items": [
+      "Aprender 40 palavras de hobbies e de esportes",
+      "Estudar 喜欢, 爱 e 想",
+      "Estudar 会 (saber fazer) e 能 (poder fazer)",
+      "Estudar 要 (querer e precisar)",
+      "Estudar a rotina do dia (起床, 吃饭 e 睡觉)",
+      "Escrever a rotina em 60 caracteres ou palavras",
+      "Fazer 60 exercícios",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar com um tutor",
+      "Gravar o áudio"
+     ]
+    },
+    {
+     "name": "Escuta, Leitura e Escrita do HSK 1",
+     "items": [
+      "Ouvir 30 áudios curtos de nível HSK 1",
+      "Ler 20 textos curtos com caracteres",
+      "Escrever 10 mensagens curtas (cartão, mensagem e bilhete)",
+      "Preencher 5 formulários simples",
+      "Fazer ditados de 5 frases por semana",
+      "Fazer 3 simulados de leitura",
+      "Fazer 3 simulados de escuta",
+      "Pedir correção de 5 textos",
+      "Criar cartões com o que errou",
+      "Registrar o desempenho",
+      "Revisar o plano"
+     ]
+    },
+    {
+     "name": "Conversação do HSK 1 e Simulação de Situações",
+     "items": [
+      "Fazer 10 sessões de conversação com tutor ou parceiro",
+      "Fazer um role-play de apresentação e de cumprimento",
+      "Fazer um role-play de restaurante e de compras",
+      "Fazer um role-play de transporte e de direções",
+      "Gravar 5 áudios de 1 minuto",
+      "Praticar as perguntas pessoais",
+      "Praticar pedidos de repetição (请再说一遍 e 慢一点)",
+      "Registrar as expressões novas",
+      "Revisar as gravações",
+      "Avaliar a fluência e os tons",
+      "Definir as metas do HSK 2"
+     ]
+    },
+    {
+     "name": "Checkpoint HSK 1 e Introdução ao Exame (HSK 1 e HSKK Iniciante)",
+     "items": [
+      "Fazer um simulado completo de HSK 1",
+      "Comparar o resultado com a linha de base",
+      "Listar o que domina e o que falta",
+      "Revisar os cartões do Anki",
+      "Conhecer o formato do HSK 1 e do HSKK iniciante no site oficial (chinesetest.cn)",
+      "Confirmar a versão (2.0 ou 3.0), o formato, o preço, as datas e os locais no site oficial",
+      "Decidir se vai fazer o exame de HSK 1 ou seguir para o HSK 2",
+      "Montar o plano de revisão",
+      "Registrar as conquistas",
+      "Comemorar a conclusão",
+      "Planejar o início do HSK 2"
+     ]
+    }
+   ]
+  }
+ ]
+}

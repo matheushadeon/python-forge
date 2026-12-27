@@ -1,0 +1,685 @@
+{
+ "board": "ESTUDANDO PROGRAMAÇÃO",
+ "cards": [
+  {
+   "list": "⚪ TRANSVERSAL | CARREIRA E PORTFÓLIO (36–37)",
+   "name": "36 · Carreira, Comunicação e Liderança",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão cobre as habilidades que transformam conhecimento técnico em carreira: mapeamento de trajetórias (ADS, Engenharia de Software, Ciência da Computação, dados, IA), construção de currículo, LinkedIn e GitHub, busca de vagas e networking, preparação para entrevistas (comportamental, técnica, algoritmos e system design), negociação, comunicação escrita e oral, documentação técnica, trabalho em equipe, code review, feedback, gestão de tempo e aprendizado contínuo, carreira em Y (individual contributor e gestão), liderança técnica, mentoria, freelancing e carreira internacional, ética profissional e saúde mental. A prática é feita com materiais reais: currículo, perfis, simulados de entrevista, apresentações e um plano de carreira de 12 meses.",
+    "",
+    "**Fase:** ⚪ Transversal · **Pré-requisitos:** nenhum formal. Rende mais a partir da Fase 2 e deve ser revisitado a cada fase.",
+    "",
+    "## 🎯 Por que estudar",
+    "- Competência técnica sozinha não garante emprego, promoção ou impacto. Comunicação e visibilidade pesam muito.",
+    "- Processos seletivos têm formatos próprios que podem ser treinados.",
+    "- Engenheiros seniores se destacam por clareza, julgamento e influência, não só por código.",
+    "- Planejar a carreira evita decisões reativas e estudos sem direção.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- O mercado de entrada ficou mais competitivo, e portfólio, projetos reais e comunicação viraram diferenciais.",
+    "- Processos seletivos combinam triagem de currículo, teste técnico, entrevistas comportamentais e de system design.",
+    "- Trabalho remoto e global ampliou a concorrência e as oportunidades, com exigência de inglês e escrita assíncrona clara.",
+    "- Ferramentas de IA mudaram o dia a dia, e profissionais que sabem avaliar, revisar e orientar código gerado se destacam.",
+    "- Plataformas como LinkedIn, GitHub, Gupy, Glassdoor, Levels.fyi e Wellfound concentram vagas e referências salariais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Definir uma trilha de carreira e um plano de 12 meses com metas verificáveis.",
+    "- Produzir currículo, LinkedIn e GitHub profissionais e adaptados a cada vaga.",
+    "- Conduzir entrevistas comportamentais (método STAR), técnicas e de system design com segurança.",
+    "- Negociar salário e benefícios com dados.",
+    "- Escrever documentos técnicos, mensagens e apresentações claras.",
+    "- Fazer e receber code reviews e feedback de forma construtiva.",
+    "- Exercer liderança técnica básica: mentoria, decisões documentadas e facilitação.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *The Pragmatic Programmer*, de David Thomas e Andrew Hunt.",
+    "- *The Software Engineer's Guidebook*, de Gergely Orosz.",
+    "- *The Staff Engineer's Path*, de Tanya Reilly.",
+    "- *The Manager's Path*, de Camille Fournier.",
+    "- *Cracking the Coding Interview*, de Gayle Laakmann McDowell.",
+    "- *Crucial Conversations*, de Patterson et al.",
+    "- *Never Split the Difference*, de Chris Voss.",
+    "- *Radical Candor*, de Kim Scott.",
+    "- *Deep Work*, de Cal Newport.",
+    "- *Show Your Work!*, de Austin Kleon.",
+    "",
+    "**Sites, cursos e comunidades**",
+    "- The Pragmatic Engineer (newsletter de Gergely Orosz).",
+    "- Staff Eng (staffeng.com) e a coleção de guias de carreira do Google (Tech Interview Handbook, techinterviewhandbook.org).",
+    "- Levels.fyi e Glassdoor (referências salariais).",
+    "- Cursos de comunicação e de escrita técnica do Google (Technical Writing One e Two, gratuitos).",
+    "- Comunidades brasileiras: Dev.to, TabNews, grupos de tecnologia locais e meetups.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Candidate-se com um currículo adaptado a cada vaga. Currículos genéricos têm baixa taxa de resposta.",
+    "- Prefira poucos projetos bem documentados a muitos repositórios vazios.",
+    "- Treine entrevistas em voz alta e com outra pessoa. Ler respostas não substitui a prática.",
+    "- Não aceite nem recuse uma oferta sem comparar o pacote completo (salário, bônus, benefícios, crescimento e cultura).",
+    "- Escreva suas conquistas em números e em impacto, não apenas em tecnologias usadas.",
+    "- Construa relacionamentos antes de precisar deles. Networking não é pedir vaga.",
+    "- Proteja o descanso e a saúde mental. Carreira é uma maratona."
+   ],
+   "checklists": [
+    {
+     "name": "Panorama de Carreiras em Tecnologia",
+     "items": [
+      "Mapear os cargos: desenvolvedor backend, frontend, fullstack, mobile, dados, ML, DevOps, SRE e segurança",
+      "Diferenciar ADS, Engenharia de Software, Ciência da Computação e Sistemas de Informação",
+      "Entender os níveis: estágio, júnior, pleno, sênior, staff e principal",
+      "Entender a diferença entre a trilha técnica (IC) e a de gestão",
+      "Ler três descrições de vaga reais de cada cargo de interesse",
+      "Listar as habilidades que se repetem nas vagas",
+      "Comparar áreas: produto, consultoria, startups, big techs, bancos e setor público",
+      "Pesquisar faixas salariais no Levels.fyi, Glassdoor e pesquisas de mercado",
+      "Conversar com 3 profissionais das áreas de interesse",
+      "Escolher uma trilha inicial e uma alternativa",
+      "Escrever o diagnóstico: onde estou, onde quero chegar e a distância entre os dois"
+     ]
+    },
+    {
+     "name": "Plano de Carreira e Aprendizado de 12 Meses",
+     "items": [
+      "Definir a meta principal dos próximos 12 meses (primeiro emprego, promoção, transição ou mudança de área)",
+      "Quebrar a meta em objetivos trimestrais com resultados mensuráveis",
+      "Mapear as lacunas técnicas e comportamentais",
+      "Priorizar os cartões deste plano de estudos de acordo com a meta",
+      "Definir a rotina semanal de estudo com horários fixos",
+      "Escolher um sistema de acompanhamento (Trello, Notion ou planilha)",
+      "Definir indicadores: projetos entregues, candidaturas, conversas e horas de estudo",
+      "Planejar uma revisão mensal com ajustes",
+      "Planejar uma reserva financeira ou um plano de transição, se for o caso",
+      "Compartilhar o plano com uma pessoa que cobre os resultados",
+      "Escrever o plano de carreira de uma página"
+     ]
+    },
+    {
+     "name": "Currículo e Cartas de Apresentação",
+     "items": [
+      "Estudar currículos de referência para tecnologia (uma página, sem foto e sem enfeites)",
+      "Escrever o resumo profissional em 3 linhas",
+      "Listar as experiências com verbos de ação e resultados mensuráveis",
+      "Escrever a seção de projetos com problema, solução, tecnologias e resultado",
+      "Organizar as habilidades por relevância, sem listas infladas",
+      "Preparar a versão em inglês",
+      "Adaptar o currículo a duas vagas diferentes usando as palavras-chave da descrição",
+      "Testar a leitura por sistemas de triagem (ATS) com um verificador",
+      "Pedir revisão a duas pessoas da área",
+      "Salvar em PDF com nome padronizado",
+      "Escrever um modelo de carta de apresentação curta e personalizável"
+     ]
+    },
+    {
+     "name": "LinkedIn, GitHub e Marca Pessoal",
+     "items": [
+      "Escolher uma foto profissional e um título claro (cargo e foco)",
+      "Escrever o 'Sobre' com foco em valor entregue",
+      "Preencher as experiências, os projetos e as competências com palavras-chave",
+      "Solicitar recomendações a colegas, professores e líderes",
+      "Configurar o perfil do GitHub com README de apresentação",
+      "Fixar 4 a 6 repositórios de qualidade com README completo",
+      "Manter commits regulares e mensagens claras",
+      "Publicar uma vez por mês um texto, um aprendizado ou um projeto",
+      "Seguir e interagir com pessoas e empresas da área",
+      "Revisar a privacidade e remover conteúdo inadequado das redes",
+      "Pedir feedback sobre o perfil a três pessoas"
+     ]
+    },
+    {
+     "name": "Busca de Vagas e Candidaturas",
+     "items": [
+      "Mapear as fontes de vagas: LinkedIn, Gupy, Glassdoor, Indeed, Wellfound, sites de empresas e comunidades",
+      "Criar alertas de vagas com palavras-chave e localização",
+      "Definir uma lista de 30 empresas-alvo e acompanhar suas vagas",
+      "Montar uma planilha de candidaturas (empresa, vaga, data, status e próximos passos)",
+      "Avaliar cada vaga: requisitos, cultura e salário",
+      "Aplicar para vagas com aderência de pelo menos 60%",
+      "Personalizar o currículo e a mensagem para cada candidatura",
+      "Acompanhar e fazer follow-up após 7 a 10 dias",
+      "Pesquisar a empresa antes da entrevista (produto, tecnologia e notícias)",
+      "Identificar sinais de alerta em vagas e empresas",
+      "Revisar a taxa de resposta a cada 15 dias e ajustar a estratégia"
+     ]
+    },
+    {
+     "name": "Networking e Comunidade",
+     "items": [
+      "Entender networking como troca de valor a longo prazo",
+      "Participar de 2 meetups ou eventos de tecnologia (presencial ou online)",
+      "Entrar em comunidades (Discord, Slack e grupos de WhatsApp ou Telegram) da sua área",
+      "Contribuir com respostas, tutoriais ou ajuda a outras pessoas",
+      "Escrever uma mensagem curta de abordagem no LinkedIn",
+      "Marcar 3 conversas de 20 minutos com profissionais da área",
+      "Preparar perguntas objetivas para essas conversas",
+      "Agradecer e manter contato após cada conversa",
+      "Participar de hackathons, eventos de código aberto ou grupos de estudo",
+      "Pedir indicações de forma respeitosa e com um bom contexto",
+      "Manter um registro de contatos e conversas"
+     ]
+    },
+    {
+     "name": "Entrevista Comportamental",
+     "items": [
+      "Estudar o método STAR (situação, tarefa, ação e resultado)",
+      "Listar 8 histórias: conflito, falha, liderança, prazo apertado, aprendizado, ambiguidade, impacto e colaboração",
+      "Escrever cada história com números e resultados",
+      "Preparar a resposta para 'fale sobre você' em 90 segundos",
+      "Preparar respostas para 'por que esta empresa' e 'por que este cargo'",
+      "Preparar respostas para pontos fracos, falhas e feedbacks recebidos",
+      "Treinar em voz alta e gravar para revisão",
+      "Fazer duas entrevistas simuladas com outra pessoa",
+      "Estudar os valores e os princípios de lideranças de 3 empresas-alvo",
+      "Preparar 5 perguntas para fazer ao entrevistador",
+      "Escrever o roteiro de apoio e revisá-lo antes de cada entrevista"
+     ]
+    },
+    {
+     "name": "Entrevista Técnica e Algoritmos",
+     "items": [
+      "Revisar as estruturas de dados e os algoritmos do Cartão 05",
+      "Resolver 60 problemas (fácil, médio e difícil) em plataformas como LeetCode, HackerRank ou NeetCode",
+      "Estudar os padrões: dois ponteiros, janela deslizante, busca binária, grafos, programação dinâmica e backtracking",
+      "Treinar a resolução em voz alta, explicando o raciocínio",
+      "Esclarecer requisitos e casos de borda antes de codificar",
+      "Analisar a complexidade de tempo e de espaço de cada solução",
+      "Treinar a escrita de código em editor simples e sem autocompletar",
+      "Praticar testes de código com casos de teste próprios",
+      "Fazer 3 simulados com tempo (Pramp, entrevistas com colegas ou plataformas similares)",
+      "Preparar-se para testes técnicos em casa (projeto com prazo) e revisar boas práticas",
+      "Registrar os erros comuns e revisá-los semanalmente"
+     ]
+    },
+    {
+     "name": "Entrevista de System Design e Arquitetura",
+     "items": [
+      "Revisar o roteiro de design do Cartão 33",
+      "Estudar 10 sistemas clássicos (encurtador de URL, feed, chat, armazenamento e pagamentos)",
+      "Treinar estimativas de capacidade no papel",
+      "Praticar a comunicação dos trade-offs em 45 minutos",
+      "Treinar a modelagem de dados e o desenho de APIs",
+      "Preparar exemplos reais dos seus projetos para discutir decisões de arquitetura",
+      "Fazer 2 simulados de system design com outra pessoa",
+      "Gravar um design em vídeo e revisar a clareza",
+      "Preparar a discussão de incidentes e falhas que você já viveu",
+      "Estudar blogs de engenharia de empresas-alvo",
+      "Escrever um resumo dos padrões mais usados em entrevistas"
+     ]
+    },
+    {
+     "name": "Negociação, Ofertas e Contratos",
+     "items": [
+      "Entender os modelos de contratação: CLT, PJ, cooperativa, contrato internacional e freelance",
+      "Entender a remuneração total: salário, bônus, PLR, ações, benefícios e férias",
+      "Pesquisar faixas salariais com 3 fontes diferentes",
+      "Definir o piso, o alvo e o limite antes de negociar",
+      "Estudar os princípios de negociação do livro Never Split the Difference",
+      "Treinar a conversa com um roteiro e uma pessoa parceira",
+      "Pedir a oferta por escrito e analisar todos os termos",
+      "Avaliar crescimento, mentoria, cultura, tecnologia e estabilidade, além do salário",
+      "Entender as diferenças tributárias entre CLT e PJ (consulte um contador)",
+      "Ler as cláusulas de não concorrência, propriedade intelectual e confidencialidade",
+      "Escrever uma matriz de decisão para comparar ofertas"
+     ]
+    },
+    {
+     "name": "Comunicação Escrita e Documentação Técnica",
+     "items": [
+      "Fazer o curso Technical Writing One do Google",
+      "Fazer o curso Technical Writing Two do Google",
+      "Escrever mensagens assíncronas claras (contexto, pedido, prazo e próximos passos)",
+      "Escrever um README exemplar para um projeto",
+      "Escrever um ADR (registro de decisão de arquitetura)",
+      "Escrever um documento de design curto (problema, alternativas e decisão)",
+      "Escrever uma descrição de pull request que ajude quem revisa",
+      "Escrever um postmortem sem culpados",
+      "Revisar um texto seu cortando 30% das palavras",
+      "Aprender a usar diagramas simples para explicar ideias (Mermaid ou C4)",
+      "Pedir revisão de um documento a um colega e incorporar o retorno"
+     ]
+    },
+    {
+     "name": "Comunicação Oral, Apresentações e Inglês Técnico",
+     "items": [
+      "Estruturar uma apresentação técnica (problema, solução, demo e próximos passos)",
+      "Criar slides com pouco texto e visuais claros",
+      "Apresentar um projeto seu em 10 minutos para amigos ou colegas",
+      "Gravar a apresentação e revisar ritmo, vícios e clareza",
+      "Dar uma palestra curta em um meetup ou em uma comunidade",
+      "Praticar a explicação de conceitos técnicos para pessoas não técnicas",
+      "Estudar inglês técnico com leitura diária de documentação",
+      "Fazer aulas de conversação em inglês ou grupos de prática",
+      "Participar de uma reunião ou entrevista simulada em inglês",
+      "Escrever um artigo técnico em inglês",
+      "Definir uma meta de nível (CEFR) e testar o nível atual"
+     ]
+    },
+    {
+     "name": "Trabalho em Equipe, Code Review e Feedback",
+     "items": [
+      "Entender os papéis de uma equipe de produto (PM, design, dev, QA e dados)",
+      "Estudar boas práticas de code review do Google (Engineering Practices)",
+      "Fazer 10 revisões de código com comentários claros e respeitosos",
+      "Receber revisões sem defensividade e responder com objetividade",
+      "Praticar feedback construtivo com o modelo situação, comportamento e impacto",
+      "Estudar o livro Crucial Conversations e aplicar em uma conversa difícil",
+      "Praticar pair programming e mob programming",
+      "Participar de cerimônias ágeis de forma ativa (planejamento, daily e retrospectiva)",
+      "Aprender a pedir ajuda com um bom contexto e a tempo",
+      "Documentar os combinados da equipe (definição de pronto e acordos de trabalho)",
+      "Pedir feedback de 3 pessoas sobre sua colaboração"
+     ]
+    },
+    {
+     "name": "Produtividade, Foco e Aprendizado Contínuo",
+     "items": [
+      "Estudar os princípios de Deep Work e organizar blocos de foco",
+      "Planejar a semana com prioridades claras (matriz de Eisenhower ou similar)",
+      "Aplicar a técnica Pomodoro ou outra e medir os resultados",
+      "Montar um sistema de anotações (Obsidian, Notion ou cadernos) para registrar aprendizados",
+      "Usar a repetição espaçada (Anki) para conceitos importantes",
+      "Aprender com projetos: construir, quebrar, consertar e documentar",
+      "Estudar a síndrome do impostor e estratégias para lidar com ela",
+      "Usar assistentes de IA para estudar e revisar sem terceirizar o raciocínio",
+      "Definir um limite para a quantidade de cursos e tutoriais em andamento",
+      "Registrar uma retrospectiva mensal de estudos",
+      "Manter um registro de conquistas (brag document) atualizado"
+     ]
+    },
+    {
+     "name": "Liderança Técnica, Mentoria e Influência",
+     "items": [
+      "Entender a trilha técnica (Staff, Principal) e a de gestão (EM, diretoria)",
+      "Ler os principais capítulos de The Staff Engineer's Path",
+      "Ler os principais capítulos de The Manager's Path",
+      "Praticar a facilitação de uma reunião técnica com pauta e decisões registradas",
+      "Praticar a delegação e o acompanhamento de uma tarefa",
+      "Mentorar uma pessoa iniciante por 4 semanas",
+      "Buscar um mentor e preparar o pedido de mentoria",
+      "Liderar uma decisão técnica com ADR e consulta às partes interessadas",
+      "Aprender a dizer não e a negociar escopo com a área de produto",
+      "Estudar como medir e comunicar o impacto do seu trabalho",
+      "Escrever sua visão de liderança em um parágrafo"
+     ]
+    },
+    {
+     "name": "Freelancing, Empreendedorismo e Carreira Internacional",
+     "items": [
+      "Entender os modelos: freelancer, consultoria, produto próprio e trabalho remoto para o exterior",
+      "Pesquisar plataformas de trabalho (Upwork, Toptal e comunidades de freelancers)",
+      "Definir um nicho e uma proposta de valor",
+      "Aprender a precificar por hora, por projeto e por valor",
+      "Escrever um modelo de proposta e de contrato",
+      "Entender a formalização (MEI, ME e questões fiscais) e consultar um contador",
+      "Estudar os requisitos de vistos e de contratação internacional (EOR e contratos PJ)",
+      "Preparar o currículo e o LinkedIn para o mercado internacional",
+      "Estudar as diferenças culturais de comunicação e de trabalho remoto",
+      "Montar um orçamento com reserva e controle de impostos",
+      "Escrever um plano de aquisição de clientes ou de oportunidades internacionais"
+     ]
+    },
+    {
+     "name": "Ética, Responsabilidade Profissional e Bem-Estar",
+     "items": [
+      "Ler o código de ética da ACM e da SBC",
+      "Estudar a LGPD aplicada à rotina de desenvolvimento",
+      "Entender os conflitos de interesse e a propriedade intelectual",
+      "Estudar a ética em IA (viés, transparência e uso de dados)",
+      "Aprender a reportar problemas de segurança e de ética dentro de uma equipe",
+      "Respeitar licenças de software e dar o crédito devido",
+      "Estudar a inclusão, a diversidade e a comunicação respeitosa nas equipes",
+      "Reconhecer os sinais de esgotamento (burnout) e definir limites de trabalho",
+      "Definir uma rotina de sono, exercícios e pausas",
+      "Conhecer os recursos de apoio psicológico disponíveis (planos de saúde e serviços públicos)",
+      "Escrever seus princípios profissionais"
+     ]
+    },
+    {
+     "name": "Projeto Final: Dossiê de Carreira e Plano de Execução",
+     "items": [
+      "Consolidar o currículo, o LinkedIn e o GitHub revisados",
+      "Preparar 8 histórias STAR e o roteiro 'fale sobre você'",
+      "Concluir 60 problemas de algoritmos e 5 desenhos de sistemas",
+      "Concluir 3 simulados de entrevista com feedback",
+      "Enviar 30 candidaturas personalizadas e acompanhar os resultados",
+      "Realizar 5 conversas de networking e registrar os aprendizados",
+      "Publicar 3 textos ou apresentações técnicas",
+      "Escrever a análise de uma oferta simulada com a matriz de decisão",
+      "Atualizar o plano de carreira de 12 meses com os resultados do período",
+      "Pedir uma revisão final do dossiê a um mentor",
+      "Salvar o dossiê em um repositório privado e revisá-lo a cada 3 meses"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "⚪ TRANSVERSAL | CARREIRA E PORTFÓLIO (36–37)",
+   "name": "37 · Projeto Integrador e Portfólio",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão é o fechamento do plano de estudos: você integra o que aprendeu em um projeto completo, de nível profissional, e o transforma em portfólio. O projeto percorre o ciclo inteiro de um produto: ideia e requisitos, modelagem, arquitetura, backend, frontend, banco de dados, testes, segurança, CI/CD, infraestrutura em nuvem, observabilidade, documentação e uma funcionalidade de dados ou IA. Depois, o cartão orienta como documentar e apresentar o trabalho (README, diagramas, ADRs, demo em vídeo e artigo), montar o portfólio e um segundo projeto de aprofundamento, além de passar por uma revisão final do conjunto.",
+    "",
+    "**Fase:** ⚪ Transversal · **Pré-requisitos:** Cartões 01 a 25 (mínimo). Para a funcionalidade de IA e para a operação, aproveite os Cartões 27 a 35.",
+    "",
+    "## 🎯 Por que estudar",
+    "- Conhecimento só vira competência quando é aplicado de ponta a ponta em um produto real.",
+    "- Projetos integradores revelam lacunas que cursos isolados escondem (integração, deploy, falhas e decisões).",
+    "- Um portfólio bem documentado mostra o seu nível melhor que uma lista de tecnologias no currículo.",
+    "- Os desafios do projeto fornecem material real para entrevistas.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Recrutadores e gestores avaliam o GitHub e projetos publicados, principalmente para pessoas em início de carreira e em transição.",
+    "- Projetos com deploy, testes, CI/CD e observabilidade se destacam em relação a CRUDs simples.",
+    "- Capacidade de explicar decisões de arquitetura (ADRs) e trade-offs é valorizada em todos os níveis.",
+    "- Projetos com IA aplicada (RAG, agentes e análise de dados) têm alta procura, desde que mostrem avaliação e custos.",
+    "- Contribuições de código aberto e artigos técnicos ampliam a visibilidade.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Conduzir um produto desde a ideia até a produção, com requisitos, arquitetura e entrega contínua.",
+    "- Integrar frontend, backend, banco, cache, filas, nuvem e observabilidade.",
+    "- Aplicar testes, segurança, qualidade de código e documentação profissional.",
+    "- Incluir uma funcionalidade de dados ou IA com avaliação e controle de custos.",
+    "- Apresentar o projeto com README, diagramas, demo e artigo.",
+    "- Montar um portfólio coerente e uma narrativa para entrevistas.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros e guias**",
+    "- *Designing Data-Intensive Applications*, de Martin Kleppmann.",
+    "- *Fundamentals of Software Architecture*, de Mark Richards e Neal Ford.",
+    "- *Building Microservices*, de Sam Newman (a segunda edição).",
+    "- *Accelerate*, de Nicole Forsgren, Jez Humble e Gene Kim.",
+    "- *The Pragmatic Programmer*, de Hunt e Thomas.",
+    "- Guias \"Twelve-Factor App\" (12factor.net), \"OWASP ASVS\" e \"Google Engineering Practices\".",
+    "",
+    "**Referências de projetos**",
+    "- Projetos de código aberto de qualidade (por exemplo, Gitea, Plausible, Mastodon e Immich) para estudar estrutura e documentação.",
+    "- Repositórios de arquitetura de referência (por exemplo, eShop da Microsoft e microservices-demo do Google).",
+    "- roadmap.sh e os projetos práticos sugeridos nos roteiros.",
+    "- Documentação do GitHub sobre README, Actions, Pages e Projects.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Escolha um problema real e pequeno o bastante para terminar em 8 a 12 semanas. Projetos enormes raramente chegam ao fim.",
+    "- Defina um MVP e proteja o escopo. Funcionalidades extras vêm depois.",
+    "- Trabalhe como em uma equipe: issues, branches, pull requests, revisões e releases.",
+    "- Faça o deploy cedo e entregue em pequenas partes. Subir tudo no final esconde problemas.",
+    "- Registre as decisões e os problemas enfrentados. Esse material é o que você contará em entrevistas.",
+    "- Evite copiar projetos de tutoriais sem alterações. Acrescente regras de negócio e decisões próprias.",
+    "- Nunca publique segredos, chaves ou dados pessoais de terceiros."
+   ],
+   "checklists": [
+    {
+     "name": "Escolha do Problema e Visão do Produto",
+     "items": [
+      "Listar 10 ideias de problemas reais (da sua rotina, de comunidades ou de pequenos negócios)",
+      "Avaliar cada ideia por utilidade, escopo, aprendizado e diferencial",
+      "Conversar com 3 possíveis usuários e anotar as dores",
+      "Escolher o projeto e escrever a visão em uma frase",
+      "Definir os personas e os principais cenários de uso",
+      "Pesquisar 3 soluções existentes e anotar as lacunas",
+      "Definir o que o projeto demonstrará sobre suas habilidades",
+      "Definir o prazo de 8 a 12 semanas e os marcos",
+      "Criar o repositório e o quadro de tarefas do projeto",
+      "Escolher o nome, a licença e a estrutura inicial do repositório",
+      "Escrever o documento de visão de uma página"
+     ]
+    },
+    {
+     "name": "Requisitos, Escopo e Planejamento",
+     "items": [
+      "Escrever histórias de usuário com critérios de aceitação",
+      "Separar requisitos funcionais e não funcionais (desempenho, segurança e disponibilidade)",
+      "Priorizar com MoSCoW e definir o MVP",
+      "Definir as métricas de sucesso do produto",
+      "Estimar o esforço e dividir em iterações de 1 semana",
+      "Criar o backlog com épicos e issues",
+      "Definir a definição de pronto (testes, revisão e documentação)",
+      "Listar os riscos técnicos e como reduzi-los",
+      "Escolher o fluxo de trabalho (trunk-based ou GitHub Flow)",
+      "Registrar o plano no repositório (docs/planejamento.md)",
+      "Revisar o escopo com uma pessoa experiente"
+     ]
+    },
+    {
+     "name": "Modelagem e Arquitetura do Sistema",
+     "items": [
+      "Modelar o domínio (entidades, agregados e regras de negócio)",
+      "Desenhar o diagrama de contexto e o de contêineres (C4)",
+      "Escolher o estilo de arquitetura (monolito modular, serviços ou híbrido) e justificar",
+      "Definir os limites dos módulos e as dependências permitidas",
+      "Desenhar o modelo de dados e as migrações iniciais",
+      "Definir o contrato da API com OpenAPI",
+      "Escolher as tecnologias e registrar cada escolha em um ADR",
+      "Definir a estratégia de autenticação e de autorização",
+      "Definir a estratégia de cache, filas e tarefas em segundo plano",
+      "Estimar a carga esperada e verificar os gargalos prováveis",
+      "Revisar a arquitetura com um colega ou mentor"
+     ]
+    },
+    {
+     "name": "Fundação do Repositório e Ambiente de Desenvolvimento",
+     "items": [
+      "Estruturar as pastas (backend, frontend, infra e docs)",
+      "Configurar o ambiente reprodutível com Docker Compose",
+      "Configurar o gerenciamento de dependências e de versões",
+      "Configurar lint, formatação e verificação de tipos",
+      "Configurar o pre-commit",
+      "Configurar o gerenciamento de configuração e de segredos (variáveis de ambiente)",
+      "Configurar o fluxo de branches e as regras de proteção",
+      "Configurar modelos de issues e de pull requests",
+      "Criar o CI inicial (lint e testes) no GitHub Actions",
+      "Documentar como subir o projeto com um único comando",
+      "Testar o ambiente em outra máquina ou em um contêiner limpo"
+     ]
+    },
+    {
+     "name": "Backend: Domínio, API e Persistência",
+     "items": [
+      "Implementar as entidades e as regras de negócio com testes de unidade",
+      "Implementar a camada de persistência e as migrações",
+      "Implementar os endpoints principais da API",
+      "Validar entradas e padronizar as respostas de erro",
+      "Implementar paginação, filtros e ordenação",
+      "Implementar a idempotência nas operações críticas",
+      "Implementar tarefas em segundo plano e filas, se necessário",
+      "Documentar a API com OpenAPI e exemplos",
+      "Implementar a versão da API e a política de compatibilidade",
+      "Revisar as consultas com EXPLAIN e criar os índices necessários",
+      "Escrever testes de integração dos fluxos principais"
+     ]
+    },
+    {
+     "name": "Autenticação, Autorização e Segurança de Aplicação",
+     "items": [
+      "Implementar o cadastro e o login com senha forte e hash seguro (argon2 ou bcrypt)",
+      "Implementar sessões ou tokens com expiração e renovação",
+      "Implementar a autorização por papéis ou por recursos",
+      "Proteger contra o OWASP Top 10 (injeção, XSS, CSRF e controle de acesso)",
+      "Configurar cabeçalhos de segurança, CORS e limites de taxa",
+      "Validar e sanitizar entradas e uploads",
+      "Gerenciar segredos fora do código e rodar a varredura de segredos",
+      "Rodar a análise de dependências e de código (SAST e SCA) no CI",
+      "Escrever o modelo de ameaças simplificado (STRIDE)",
+      "Registrar eventos de segurança em logs sem dados sensíveis",
+      "Fazer um teste de segurança manual com o OWASP ZAP"
+     ]
+    },
+    {
+     "name": "Frontend e Experiência de Uso",
+     "items": [
+      "Definir o design system básico (cores, tipografia e componentes)",
+      "Criar os protótipos das telas principais",
+      "Implementar as telas com React, Next.js ou a tecnologia escolhida",
+      "Implementar a navegação, o estado e a comunicação com a API",
+      "Tratar o carregamento, os erros e os estados vazios",
+      "Implementar formulários com validação e mensagens claras",
+      "Aplicar acessibilidade (WCAG, teclado e leitores de tela)",
+      "Garantir o layout responsivo em celular e em desktop",
+      "Otimizar o desempenho com Lighthouse e Core Web Vitals",
+      "Escrever testes de componentes e testes de ponta a ponta com Playwright",
+      "Fazer um teste de usabilidade com 3 pessoas e ajustar"
+     ]
+    },
+    {
+     "name": "Dados, Cache e Mensageria",
+     "items": [
+      "Escolher o banco principal e justificar (relacional ou outro)",
+      "Implementar backups e a restauração testada",
+      "Implementar o cache com Redis nos pontos de maior leitura",
+      "Definir a estratégia de invalidação do cache",
+      "Implementar filas ou eventos para fluxos assíncronos",
+      "Implementar tratamento de falhas, tentativas e filas de mensagens mortas",
+      "Implementar a busca (full-text do banco, OpenSearch ou similar), se fizer sentido",
+      "Criar a carga inicial de dados realistas (seed) para testes e demonstração",
+      "Medir o ganho do cache e das consultas otimizadas",
+      "Escrever o ADR dos dados e do cache",
+      "Revisar a conformidade com a LGPD (minimização e retenção de dados)"
+     ]
+    },
+    {
+     "name": "Funcionalidade de Dados ou IA",
+     "items": [
+      "Escolher uma funcionalidade de dados ou de IA que gere valor real ao produto",
+      "Definir a métrica de sucesso e os dados de avaliação",
+      "Implementar a primeira versão simples (heurística ou modelo base)",
+      "Implementar a versão com ML, RAG ou agente conforme o caso",
+      "Criar o conjunto de avaliação e rodá-lo em cada mudança",
+      "Implementar guardrails, tratamento de erros e fallback",
+      "Medir latência, custo e qualidade",
+      "Registrar prompts, dados e modelos com versão",
+      "Proteger dados pessoais e entradas não confiáveis",
+      "Escrever o model card ou o documento da funcionalidade",
+      "Mostrar o antes e o depois com métricas"
+     ]
+    },
+    {
+     "name": "Estratégia de Testes e Qualidade",
+     "items": [
+      "Definir a pirâmide de testes do projeto",
+      "Atingir cobertura relevante (e não apenas alta) nas regras de negócio",
+      "Escrever testes de contrato da API",
+      "Escrever testes de ponta a ponta dos fluxos críticos",
+      "Aplicar testes de mutação em um módulo crítico",
+      "Escrever testes de carga com k6 ou Locust e registrar os resultados",
+      "Configurar a análise estática (SonarQube ou similar) e tratar os alertas",
+      "Combater testes instáveis e medir o tempo do CI",
+      "Fazer a revisão de código de todas as mudanças via pull request",
+      "Refatorar o código identificado como frágil",
+      "Escrever o relatório de qualidade do projeto"
+     ]
+    },
+    {
+     "name": "CI/CD e Infraestrutura como Código",
+     "items": [
+      "Containerizar a aplicação com imagens pequenas e seguras",
+      "Criar o pipeline completo (lint, testes, build, varredura e publicação da imagem)",
+      "Provisionar a infraestrutura com Terraform",
+      "Criar ambientes de desenvolvimento, de homologação e de produção",
+      "Implementar o deploy automatizado com aprovação para produção",
+      "Implementar migrações de banco seguras no deploy",
+      "Implementar o rollback e testá-lo",
+      "Configurar domínios, HTTPS e DNS",
+      "Gerenciar os segredos no pipeline e na nuvem",
+      "Controlar custos com orçamento e alertas na nuvem",
+      "Documentar o processo de deploy e de recuperação"
+     ]
+    },
+    {
+     "name": "Cloud, Escalabilidade e Resiliência",
+     "items": [
+      "Escolher a nuvem e os serviços (computação, banco, armazenamento e rede) e justificar",
+      "Aplicar o princípio do menor privilégio com IAM",
+      "Configurar a rede com sub-redes, grupos de segurança e acesso restrito ao banco",
+      "Configurar o autoescalonamento e a verificação de saúde",
+      "Configurar o balanceamento de carga e a CDN, se aplicável",
+      "Implementar tempos limite, tentativas e circuit breakers",
+      "Planejar o backup e a recuperação de desastres (RTO e RPO)",
+      "Executar um teste de falha controlado (derrubar uma instância)",
+      "Estimar o custo mensal em diferentes cenários de carga",
+      "Escrever o ADR da escolha de nuvem e dos custos",
+      "Revisar a arquitetura com o checklist do Well-Architected Framework"
+     ]
+    },
+    {
+     "name": "Observabilidade e Operação",
+     "items": [
+      "Implementar logs estruturados com IDs de correlação",
+      "Instrumentar com OpenTelemetry (métricas e traces)",
+      "Criar painéis com os sinais dourados no Grafana ou na ferramenta escolhida",
+      "Definir os SLIs e os SLOs do serviço",
+      "Criar alertas acionáveis com runbooks",
+      "Configurar o rastreamento de erros (Sentry ou similar)",
+      "Criar uma página de status simples",
+      "Fazer um exercício de incidente simulado e escrever o postmortem",
+      "Medir o custo por usuário ou por requisição",
+      "Monitorar a saúde dos jobs e das filas",
+      "Escrever o guia de operação do serviço"
+     ]
+    },
+    {
+     "name": "Documentação Profissional",
+     "items": [
+      "Escrever o README com problema, demonstração, funcionalidades, arquitetura e como rodar",
+      "Incluir capturas de tela ou GIFs das principais funcionalidades",
+      "Incluir diagramas (contexto, contêineres, dados e sequência) versionados no repositório",
+      "Organizar a pasta docs com requisitos, ADRs e guias",
+      "Escrever o guia de contribuição e o código de conduta",
+      "Documentar a API com exemplos e uma coleção do Postman ou do Bruno",
+      "Escrever o CHANGELOG e usar versionamento semântico",
+      "Registrar as decisões difíceis, os erros e os aprendizados",
+      "Escrever a seção 'limitações e próximos passos' com honestidade",
+      "Revisar a documentação com alguém que nunca viu o projeto",
+      "Verificar que um desconhecido consegue subir o projeto sem ajuda"
+     ]
+    },
+    {
+     "name": "Lançamento, Demonstração e Feedback",
+     "items": [
+      "Publicar o projeto em um endereço acessível (com HTTPS)",
+      "Gravar uma demonstração em vídeo de 3 a 5 minutos",
+      "Preparar um roteiro de apresentação de 10 minutos",
+      "Convidar 5 pessoas para testar e coletar feedback",
+      "Criar issues a partir do feedback recebido e priorizá-las",
+      "Corrigir os problemas mais importantes e publicar uma nova versão",
+      "Escrever as notas de lançamento",
+      "Divulgar em comunidades e no LinkedIn com uma boa descrição",
+      "Registrar as métricas de uso, se houver",
+      "Apresentar o projeto em um meetup, grupo de estudos ou comunidade",
+      "Escrever a retrospectiva do projeto"
+     ]
+    },
+    {
+     "name": "Portfólio, Artigo Técnico e Segundo Projeto",
+     "items": [
+      "Montar um site de portfólio simples (GitHub Pages ou similar)",
+      "Incluir uma página por projeto com problema, solução, decisões e resultados",
+      "Escrever um artigo técnico sobre uma decisão ou um desafio do projeto",
+      "Publicar o artigo em blog, Dev.to, TabNews ou Medium",
+      "Planejar um segundo projeto de aprofundamento em outra área (dados, IA, sistemas ou mobile)",
+      "Contribuir com uma issue ou um pull request em um projeto de código aberto",
+      "Atualizar o currículo, o LinkedIn e o GitHub com o projeto e os resultados",
+      "Preparar 5 histórias de entrevista baseadas no projeto",
+      "Preparar a explicação da arquitetura em 5 minutos",
+      "Pedir feedback do portfólio a duas pessoas da área",
+      "Definir o plano dos próximos 6 meses de estudo e de prática"
+     ]
+    },
+    {
+     "name": "Revisão Final e Fechamento do Plano de Estudos",
+     "items": [
+      "Revisar os 37 cartões e marcar o que concluiu",
+      "Listar as lacunas restantes e priorizá-las",
+      "Refazer um diagnóstico das habilidades (técnico e comportamental)",
+      "Verificar o portfólio contra uma lista de qualidade (README, testes, CI, demo e documentação)",
+      "Fazer uma entrevista simulada completa usando seus projetos",
+      "Atualizar o dossiê de carreira do Cartão 36",
+      "Escolher uma especialização para aprofundar (backend, dados, IA, plataforma, segurança ou outra)",
+      "Definir um plano de estudos contínuo de 12 meses",
+      "Registrar uma carta para si mesmo com aprendizados e próximas metas",
+      "Compartilhar a conquista com sua rede e agradecer a quem ajudou",
+      "Agendar a revisão do plano a cada 6 meses"
+     ]
+    }
+   ]
+  }
+ ]
+}

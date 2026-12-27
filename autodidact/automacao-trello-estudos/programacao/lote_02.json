@@ -1,0 +1,657 @@
+{
+ "board": "ESTUDANDO PROGRAMAÇÃO",
+ "cards": [
+  {
+   "list": "🟢 FASE 1 | FUNDAMENTOS (01–05)",
+   "name": "04 · Linguagem de Programação I: Python",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão transforma a lógica do Cartão 01 em código profissional com Python, a linguagem mais usada em ensino, automação, dados e IA. Vai do ambiente e da sintaxe básica até tipos, coleções, funções, módulos, arquivos, exceções, testes, ferramentas de qualidade, ambientes virtuais, empacotamento e recursos idiomáticos (compreensões, geradores, decoradores, type hints e dataclasses). Termina com um projeto de linha de comando publicado no GitHub, com testes e CI.",
+    "",
+    "**Fase:** 🟢 Fundamentos · **Pré-requisitos:** Cartões 01 e 03 (lógica, terminal e Git).",
+    "",
+    "## 🎯 Por que estudar",
+    "- Python tem sintaxe limpa, o que deixa você focar em resolver problemas em vez de lutar com a linguagem.",
+    "- É a linguagem padrão de Dados, Machine Learning, IA generativa, automação, scripts de infraestrutura e testes.",
+    "- Também é forte em backend (Django, FastAPI, Flask), então serve para várias trilhas deste plano.",
+    "- Dominar uma linguagem a fundo ensina conceitos (tipos, escopo, mutabilidade, exceções, módulos) que você reaproveita em qualquer outra.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Python lidera o índice TIOBE e aparece entre as linguagens mais usadas e desejadas nas pesquisas do Stack Overflow.",
+    "- No GitHub Octoverse 2024, Python passou a ser a linguagem mais usada da plataforma, puxado por IA e ciência de dados.",
+    "- Praticamente todas as vagas de Dados, ML, MLOps e LLM exigem Python. Muitas vagas de backend, QA/automação e DevOps também.",
+    "- Empresas valorizam Python \"de produção\": tipagem, testes, ferramentas como ruff, mypy e uv, e código empacotado e reprodutível.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Configurar um ambiente Python moderno (versões, venv ou uv, VS Code, ruff, mypy, pytest).",
+    "- Usar com fluência tipos, strings, listas, tuplas, dicionários, conjuntos e a biblioteca padrão.",
+    "- Escrever funções bem projetadas, com parâmetros flexíveis, docstrings e type hints.",
+    "- Organizar código em módulos e pacotes, e entender o sistema de imports.",
+    "- Ler e gravar arquivos de texto, CSV e JSON, e tratar erros com exceções.",
+    "- Escrever código idiomático com compreensões, geradores, iteradores, context managers e decoradores.",
+    "- Introduzir POO básica com classes e dataclasses (o aprofundamento vem no Cartão 06).",
+    "- Testar com pytest, medir cobertura e automatizar a verificação com GitHub Actions.",
+    "- Consumir uma API HTTP e criar uma ferramenta de linha de comando instalável.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Documentação oficial**",
+    "- docs.python.org: o Tutorial oficial (em português) e a referência da biblioteca padrão.",
+    "- PEP 8 (estilo), PEP 20 (Zen of Python), PEP 257 (docstrings) e PEP 484 (type hints).",
+    "",
+    "**Livros**",
+    "- *Python Fluente*, de Luciano Ramalho (2ª edição). É a referência para Python idiomático.",
+    "- *Pense em Python*, de Allen Downey. É gratuito em português.",
+    "- *Automatize Tarefas Maçantes com Python*, de Al Sweigart. É gratuito em inglês.",
+    "- *Effective Python*, de Brett Slatkin.",
+    "- *Curso Intensivo de Python*, de Eric Matthes.",
+    "",
+    "**Cursos**",
+    "- Curso em Vídeo, de Gustavo Guanabara (Python Mundos 1, 2 e 3), em português.",
+    "- CS50's Introduction to Programming with Python (CS50P), de Harvard. É gratuito.",
+    "- Python for Everybody, de Charles Severance (Universidade de Michigan).",
+    "- Real Python (artigos e tutoriais aprofundados).",
+    "",
+    "**Prática**",
+    "- Exercism (trilha de Python com mentoria).",
+    "- Beecrowd e HackerRank (problemas com correção automática).",
+    "- Advent of Code (desafios anuais).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Não fique preso em tutoriais. Para cada hora de vídeo, faça pelo menos duas horas de código seu.",
+    "- Cuidado com argumentos padrão mutáveis (def f(x=[])). É um dos bugs clássicos de Python.",
+    "- Entenda a diferença entre is e ==, e entre objetos mutáveis e imutáveis. Isso evita muitos bugs de referência.",
+    "- Sempre use ambiente virtual por projeto. Nunca instale pacotes no Python do sistema.",
+    "- Leia o código da biblioteca padrão e de projetos open source. É a forma mais rápida de aprender o estilo idiomático.",
+    "- Use type hints e ruff desde cedo. Eles pegam erros antes da execução e preparam você para código profissional.",
+    "- Não decore a sintaxe. Aprenda a consultar a documentação e o help() rapidamente."
+   ],
+   "checklists": [
+    {
+     "name": "Ambiente Python Profissional",
+     "items": [
+      "Instalar o Python 3.12 ou mais recente e conferir com python --version",
+      "Entender a diferença entre o Python do sistema e um Python instalado para desenvolvimento",
+      "Instalar o uv (ou pyenv) e gerenciar mais de uma versão do Python",
+      "Abrir o REPL interativo, testar expressões e usar help() e dir()",
+      "Instalar a extensão Python no VS Code e selecionar o interpretador",
+      "Criar e executar o primeiro script .py pelo terminal",
+      "Configurar o depurador do VS Code e executar um script passo a passo",
+      "Instalar o IPython ou o Jupyter e comparar com o REPL padrão",
+      "Ler o Zen of Python (import this) e anotar os princípios que fizerem sentido",
+      "Criar o repositório estudos-python no GitHub para todos os exercícios deste cartão",
+      "Escrever um README explicando a organização do repositório"
+     ]
+    },
+    {
+     "name": "Sintaxe, Tipos Básicos e Operadores",
+     "items": [
+      "Entender indentação como parte da sintaxe e escrever blocos corretamente",
+      "Usar variáveis e entender que nomes em Python são referências a objetos",
+      "Praticar int, float, bool e None, e verificar tipos com type() e isinstance()",
+      "Converter tipos com int(), float(), str() e bool() e identificar erros de conversão",
+      "Usar os operadores aritméticos, incluindo //, % e **",
+      "Entender a imprecisão de ponto flutuante (0.1 + 0.2) e usar decimal.Decimal quando necessário",
+      "Usar operadores de comparação encadeados (0 < x < 10)",
+      "Usar and, or e not, e entender a avaliação em curto-circuito",
+      "Entender truthiness: quais valores são considerados falsos",
+      "Usar input() e print() com sep e end",
+      "Resolver 10 exercícios de entrada, processamento e saída no Beecrowd"
+     ]
+    },
+    {
+     "name": "Strings e Formatação de Texto",
+     "items": [
+      "Criar strings com aspas simples, duplas e triplas",
+      "Acessar caracteres por índice, incluindo índices negativos",
+      "Usar fatiamento (slicing) com início, fim e passo, incluindo s[::-1]",
+      "Entender que strings são imutáveis",
+      "Praticar os métodos upper, lower, strip, split, join, replace, find e startswith",
+      "Formatar texto com f-strings, incluindo casas decimais, alinhamento e separador de milhar",
+      "Usar caracteres de escape e raw strings",
+      "Entender Unicode e codificação UTF-8 com encode() e decode()",
+      "Validar texto com isdigit, isalpha e isalnum",
+      "Escrever funções para contar vogais, verificar palíndromos e inverter palavras",
+      "Fazer uma introdução a expressões regulares com o módulo re (search, findall, sub)",
+      "Validar e-mails e CEPs com regex simples"
+     ]
+    },
+    {
+     "name": "Controle de Fluxo",
+     "items": [
+      "Escrever if, elif e else com condições compostas",
+      "Usar a expressão condicional (x if cond else y)",
+      "Usar match/case (Python 3.10+) para casar valores e estruturas",
+      "Escrever laços while com condição de parada clara",
+      "Escrever laços for sobre listas, strings e range()",
+      "Usar break, continue e o else de laços",
+      "Usar enumerate() para obter índice e valor",
+      "Usar zip() para percorrer várias sequências em paralelo",
+      "Refazer em Python 10 algoritmos do Cartão 01 (fatorial, primo, Fibonacci, tabuada etc.)",
+      "Criar um jogo de adivinhação de número com tentativas limitadas",
+      "Criar um menu interativo de terminal que só termina quando o usuário escolhe sair"
+     ]
+    },
+    {
+     "name": "Listas e Tuplas",
+     "items": [
+      "Criar listas, acessar e alterar elementos por índice",
+      "Usar append, extend, insert, remove, pop e clear",
+      "Ordenar com sort() e sorted(), usando key e reverse",
+      "Fatiar listas e copiar com lista[:] e list()",
+      "Entender a diferença entre cópia rasa e cópia profunda (módulo copy)",
+      "Demonstrar o problema de duas variáveis apontando para a mesma lista",
+      "Criar listas aninhadas (matrizes) e percorrê-las",
+      "Usar tuplas, entender sua imutabilidade e quando preferi-las a listas",
+      "Usar desempacotamento, incluindo o operador * (a, *resto = ...)",
+      "Usar in, len, min, max, sum, any e all",
+      "Implementar uma lista de tarefas em memória com adicionar, listar, concluir e remover"
+     ]
+    },
+    {
+     "name": "Dicionários e Conjuntos",
+     "items": [
+      "Criar dicionários, acessar, inserir e remover chaves",
+      "Usar get() com valor padrão e entender o KeyError",
+      "Percorrer keys(), values() e items()",
+      "Entender quais tipos podem ser chave (objetos hashable)",
+      "Usar setdefault e o operador de união de dicionários (|)",
+      "Usar collections.Counter para contar ocorrências",
+      "Usar collections.defaultdict para agrupar dados",
+      "Criar conjuntos e usar união, interseção, diferença e diferença simétrica",
+      "Remover duplicatas de uma lista usando set",
+      "Representar um registro (cadastro de aluno) com dicionários aninhados",
+      "Contar a frequência de palavras de um texto e exibir as 10 mais comuns"
+     ]
+    },
+    {
+     "name": "Funções",
+     "items": [
+      "Definir funções com def, parâmetros e return",
+      "Usar parâmetros posicionais, nomeados e valores padrão",
+      "Usar *args e **kwargs e entender quando usá-los",
+      "Usar parâmetros somente posicionais (/) e somente nomeados (*)",
+      "Demonstrar a armadilha do argumento padrão mutável e corrigi-la com None",
+      "Entender escopo com a regra LEGB, global e nonlocal",
+      "Escrever docstrings seguindo a PEP 257",
+      "Adicionar type hints a parâmetros e retornos",
+      "Usar funções como valores: passar funções como argumento e retorná-las",
+      "Usar lambda com sorted, map e filter",
+      "Implementar funções recursivas (fatorial, soma de dígitos, busca binária)",
+      "Refatorar um script longo em funções pequenas com uma responsabilidade cada"
+     ]
+    },
+    {
+     "name": "Módulos, Pacotes e Biblioteca Padrão",
+     "items": [
+      "Importar módulos com import, from ... import e apelidos (as)",
+      "Criar seu próprio módulo e importá-lo em outro arquivo",
+      "Usar if __name__ == \"__main__\" e entender por que existe",
+      "Criar um pacote com várias pastas e o arquivo __init__.py",
+      "Entender como o Python encontra módulos (sys.path)",
+      "Usar math, random e statistics",
+      "Usar datetime e zoneinfo para datas, fusos e diferenças de tempo",
+      "Usar pathlib e os para trabalhar com caminhos e diretórios",
+      "Usar sys.argv e o módulo argparse para ler argumentos de linha de comando",
+      "Explorar itertools e functools (product, groupby, reduce, lru_cache)",
+      "Criar um script que organiza arquivos de uma pasta por extensão"
+     ]
+    },
+    {
+     "name": "Arquivos e Formatos de Dados",
+     "items": [
+      "Abrir arquivos com open() e entender os modos r, w, a e b",
+      "Usar with para garantir o fechamento do arquivo",
+      "Ler arquivos linha a linha sem carregar tudo na memória",
+      "Sempre definir encoding=\"utf-8\" e entender os erros de codificação",
+      "Ler e gravar CSV com o módulo csv (reader, DictReader, DictWriter)",
+      "Ler e gravar JSON com json.load, json.dump, loads e dumps",
+      "Converter um CSV em JSON e o contrário",
+      "Usar pathlib para ler e gravar texto (read_text, write_text)",
+      "Trabalhar com arquivos temporários (tempfile)",
+      "Persistir a lista de tarefas do Macro Passo 05 em JSON",
+      "Gerar um relatório de vendas a partir de um CSV com totais por categoria"
+     ]
+    },
+    {
+     "name": "Exceções e Tratamento de Erros",
+     "items": [
+      "Ler um traceback de baixo para cima e identificar a linha do erro",
+      "Conhecer as exceções comuns: ValueError, TypeError, KeyError, IndexError e FileNotFoundError",
+      "Usar try, except, else e finally",
+      "Capturar exceções específicas em vez de usar except genérico",
+      "Lançar exceções com raise e mensagens claras",
+      "Criar exceções personalizadas herdando de Exception",
+      "Encadear exceções com raise ... from",
+      "Entender os estilos EAFP e LBYL e quando usar cada um",
+      "Usar o módulo logging em vez de print para registrar erros",
+      "Validar entradas do usuário com repetição até receber um valor válido",
+      "Adicionar tratamento de erros a todos os scripts de arquivos feitos até aqui"
+     ]
+    },
+    {
+     "name": "Python Idiomático: Compreensões, Iteradores e Geradores",
+     "items": [
+      "Escrever compreensões de lista com filtro",
+      "Escrever compreensões de dicionário e de conjunto",
+      "Saber quando uma compreensão fica ilegível e trocar por um laço",
+      "Entender o protocolo de iteração (iter e next)",
+      "Criar um iterador próprio com __iter__ e __next__",
+      "Criar funções geradoras com yield",
+      "Usar expressões geradoras para processar dados grandes com pouca memória",
+      "Comparar o uso de memória de lista e gerador com sys.getsizeof",
+      "Encadear geradores num pipeline (ler, filtrar, transformar)",
+      "Usar o operador walrus (:=) em casos adequados",
+      "Processar um arquivo de log grande linha a linha com geradores"
+     ]
+    },
+    {
+     "name": "Recursos Avançados: Decoradores, Context Managers e Tipagem",
+     "items": [
+      "Entender closures e como funções guardam variáveis do escopo externo",
+      "Escrever um decorador simples que mede o tempo de execução",
+      "Usar functools.wraps para preservar os metadados da função",
+      "Escrever um decorador com parâmetros (por exemplo, retry com número de tentativas)",
+      "Usar decoradores prontos: lru_cache, staticmethod, classmethod e property",
+      "Criar um context manager com contextlib.contextmanager",
+      "Criar um context manager com __enter__ e __exit__",
+      "Aprofundar type hints: list[int], dict[str, int], Optional, Union e Callable",
+      "Usar TypedDict, Literal e Protocol em exemplos simples",
+      "Rodar o mypy num projeto e corrigir os erros de tipo apontados",
+      "Adicionar tipagem completa a um dos projetos anteriores"
+     ]
+    },
+    {
+     "name": "Introdução à Orientação a Objetos em Python",
+     "items": [
+      "Criar uma classe com __init__, atributos e métodos",
+      "Entender self e a diferença entre atributos de instância e de classe",
+      "Implementar __repr__ e __str__",
+      "Usar @property para validar atributos",
+      "Implementar __eq__ e __lt__ para comparar e ordenar objetos",
+      "Criar classes com @dataclass, incluindo frozen=True",
+      "Fazer uma herança simples e usar super()",
+      "Entender duck typing com exemplos",
+      "Usar Enum para representar valores fixos",
+      "Modelar uma conta bancária com depósito, saque e extrato",
+      "Reescrever a lista de tarefas usando dataclasses"
+     ]
+    },
+    {
+     "name": "Ambientes Virtuais, Dependências e Qualidade de Código",
+     "items": [
+      "Criar e ativar um ambiente virtual com python -m venv",
+      "Instalar pacotes com pip e congelar dependências em requirements.txt",
+      "Criar um projeto com uv init e gerenciar dependências com uv add",
+      "Entender o arquivo pyproject.toml e suas seções principais",
+      "Separar dependências de desenvolvimento e de produção",
+      "Instalar e configurar o ruff como linter e formatador",
+      "Configurar o mypy no pyproject.toml",
+      "Configurar pre-commit para rodar ruff e mypy antes de cada commit",
+      "Seguir a PEP 8 e corrigir os avisos do ruff num projeto existente",
+      "Adicionar .venv e __pycache__ ao .gitignore",
+      "Documentar no README como instalar e rodar o projeto do zero"
+     ]
+    },
+    {
+     "name": "Testes Automatizados com pytest e HTTP",
+     "items": [
+      "Entender por que testar e o que é um teste unitário",
+      "Escrever testes simples com assert e rodar com pytest",
+      "Organizar testes na pasta tests/ com a convenção test_*.py",
+      "Testar exceções com pytest.raises",
+      "Usar @pytest.mark.parametrize para testar vários casos",
+      "Criar fixtures para preparar dados de teste",
+      "Usar a fixture tmp_path para testar código que grava arquivos",
+      "Medir a cobertura com pytest-cov e chegar a 80% ou mais",
+      "Praticar TDD num exercício pequeno (teste primeiro, código depois)",
+      "Consumir uma API pública com httpx ou requests e tratar códigos de status",
+      "Simular respostas HTTP nos testes com monkeypatch ou unittest.mock",
+      "Criar um workflow do GitHub Actions que roda ruff, mypy e pytest a cada push"
+     ]
+    },
+    {
+     "name": "Projeto Final: Ferramenta de Linha de Comando Profissional",
+     "items": [
+      "Escolher o tema (gerenciador de finanças, rastreador de hábitos ou consulta a uma API pública)",
+      "Escrever os requisitos: comandos, entradas, saídas e regras de negócio",
+      "Criar o projeto com uv e a estrutura src/ e tests/",
+      "Implementar os comandos com argparse, Typer ou Click",
+      "Persistir os dados em JSON ou SQLite (módulo sqlite3)",
+      "Integrar pelo menos uma API externa com tratamento de erros e tempo limite",
+      "Modelar as entidades com dataclasses e tipagem completa",
+      "Adicionar logging configurável por nível",
+      "Escrever testes unitários com cobertura de 80% ou mais",
+      "Configurar ruff, mypy, pre-commit e GitHub Actions",
+      "Tornar o projeto instalável com uv tool install ou pipx",
+      "Escrever um README com descrição, instalação, exemplos de uso e um GIF de demonstração",
+      "Publicar no GitHub com tag de versão v1.0.0 e adicionar ao portfólio"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "🟢 FASE 1 | FUNDAMENTOS (01–05)",
+   "name": "05 · Estruturas de Dados e Análise de Algoritmos",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão é o coração da Ciência da Computação prática. Ensina a medir a eficiência de algoritmos (notação Big-O, análise de casos e análise amortizada) e a escolher a estrutura de dados certa para cada problema: arrays dinâmicos, listas ligadas, pilhas, filas, tabelas hash, árvores, heaps, tries, grafos e union-find. Cobre ordenação, busca, técnicas de projeto de algoritmos (dois ponteiros, janela deslizante, dividir e conquistar, guloso, backtracking e programação dinâmica) e algoritmos de grafos. Tudo é implementado do zero em Python, testado e comparado com as estruturas prontas da linguagem.",
+    "",
+    "**Fase:** 🟢 Fundamentos · **Pré-requisitos:** Cartões 01, 02 (lógica, recorrências, grafos) e 04 (Python).",
+    "",
+    "## 🎯 Por que estudar",
+    "- A escolha da estrutura de dados define se um sistema responde em milissegundos ou em minutos.",
+    "- Bancos de dados, compiladores, sistemas operacionais, redes e motores de busca são construídos sobre essas estruturas.",
+    "- Saber analisar complexidade permite prever o comportamento do código com milhões de registros antes de ir para produção.",
+    "- Os padrões de resolução de problemas daqui são reaproveitados em todo o resto da carreira, inclusive em IA (grafos, heaps, busca).",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Entrevistas técnicas de big techs, fintechs e empresas de produto continuam cobrando estruturas de dados e algoritmos, no estilo LeetCode.",
+    "- Com assistentes de IA escrevendo código, cresce o valor de quem sabe avaliar se a solução gerada é eficiente e correta.",
+    "- Vagas de backend, dados e engenharia de ML lidam com volumes grandes, onde complexidade e uso de memória impactam custo de nuvem.",
+    "- É disciplina central de ADS, Engenharia de Software e Ciência da Computação, e cai em concursos e no POSCOMP.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Analisar tempo e espaço de algoritmos com Big-O, Ω e Θ, incluindo análise amortizada.",
+    "- Implementar do zero arrays dinâmicos, listas ligadas, pilhas, filas, deques, tabelas hash, árvores de busca, heaps, tries e union-find.",
+    "- Implementar e comparar os principais algoritmos de ordenação e busca.",
+    "- Representar grafos e aplicar BFS, DFS, Dijkstra, ordenação topológica e árvores geradoras mínimas.",
+    "- Reconhecer padrões de problemas e aplicar dois ponteiros, janela deslizante, guloso, backtracking e programação dinâmica.",
+    "- Escolher a estrutura certa da biblioteca padrão do Python (list, dict, set, deque, heapq, bisect).",
+    "- Resolver problemas de entrevista de nível fácil e médio com explicação clara da complexidade.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *Algoritmos: Teoria e Prática*, de Cormen, Leiserson, Rivest e Stein (CLRS). É a referência acadêmica.",
+    "- *Entendendo Algoritmos*, de Aditya Bhargava. É a introdução mais didática.",
+    "- *Estruturas de Dados e Seus Algoritmos*, de Szwarcfiter e Markenzon. É o clássico brasileiro.",
+    "- *Algorithms*, de Robert Sedgewick e Kevin Wayne.",
+    "- *The Algorithm Design Manual*, de Steven Skiena.",
+    "- *Cracking the Coding Interview*, de Gayle Laakmann McDowell.",
+    "",
+    "**Cursos**",
+    "- MIT OpenCourseWare 6.006 (Introduction to Algorithms).",
+    "- Algorithms, Part I e Part II, de Princeton (Sedgewick), no Coursera. São gratuitos.",
+    "- Projeto de Algoritmos, de Paulo Feofiloff (IME-USP), com material gratuito em português.",
+    "- NeetCode (roteiro de problemas organizados por padrão, com vídeos).",
+    "",
+    "**YouTube**",
+    "- Abdul Bari (algoritmos explicados com clareza).",
+    "- William Fiset (grafos e estruturas de dados).",
+    "- MIT OpenCourseWare (aulas completas de 6.006).",
+    "",
+    "**Prática e visualização**",
+    "- LeetCode (listas NeetCode 150 e Blind 75), HackerRank e Beecrowd.",
+    "- VisuAlgo e USFCA Data Structure Visualizations para ver as estruturas em ação.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Implemente cada estrutura do zero pelo menos uma vez. Só depois use a versão pronta da biblioteca.",
+    "- Desenhe antes de codar. Ponteiros de listas ligadas e rotações de árvores ficam claros no papel.",
+    "- Não decore soluções do LeetCode. Aprenda os padrões e explique em voz alta a complexidade de cada solução.",
+    "- Comece pelos problemas fáceis. Travou por mais de 30 a 40 minutos? Estude a solução e refaça do zero dias depois.",
+    "- Use repetição espaçada: revise os problemas resolvidos após 1, 7 e 30 dias.",
+    "- Big-O não é tudo. Constantes, localidade de memória e tamanho real da entrada também importam, então meça.",
+    "- Escreva testes para cada estrutura, incluindo casos-limite: vazia, um elemento, valores repetidos."
+   ],
+   "checklists": [
+    {
+     "name": "Análise de Algoritmos e Notação Assintótica",
+     "items": [
+      "Entender por que medir algoritmos por número de operações e não por segundos",
+      "Contar operações de laços simples, aninhados e sequenciais",
+      "Definir formalmente O, Ω e Θ e explicar a diferença",
+      "Classificar as complexidades O(1), O(log n), O(n), O(n log n), O(n²), O(2ⁿ) e O(n!)",
+      "Plotar essas funções com Matplotlib para comparar o crescimento",
+      "Analisar o melhor caso, o pior caso e o caso médio de uma busca linear",
+      "Analisar a complexidade de espaço, incluindo a pilha de chamadas da recursão",
+      "Resolver recorrências simples e aplicar o Teorema Mestre",
+      "Medir tempo real com timeit e comparar com a previsão teórica",
+      "Consultar a tabela de complexidade das operações de list, dict e set do Python (Python Wiki TimeComplexity)",
+      "Analisar a complexidade de 15 trechos de código e conferir as respostas"
+     ]
+    },
+    {
+     "name": "Arrays e Arrays Dinâmicos",
+     "items": [
+      "Entender como um array estático fica na memória e por que o acesso por índice é O(1)",
+      "Entender por que inserir e remover no meio custa O(n)",
+      "Implementar um array dinâmico do zero com redimensionamento (dobrar a capacidade)",
+      "Entender a análise amortizada do append e por que fica O(1) amortizado",
+      "Comparar sua implementação com a list do Python usando timeit",
+      "Entender localidade de memória e cache de CPU de forma introdutória",
+      "Usar o módulo array e entender a diferença para list",
+      "Resolver problemas de prefixo de soma (prefix sum)",
+      "Resolver 'Two Sum' e 'Best Time to Buy and Sell Stock' no LeetCode",
+      "Resolver 'Product of Array Except Self'",
+      "Escrever testes com pytest para o array dinâmico, incluindo casos-limite"
+     ]
+    },
+    {
+     "name": "Listas Ligadas",
+     "items": [
+      "Desenhar no papel nós e ponteiros de uma lista simplesmente ligada",
+      "Implementar uma lista simplesmente ligada com inserção no início, no fim e por posição",
+      "Implementar busca e remoção por valor",
+      "Implementar uma lista duplamente ligada com nó sentinela",
+      "Implementar uma lista circular",
+      "Comparar as complexidades de lista ligada e array em cada operação",
+      "Inverter uma lista ligada de forma iterativa e recursiva",
+      "Detectar ciclo com o algoritmo de Floyd (lebre e tartaruga)",
+      "Resolver 'Merge Two Sorted Lists' e 'Remove Nth Node From End'",
+      "Encontrar o meio de uma lista em uma única passada",
+      "Testar todas as operações com pytest"
+     ]
+    },
+    {
+     "name": "Pilhas, Filas e Deques",
+     "items": [
+      "Entender o conceito LIFO e implementar uma pilha com list",
+      "Implementar uma pilha com lista ligada",
+      "Entender o conceito FIFO e por que list.pop(0) é ineficiente",
+      "Implementar uma fila com collections.deque",
+      "Implementar uma fila circular com array de tamanho fixo",
+      "Usar deque como fila de duas pontas",
+      "Validar parênteses balanceados com pilha",
+      "Avaliar expressões em notação pós-fixa com pilha",
+      "Implementar desfazer e refazer de um editor de texto com duas pilhas",
+      "Resolver problemas com pilha monotônica ('Daily Temperatures')",
+      "Simular uma fila de atendimento com prioridade de chegada"
+     ]
+    },
+    {
+     "name": "Tabelas Hash",
+     "items": [
+      "Entender funções hash e as propriedades de uma boa função hash",
+      "Entender colisões e por que elas são inevitáveis",
+      "Implementar uma tabela hash com encadeamento separado",
+      "Implementar uma tabela hash com endereçamento aberto (sondagem linear)",
+      "Implementar o redimensionamento quando o fator de carga passa do limite",
+      "Analisar o custo médio O(1) e o pior caso O(n)",
+      "Entender como dict e set do Python funcionam por dentro",
+      "Entender por que objetos mutáveis não podem ser chave (hash e eq)",
+      "Resolver 'Group Anagrams' e 'Top K Frequent Elements'",
+      "Resolver 'Longest Consecutive Sequence' em O(n)",
+      "Comparar o desempenho da sua tabela com dict usando timeit"
+     ]
+    },
+    {
+     "name": "Recursão e Dividir para Conquistar",
+     "items": [
+      "Revisar caso base, caso recursivo e a pilha de chamadas",
+      "Desenhar a árvore de recursão do Fibonacci ingênuo e calcular sua complexidade",
+      "Converter uma recursão em versão iterativa com pilha explícita",
+      "Entender o limite de recursão do Python (sys.getrecursionlimit)",
+      "Entender o paradigma dividir, conquistar e combinar",
+      "Implementar a busca binária recursiva",
+      "Implementar a exponenciação rápida",
+      "Resolver o problema do subarranjo de soma máxima por dividir e conquistar",
+      "Resolver a Torre de Hanói e analisar o número de movimentos",
+      "Aplicar o Teorema Mestre às recorrências dos algoritmos deste passo",
+      "Resolver 'Pow(x, n)' e 'Merge k Sorted Lists'"
+     ]
+    },
+    {
+     "name": "Algoritmos de Ordenação",
+     "items": [
+      "Implementar Bubble Sort, Selection Sort e Insertion Sort",
+      "Implementar o Merge Sort e analisar sua complexidade",
+      "Implementar o Quick Sort com escolha de pivô aleatória",
+      "Entender o pior caso do Quick Sort e como evitá-lo",
+      "Implementar o Counting Sort e o Radix Sort",
+      "Entender estabilidade e ordenação in-place",
+      "Entender o limite inferior Ω(n log n) para ordenação por comparação",
+      "Conhecer o Timsort, usado pelo sorted() do Python",
+      "Criar um benchmark comparando todos os algoritmos com entradas de 10³ a 10⁵ elementos",
+      "Testar os algoritmos com entradas vazias, ordenadas, invertidas e com repetidos",
+      "Resolver 'Sort Colors' e 'Merge Intervals'"
+     ]
+    },
+    {
+     "name": "Busca e Técnicas com Ponteiros",
+     "items": [
+      "Implementar a busca binária iterativa sem erros de limite",
+      "Usar o módulo bisect (bisect_left, bisect_right, insort)",
+      "Aplicar busca binária na resposta (por exemplo, 'Koko Eating Bananas')",
+      "Resolver 'Search in Rotated Sorted Array'",
+      "Aplicar a técnica de dois ponteiros em arrays ordenados ('Two Sum II', '3Sum')",
+      "Resolver 'Container With Most Water'",
+      "Aplicar janela deslizante de tamanho fixo",
+      "Aplicar janela deslizante de tamanho variável ('Longest Substring Without Repeating Characters')",
+      "Resolver 'Minimum Window Substring'",
+      "Montar um resumo pessoal de quando usar cada técnica",
+      "Resolver 10 problemas desta seção da lista NeetCode 150"
+     ]
+    },
+    {
+     "name": "Árvores e Árvores Binárias de Busca",
+     "items": [
+      "Aprender a terminologia: raiz, nó, folha, altura, profundidade e subárvore",
+      "Implementar uma árvore binária com nós e ponteiros",
+      "Implementar os percursos pré-ordem, em-ordem e pós-ordem (recursivo e iterativo)",
+      "Implementar o percurso em largura (por níveis) com fila",
+      "Implementar uma árvore binária de busca com inserção, busca e remoção",
+      "Entender por que uma BST desbalanceada degrada para O(n)",
+      "Estudar as rotações e a ideia das árvores AVL e rubro-negras",
+      "Implementar uma árvore AVL com as quatro rotações",
+      "Conhecer a ideia das árvores B e por que bancos de dados as usam",
+      "Resolver 'Maximum Depth', 'Invert Binary Tree' e 'Validate BST'",
+      "Resolver 'Lowest Common Ancestor' e 'Binary Tree Level Order Traversal'"
+     ]
+    },
+    {
+     "name": "Heaps e Filas de Prioridade",
+     "items": [
+      "Entender a propriedade de heap mínimo e heap máximo",
+      "Representar um heap como array e calcular os índices de pai e filhos",
+      "Implementar inserção com sift-up",
+      "Implementar remoção da raiz com sift-down",
+      "Implementar a construção de heap em O(n) (heapify)",
+      "Implementar o Heap Sort",
+      "Usar o módulo heapq do Python, incluindo nlargest e nsmallest",
+      "Implementar uma fila de prioridade de tarefas com tuplas (prioridade, tarefa)",
+      "Resolver 'Kth Largest Element in an Array'",
+      "Resolver 'Find Median from Data Stream' com dois heaps",
+      "Resolver 'Merge k Sorted Lists' com heap e comparar com a solução anterior"
+     ]
+    },
+    {
+     "name": "Tries e Union-Find",
+     "items": [
+      "Entender a estrutura de uma trie (árvore de prefixos)",
+      "Implementar uma trie com inserção, busca e verificação de prefixo",
+      "Implementar autocompletar que retorna palavras a partir de um prefixo",
+      "Analisar o uso de memória da trie e comparar com um set de strings",
+      "Resolver 'Implement Trie' e 'Word Search II'",
+      "Entender o problema de conjuntos disjuntos",
+      "Implementar Union-Find com find e union",
+      "Adicionar compressão de caminho e união por rank",
+      "Entender a complexidade quase constante (função de Ackermann inversa)",
+      "Resolver 'Number of Provinces' e 'Redundant Connection'",
+      "Testar as duas estruturas com pytest"
+     ]
+    },
+    {
+     "name": "Grafos: Representação e Percursos",
+     "items": [
+      "Revisar os conceitos de grafo do Cartão 02: dirigido, não dirigido, ponderado, ciclo e componente",
+      "Representar grafos com matriz de adjacência e lista de adjacência",
+      "Comparar o uso de memória e o custo das operações de cada representação",
+      "Implementar a busca em largura (BFS) e encontrar caminho mínimo sem pesos",
+      "Implementar a busca em profundidade (DFS) recursiva e iterativa",
+      "Encontrar componentes conexos",
+      "Detectar ciclos em grafos dirigidos e não dirigidos",
+      "Implementar a ordenação topológica (algoritmo de Kahn e por DFS)",
+      "Resolver 'Number of Islands' e 'Clone Graph'",
+      "Resolver 'Course Schedule' com ordenação topológica",
+      "Resolver 'Rotting Oranges' com BFS de múltiplas origens"
+     ]
+    },
+    {
+     "name": "Grafos: Caminhos Mínimos e Árvores Geradoras",
+     "items": [
+      "Implementar o algoritmo de Dijkstra com heap",
+      "Entender por que Dijkstra falha com pesos negativos",
+      "Implementar o algoritmo de Bellman-Ford e detectar ciclos negativos",
+      "Implementar o algoritmo de Floyd-Warshall para todos os pares",
+      "Entender a ideia do A* e o papel da heurística",
+      "Implementar o algoritmo de Kruskal usando Union-Find",
+      "Implementar o algoritmo de Prim com heap",
+      "Comparar as complexidades de todos os algoritmos deste passo",
+      "Resolver 'Network Delay Time' e 'Cheapest Flights Within K Stops'",
+      "Resolver 'Min Cost to Connect All Points'",
+      "Modelar um mapa de cidades e calcular rotas mínimas entre elas"
+     ]
+    },
+    {
+     "name": "Algoritmos Gulosos e Backtracking",
+     "items": [
+      "Entender a escolha gulosa e quando ela produz a solução ótima",
+      "Resolver o problema de seleção de atividades",
+      "Implementar a codificação de Huffman",
+      "Encontrar um contraexemplo em que o troco guloso falha",
+      "Resolver 'Jump Game' e 'Gas Station'",
+      "Entender backtracking como busca em árvore de decisões com poda",
+      "Gerar todos os subconjuntos ('Subsets')",
+      "Gerar todas as permutações ('Permutations')",
+      "Resolver 'Combination Sum'",
+      "Resolver o problema das N rainhas",
+      "Implementar um resolvedor de Sudoku com backtracking"
+     ]
+    },
+    {
+     "name": "Programação Dinâmica",
+     "items": [
+      "Entender subestrutura ótima e subproblemas sobrepostos",
+      "Resolver Fibonacci com memoização (top-down) usando functools.lru_cache",
+      "Resolver Fibonacci com tabulação (bottom-up) e otimizar o espaço para O(1)",
+      "Resolver 'Climbing Stairs' e 'House Robber'",
+      "Resolver o problema do troco ('Coin Change')",
+      "Resolver a mochila 0/1",
+      "Resolver a maior subsequência comum (LCS)",
+      "Resolver a maior subsequência crescente (LIS)",
+      "Resolver a distância de edição (Levenshtein)",
+      "Resolver problemas de grade ('Unique Paths')",
+      "Escrever, para cada problema, o estado, a transição e o caso base antes de codar",
+      "Resolver 10 problemas de programação dinâmica da lista NeetCode 150"
+     ]
+    },
+    {
+     "name": "Projeto Final: Biblioteca de Estruturas de Dados e Prática de Entrevista",
+     "items": [
+      "Criar o repositório dsa-python com estrutura src/ e tests/",
+      "Reunir todas as estruturas implementadas com interface consistente e type hints",
+      "Garantir cobertura de testes de 90% ou mais com pytest",
+      "Documentar a complexidade de cada operação nas docstrings e numa tabela no README",
+      "Criar benchmarks que comparam suas estruturas com as da biblioteca padrão",
+      "Gerar gráficos dos benchmarks com Matplotlib e incluí-los no README",
+      "Criar um visualizador simples no terminal para uma estrutura (BST ou heap)",
+      "Configurar ruff, mypy e GitHub Actions",
+      "Resolver os 75 problemas da lista Blind 75, registrando padrão e complexidade de cada um",
+      "Fazer 3 simulações de entrevista explicando a solução em voz alta (Pramp ou com um colega)",
+      "Escrever um artigo no blog ou no LinkedIn sobre o que aprendeu implementando as estruturas",
+      "Publicar a versão v1.0.0 e adicionar ao portfólio"
+     ]
+    }
+   ]
+  }
+ ]
+}

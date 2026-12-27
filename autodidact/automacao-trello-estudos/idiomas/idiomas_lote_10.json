@@ -1,0 +1,1140 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "SPANISH",
+   "name": "ES 13 · Módulo: Cultura e Imersão",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de cultura e imersão no mundo hispânico, do A1 ao C2. Cobre os países e as regiões de língua espanhola, história e geografia, festas e tradições, gastronomia, música, cinema e séries, literatura, artes visuais, esportes, humor, etiqueta e comportamento (formalidade, pontualidade e linguagem corporal), diferenças entre Espanha e América Latina, o espanhol nos Estados Unidos, comunidades e eventos, criação de um ambiente de imersão em casa (celular, redes, rotinas), viagem e intercâmbio, e projetos culturais finais. Aproveita a proximidade cultural entre Brasil e América Latina, sem cair em estereótipos.",
+    "",
+    "**Nível:** transversal (A1 a C2) · **Carga estimada:** 3 a 5 horas semanais de consumo e prática cultural · **Pré-requisitos:** nenhum, pode começar no A1.",
+    "",
+    "## 🎯 Por que estudar",
+    "- A língua vive na cultura. Sem referências culturais, é difícil entender humor, ironia, alusões e etiqueta.",
+    "- A imersão em casa é a forma mais acessível de aumentar o input e manter a motivação.",
+    "- O mundo hispânico é diverso. Conhecer a variedade evita generalizações e mal-entendidos.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Em negócios, a competência intercultural (formalidade, relacionamento, pontualidade e hierarquia) pesa tanto quanto a língua. Pesquise sempre o país específico.",
+    "- Conhecer cultura e história facilita networking, vendas, turismo, ensino e diplomacia.",
+    "- Séries, música e cinema em espanhol são hoje de alcance global e ajudam a manter o estudo prazeroso.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Conhecer as principais características históricas, geográficas e culturais dos países hispânicos.",
+    "- Entender referências culturais, humor e alusões comuns em conversas.",
+    "- Adequar o comportamento e a linguagem a cada contexto cultural.",
+    "- Manter um ambiente diário de imersão em espanhol.",
+    "- Participar de comunidades e eventos em espanhol.",
+    "- Planejar uma viagem ou um intercâmbio com autonomia linguística.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências e cursos**",
+    "- Instituto Cervantes: *Plan Curricular* (componente cultural: referentes culturales, saberes y comportamientos socioculturales e habilidades interculturales) e Centro Virtual Cervantes (cvc.cervantes.es).",
+    "- Biblioteca Virtual Miguel de Cervantes e Cervantes TV.",
+    "- Cursos abertos de universidades hispânicas (por exemplo, UNAM, Universidad de Salamanca e Universidad de los Andes; consulte a oferta atual).",
+    "",
+    "**Mídia**",
+    "- RTVE Play, RTVE Documentales, DW em espanhol, BBC Mundo e El País.",
+    "- Netflix, Prime e plataformas locais (por exemplo, séries de Espanha, México, Argentina e Colômbia).",
+    "- Podcasts culturais (Radio Ambulante, Hoy Hablamos e outros), Spotify e YouTube em espanhol.",
+    "",
+    "**Literatura e artes**",
+    "- Autores de cada região (por exemplo, Cervantes, Borges, Cortázar, García Márquez, Allende, Neruda, Paz, Rulfo, Bolaño, Cercas e Marías).",
+    "- Museus virtuais (Museo del Prado, Reina Sofía, MALBA, MUAC, Museo Nacional de Colombia).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Evite estereótipos ('latinos' é uma categoria enorme). Pesquise o país e a região.",
+    "- Aprenda a etiqueta de cada contexto (tú, usted, saudações com beijo, pontualidade e horários de refeição).",
+    "- Cuidado com a gíria e o humor: o que é comum em um país pode ser ofensivo em outro.",
+    "- Crie um ambiente de imersão: celular, redes, playlists e podcasts em espanhol.",
+    "- Participe, não só consuma: converse, comente e escreva sobre o que consumiu."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Plano de Imersão Cultural",
+     "items": [
+      "Listar os seus interesses culturais (música, cinema, literatura, culinária, esporte e história)",
+      "Definir os países e as regiões que mais te interessam e por quê",
+      "Definir a meta cultural de 6 meses",
+      "Criar a planilha de consumo cultural (data, obra, país e palavras novas)",
+      "Criar a pasta 'Cultura Hispânica' com notas e links",
+      "Definir a meta de horas de imersão por semana",
+      "Listar 5 perguntas culturais que quer responder",
+      "Escolher 3 fontes de mídia principais",
+      "Criar o baralho 'Cultura' no Anki para referências",
+      "Registrar o seu repertório cultural de linha de base",
+      "Marcar uma revisão mensal"
+     ]
+    },
+    {
+     "name": "Mapa do Mundo Hispânico: Países, Regiões e Línguas",
+     "items": [
+      "Aprender os 20 países com espanhol oficial (Espanha, 18 na América e Guiné Equatorial) e os territórios",
+      "Localizar cada país em um mapa e as suas capitais",
+      "Estudar as regiões (Cone Sul, Andes, Caribe, América Central, México e Península Ibérica)",
+      "Estudar o espanhol nos Estados Unidos e em Porto Rico",
+      "Estudar a convivência com outras línguas (catalão, galego, basco, guarani, quéchua, náhuatl)",
+      "Estudar a população e a diversidade dos países",
+      "Estudar os países vizinhos do Brasil e as relações com o Mercosul",
+      "Fazer um quiz de mapas",
+      "Criar 60 cartões",
+      "Escrever um texto de 150 palavras sobre o país que mais te interessa",
+      "Registrar o que mais te surpreendeu"
+     ]
+    },
+    {
+     "name": "História: Da Antiguidade à Independência",
+     "items": [
+      "Estudar a Hispânia romana, o período visigodo e Al-Ándalus",
+      "Estudar a Reconquista e a formação da Espanha (1492)",
+      "Estudar as civilizações pré-colombianas (maias, astecas e incas)",
+      "Estudar a conquista e a colonização da América",
+      "Estudar o Século de Ouro espanhol",
+      "Estudar os processos de independência (Bolívar, San Martín e outros)",
+      "Estudar a formação dos Estados nacionais",
+      "Fazer uma linha do tempo em espanhol",
+      "Criar 60 cartões de termos históricos",
+      "Assistir a 2 documentários e resumir em 150 palavras",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "História: Século XX e Atualidade",
+     "items": [
+      "Estudar a Guerra Civil Espanhola e a ditadura franquista",
+      "Estudar a transição democrática espanhola e a União Europeia",
+      "Estudar a Revolução Mexicana e o século XX mexicano",
+      "Estudar as ditaduras e as democracias do Cone Sul",
+      "Estudar a Revolução Cubana e o Caribe",
+      "Estudar os conflitos e a paz na Colômbia e na América Central",
+      "Estudar as migrações e a diáspora hispânica",
+      "Estudar o presente político e econômico em fontes atuais",
+      "Criar 60 cartões",
+      "Escrever um texto de 200 palavras comparando dois países",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Geografia, Natureza e Patrimônio",
+     "items": [
+      "Estudar os principais acidentes geográficos (Andes, Pampa, Amazônia, Meseta e Sierra Madre)",
+      "Estudar os climas e as paisagens de cada região",
+      "Estudar os parques naturais e as reservas (Galápagos, Patagônia e Doñana)",
+      "Estudar os sítios do Patrimônio Mundial da UNESCO em países hispânicos",
+      "Estudar as cidades principais e o urbanismo",
+      "Aprender 60 palavras de geografia",
+      "Planejar uma viagem virtual de 7 dias",
+      "Escrever um texto de 150 palavras sobre um lugar",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Visitar virtualmente 3 sítios"
+     ]
+    },
+    {
+     "name": "Festas, Tradições e Calendário",
+     "items": [
+      "Estudar as festas nacionais e religiosas (Semana Santa, Navidad, Reyes Magos)",
+      "Estudar o Día de Muertos no México e as tradições andinas",
+      "Estudar as festas espanholas (La Tomatina, San Fermín, Fallas, Feria de Abril)",
+      "Estudar o Carnaval em países hispânicos",
+      "Estudar as festas de independência",
+      "Estudar as tradições gastronômicas de cada festa",
+      "Aprender 60 palavras e expressões de festas",
+      "Escrever um texto de 150 palavras sobre uma festa",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Assistir a um vídeo de cada festa"
+     ]
+    },
+    {
+     "name": "Gastronomia: Pratos, Ingredientes e Etiqueta à Mesa",
+     "items": [
+      "Estudar os pratos típicos (paella, tortilla, tacos, ceviche, empanadas, arepas, asado)",
+      "Estudar os ingredientes e as técnicas de cada cozinha",
+      "Estudar os horários e a estrutura das refeições (tapas, almuerzo, cena)",
+      "Estudar a etiqueta à mesa e a gorjeta em cada país",
+      "Aprender 100 palavras de comida e de culinária",
+      "Cozinhar 3 receitas lendo em espanhol",
+      "Ler 3 cardápios reais e anotar as palavras",
+      "Fazer um role-play de restaurante",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Escrever uma receita de 150 palavras"
+     ]
+    },
+    {
+     "name": "Música: Gêneros, Artistas e Letras",
+     "items": [
+      "Conhecer 15 gêneros (flamenco, tango, salsa, cumbia, bachata, mariachi, reggaetón, bolero)",
+      "Ouvir 5 artistas de cada região",
+      "Ler as letras de 20 músicas e anotar o vocabulário",
+      "Cantar 5 músicas em voz alta",
+      "Estudar a poesia nas letras (Mercedes Sosa, Violeta Parra e Joaquín Sabina)",
+      "Montar uma playlist por nível de dificuldade",
+      "Estudar o impacto do reggaetón e da música urbana",
+      "Fazer um quiz de música",
+      "Criar 60 cartões de frases de músicas",
+      "Escrever uma crítica de 150 palavras",
+      "Assistir a 2 shows ou documentários musicais"
+     ]
+    },
+    {
+     "name": "Cinema, Séries e Teatro",
+     "items": [
+      "Conhecer 10 filmes clássicos (Buñuel, Almodóvar, Del Toro, Cuarón e Martel)",
+      "Assistir a 3 filmes com legenda em espanhol",
+      "Assistir a 20 episódios de séries de países diferentes",
+      "Fazer sentence mining de 10 frases por episódio",
+      "Estudar o cinema espanhol, mexicano, argentino e colombiano",
+      "Estudar os festivais (San Sebastián, Cannes e Goya)",
+      "Escrever uma resenha de 200 palavras",
+      "Discutir um filme com um tutor",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar o seu top 10 pessoal"
+     ]
+    },
+    {
+     "name": "Literatura e Poesia",
+     "items": [
+      "Conhecer os movimentos (Siglo de Oro, Modernismo, Generación del 27 e Boom latino-americano)",
+      "Ler 3 contos de autores diferentes",
+      "Ler 1 romance curto de um autor hispânico",
+      "Ler 10 poemas e analisar",
+      "Estudar as obras de Cervantes, Borges, García Márquez e Neruda",
+      "Estudar as autoras contemporâneas (Allende, Esquivel e Mastretta)",
+      "Escrever uma resenha de 200 palavras",
+      "Discutir uma obra com um tutor",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Montar uma lista de leitura de 12 obras"
+     ]
+    },
+    {
+     "name": "Artes Visuais, Arquitetura e Museus",
+     "items": [
+      "Conhecer 10 artistas (Velázquez, Goya, Picasso, Dalí, Frida Kahlo, Rivera e Botero)",
+      "Conhecer a arquitetura (Gaudí, mudéjar e barroco colonial)",
+      "Visitar virtualmente 3 museus",
+      "Descrever 5 obras em 100 palavras cada",
+      "Aprender 60 palavras de arte",
+      "Estudar os murais e a arte pública",
+      "Estudar o design e a moda hispânicos",
+      "Fazer um quiz",
+      "Criar 60 cartões",
+      "Escrever um texto de 200 palavras sobre um artista",
+      "Discutir uma obra com um tutor"
+     ]
+    },
+    {
+     "name": "Esportes, Humor e Cultura Popular",
+     "items": [
+      "Conhecer o futebol (LaLiga, Libertadores, seleções) e o vocabulário",
+      "Conhecer outros esportes (tênis, ciclismo, basquete, beisebol, corrida de touros)",
+      "Aprender 60 palavras de esportes",
+      "Estudar o humor (stand-up, programas e memes)",
+      "Assistir a 3 programas de humor de países diferentes",
+      "Estudar os personagens e os ícones da cultura pop",
+      "Estudar os programas e os influenciadores populares",
+      "Fazer um quiz",
+      "Criar 60 cartões",
+      "Discutir um jogo ou programa com um nativo",
+      "Escrever um comentário de 150 palavras"
+     ]
+    },
+    {
+     "name": "Etiqueta, Comportamento e Competência Intercultural",
+     "items": [
+      "Estudar as formas de saudação (beijo, abraço e aperto de mão)",
+      "Estudar a distância pessoal e a linguagem corporal",
+      "Estudar a pontualidade e os horários por país",
+      "Estudar a formalidade em negócios por país",
+      "Estudar o uso de tú, usted e vos e a hierarquia",
+      "Estudar os tabus e os assuntos delicados",
+      "Estudar o humor e a ironia em contexto",
+      "Estudar a gorjeta, a mesa e a hospitalidade",
+      "Criar 60 cartões",
+      "Fazer um role-play de situação intercultural",
+      "Registrar as diferenças em relação ao Brasil"
+     ]
+    },
+    {
+     "name": "Espanha × América Latina: Diferenças e Semelhanças",
+     "items": [
+      "Listar 60 diferenças de vocabulário (ordenador/computadora, coche/carro, móvil/celular)",
+      "Listar as diferenças de pronúncia e de gramática (vosotros, vos e leísmo)",
+      "Comparar a cultura de trabalho em 3 países",
+      "Comparar a gastronomia em 3 países",
+      "Comparar o humor e o estilo de comunicação",
+      "Comparar a mídia e o ensino",
+      "Ouvir 3 horas de cada variedade",
+      "Fazer um quiz",
+      "Criar 60 cartões",
+      "Escrever um texto de 250 palavras comparando dois países",
+      "Debater o tema com um tutor"
+     ]
+    },
+    {
+     "name": "O Espanhol nos Estados Unidos e na Diáspora",
+     "items": [
+      "Estudar a população hispânica nos Estados Unidos",
+      "Estudar o Spanglish e as variedades de contato",
+      "Estudar a mídia hispânica nos Estados Unidos (Univision, Telemundo)",
+      "Estudar a música e a cultura chicana e caribenha",
+      "Estudar o espanhol nas Filipinas e em outras regiões",
+      "Estudar os sefarditas e o ladino",
+      "Ouvir 3 podcasts e entrevistas",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Escrever um texto de 200 palavras",
+      "Discutir o tema com um tutor"
+     ]
+    },
+    {
+     "name": "Brasil e América Latina: Relações e Intercâmbios",
+     "items": [
+      "Estudar a história das relações entre o Brasil e os vizinhos",
+      "Estudar o Mercosul e a integração regional",
+      "Estudar a cultura de fronteira (portuñol e comunidades)",
+      "Estudar a imagem do Brasil nos países hispânicos",
+      "Estudar os falsos estereótipos mútuos",
+      "Estudar as oportunidades de intercâmbio e de bolsas",
+      "Ouvir 3 entrevistas de brasileiros que vivem em países hispânicos",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Escrever um texto de 200 palavras",
+      "Discutir o tema com um nativo"
+     ]
+    },
+    {
+     "name": "Imersão em Casa: Ambiente Digital e Rotina",
+     "items": [
+      "Mudar o idioma do celular, de aplicativos e de redes para o espanhol",
+      "Seguir 20 contas e canais em espanhol",
+      "Criar playlists e feeds de podcasts",
+      "Definir uma rotina de imersão (manhã, deslocamento e noite)",
+      "Assistir a uma série por semana em espanhol",
+      "Ler notícias em espanhol por 15 minutos por dia",
+      "Escrever o diário, a lista de compras e as notas em espanhol",
+      "Pensar e falar sozinho em espanhol por 10 minutos por dia",
+      "Registrar as horas de imersão por semana",
+      "Avaliar o ambiente a cada 4 semanas",
+      "Ajustar a rotina"
+     ]
+    },
+    {
+     "name": "Comunidades, Eventos e Intercâmbio Linguístico",
+     "items": [
+      "Entrar em 3 comunidades online (Reddit, Discord e Facebook)",
+      "Participar de 1 grupo de conversação semanal",
+      "Participar de eventos culturais (Instituto Cervantes, consulados e centros culturais)",
+      "Encontrar 2 parceiros de intercâmbio (português por espanhol)",
+      "Participar de um meetup ou festival hispânico",
+      "Fazer voluntariado ou projeto com hispânicos",
+      "Criar uma rede de contatos de nativos",
+      "Registrar as interações",
+      "Avaliar a qualidade de cada comunidade",
+      "Compartilhar um projeto com a comunidade",
+      "Manter a participação por 3 meses"
+     ]
+    },
+    {
+     "name": "Viagem, Intercâmbio e Estudo no Exterior",
+     "items": [
+      "Escolher um destino e uma variedade para visitar",
+      "Pesquisar o roteiro, as regras de entrada e os custos",
+      "Pesquisar cursos de imersão e escolas (Instituto Cervantes e universidades)",
+      "Pesquisar bolsas e programas de intercâmbio",
+      "Planejar o vocabulário de viagem (hospedagem, transporte e emergências)",
+      "Fazer um role-play de situações de viagem",
+      "Montar um diário de viagem em espanhol",
+      "Combinar encontros com nativos no destino",
+      "Registrar o aprendizado cultural",
+      "Escrever um relato de 300 palavras",
+      "Planejar a próxima viagem"
+     ]
+    },
+    {
+     "name": "Projeto Cultural Final",
+     "items": [
+      "Escolher um projeto (ensaio, vídeo, podcast, blog ou apresentação) sobre um tema cultural",
+      "Definir o escopo, o público e o cronograma de 4 semanas",
+      "Pesquisar 5 fontes em espanhol",
+      "Entrevistar 1 nativo sobre o tema",
+      "Escrever ou gravar o primeiro rascunho",
+      "Receber feedback de 2 leitores nativos",
+      "Revisar o estilo, o léxico e a precisão cultural",
+      "Publicar ou apresentar o projeto",
+      "Compartilhar com uma comunidade hispânica",
+      "Fazer uma autoavaliação",
+      "Registrar as lições aprendidas"
+     ]
+    },
+    {
+     "name": "Revisão, Checkpoint e Plano de Manutenção Cultural",
+     "items": [
+      "Revisar o consumo cultural do período e as horas",
+      "Revisar os cartões culturais do Anki",
+      "Refazer o quiz geral de cultura e comparar",
+      "Escolher os 5 temas que mais gostou",
+      "Escolher os 5 temas que mais faltam",
+      "Montar um plano de manutenção (2 itens culturais por semana)",
+      "Definir uma checagem trimestral",
+      "Registrar as conquistas",
+      "Planejar a integração com Fluência e Manutenção",
+      "Compartilhar o plano com o tutor",
+      "Atualizar a lista de leitura e de filmes"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "SPANISH",
+   "name": "ES 14 · Módulo: Exames e Certificação",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de exames e certificação do espanhol para brasileiros. Ajuda a escolher o exame certo para o seu objetivo (trabalho, estudo, cidadania ou carreira) e a se preparar. Cobre o DELE (Diplomas de Español como Lengua Extranjera, do Instituto Cervantes, níveis A1 a C2), o SIELE (Servicio Internacional de Evaluación de la Lengua Española, de Cervantes, UNAM, USAL e UBA), o CELU (Certificado de Español: Lengua y Uso, da Argentina) e outras opções (como as provas das universidades e das escolas de idiomas). Inclui formato, pontuação, critérios, inscrição, simulados, estratégias por prova, gestão de tempo e de ansiedade, o dia do exame, os resultados e o uso do certificado.",
+    "",
+    "**Nível:** transversal (A1 a C2) · **Carga estimada:** 6 a 12 semanas de preparo específico para o exame, depois do nível adequado · **Pré-requisitos:** nível de língua compatível com o exame-alvo.",
+    "",
+    "## 🎯 Por que estudar",
+    "- Um certificado reconhecido comprova o nível para universidades, empregadores e processos migratórios.",
+    "- A prova tem formato próprio. Preparar-se para o formato aumenta a nota sem aumentar o nível de língua.",
+    "- Escolher mal o exame (ou o nível) custa tempo e dinheiro.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- O DELE é um diploma oficial do Instituto Cervantes, em nome do Ministério da Educação da Espanha, e não tem prazo de validade. Confirme no site.",
+    "- O SIELE é um exame com certificado e pontuação (de acordo com o site oficial) e validade limitada. Confirme prazos e formato.",
+    "- O CELU é reconhecido por universidades argentinas e outras instituições. Confirme requisitos.",
+    "- Muitas empresas e universidades pedem DELE ou SIELE. Verifique sempre qual aceitam.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Escolher o exame e o nível adequados ao objetivo, ao orçamento e ao prazo.",
+    "- Conhecer o formato, as tarefas e os critérios de cada prova.",
+    "- Fazer simulados cronometrados e analisar os resultados.",
+    "- Gerenciar o tempo, a ansiedade e a logística do dia da prova.",
+    "- Interpretar o resultado e usar o certificado.",
+    "- Planejar a repetição, se necessário.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Fontes oficiais (sempre confirme dados atuais)**",
+    "- Instituto Cervantes: site do DELE (examenes.cervantes.es) com modelos de prova, guias do candidato e critérios.",
+    "- SIELE: site oficial (siele.org) com exemplos, formato e pontuação.",
+    "- CELU: site do consórcio (celu.edu.ar) e das universidades participantes.",
+    "",
+    "**Materiais de preparo**",
+    "- Coleções de preparo do DELE por nível (por exemplo, *Preparación al DELE*, de Difusión, Edinumen, SGEL e Anaya; consulte as edições atuais).",
+    "- Simulados do site oficial e provas de anos anteriores, quando disponíveis.",
+    "- Materiais de preparo do SIELE e do CELU.",
+    "",
+    "**Apoio**",
+    "- Tutores especializados no exame (iTalki, Preply).",
+    "- Grupos de estudo para o DELE e o SIELE (Reddit, Telegram e Facebook).",
+    "- Fóruns oficiais e comunidades de candidatos.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Confirme as datas, os locais, os preços, o formato e a validade nos sites oficiais. Eles mudam.",
+    "- Faça simulados cronometrados, em condições reais.",
+    "- O formato conta: conheça cada tarefa e o critério de correção.",
+    "- Não escolha um exame de nível acima do seu: o ideal é fazer quando o seu nível já está acima do mínimo.",
+    "- Guarde o comprovante, o login e o diploma ou certificado."
+   ],
+   "checklists": [
+    {
+     "name": "Mapa dos Exames de Espanhol: DELE, SIELE, CELU e Outros",
+     "items": [
+      "Listar os exames de espanhol mais reconhecidos (DELE, SIELE, CELU e outros)",
+      "Entender quem emite cada exame e o reconhecimento internacional",
+      "Entender a estrutura de cada exame (níveis, provas e pontuação)",
+      "Comparar custo, validade e frequência de cada exame (no site oficial)",
+      "Comparar os locais de prova no Brasil e a modalidade presencial ou online",
+      "Entender como o CEFR (A1 a C2) se relaciona com cada exame",
+      "Entender o DELE escolar (consulte o site) e as provas para jovens",
+      "Entender os exames de universidades e de escolas",
+      "Montar uma tabela comparativa pessoal",
+      "Anotar as dúvidas para confirmar no site oficial",
+      "Registrar a fonte e a data de cada informação"
+     ]
+    },
+    {
+     "name": "Escolha do Exame e do Nível Certos",
+     "items": [
+      "Definir o objetivo (trabalho, estudo, bolsa, cidadania ou autoavaliação)",
+      "Pesquisar quais exames o seu destino ou empregador aceita",
+      "Definir o nível-alvo com base no objetivo",
+      "Fazer um teste de nível e comparar com o nível-alvo",
+      "Estimar o tempo e o orçamento",
+      "Escolher o exame e o nível, e justificar",
+      "Definir a data-alvo e o plano B",
+      "Conferir os requisitos de validade e de reconhecimento no site",
+      "Pedir uma opinião a um tutor",
+      "Registrar a decisão",
+      "Revisar a escolha após o primeiro simulado"
+     ]
+    },
+    {
+     "name": "Estrutura do DELE: Níveis, Provas e Pontuação",
+     "items": [
+      "Estudar a estrutura do DELE A1 a C2 no site do Instituto Cervantes",
+      "Estudar as provas de cada nível (compreensão de leitura, auditiva, expressão e interação escritas e orais)",
+      "Estudar a pontuação e a regra de aprovação (grupos de provas)",
+      "Estudar a duração de cada prova",
+      "Estudar os tipos de tarefa e de questão",
+      "Estudar o DELE escolar e as variantes (consulte o site)",
+      "Estudar a diferença entre o DELE em papel e no computador, quando houver",
+      "Baixar os modelos de prova do nível-alvo",
+      "Resumir o formato em uma página",
+      "Registrar as dúvidas",
+      "Conferir tudo no site oficial"
+     ]
+    },
+    {
+     "name": "Estrutura do SIELE: Provas, Pontuação e Validade",
+     "items": [
+      "Estudar a estrutura do SIELE no site oficial",
+      "Estudar os 4 grupos de provas e a pontuação por grupo",
+      "Estudar a escala de pontuação e a correspondência com o CEFR",
+      "Estudar a modalidade (computador, presencial ou online) e a duração",
+      "Estudar a validade do certificado",
+      "Estudar a diferença entre SIELE completo e provas por grupo",
+      "Baixar os exemplos de prova do site",
+      "Fazer um exemplo e analisar",
+      "Resumir o formato em uma página",
+      "Registrar as dúvidas",
+      "Conferir tudo no site oficial"
+     ]
+    },
+    {
+     "name": "Estrutura do CELU e de Outras Opções",
+     "items": [
+      "Estudar a estrutura do CELU no site oficial (celu.edu.ar)",
+      "Estudar os níveis avaliados e o público-alvo",
+      "Estudar as provas e os critérios",
+      "Estudar a validade e o reconhecimento",
+      "Estudar o modelo de variedade rioplatense e o seu impacto",
+      "Pesquisar outras opções (provas de universidades e de escolas)",
+      "Comparar com o DELE e o SIELE",
+      "Resumir o formato em uma página",
+      "Registrar as dúvidas",
+      "Conferir tudo no site oficial",
+      "Decidir se o CELU ou outra opção faz sentido"
+     ]
+    },
+    {
+     "name": "Cronograma, Orçamento e Inscrição",
+     "items": [
+      "Pesquisar as datas e os locais do exame no Brasil",
+      "Pesquisar as taxas de inscrição e de reaplicação",
+      "Definir a data-alvo e o cronograma de 8 a 12 semanas",
+      "Verificar os prazos de inscrição",
+      "Verificar os documentos exigidos (documento oficial com foto)",
+      "Verificar as regras de cancelamento e de reagendamento",
+      "Fazer a inscrição e guardar o comprovante",
+      "Reservar um fundo para o transporte e a hospedagem, se necessário",
+      "Montar o calendário de estudo até a prova",
+      "Registrar os custos",
+      "Conferir tudo no site oficial"
+     ]
+    },
+    {
+     "name": "Diagnóstico por Prova e Plano de Estudo",
+     "items": [
+      "Fazer um simulado completo e medir o desempenho por prova",
+      "Classificar os pontos fortes e fracos por prova",
+      "Priorizar as provas em que está abaixo do mínimo",
+      "Montar o plano semanal por prova",
+      "Definir as metas por prova",
+      "Reservar os horários de estudo e de simulado",
+      "Escolher os materiais por prova",
+      "Registrar a pontuação inicial",
+      "Marcar as revisões de plano a cada 2 semanas",
+      "Conversar com um tutor sobre o plano",
+      "Ajustar o plano após cada simulado"
+     ]
+    },
+    {
+     "name": "Prova de Compreensão de Leitura: Tarefas e Estratégias",
+     "items": [
+      "Estudar os tipos de tarefa de leitura do seu nível",
+      "Estudar as estratégias (ler as perguntas primeiro e marcar palavras-chave)",
+      "Fazer 5 provas de leitura cronometradas",
+      "Treinar o skimming e o scanning com tempo",
+      "Treinar a inferência de vocabulário",
+      "Treinar a identificação de distratores",
+      "Corrigir cada prova e classificar os erros",
+      "Aprender o vocabulário recorrente nas provas",
+      "Criar 40 cartões",
+      "Registrar o desempenho",
+      "Fazer um simulado final de leitura"
+     ]
+    },
+    {
+     "name": "Prova de Compreensão Auditiva: Tarefas e Estratégias",
+     "items": [
+      "Estudar os tipos de tarefa de escuta do seu nível",
+      "Estudar o número de repetições dos áudios",
+      "Fazer 5 provas de escuta cronometradas",
+      "Treinar a leitura das perguntas antes do áudio",
+      "Treinar a antecipação e a marcação de palavras-chave",
+      "Treinar a escuta com ruído e com sotaques diferentes",
+      "Corrigir cada prova e classificar os erros",
+      "Treinar a escuta de números, nomes e datas",
+      "Criar 40 cartões",
+      "Registrar o desempenho",
+      "Fazer um simulado final de escuta"
+     ]
+    },
+    {
+     "name": "Prova de Expressão e Interação Escritas: Tarefas e Estratégias",
+     "items": [
+      "Estudar os tipos de tarefa escrita do seu nível (carta, e-mail, relatório e ensaio)",
+      "Estudar os critérios de avaliação (adequação, coerência, correção e alcance)",
+      "Fazer 5 provas escritas cronometradas",
+      "Treinar o planejamento de 5 minutos",
+      "Treinar a contagem de palavras",
+      "Treinar a estrutura de cada gênero",
+      "Corrigir cada texto com os critérios oficiais",
+      "Pedir correção de um tutor",
+      "Criar 40 cartões de fórmulas",
+      "Registrar o desempenho",
+      "Fazer um simulado final escrito"
+     ]
+    },
+    {
+     "name": "Prova de Expressão e Interação Orais: Tarefas e Estratégias",
+     "items": [
+      "Estudar os tipos de tarefa oral do seu nível (monólogo, descrição e conversa)",
+      "Estudar os critérios de avaliação (fluência, correção, alcance e pronúncia)",
+      "Fazer 5 simulações de prova oral com tutor",
+      "Treinar a preparação de 10 a 15 minutos, quando houver",
+      "Treinar a gestão do tempo de fala",
+      "Treinar a interação com o examinador",
+      "Gravar e analisar as simulações",
+      "Treinar as fórmulas de abertura e de fechamento",
+      "Criar 40 cartões de fórmulas",
+      "Registrar o desempenho",
+      "Fazer um simulado oral final"
+     ]
+    },
+    {
+     "name": "Gramática e Vocabulário Exigidos por Nível",
+     "items": [
+      "Consultar o Plan Curricular do Instituto Cervantes para o nível-alvo",
+      "Listar os conteúdos gramaticais do nível",
+      "Listar os conteúdos lexicais do nível",
+      "Revisar os pontos gramaticais em que errou nos simulados",
+      "Revisar o vocabulário por tema do nível",
+      "Revisar as funções comunicativas do nível",
+      "Fazer 100 exercícios dirigidos",
+      "Criar 100 cartões",
+      "Fazer um quiz",
+      "Registrar as lacunas",
+      "Fechar as lacunas em 2 semanas"
+     ]
+    },
+    {
+     "name": "Simulados Completos e Análise de Desempenho",
+     "items": [
+      "Fazer um simulado completo em condições reais (no dia e no horário)",
+      "Medir o tempo de cada prova",
+      "Corrigir com os critérios oficiais",
+      "Classificar os erros por tipo",
+      "Calcular a pontuação por grupo",
+      "Comparar com o mínimo de aprovação",
+      "Registrar a evolução em um gráfico",
+      "Fazer 3 simulados completos até a prova",
+      "Pedir feedback a um tutor",
+      "Ajustar o plano",
+      "Decidir se mantém a data da prova"
+     ]
+    },
+    {
+     "name": "Gestão de Tempo, Ansiedade e Concentração",
+     "items": [
+      "Estudar as técnicas de gestão de tempo por prova",
+      "Treinar a divisão de tempo por tarefa",
+      "Estudar técnicas de respiração e de controle de ansiedade",
+      "Treinar a leitura de instruções com calma",
+      "Treinar o descanso entre as provas",
+      "Treinar o sono e a alimentação nas semanas finais",
+      "Fazer um simulado com pressão de tempo",
+      "Preparar frases de reforço positivo",
+      "Registrar o que funcionou",
+      "Conversar com um tutor sobre estratégias",
+      "Definir o plano para imprevistos"
+     ]
+    },
+    {
+     "name": "Logística do Dia da Prova",
+     "items": [
+      "Confirmar o local, o horário e o tempo de deslocamento",
+      "Visitar o local antes, se possível",
+      "Preparar os documentos exigidos (documento oficial com foto e comprovante)",
+      "Preparar os materiais permitidos (caneta, água e lanche, conforme regras)",
+      "Conferir as regras de aparelhos eletrônicos",
+      "Planejar a refeição e o horário de dormir",
+      "Preparar um plano B de transporte",
+      "Chegar com antecedência",
+      "Conferir as regras de pausa e de idas ao banheiro",
+      "Fazer uma lista de verificação",
+      "Revisar o plano 2 dias antes"
+     ]
+    },
+    {
+     "name": "Semana Final: Revisão Estratégica",
+     "items": [
+      "Fazer uma revisão leve dos pontos fracos",
+      "Rever o formato de cada prova",
+      "Rever as fórmulas de escrita e de fala",
+      "Rever o vocabulário recorrente",
+      "Fazer um último simulado 5 a 7 dias antes",
+      "Evitar estudo novo 2 dias antes",
+      "Revisar os cartões do Anki",
+      "Praticar a fala com um tutor",
+      "Preparar o ambiente e a mente",
+      "Dormir bem na véspera",
+      "Confirmar o horário e o local"
+     ]
+    },
+    {
+     "name": "Resultados, Certificado e Reaplicação",
+     "items": [
+      "Conferir a data de divulgação dos resultados",
+      "Acessar o resultado e guardar o comprovante",
+      "Entender a pontuação e os critérios de aprovação",
+      "Solicitar o diploma ou o certificado conforme as regras",
+      "Guardar os documentos em formato digital e físico",
+      "Entender a validade e o reconhecimento",
+      "Se não passou, analisar o desempenho por prova",
+      "Planejar a reaplicação e as regras de reaplicação",
+      "Compartilhar o resultado, se for útil (currículo e LinkedIn)",
+      "Registrar a experiência",
+      "Planejar o próximo nível ou exame"
+     ]
+    },
+    {
+     "name": "Uso do Certificado: Estudo, Trabalho e Carreira",
+     "items": [
+      "Pesquisar onde o certificado é aceito (universidades e empresas)",
+      "Adicionar o certificado ao currículo e ao LinkedIn",
+      "Preparar o comprovante para candidaturas",
+      "Pesquisar bolsas e programas que pedem o certificado",
+      "Pesquisar vagas que valorizam o espanhol certificado",
+      "Pesquisar as exigências de visto e de cidadania, quando relevantes",
+      "Planejar o uso do certificado nos próximos 12 meses",
+      "Atualizar o plano de carreira",
+      "Registrar os contatos úteis",
+      "Pedir uma recomendação a um tutor",
+      "Planejar a manutenção do nível"
+     ]
+    },
+    {
+     "name": "Armadilhas Comuns de Brasileiros nas Provas",
+     "items": [
+      "Listar os erros mais comuns de brasileiros nas provas escritas",
+      "Listar os erros mais comuns nas provas orais (portuñol e interferências)",
+      "Estudar os falsos amigos que mais aparecem",
+      "Estudar os erros de pontuação e de tildes",
+      "Estudar os erros de regência e de preposição",
+      "Estudar os erros de clíticos e de pronomes",
+      "Criar 80 cartões de armadilhas",
+      "Revisar os seus textos de simulado",
+      "Fazer um quiz",
+      "Praticar 10 frases por dia evitando o 'portuñol'",
+      "Registrar os 15 erros mais frequentes"
+     ]
+    },
+    {
+     "name": "Checkpoint Final de Exames",
+     "items": [
+      "Fazer o último simulado completo e comparar com o inicial",
+      "Revisar o desempenho por prova",
+      "Revisar o plano de reaplicação, se necessário",
+      "Revisar o uso do certificado",
+      "Registrar as conquistas",
+      "Registrar as lições aprendidas",
+      "Compartilhar a experiência com uma comunidade",
+      "Planejar o próximo exame ou nível",
+      "Planejar a manutenção contínua",
+      "Agradecer ao tutor e pedir feedback",
+      "Atualizar a planilha de metas anuais"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "SPANISH",
+   "name": "ES 15 · Fluência e Manutenção",
+   "desc": [
+    "## 📌 Resumo",
+    "Cartão de fechamento do espanhol: como transformar o nível conquistado em fluência estável e mantê-lo ao longo da vida. Cobre a avaliação do nível real, o plano de manutenção de 12 meses, rotinas semanais (escuta, leitura, fala e escrita), projetos de longo prazo, uso profissional do espanhol, prevenção da perda do idioma (atrito linguístico), uso de IA com limites, comunidades e tutores, leituras e séries de referência, revisão periódica do Anki, metas anuais, e a transferência do método para os outros idiomas do plano. Ajuda a evitar o platô e a regressão após a prova ou o fim do curso.",
+    "",
+    "**Nível:** transversal (B2 a C2, mas útil a partir do B1) · **Carga estimada:** 30 a 60 minutos por dia ou 4 a 6 horas por semana de manutenção · **Pré-requisitos:** nível mínimo de B1 e, de preferência, concluir os cartões de nível e de módulos.",
+    "",
+    "## 🎯 Por que estudar",
+    "- Sem manutenção, o idioma regride. O ritmo do esquecimento é rápido nos primeiros meses de pouca exposição.",
+    "- O platô de intermediário a avançado é longo. Quem planeja a manutenção continua evoluindo.",
+    "- A fluência não é um destino. É uma prática contínua que deve caber na rotina.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Quem mantém o espanhol ativo pode usá-lo em carreira, ensino, tradução, comércio exterior e relações internacionais.",
+    "- O espanhol vivo (atual, falado e escrito) é mais valioso que um certificado antigo.",
+    "- Um portfólio ativo (textos, gravações e projetos) é cada vez mais pedido em processos seletivos.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Avaliar o nível real nas 5 habilidades e identificar os gargalos.",
+    "- Manter uma rotina sustentável de input e de produção.",
+    "- Usar o espanhol em projetos reais (trabalho, voluntariado e criação de conteúdo).",
+    "- Evitar a perda do idioma e recuperar rapidamente, se houver pausa.",
+    "- Usar IA e tutores como apoio, com critério.",
+    "- Aplicar o método aprendido a outro idioma.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências**",
+    "- Instituto Cervantes: *Plan Curricular* (para revisar descritores) e Centro Virtual Cervantes.",
+    "- RAE: *DLE*, *Diccionario panhispánico de dudas* e Fundéu RAE.",
+    "",
+    "**Livros e métodos**",
+    "- Estudos sobre atrito de língua e manutenção (consulte a literatura de bilinguismo e de atrito linguístico).",
+    "- *Fluent Forever*, de Gabriel Wyner, e *How Languages Are Learned*, de Lightbown e Spada, para métodos.",
+    "- *Language Learning Strategies*, de Rebecca Oxford, e trabalhos de Paul Nation sobre fluência.",
+    "",
+    "**Prática contínua**",
+    "- Radio Ambulante, Hoy Hablamos, RTVE Play, DW e BBC Mundo.",
+    "- Clubes de leitura em espanhol, grupos de conversação e Tandem ou HelloTalk.",
+    "- Plataformas de tutoria (iTalki e Preply) e comunidades (Reddit e Discord).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Defina uma rotina mínima viável (15 minutos por dia) que você consiga cumprir mesmo nos dias ruins.",
+    "- Combine input (ouvir e ler) com produção (falar e escrever). Só input gera platô.",
+    "- Use o espanhol para algo que você já faz (trabalho, hobby e leitura), em vez de uma tarefa extra.",
+    "- Reavalie o nível a cada 3 meses. O que não é medido regride.",
+    "- Não confunda conforto com fluência: peça correção de tempos em tempos."
+   ],
+   "checklists": [
+    {
+     "name": "Avaliação do Nível Real nas 5 Habilidades",
+     "items": [
+      "Fazer um teste de nível completo (escuta, leitura, escrita, fala e vocabulário)",
+      "Avaliar a escuta com um áudio novo sem apoio e medir o percentual de compreensão",
+      "Avaliar a leitura com um texto novo e medir a compreensão e a velocidade",
+      "Avaliar a escrita com um texto de 250 palavras corrigido por um nativo",
+      "Avaliar a fala com uma conversa de 20 minutos gravada",
+      "Avaliar o vocabulário com um teste de tamanho",
+      "Preencher a grade de 'eu consigo' do CEFR por habilidade",
+      "Identificar a habilidade mais fraca e a mais forte",
+      "Comparar com as linhas de base dos módulos",
+      "Registrar os 5 principais gargalos",
+      "Definir as metas de 12 meses por habilidade"
+     ]
+    },
+    {
+     "name": "Entender o Platô e a Perda de Idioma",
+     "items": [
+      "Estudar o platô do intermediário avançado e as suas causas",
+      "Estudar o atrito linguístico (language attrition) e os fatores de risco",
+      "Estudar as diferenças entre compreensão e produção na perda",
+      "Estudar o papel da frequência e do volume de uso",
+      "Estudar o efeito da relação com o português (confusão e interferência)",
+      "Estudar sinais de regressão (hesitação, perda de vocabulário e erros)",
+      "Montar uma lista de sinais de alerta pessoais",
+      "Definir os gatilhos de reforço",
+      "Registrar o seu histórico de pausas",
+      "Montar um plano de recuperação rápida",
+      "Revisar a lista a cada 3 meses"
+     ]
+    },
+    {
+     "name": "Rotina Mínima Viável e Rotina Ideal",
+     "items": [
+      "Definir a rotina mínima (15 minutos por dia) e as atividades",
+      "Definir a rotina padrão (45 a 60 minutos por dia)",
+      "Definir a rotina intensiva (2 horas por dia) para fases de impulso",
+      "Escolher os horários fixos",
+      "Vincular a rotina a hábitos existentes (café, deslocamento e academia)",
+      "Montar o checklist semanal",
+      "Definir os dias de descanso",
+      "Preparar o plano para viagens e semanas difíceis",
+      "Registrar o cumprimento em um calendário",
+      "Revisar a rotina a cada 4 semanas",
+      "Ajustar a rotina às fases da vida"
+     ]
+    },
+    {
+     "name": "Plano de Manutenção de 12 Meses",
+     "items": [
+      "Definir as metas de cada trimestre",
+      "Definir o volume de escuta, leitura, fala e escrita por mês",
+      "Escolher 3 projetos de longo prazo",
+      "Escolher 12 livros e 12 filmes ou séries",
+      "Definir as datas de checagem trimestral",
+      "Definir o orçamento (tutor, livros e assinaturas)",
+      "Registrar o plano em um documento",
+      "Compartilhar o plano com um tutor ou parceiro",
+      "Definir as recompensas por marcos",
+      "Revisar o plano a cada trimestre",
+      "Ajustar o plano ao fim do ano"
+     ]
+    },
+    {
+     "name": "Rotina de Escuta e Leitura de Manutenção",
+     "items": [
+      "Escolher 5 podcasts e 5 canais para a escuta semanal",
+      "Definir 3 horas de escuta por semana",
+      "Escolher 3 jornais e revistas para a leitura semanal",
+      "Definir 2 horas de leitura por semana",
+      "Ler 1 livro por mês em espanhol",
+      "Ver 1 filme ou 2 episódios por semana sem legenda",
+      "Fazer sentence mining de 10 frases por semana",
+      "Registrar o que consumiu",
+      "Diversificar variedades e temas a cada mês",
+      "Resumir um conteúdo por semana em 100 palavras",
+      "Revisar a lista a cada 4 semanas"
+     ]
+    },
+    {
+     "name": "Rotina de Fala e Escrita de Manutenção",
+     "items": [
+      "Agendar 1 a 2 sessões por semana de conversa com um nativo ou tutor",
+      "Participar de 1 grupo de conversação por mês",
+      "Falar sozinho por 5 minutos por dia sobre o seu dia",
+      "Escrever 1 texto de 200 a 300 palavras por semana",
+      "Manter um diário em espanhol",
+      "Comentar e publicar em espanhol em redes e fóruns",
+      "Pedir correção de 2 textos por mês",
+      "Gravar um áudio de 3 minutos por semana",
+      "Registrar as horas de fala e de escrita",
+      "Revisar os erros recorrentes",
+      "Avaliar o progresso a cada 4 semanas"
+     ]
+    },
+    {
+     "name": "Projetos de Longo Prazo em Espanhol",
+     "items": [
+      "Escolher um projeto (blog, canal, podcast, livro ou tradução)",
+      "Definir o público e a periodicidade",
+      "Definir um cronograma de 12 semanas",
+      "Produzir o primeiro conteúdo",
+      "Pedir feedback a nativos",
+      "Publicar e divulgar em comunidades hispânicas",
+      "Registrar o aprendizado linguístico do projeto",
+      "Colaborar com um nativo em um projeto",
+      "Avaliar o alcance e o prazer",
+      "Planejar o segundo projeto",
+      "Manter o projeto por pelo menos 6 meses"
+     ]
+    },
+    {
+     "name": "Espanhol no Trabalho e na Carreira",
+     "items": [
+      "Mapear onde o espanhol pode ser usado no seu trabalho",
+      "Propor projetos ou reuniões em espanhol",
+      "Participar de comunidades profissionais hispânicas",
+      "Ler documentos e artigos da sua área em espanhol",
+      "Escrever e-mails e relatórios em espanhol",
+      "Fazer apresentações em espanhol",
+      "Atualizar o currículo e o LinkedIn em espanhol",
+      "Pesquisar oportunidades de trabalho e de projetos internacionais",
+      "Fazer networking com profissionais hispânicos",
+      "Registrar as oportunidades",
+      "Planejar o uso do espanhol nos próximos 12 meses"
+     ]
+    },
+    {
+     "name": "Espanhol para Ensino, Tradução e Mediação",
+     "items": [
+      "Avaliar o interesse em ensinar português para hispânicos ou espanhol para brasileiros",
+      "Pesquisar certificações de ensino (como a formação em ELE)",
+      "Praticar a explicação de pontos gramaticais em espanhol",
+      "Praticar a tradução de textos curtos nos dois sentidos",
+      "Pesquisar os mercados de tradução e de legendagem",
+      "Pesquisar plataformas para freelas",
+      "Montar um portfólio de traduções",
+      "Praticar a interpretação consecutiva simples",
+      "Conversar com profissionais da área",
+      "Registrar os próximos passos",
+      "Decidir se segue esse caminho"
+     ]
+    },
+    {
+     "name": "Comunidades, Tutores e Rede de Apoio",
+     "items": [
+      "Definir um tutor fixo para sessões mensais de feedback",
+      "Manter 2 parceiros de intercâmbio",
+      "Participar de 1 comunidade online ativa",
+      "Participar de eventos presenciais ou virtuais",
+      "Criar um grupo de estudo com colegas",
+      "Combinar metas e check-ins com um parceiro de responsabilização",
+      "Compartilhar conquistas e dificuldades",
+      "Retribuir ajudando iniciantes",
+      "Avaliar a qualidade da rede a cada 3 meses",
+      "Substituir contatos que não funcionam",
+      "Registrar os contatos úteis"
+     ]
+    },
+    {
+     "name": "Uso de IA e Tecnologia com Critério",
+     "items": [
+      "Definir o papel da IA (feedback, simulação de conversa e exemplos)",
+      "Usar a IA para simular conversas e para pedir correção",
+      "Conferir cada correção no DLE, no DPD ou no CORPES",
+      "Não copiar textos gerados como se fossem seus",
+      "Usar a IA para criar exercícios sobre os seus erros",
+      "Usar a IA para explicar diferenças sutis e confirmar em fontes",
+      "Usar a transcrição automática para analisar a sua fala",
+      "Definir os limites de uso por semana",
+      "Registrar o que ajudou e o que atrapalhou",
+      "Revisar o uso a cada 4 semanas",
+      "Manter sempre o contato com nativos"
+     ]
+    },
+    {
+     "name": "Revisão Periódica do Anki e do Vocabulário",
+     "items": [
+      "Manter a revisão diária mínima de 10 minutos",
+      "Reduzir cartões novos e focar nas revisões em fases de pouco tempo",
+      "Revisar os cartões problemáticos (leeches) a cada mês",
+      "Arquivar os cartões que já domina",
+      "Adicionar 10 a 20 cartões novos por semana de conteúdo real",
+      "Fazer um teste de vocabulário a cada 3 meses",
+      "Atualizar o glossário da sua área",
+      "Revisar as listas de erros e de falsos amigos",
+      "Registrar a retenção do Anki",
+      "Fazer backup do baralho",
+      "Ajustar as configurações do FSRS a cada trimestre"
+     ]
+    },
+    {
+     "name": "Imersão Contínua e Viagens",
+     "items": [
+      "Planejar 1 viagem por ano a um país hispânico",
+      "Planejar imersões curtas (1 a 4 semanas) em escola ou em casa de família",
+      "Planejar retiros de imersão em casa (fim de semana só em espanhol)",
+      "Planejar um intercâmbio ou um período de estudo no exterior",
+      "Criar o hábito de ter um 'dia em espanhol' por semana",
+      "Registrar o que aprendeu em cada imersão",
+      "Manter o ambiente digital em espanhol",
+      "Combinar visitas com amigos hispânicos",
+      "Avaliar os custos e os benefícios",
+      "Registrar as memórias e as expressões novas",
+      "Planejar a próxima imersão"
+     ]
+    },
+    {
+     "name": "Leitura, Séries e Cultura de Referência",
+     "items": [
+      "Montar uma lista de 24 obras (12 livros e 12 filmes ou séries) de referência",
+      "Incluir obras de países diferentes",
+      "Ler 1 obra por mês",
+      "Assistir a 1 obra por mês",
+      "Escrever uma resenha de cada obra",
+      "Discutir as obras com um tutor ou um clube",
+      "Registrar as expressões e as referências novas",
+      "Revisar a lista a cada trimestre",
+      "Ler 3 clássicos ao longo do ano",
+      "Compartilhar as resenhas",
+      "Planejar a lista do ano seguinte"
+     ]
+    },
+    {
+     "name": "Refinamento de Pronúncia e de Estilo",
+     "items": [
+      "Gravar 5 minutos de fala livre por mês e comparar",
+      "Fazer 2 sessões de feedback de pronúncia por trimestre",
+      "Manter o shadowing de 10 minutos por semana",
+      "Revisar os 5 sons que mais precisam de ajuste",
+      "Ler em voz alta 10 minutos por semana",
+      "Estudar o estilo de 3 escritores ou jornalistas",
+      "Imitar o estilo em 1 texto por mês",
+      "Pedir feedback sobre a naturalidade e o registro",
+      "Registrar a evolução",
+      "Ajustar os exercícios",
+      "Compartilhar o progresso com o tutor"
+     ]
+    },
+    {
+     "name": "Manutenção da Gramática e Erros Persistentes",
+     "items": [
+      "Revisar o caderno de erros a cada mês",
+      "Listar os 10 erros persistentes",
+      "Criar exercícios de reforço para cada erro",
+      "Revisar o subjuntivo e os tempos do passado a cada trimestre",
+      "Revisar os clíticos, as preposições e a pontuação",
+      "Revisar os falsos amigos e o 'portuñol'",
+      "Fazer um quiz mensal de gramática",
+      "Pedir correção de 1 texto por mês",
+      "Registrar a taxa de erros por 100 palavras",
+      "Reduzir a taxa de erros a cada trimestre",
+      "Comemorar a eliminação de cada erro"
+     ]
+    },
+    {
+     "name": "Métricas, Checkpoints Trimestrais e Metas Anuais",
+     "items": [
+      "Definir as métricas (horas, textos, sessões, livros e vocabulário)",
+      "Montar a planilha de acompanhamento",
+      "Fazer o checkpoint do 1º trimestre",
+      "Fazer o checkpoint do 2º trimestre",
+      "Fazer o checkpoint do 3º trimestre",
+      "Fazer o checkpoint do 4º trimestre e o balanço anual",
+      "Refazer o teste de nível a cada 6 meses",
+      "Ajustar as metas conforme os resultados",
+      "Registrar as conquistas",
+      "Compartilhar o balanço com o tutor",
+      "Definir as metas do ano seguinte"
+     ]
+    },
+    {
+     "name": "Retorno após uma Pausa",
+     "items": [
+      "Montar um protocolo de retorno em 4 semanas",
+      "Semana 1: escuta leve e revisão do Anki por 15 minutos por dia",
+      "Semana 2: leitura de notícias e primeira conversa de 15 minutos",
+      "Semana 3: escrita de 1 texto curto e conversa de 30 minutos",
+      "Semana 4: refazer um teste curto de nível",
+      "Ignorar a frustração: o idioma volta mais rápido do que foi aprendido",
+      "Retomar a rotina mínima viável",
+      "Pedir ajuda a um tutor para o retorno",
+      "Registrar a pausa e o aprendizado",
+      "Ajustar a rotina para evitar uma nova pausa",
+      "Compartilhar o protocolo no caderno"
+     ]
+    },
+    {
+     "name": "Transferência do Método para Outros Idiomas",
+     "items": [
+      "Registrar o método que funcionou no espanhol",
+      "Listar as ferramentas e as rotinas que serviram",
+      "Listar os erros e as armadilhas do espanhol",
+      "Definir o próximo idioma do plano e a meta",
+      "Aplicar o ciclo (diagnóstico, input, produção e revisão) ao novo idioma",
+      "Evitar a interferência entre línguas próximas (como o espanhol, o francês e o italiano)",
+      "Separar horários e materiais de cada idioma",
+      "Definir a ordem e o ritmo dos idiomas",
+      "Registrar as lições para o próximo idioma",
+      "Compartilhar o método com colegas",
+      "Planejar a manutenção do espanhol enquanto aprende outro idioma"
+     ]
+    },
+    {
+     "name": "Checkpoint Final do Espanhol e Celebração",
+     "items": [
+      "Revisar todos os cartões do plano de espanhol e marcar o que concluiu",
+      "Fazer o balanço de horas e de resultados",
+      "Fazer o teste de nível final e comparar com a linha de base",
+      "Gravar um vídeo de 5 minutos de balanço em espanhol",
+      "Escrever um texto de 300 palavras sobre a sua jornada",
+      "Compartilhar o resultado com o tutor e a comunidade",
+      "Registrar as lições aprendidas",
+      "Definir o plano de manutenção dos próximos 12 meses",
+      "Celebrar a conquista",
+      "Planejar a transição para o próximo idioma",
+      "Arquivar os materiais e o portfólio"
+     ]
+    }
+   ]
+  }
+ ]
+}

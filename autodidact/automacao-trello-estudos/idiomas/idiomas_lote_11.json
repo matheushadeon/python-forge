@@ -1,0 +1,1333 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "FRENCH",
+   "name": "FR 01 · A1 Iniciante",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão leva você do zero ao nível A1 do CEFR em francês. O francês é uma língua irmã do português, com muito vocabulário reconhecível, mas com uma pronúncia e uma ortografia bem distantes do que se escreve. Cobre o alfabeto e os acentos (é, è, ê, ç, à, ù, ï), os sons do francês (vogais orais e nasais, o 'u' /y/, 'eu' /ø œ/, o 'r' uvular, o 'e muet'), a ligação e o enlace (liaison e enchaînement), letras mudas, cumprimentos e apresentações, tu e vous, números (inclusive soixante-dix e quatre-vingts), datas e horas, artigos definidos, indefinidos e partitivos, gênero e número, être, avoir, presente dos verbos em -er, -ir e -re mais comuns, negação, perguntas, adjetivos e possessivos, preposições, vocabulário do dia a dia e os falsos amigos mais frequentes. Termina com um checkpoint e um simulado de DELF A1.",
+    "",
+    "**Nível:** A1 (Iniciante) · **Carga estimada:** use as faixas gerais do CEFR como referência (cerca de 60 a 100 horas guiadas, valor aproximado). Para falantes de português, a compreensão escrita vem rápido, e a pronúncia e a escuta exigem mais tempo · **Pré-requisitos:** nenhum.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O francês é falado em vários continentes (Europa, África, América e Ásia) e é língua oficial de muitas organizações internacionais.",
+    "- O vocabulário em comum com o português facilita a leitura, mas a pronúncia e a ortografia pedem treino desde o primeiro dia.",
+    "- A base certa no A1 (sons, gênero, ligações e acentos) evita erros que fossilizam.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- O francês é valorizado em diplomacia, organizações internacionais, luxo e moda, gastronomia, turismo, aviação, cooperação e ensino. Também abre portas em países da África francófona e no Canadá (Quebec).",
+    "- Certificações como o DELF e o DALF (emitidos pelo Ministério da Educação da França, com validade vitalícia) e o TCF e o TEF (testes com pontuação e validade limitada, usados em processos de imigração e de admissão) comprovam o nível. Confirme sempre formato e validade nos sites oficiais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Cumprimentar, apresentar-se e falar de família, rotina e gostos com frases simples e corretas.",
+    "- Pronunciar os sons básicos do francês e fazer as ligações mais comuns.",
+    "- Usar être, avoir, o presente dos verbos regulares e os irregulares mais frequentes.",
+    "- Fazer e responder a perguntas simples sobre dados pessoais, horários, preços e localização.",
+    "- Ler textos curtos e avisos e entender diálogos lentos e claros.",
+    "- Escrever mensagens e formulários simples.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências oficiais**",
+    "- *Cadre européen commun de référence* (CECRL) e descritores de A1 do Conseil de l'Europe.",
+    "- France Éducation international: modelos de prova do DELF A1 (consulte o site oficial).",
+    "- Dicionários: Le Robert, Larousse, CNRTL e Wiktionnaire; conjugação em Le Conjugueur e Bescherelle.",
+    "",
+    "**Livros-texto e gramática**",
+    "- *Alter Ego+ 1* (Hachette), *Édito A1* (Didier) ou *Cosmopolite 1* (Hachette).",
+    "- *Grammaire progressive du français, niveau débutant* (CLE International).",
+    "- *Vocabulaire progressif du français, niveau débutant* (CLE International).",
+    "",
+    "**Recursos gratuitos**",
+    "- TV5Monde Apprendre le français (por nível) e RFI Savoirs.",
+    "- Le Point du FLE, Français Authentique e Easy French (vídeos com legenda).",
+    "- Alliance Française (cursos e eventos) e Forvo (pronúncia).",
+    "- *Coffee Break French* e *InnerFrench* (a partir do A2/B1).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Aprenda a pronúncia desde o início: o que se escreve não é o que se diz (por exemplo, 'beaucoup', 'eau', 'oiseau').",
+    "- Cuidado com os falsos amigos (actuellement, rester, attendre, librairie, rire, journée).",
+    "- Aprenda cada substantivo com o artigo (le, la, un, une), porque o gênero muda em relação ao português.",
+    "- Ouça e repita todos os dias. O francês escrito engana quem lê com a pronúncia do português.",
+    "- Não ignore os acentos: eles mudam o som e o sentido (a/à, ou/où, des/dès)."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Rotina de Estudo",
+     "items": [
+      "Fazer um teste de nível de francês gratuito e registrar o resultado",
+      "Escrever o motivo principal para aprender francês (trabalho, viagem, estudo ou cultura)",
+      "Definir a meta de 6 meses (A2 ou B1) e o exame-alvo (DELF, TCF ou TEF)",
+      "Conhecer as variedades do francês (França, Canadá, Bélgica, Suíça e África) e escolher a de referência",
+      "Escolher o livro-texto principal (Alter Ego+ 1, Édito A1 ou Cosmopolite 1)",
+      "Criar o baralho 'Français A1' no Anki",
+      "Criar o caderno 'Cahier de français' e a planilha de acompanhamento",
+      "Definir um horário fixo de estudo (30 a 60 minutos por dia)",
+      "Gravar um áudio de 30 segundos tentando falar em francês como linha de base",
+      "Listar as 10 palavras em francês que você já conhece",
+      "Instalar um teclado com acentos e aprender os atalhos (é, è, ê, à, ç, œ)"
+     ]
+    },
+    {
+     "name": "Alfabeto, Acentos e Ortografia Básica",
+     "items": [
+      "Aprender o alfabeto francês e o nome de cada letra",
+      "Soletrar o seu nome, o sobrenome e o e-mail em francês",
+      "Aprender os acentos (aigu é, grave è à ù, circonflexe ê â î ô û, tréma ë ï, cédille ç)",
+      "Aprender a diferença de som entre é, è e ê",
+      "Aprender a diferença de sentido entre a/à, ou/où, sur/sûr, du/dû",
+      "Aprender os dígrafos e a ligadura œ",
+      "Aprender o uso do apóstrofo (l', j', d', qu', n')",
+      "Aprender as regras de maiúsculas (meses, dias, idiomas e nacionalidades em minúscula)",
+      "Fazer 5 ditados de palavras e corrigir os acentos",
+      "Criar 40 cartões de palavras com acentos",
+      "Fazer um quiz de ortografia"
+     ]
+    },
+    {
+     "name": "Sons do Francês: Vogais Orais",
+     "items": [
+      "Aprender as vogais orais (a, e, é, è, i, o, ô, u, ou)",
+      "Treinar o 'u' francês /y/ (tu, rue, bureau) com lábios arredondados e língua para frente",
+      "Treinar a diferença entre /y/ (u) e /u/ (ou) em 30 pares (tu/tout, rue/roue)",
+      "Treinar o 'eu' /ø/ e /œ/ (deux, peur, jeune)",
+      "Treinar o 'e muet' (schwa) e quando ele cai (petit, samedi, je ne sais pas)",
+      "Treinar /e/ e /ɛ/ (é e è) em 30 palavras",
+      "Evitar ditongar as vogais como no português",
+      "Gravar 40 palavras e comparar com o Forvo",
+      "Fazer shadowing de 10 frases curtas",
+      "Fazer um quiz auditivo de vogais",
+      "Criar 40 cartões de áudio"
+     ]
+    },
+    {
+     "name": "Sons do Francês: Vogais Nasais e Semivogais",
+     "items": [
+      "Aprender as 3 vogais nasais principais (/ɑ̃/, /ɔ̃/, /ɛ̃/) e a quarta menos comum (/œ̃/)",
+      "Treinar /ɑ̃/ (an, en: enfant, dans, temps)",
+      "Treinar /ɔ̃/ (on: bon, nom, maison)",
+      "Treinar /ɛ̃/ (in, ain, ein: vin, pain, plein)",
+      "Evitar adicionar o 'n' final como no português (não pronunciar 'bon' como 'bonn')",
+      "Distinguir vogal nasal de vogal oral + n (bon/bonne, vin/vigne)",
+      "Treinar as semivogais (/j/, /w/, /ɥ/: bien, oui, nuit, huit)",
+      "Treinar 30 pares mínimos (an/on, vin/vent)",
+      "Gravar 40 palavras e comparar com nativos",
+      "Fazer um quiz auditivo de nasais",
+      "Criar 40 cartões de áudio"
+     ]
+    },
+    {
+     "name": "Sons do Francês: Consoantes, o R e Letras Mudas",
+     "items": [
+      "Aprender o 'r' uvular francês e treinar com gargarejo suave (rue, rouge, mari)",
+      "Treinar o 'r' em início, meio e fim de palavra",
+      "Aprender 'ch' /ʃ/ (chat), 'j' e 'g' diante de e/i /ʒ/ (jour, genou) e 'gn' /ɲ/ (montagne)",
+      "Aprender 'ç', 'c' diante de e/i /s/ e 'qu' /k/ (qui, que)",
+      "Aprender o 's' entre vogais /z/ (maison, rose) e o 'ss' /s/ (poisson)",
+      "Aprender as letras mudas finais (petit, grand, vous, ils parlent)",
+      "Aprender as consoantes finais pronunciadas (CaReFuL: c, r, f, l)",
+      "Aprender o 'h' mudo e o 'h aspiré' (l'homme, le haricot)",
+      "Gravar 40 palavras e comparar",
+      "Fazer um ditado de 15 palavras",
+      "Criar 40 cartões de áudio"
+     ]
+    },
+    {
+     "name": "Ligação, Enlace e Ritmo da Frase",
+     "items": [
+      "Aprender o ritmo do francês (sílabas de duração parecida e acento no fim do grupo)",
+      "Aprender o 'enchaînement' (consoante final ligada à vogal inicial: il_a, elle_est)",
+      "Aprender a liaison obrigatória (les_amis, vous_avez, un_enfant)",
+      "Aprender os casos em que a liaison é proibida (et_elle, un_héros)",
+      "Aprender as liaisons com mudança de som (grand_homme /t/, neuf_heures /v/)",
+      "Treinar 40 frases com liaison e enchaînement em voz alta",
+      "Marcar as ligações em 5 textos curtos",
+      "Fazer shadowing de 10 minutos por dia durante 2 semanas",
+      "Comparar o seu ritmo com o de um nativo em gravações",
+      "Criar 40 cartões de frases com ligação",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Cumprimentos, Apresentações e Cortesia",
+     "items": [
+      "Aprender 15 cumprimentos e despedidas (bonjour, salut, bonsoir, à bientôt, au revoir)",
+      "Aprender as fórmulas de cortesia (s'il vous plaît, merci, de rien, pardon, excusez-moi)",
+      "Apresentar-se com nome, idade, origem e profissão em voz alta",
+      "Perguntar e responder 'Comment vous appelez-vous ?', 'Vous êtes d'où ?' e 'Qu'est-ce que vous faites ?'",
+      "Aprender os países, as nacionalidades e os idiomas (brésilien/ne, français/e)",
+      "Apresentar outra pessoa (Je vous présente mon ami…)",
+      "Preencher um formulário com dados pessoais",
+      "Escrever um perfil pessoal de 5 linhas",
+      "Gravar um vídeo de 1 minuto se apresentando",
+      "Criar 40 cartões",
+      "Fazer um role-play de apresentação"
+     ]
+    },
+    {
+     "name": "Tu e Vous: Tratamento e Pronomes Sujeito",
+     "items": [
+      "Aprender os pronomes sujeito (je, tu, il, elle, on, nous, vous, ils, elles)",
+      "Entender a diferença entre tu e vous (intimidade e formalidade)",
+      "Aprender o uso de 'on' (impessoal e 'nós' informal)",
+      "Aprender a elisão (j'ai, j'habite) e o 'e muet'",
+      "Escolher tu ou vous em 20 situações",
+      "Ouvir 5 diálogos e identificar o tratamento usado",
+      "Entender as variantes regionais (Quebec, Bélgica e Suíça)",
+      "Praticar a conjugação com tu e vous em 20 frases",
+      "Criar 30 cartões",
+      "Fazer um quiz",
+      "Anotar as suas regras de uso"
+     ]
+    },
+    {
+     "name": "Números, Datas, Horas e Dinheiro",
+     "items": [
+      "Aprender os números de 0 a 20 e repeti-los em voz alta",
+      "Aprender as dezenas (trente, quarante, cinquante, soixante)",
+      "Aprender 70 a 99 (soixante-dix, quatre-vingts, quatre-vingt-dix) e o sistema vigesimal",
+      "Aprender as centenas e os milhares (cent, deux cents, mille)",
+      "Aprender os números em variantes belga e suíça (septante, nonante)",
+      "Aprender os dias da semana e os meses do ano",
+      "Dizer a data de hoje e o aniversário em francês",
+      "Aprender a dizer as horas (il est trois heures et demie, minuit)",
+      "Aprender os preços e as moedas (euros e centimes) e ler 10 preços",
+      "Fazer um ditado de 15 números, datas e horas",
+      "Criar 40 cartões"
+     ]
+    },
+    {
+     "name": "Artigos, Gênero e Número",
+     "items": [
+      "Estudar os artigos definidos (le, la, l', les) e indefinidos (un, une, des)",
+      "Estudar os artigos partitivos (du, de la, de l') e seu uso com alimentos",
+      "Estudar a contração com à e de (au, aux, du, des)",
+      "Estudar as marcas de gênero (-tion feminino, -ment masculino, -eur, -age)",
+      "Estudar os gêneros que diferem do português (le lait, la fleur, le sang, le pont, la dent)",
+      "Estudar o plural regular e irregular (-s, -x, -aux: cheval/chevaux)",
+      "Estudar os substantivos com gênero variável (le/la secrétaire, le/la touriste)",
+      "Fazer 40 exercícios de artigos e gênero",
+      "Criar 60 cartões de substantivos com artigo",
+      "Corrigir os erros típicos (le maison, la problème)",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Être, Avoir e Il y a",
+     "items": [
+      "Estudar a conjugação de être no presente",
+      "Estudar a conjugação de avoir no presente",
+      "Estudar os usos de être (identidade, origem, profissão e características)",
+      "Estudar expressões com avoir (avoir faim, soif, froid, chaud, ... ans, besoin de)",
+      "Estudar 'il y a' e a diferença com 'c'est' e 'voilà'",
+      "Estudar 'c'est' e 'il est' (c'est un médecin / il est médecin)",
+      "Escrever 15 frases sobre você com être e avoir",
+      "Descrever a casa e a cidade com il y a",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos (j'ai 20 années)"
+     ]
+    },
+    {
+     "name": "Presente de Indicativo: Verbos em -ER",
+     "items": [
+      "Estudar a conjugação regular dos verbos em -er (parler, aimer, habiter, travailler)",
+      "Estudar a pronúncia das formas (parle, parles, parlent soam iguais)",
+      "Estudar as variações ortográficas (manger → mangeons, commencer → commençons)",
+      "Estudar os verbos com mudança de acento (acheter, appeler, préférer, payer)",
+      "Memorizar 40 verbos em -er mais frequentes",
+      "Escrever 20 frases sobre a sua rotina",
+      "Praticar as formas negativas e interrogativas",
+      "Fazer 40 exercícios de conjugação",
+      "Criar 40 cartões de verbos",
+      "Gravar um áudio de 1 minuto descrevendo uma rotina",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Presente de Indicativo: Verbos em -IR, -RE e Irregulares Essenciais",
+     "items": [
+      "Estudar a conjugação dos verbos em -ir regulares (finir, choisir, grandir)",
+      "Estudar os verbos em -re (attendre, vendre, répondre, perdre)",
+      "Estudar aller, venir, faire, prendre, pouvoir, vouloir, devoir, savoir, voir e dire",
+      "Estudar os verbos em -ir irregulares (partir, sortir, dormir, ouvrir)",
+      "Estudar 'aller + infinitif' (futur proche) e 'venir de + infinitif' (passé récent)",
+      "Memorizar 40 verbos irregulares mais frequentes",
+      "Escrever 20 frases com verbos irregulares",
+      "Fazer 50 exercícios de conjugação",
+      "Criar 50 cartões de verbos",
+      "Corrigir os erros típicos (je prends / je prend)",
+      "Fazer um quiz de conjugação"
+     ]
+    },
+    {
+     "name": "Verbos Pronominais e Rotina Diária",
+     "items": [
+      "Estudar os pronomes reflexivos (me, te, se, nous, vous, se)",
+      "Estudar a conjugação de se lever, se laver, s'habiller e se coucher",
+      "Estudar a posição do pronome na negação e na pergunta",
+      "Aprender 30 verbos de rotina (se réveiller, déjeuner, travailler, rentrer)",
+      "Aprender os advérbios de frequência (toujours, souvent, parfois, jamais)",
+      "Aprender as refeições e os horários em países francófonos",
+      "Descrever a rotina da manhã em 8 frases",
+      "Descrever a rotina da noite em 8 frases",
+      "Gravar um áudio de 1 minuto sobre a rotina",
+      "Criar 40 cartões",
+      "Fazer 30 exercícios"
+     ]
+    },
+    {
+     "name": "Negação, Perguntas e Interrogativos",
+     "items": [
+      "Estudar a negação (ne… pas, ne… jamais, ne… rien, ne… plus) e a queda do 'ne' na fala",
+      "Estudar a negação com artigos (pas de, pas du)",
+      "Estudar as 3 formas de pergunta (entonação, est-ce que e inversão)",
+      "Estudar os interrogativos (qui, que, quoi, où, quand, comment, combien, pourquoi)",
+      "Estudar a diferença entre 'qu'est-ce que' e 'qu'est-ce qui' em nível introdutório",
+      "Estudar a resposta 'si' à pergunta negativa",
+      "Fazer 10 perguntas sobre cada tema: família, trabalho e casa",
+      "Fazer uma entrevista de 3 minutos com um tutor",
+      "Criar 40 cartões",
+      "Fazer 40 exercícios",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Adjetivos, Possessivos e Demonstrativos",
+     "items": [
+      "Estudar a concordância de gênero e número dos adjetivos (grand/grande, beau/belle)",
+      "Estudar os adjetivos irregulares (beau, nouveau, vieux, blanc, heureux)",
+      "Estudar a posição do adjetivo (BAGS: beauté, âge, grandeur, santé)",
+      "Estudar os possessivos (mon, ma, mes, ton, ta, son, sa, notre, votre, leur)",
+      "Estudar a regra 'mon' diante de vogal (mon amie)",
+      "Estudar os demonstrativos (ce, cet, cette, ces)",
+      "Aprender 50 adjetivos de descrição de pessoas e coisas",
+      "Descrever 5 pessoas e 5 objetos em 5 frases cada",
+      "Fazer 40 exercícios",
+      "Criar 50 cartões",
+      "Corrigir os erros típicos (une homme grand)"
+     ]
+    },
+    {
+     "name": "Preposições, Lugar e Localização",
+     "items": [
+      "Estudar à, de, en, dans, sur, sous, chez, avec, sans, pour e par em usos básicos",
+      "Estudar as preposições de lugar (devant, derrière, à côté de, entre, en face de)",
+      "Estudar as preposições com cidades e países (à Paris, en France, au Brésil, aux États-Unis)",
+      "Estudar 'chez' (chez moi, chez le médecin)",
+      "Estudar 'à' e 'en' com meios de transporte (en voiture, à pied, à vélo)",
+      "Descrever o seu quarto com 8 frases",
+      "Descrever o seu bairro com 8 frases",
+      "Perguntar e dar localizações simples",
+      "Fazer 40 exercícios",
+      "Criar 40 cartões",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Vocabulário: Família, Pessoas e Descrição",
+     "items": [
+      "Aprender 30 palavras de família (grand-mère, oncle, cousin, beau-frère)",
+      "Desenhar a sua árvore genealógica com legendas em francês",
+      "Aprender 30 adjetivos de caráter e de aparência",
+      "Aprender as partes do corpo (30 palavras)",
+      "Aprender as cores e as características do cabelo e dos olhos",
+      "Aprender os verbos porter, avoir e être para descrever",
+      "Descrever 3 pessoas famosas em 5 frases cada",
+      "Escrever um parágrafo de 60 palavras sobre a sua família",
+      "Fazer uma conversa de 2 minutos sobre a família",
+      "Criar 40 cartões com imagens",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Vocabulário: Casa, Cidade, Comida e Compras",
+     "items": [
+      "Aprender 30 palavras de cômodos e móveis",
+      "Aprender 30 palavras de lugares da cidade (boulangerie, mairie, gare, pharmacie)",
+      "Aprender 50 alimentos e bebidas e os pratos típicos",
+      "Aprender o vocabulário de restaurante (la carte, l'addition, le serveur, le pourboire)",
+      "Aprender as medidas e embalagens (un kilo de, une bouteille de)",
+      "Aprender 30 peças de roupa e as cores",
+      "Fazer um role-play de pedido em restaurante",
+      "Fazer um role-play de compra no mercado",
+      "Ler 2 cardápios e anotar as palavras novas",
+      "Criar 60 cartões com imagens",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Vocabulário: Trabalho, Estudos, Tempo Livre e Viagens",
+     "items": [
+      "Aprender 40 profissões e locais de trabalho",
+      "Falar sobre o seu trabalho e as suas tarefas em 5 frases",
+      "Aprender 30 atividades de lazer e 'jouer à' vs 'jouer de'",
+      "Aprender 30 palavras de transporte e de viagem",
+      "Aprender as direções (à droite, à gauche, tout droit, la première rue)",
+      "Pedir e dar direções com um mapa",
+      "Fazer um role-play de compra de passagem e de hotel",
+      "Aprender frases de emergência (j'ai besoin d'un médecin, appelez la police)",
+      "Escrever um e-mail curto de reserva de hotel",
+      "Criar 50 cartões",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Falsos Amigos e Interferências do Português",
+     "items": [
+      "Estudar os falsos amigos mais comuns (actuellement, rester, attendre, librairie, rire)",
+      "Estudar os falsos amigos de verbos (passer, rester, regarder, demander)",
+      "Estudar os falsos amigos de substantivos (journée, pain, sale, lecture, location)",
+      "Estudar as diferenças de gênero (le sang, la dent, le lait, le sel)",
+      "Estudar as diferenças de preposições (rêver de, penser à, aller chez)",
+      "Estudar as diferenças de uso do artigo (la vie est belle, j'aime le café)",
+      "Estudar as armadilhas de pronúncia (as terminações e as letras mudas)",
+      "Criar 60 cartões de 'armadilhas' com erro e acerto",
+      "Fazer um quiz",
+      "Anotar os 10 falsos amigos que mais te pegam",
+      "Praticar 10 frases por dia evitando misturar português e francês"
+     ]
+    },
+    {
+     "name": "Primeiras Leituras, Escrita, Escuta e Fala",
+     "items": [
+      "Ler 20 textos curtos de nível A1 (livros-texto e TV5Monde)",
+      "Ler 5 avisos, cardápios e anúncios reais em francês",
+      "Escrever 10 mensagens de texto de 15 a 20 palavras",
+      "Escrever 3 e-mails curtos de apresentação de 40 palavras",
+      "Escrever um parágrafo de 60 palavras sobre a sua rotina",
+      "Ouvir 20 áudios de nível A1 e responder a perguntas",
+      "Assistir a 10 vídeos de nível iniciante (Easy French e TV5Monde)",
+      "Fazer 5 ditados de frases curtas",
+      "Fazer 3 conversas de 15 minutos com um tutor ou parceiro",
+      "Fazer shadowing de 10 frases curtas por dia",
+      "Registrar o progresso no caderno"
+     ]
+    },
+    {
+     "name": "Revisão Espaçada e Consolidação do A1",
+     "items": [
+      "Revisar os cartões do Anki por 15 minutos por dia durante 14 dias",
+      "Revisar a gramática de cada tópico com um resumo de uma página",
+      "Refazer os exercícios que errou",
+      "Rever as 300 palavras mais frequentes em francês",
+      "Fazer uma revisão de pronúncia com 40 palavras difíceis",
+      "Praticar 30 minutos de fala livre sobre os temas do A1",
+      "Pedir feedback de um tutor sobre os 3 pontos mais fracos",
+      "Planejar 2 semanas de reforço nos pontos fracos",
+      "Reler os textos produzidos e reescrever com as correções",
+      "Registrar o progresso na planilha",
+      "Revisar os erros mais comuns do caderno"
+     ]
+    },
+    {
+     "name": "Checkpoint A1 e Projeto Final",
+     "items": [
+      "Refazer o teste de nível inicial e comparar",
+      "Fazer um simulado de DELF A1 do site oficial",
+      "Gravar um vídeo de 2 minutos: apresentação, família, rotina e gostos",
+      "Escrever um texto de 80 palavras sobre você",
+      "Ler um texto novo de 150 palavras e responder a perguntas",
+      "Ouvir um áudio novo e anotar 5 informações",
+      "Fazer uma conversa de 5 minutos com um tutor, sem consultar notas",
+      "Preencher a lista de 'eu consigo' do CEFR A1 e marcar o que falta",
+      "Revisar os pontos abaixo de 80% de acerto",
+      "Registrar a conquista no caderno",
+      "Planejar o início do A2 e a rotina das próximas 4 semanas"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "FRENCH",
+   "name": "FR 02 · A2 Básico",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão leva você de A1 a A2 em francês: o nível em que a língua passa a permitir contar o passado, falar de planos, comparar, dar conselhos e se virar em viagens e no trabalho. Cobre o passé composé (com avoir e être) e o imparfait e o contraste entre eles, o futur proche e o futur simple, o condicional de cortesia, o impératif, os pronomes complemento (COD e COI, y e en), comparativos e superlativos, os pronomes relativos básicos, os partitivos e quantidades, a ligação 'il faut' e as expressões de obrigação, conectores, e vocabulário de saúde, viagens, trabalho e vida social. Trabalha a pronúncia e a escuta de fala natural (com a queda do 'e muet' e o 'ne'), os falsos amigos de nível A2, e treina leitura, escrita, escuta e fala, com um checkpoint e um simulado de DELF A2.",
+    "",
+    "**Nível:** A2 (Básico) · **Carga estimada:** use as faixas gerais do CEFR como referência (cerca de 180 a 200 horas guiadas acumuladas, valor aproximado) · **Pré-requisitos:** Cartão FR 01 (A1) concluído.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O A2 é onde o passado, os pronomes e os partitivos aparecem, e onde muita gente trava.",
+    "- É o primeiro nível em que você se vira em viagens e em mensagens de trabalho simples.",
+    "- Dá a base para o subjuntivo e a fluência do B1.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Com A2, é possível ler e-mails simples, atender em situações previsíveis e participar de atividades de baixo risco em francês.",
+    "- O DELF A2 e o TCF/TEF certificam esse nível. Muitos programas de intercâmbio e de imigração (por exemplo, para o Canadá) usam o CEFR como referência. Confirme os requisitos nos sites oficiais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Contar o que fez e como era antes com passé composé e imparfait.",
+    "- Falar de planos e de intenções com o futur proche e o futur simple.",
+    "- Fazer pedidos educados com o condicional e dar ordens e conselhos com o impératif.",
+    "- Usar os pronomes complemento (le, la, les, lui, leur, y, en) e comparar pessoas, lugares e coisas.",
+    "- Usar partitivos e quantidades corretamente.",
+    "- Escrever e-mails e mensagens simples e entender textos e áudios de ritmo lento.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências oficiais**",
+    "- France Éducation international: modelos de prova do DELF A2 (consulte o site oficial).",
+    "- CECRL e descritores de A2.",
+    "- Dicionários: Le Robert, Larousse, CNRTL e Wiktionnaire.",
+    "",
+    "**Livros-texto e gramática**",
+    "- *Alter Ego+ 2* (Hachette), *Édito A2* (Didier) ou *Cosmopolite 2*.",
+    "- *Grammaire progressive du français, niveau intermédiaire* (CLE International) e *Bescherelle: la conjugaison pour tous*.",
+    "- *Vocabulaire progressif du français, niveau intermédiaire*.",
+    "",
+    "**Recursos gratuitos**",
+    "- TV5Monde Apprendre le français, RFI Savoirs e *Journal en français facile* (RFI).",
+    "- Easy French, InnerFrench, Français Authentique e Le Point du FLE.",
+    "- 1jour1actu (textos curtos) e Lumni (conteúdo educativo).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Escolha o auxiliar certo do passé composé: avoir na maioria, être com os verbos de movimento (DR & MRS VAN DER TRAMP) e os pronominais.",
+    "- Na fala, o 'ne' costuma cair (je sais pas). Na escrita, ele é obrigatório.",
+    "- Cuidado com os pronomes 'y' e 'en', que não têm equivalente direto em português.",
+    "- Aprenda o passado em histórias, não em tabelas isoladas.",
+    "- Fale e escreva sobre o seu passado todos os dias, mesmo com poucas frases."
+   ],
+   "checklists": [
+    {
+     "name": "Ponte A1 → A2: Revisão e Diagnóstico",
+     "items": [
+      "Fazer um teste de nível de francês e registrar o resultado",
+      "Revisar être, avoir e o presente com 40 exercícios",
+      "Revisar o vocabulário do A1 com 150 cartões do Anki",
+      "Identificar as 5 maiores dificuldades do A1 e planejar reforço",
+      "Definir a meta do A2, a data e o exame-alvo (DELF A2)",
+      "Escolher o livro-texto principal do A2",
+      "Montar a rotina semanal de estudo com 5 dias de prática",
+      "Gravar um áudio de 1 minuto descrevendo um dia e guardar como linha de base",
+      "Escrever um parágrafo de 60 palavras sobre você e guardar",
+      "Atualizar a planilha de progresso",
+      "Definir o primeiro objetivo de conversa: 10 minutos sem trocar para o português"
+     ]
+    },
+    {
+     "name": "Passé Composé com Avoir",
+     "items": [
+      "Estudar a formação do passé composé (avoir + particípio passado)",
+      "Estudar os particípios passados regulares (-é, -i, -u)",
+      "Estudar os particípios irregulares (fait, pris, vu, dit, eu, été, écrit, mis, ouvert)",
+      "Estudar os marcadores do passé composé (hier, la semaine dernière, il y a deux jours)",
+      "Estudar a negação e a posição dos advérbios (je n'ai pas mangé, j'ai déjà fini)",
+      "Estudar as diferenças em relação ao pretérito perfeito do português",
+      "Escrever 15 frases sobre o que fez ontem",
+      "Fazer 50 exercícios e conferir",
+      "Criar 40 cartões de particípios passados",
+      "Corrigir os erros típicos (j'ai allé)",
+      "Gravar um áudio de 1 minuto"
+     ]
+    },
+    {
+     "name": "Passé Composé com Être e Verbos Pronominais",
+     "items": [
+      "Estudar os verbos com être (aller, venir, partir, arriver, entrer, sortir, naître, mourir, etc.)",
+      "Estudar a concordância do particípio com o sujeito (elle est allée, ils sont partis)",
+      "Estudar o passé composé dos verbos pronominais (je me suis levé/e)",
+      "Estudar os verbos que usam être ou avoir conforme o sentido (sortir, monter, descendre, passer)",
+      "Estudar a regra de concordância com o COD antes do verbo (la lettre que j'ai écrite)",
+      "Escrever 15 frases com être",
+      "Escrever uma narrativa de 80 palavras no passé composé",
+      "Fazer 50 exercícios e conferir",
+      "Criar 40 cartões",
+      "Corrigir os erros típicos (j'ai tombé, elle est allé)",
+      "Gravar um áudio de 1 minuto"
+     ]
+    },
+    {
+     "name": "Imparfait e Contraste com o Passé Composé",
+     "items": [
+      "Estudar a formação do imparfait (radical de nous + -ais, -ais, -ait, -ions, -iez, -aient)",
+      "Estudar o imparfait de être (j'étais) e os verbos com ortografia especial",
+      "Estudar os usos: hábitos no passado, descrições e ações em curso",
+      "Estudar os marcadores (avant, souvent, toujours, quand j'étais petit)",
+      "Estudar o contraste entre imparfait e passé composé (fundo da cena e ação pontual)",
+      "Estudar o plus-que-parfait em visão geral",
+      "Escrever 10 frases sobre a infância",
+      "Contar uma história em voz alta e gravar",
+      "Fazer 60 exercícios de escolha do tempo",
+      "Criar 40 cartões",
+      "Corrigir 15 erros de uso"
+     ]
+    },
+    {
+     "name": "Futur Proche, Futur Simple e Planos",
+     "items": [
+      "Estudar 'aller + infinitif' para planos e intenções",
+      "Estudar o futur simple regular (parlerai, finirai, vendrai)",
+      "Estudar os irregulares (serai, aurai, irai, ferai, verrai, pourrai, voudrai, viendrai, faudra)",
+      "Estudar o uso do presente com valor de futuro",
+      "Estudar os marcadores de futuro (demain, l'année prochaine, dans deux jours)",
+      "Estudar 'si + présent + futur' (condição possível)",
+      "Escrever 10 frases sobre planos para o fim de semana",
+      "Falar por 2 minutos sobre planos de férias",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Condicional Simples e Pedidos Educados",
+     "items": [
+      "Estudar a formação do condicional (radical do futuro + terminações do imparfait)",
+      "Estudar o uso para cortesia (Je voudrais, Pourriez-vous, J'aimerais)",
+      "Estudar o uso para conselhos (À ta place, je…, tu devrais…)",
+      "Estudar o uso para hipóteses simples (si + imparfait + conditionnel)",
+      "Estudar a diferença entre 'je veux' e 'je voudrais'",
+      "Praticar 20 pedidos e ofertas educados",
+      "Fazer um role-play de pedido em loja e em restaurante",
+      "Fazer 30 exercícios",
+      "Criar 30 cartões",
+      "Gravar um áudio de 1 minuto",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Impératif Afirmativo e Negativo",
+     "items": [
+      "Estudar o impératif de tu, nous e vous (parle, parlons, parlez)",
+      "Estudar os irregulares (sois, soyons, soyez; aie, ayons, ayez; sache, va, vas-y)",
+      "Estudar o impératif negativo (ne parle pas, ne mangez pas)",
+      "Estudar a posição dos pronomes (donne-le-moi, ne me le donne pas)",
+      "Estudar o impératif dos verbos pronominais (lève-toi, ne te lève pas)",
+      "Escrever 10 instruções de receita ou de uso",
+      "Escrever 10 conselhos para um amigo",
+      "Ler 5 avisos e placas com impératif",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Gravar um áudio de 1 minuto dando instruções"
+     ]
+    },
+    {
+     "name": "Pronomes Complemento: COD e COI",
+     "items": [
+      "Estudar os pronomes COD (le, la, l', les) e COI (lui, leur)",
+      "Estudar me, te, nous, vous como COD e COI",
+      "Estudar a colocação dos pronomes (antes do verbo, com infinitivo e com impératif)",
+      "Estudar a concordância do particípio com o COD antes do verbo",
+      "Estudar a diferença entre 'lui' e 'le', 'leur' e 'les'",
+      "Substituir os complementos em 40 frases",
+      "Praticar os pronomes duplos em 20 frases (je te le donne)",
+      "Fazer 60 exercícios e conferir",
+      "Criar 40 cartões",
+      "Ouvir 3 diálogos e identificar os pronomes",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Os Pronomes Y e EN",
+     "items": [
+      "Estudar o pronome 'y' (lugar e 'à + coisa': j'y vais, j'y pense)",
+      "Estudar o pronome 'en' (partitivo, quantidade e 'de + coisa': j'en veux, j'en parle)",
+      "Estudar 'en' com números e quantidades (j'en ai deux, j'en ai beaucoup)",
+      "Estudar a colocação de y e en nos diferentes tempos",
+      "Estudar 'il y en a' e 'je n'en ai pas'",
+      "Estudar a ordem quando há dois pronomes (je lui en donne)",
+      "Comparar com as estruturas do português e anotar as diferenças",
+      "Fazer 60 exercícios",
+      "Criar 40 cartões",
+      "Ouvir 3 áudios e identificar y e en",
+      "Corrigir os erros típicos (je mange du pain / je mange le)"
+     ]
+    },
+    {
+     "name": "Partitivos, Quantidades e Expressões de Medida",
+     "items": [
+      "Revisar os artigos partitivos (du, de la, de l', des)",
+      "Estudar a quantidade com 'de' (beaucoup de, un peu de, trop de, assez de)",
+      "Estudar a negação com 'de' (je n'ai pas de pain)",
+      "Estudar as medidas (un kilo de, une bouteille de, une tranche de)",
+      "Estudar 'tout, toute, tous, toutes' e 'plusieurs', 'quelques', 'chaque'",
+      "Estudar os números ordinais (premier, deuxième)",
+      "Escrever 20 frases com quantidades",
+      "Fazer 50 exercícios",
+      "Criar 30 cartões",
+      "Fazer um role-play de compra de mercado",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Comparativos e Superlativos",
+     "items": [
+      "Estudar plus… que, moins… que e aussi… que",
+      "Estudar os irregulares (meilleur, mieux, pire)",
+      "Estudar o superlativo (le plus grand, le moins cher, le meilleur)",
+      "Estudar autant de… que, plus de… que e moins de… que",
+      "Estudar 'de plus en plus' e 'de moins en moins'",
+      "Estudar a diferença entre 'meilleur' e 'mieux'",
+      "Comparar 5 cidades ou 5 celulares com 10 frases",
+      "Escrever um parágrafo de 80 palavras comparando dois lugares",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos (plus bon)"
+     ]
+    },
+    {
+     "name": "Pronomes Relativos Básicos e Frases Complexas",
+     "items": [
+      "Estudar 'qui' (sujeito) e 'que' (objeto direto)",
+      "Estudar 'où' (lugar e tempo)",
+      "Estudar 'dont' em nível introdutório (parler de, avoir besoin de)",
+      "Combinar 20 pares de frases com relativos",
+      "Estudar a diferença entre 'qui' e 'que' com exemplos",
+      "Estudar o uso de 'ce qui' e 'ce que'",
+      "Ler 3 textos e sublinhar os relativos",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Escrever um parágrafo de 80 palavras com 5 relativos",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Obrigação, Possibilidade e Verbos Modais",
+     "items": [
+      "Estudar 'il faut' + infinitif e 'il faut que' (introdução)",
+      "Estudar devoir, pouvoir, vouloir e savoir",
+      "Estudar a diferença entre savoir e connaître",
+      "Estudar 'avoir besoin de', 'avoir envie de' e 'être obligé de'",
+      "Estudar 'il est interdit de', 'on a le droit de'",
+      "Escrever 20 frases de obrigação e de permissão",
+      "Praticar pedidos de permissão e conselhos",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Fazer um role-play de regras de uma escola ou de um trabalho",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Conectores Básicos e Organização de Frases",
+     "items": [
+      "Estudar et, mais, ou, parce que, donc, alors e aussi",
+      "Estudar quand, si, pendant que e comme em frases simples",
+      "Estudar a sequência de ações (d'abord, ensuite, puis, enfin)",
+      "Estudar a diferença entre 'parce que', 'pourquoi' e 'car'",
+      "Estudar as marcas de organização do discurso (premièrement, pour finir)",
+      "Escrever 10 frases compostas com dois conectores",
+      "Escrever um parágrafo de 80 palavras com 6 conectores",
+      "Ler um texto e sublinhar os conectores",
+      "Fazer 30 exercícios",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Vocabulário: Saúde, Corpo e Bem-estar",
+     "items": [
+      "Aprender 40 palavras de sintomas e doenças comuns",
+      "Aprender o vocabulário de farmácia e de consulta médica",
+      "Aprender as expressões (j'ai mal à la tête, j'ai de la fièvre, je suis enrhumé)",
+      "Fazer um role-play de consulta médica",
+      "Fazer um role-play de compra de remédios",
+      "Aprender conselhos de saúde (il faut se reposer, vous devriez boire de l'eau)",
+      "Ouvir um diálogo de consulta e anotar sintomas e conselhos",
+      "Escrever uma mensagem avisando que está doente",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Registrar as frases de emergência"
+     ]
+    },
+    {
+     "name": "Vocabulário: Viagens, Hotéis e Turismo",
+     "items": [
+      "Aprender 40 palavras de viagem e de hospedagem",
+      "Aprender o vocabulário de aeroporto, trem e transporte urbano",
+      "Aprender as expressões de reserva e de cancelamento",
+      "Aprender o vocabulário de passeios e pontos turísticos",
+      "Fazer um role-play de reserva de hotel por telefone",
+      "Fazer um role-play de reclamação simples",
+      "Escrever um e-mail de reserva de 60 palavras",
+      "Planejar uma viagem de 3 dias e descrever em 10 frases",
+      "Criar 40 cartões",
+      "Ouvir uma conversa de turista e responder a 5 perguntas",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Vocabulário: Trabalho, Tecnologia e Vida Cotidiana",
+     "items": [
+      "Aprender 40 palavras do ambiente de trabalho",
+      "Aprender 30 palavras de tecnologia e de internet",
+      "Aprender as frases comuns de e-mail (Madame, Monsieur, Cordialement)",
+      "Falar sobre o trabalho atual e as tarefas em 8 frases",
+      "Falar sobre experiências anteriores no passé composé em 8 frases",
+      "Escrever uma apresentação profissional de 60 palavras",
+      "Fazer um role-play de ligação de trabalho simples",
+      "Ler 3 descrições de vagas e anotar os requisitos",
+      "Criar 50 cartões",
+      "Escrever o seu CV básico em francês",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Vida Social: Convites, Planos e Opiniões Simples",
+     "items": [
+      "Aprender 30 expressões para convidar, aceitar e recusar",
+      "Aprender 20 expressões para dar opiniões simples (je pense que, à mon avis)",
+      "Aprender a marcar encontros (on se retrouve ?, à quelle heure ?)",
+      "Fazer um role-play de convite para um evento",
+      "Escrever 5 mensagens de convite, resposta e desculpa",
+      "Falar sobre planos de fim de semana por 2 minutos",
+      "Aprender as expressões de reação (c'est génial !, quel dommage !, pas possible !)",
+      "Ouvir um diálogo de planos e anotar dia e hora",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Registrar as expressões novas"
+     ]
+    },
+    {
+     "name": "Francês Falado: Queda do E Mudo, Reduções e Registro",
+     "items": [
+      "Estudar a queda do 'ne' na fala (je sais pas, il y a pas)",
+      "Estudar as reduções (j'sais pas, t'as vu, chuis, y'a)",
+      "Estudar o 'tu' e o 'vous' em contextos reais",
+      "Estudar o registro (formal, neutro e familiar: voiture/bagnole)",
+      "Estudar as perguntas na fala (tu viens ? versus est-ce que tu viens ?)",
+      "Ouvir 10 diálogos de fala natural e transcrever 5",
+      "Comparar o francês escrito e o falado",
+      "Criar 40 cartões de reduções",
+      "Fazer um quiz",
+      "Praticar 20 frases com reduções",
+      "Registrar o que mais confunde"
+     ]
+    },
+    {
+     "name": "Listening A2",
+     "items": [
+      "Ouvir 20 áudios de nível A2 (livros-texto e TV5Monde)",
+      "Assistir a 10 vídeos do Easy French e do InnerFrench com legenda em francês",
+      "Ouvir 10 episódios curtos do 'Journal en français facile' (RFI)",
+      "Fazer 10 ditados de frases de 10 a 12 palavras",
+      "Fazer shadowing de 10 minutos por dia durante 2 semanas",
+      "Responder a perguntas de compreensão após cada áudio",
+      "Anotar números, horas e nomes ouvidos em 10 diálogos",
+      "Ouvir uma conversa de 3 minutos e resumir em 3 frases",
+      "Assistir a um episódio de série simples com legenda em francês e anotar 25 palavras",
+      "Registrar no caderno 'o que entendi' e 'o que não entendi'",
+      "Fazer um teste de escuta do DELF A2"
+     ]
+    },
+    {
+     "name": "Reading A2",
+     "items": [
+      "Ler 20 textos de nível A2 (livros-texto e TV5Monde)",
+      "Ler um livro graduado de nível A2",
+      "Ler 10 e-mails e mensagens reais e responder a perguntas",
+      "Ler 5 notícias simples (1jour1actu ou RFI Savoirs) e resumir em 3 frases",
+      "Ler 3 anúncios de emprego ou de aluguel e extrair as informações",
+      "Ler um cardápio, um horário e um mapa e responder a perguntas",
+      "Aprender a deduzir palavras pelo contexto aproveitando os cognatos",
+      "Sublinhar 10 palavras novas por texto e criar cartões",
+      "Ler em voz alta 5 minutos por dia durante 2 semanas",
+      "Fazer um teste de leitura do DELF A2",
+      "Registrar semanalmente o que leu"
+     ]
+    },
+    {
+     "name": "Writing e Speaking A2",
+     "items": [
+      "Estudar a estrutura de um e-mail informal e formal em francês",
+      "Escrever 3 e-mails informais de 60 a 80 palavras",
+      "Escrever 2 e-mails formais curtos",
+      "Escrever uma narrativa curta no passado de 80 palavras",
+      "Reescrever cada texto depois da correção",
+      "Fazer 10 role-plays sobre situações do dia a dia",
+      "Fazer 5 conversas de 10 minutos com um tutor",
+      "Falar sobre o passado e o futuro por 2 minutos",
+      "Descrever uma foto por 1 minuto",
+      "Gravar uma conversa e anotar 5 erros",
+      "Fazer a simulação das provas escrita e oral do DELF A2"
+     ]
+    },
+    {
+     "name": "Falsos Amigos e Armadilhas do A2",
+     "items": [
+      "Estudar os falsos amigos de verbos (rester, attendre, assister, pretendre, rire)",
+      "Estudar os falsos amigos de adjetivos (sensible, sympathique, rude, large)",
+      "Estudar os falsos amigos de substantivos (journée, lecture, libraire, location, car)",
+      "Estudar as armadilhas de preposições e de verbos pronominais",
+      "Estudar os erros de pronomes (y, en, le, lui)",
+      "Estudar o uso do artigo em contextos errados",
+      "Estudar a diferença entre 'être' e 'avoir' no passado",
+      "Criar 60 cartões de armadilhas com erro e acerto",
+      "Fazer um quiz de falsos amigos",
+      "Revisar os erros do caderno e escolher os 15 mais frequentes",
+      "Praticar 10 frases por dia evitando misturar português e francês"
+     ]
+    },
+    {
+     "name": "Revisão e Checkpoint A2",
+     "items": [
+      "Revisar o caderno de erros e escolher os 15 mais frequentes",
+      "Revisar os cartões do Anki por 15 minutos por dia durante 14 dias",
+      "Fazer a revisão de verbos irregulares com um quiz",
+      "Refazer os exercícios em que errou mais de 30%",
+      "Fazer um simulado completo do DELF A2",
+      "Refazer o teste de nível e comparar com o anterior",
+      "Gravar um vídeo de 3 minutos contando uma experiência recente e planos futuros",
+      "Escrever um e-mail de 100 palavras sobre uma viagem",
+      "Preencher a lista de 'eu consigo' do CEFR A2 e marcar o que falta",
+      "Planejar duas semanas de reforço nos pontos fracos",
+      "Planejar o início do B1 e a rotina das próximas 4 semanas"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "FRENCH",
+   "name": "FR 03 · B1 Intermediário",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão leva você de A2 a B1 em francês, o nível de usuário independente: entender o essencial de assuntos de trabalho, estudo e lazer, lidar com a maioria das situações em viagens e produzir textos simples e coesos. É o cartão em que entra o subjonctif, a parte mais característica da gramática francesa. Cobre o plus-que-parfait, o contraste dos tempos do passado em narrativas, o futur simple e o condicional para hipóteses e probabilidade, o subjonctif présent (desejo, dúvida, emoção, obrigação, opinião e conjunções), o discurso indireto, a voz passiva, os pronomes relativos (qui, que, où, dont, lequel), os pronomes demonstrativos e possessivos, o gérondif e o particípio presente, as formas de ênfase (c'est… qui/que), conectores, vocabulário (trabalho, meio ambiente, sociedade e cultura), expressões idiomáticas e coloquiais e argumentação. Trabalha leitura, escrita, escuta e fala, com um checkpoint e um simulado de DELF B1.",
+    "",
+    "**Nível:** B1 (Intermediário) · **Carga estimada:** use as faixas gerais do CEFR como referência (cerca de 350 a 400 horas guiadas acumuladas, valor aproximado) · **Pré-requisitos:** Cartão FR 02 (A2) concluído.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O B1 é o primeiro nível de usuário independente e o nível mínimo pedido em muitos processos de admissão e de imigração (confirme os requisitos de cada caso).",
+    "- O subjonctif é o que separa quem 'se vira' de quem fala de forma natural. Brasileiros têm vantagem por conhecerem o subjuntivo, mas os usos nem sempre coincidem.",
+    "- É o nível a partir do qual conteúdos autênticos (podcasts, séries e notícias) começam a ser acessíveis.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- B1 permite participar de reuniões com apoio, ler documentos e escrever e-mails objetivos em francês.",
+    "- O DELF B1, o TCF e o TEF são usados em estudo, trabalho e imigração. Confirme formatos e validade nos sites oficiais.",
+    "- Para turismo, comércio, hotelaria, luxo e organizações internacionais, o B1 traz impacto prático imediato.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Contar histórias e experiências com clareza, com os tempos corretos do passado.",
+    "- Dar opiniões e justificar com razões e expressar dúvida, desejo e emoção com subjonctif.",
+    "- Falar de planos, esperanças e hipóteses (si j'avais, je voudrais que…).",
+    "- Entender os pontos principais de áudios e textos sobre temas familiares.",
+    "- Escrever e-mails, relatos e textos de opinião de 120 a 180 palavras.",
+    "- Reportar o que alguém disse e descrever processos.",
+    "- Alcançar a pontuação-alvo em um simulado do DELF B1.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências oficiais**",
+    "- France Éducation international: modelos de prova do DELF B1 (consulte o site oficial).",
+    "- CECRL e descritores de B1; Académie française (dictionnaire) para dúvidas.",
+    "- Dicionários: Le Robert, Larousse, CNRTL, Wiktionnaire e Linguee.",
+    "",
+    "**Livros-texto e gramática**",
+    "- *Alter Ego+ 3* (Hachette), *Édito B1* (Didier) ou *Cosmopolite 3*.",
+    "- *Grammaire progressive du français, niveau intermédiaire* e *Bescherelle: la conjugaison pour tous*.",
+    "- *Exercices de grammaire en contexte* (Hachette) e *Vocabulaire progressif du français, niveau intermédiaire*.",
+    "",
+    "**Recursos gratuitos**",
+    "- RFI Savoirs, TV5Monde (fiches pédagogiques), *InnerFrench* e *Journal en français facile*.",
+    "- Français Authentique, Le Point du FLE e Lumni.",
+    "- Podcasts e séries em francês (consulte as plataformas disponíveis), e Arte e France 24 para notícias.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Estude o subjonctif por situações (desejo, dúvida, emoção, obrigação e conjunções), não por tabelas isoladas.",
+    "- O francês exige subjonctif com 'il faut que', 'bien que', 'pour que' e 'avant que', e o uso do indicativo com 'après que' é a norma escrita.",
+    "- Ouça francês natural todos os dias. A compreensão do falado é o maior desafio e o que mais cresce no B1.",
+    "- Cuidado com o falso senso de 'já entendo': o francês escrito é fácil para brasileiros, o falado não.",
+    "- Escreva um diário curto e peça correção de um tutor pelo menos 2 vezes por mês."
+   ],
+   "checklists": [
+    {
+     "name": "Ponte A2 → B1: Revisão e Diagnóstico",
+     "items": [
+      "Fazer um teste de nível de francês e registrar o resultado",
+      "Revisar passé composé, imparfait, futur e condicional com 50 exercícios",
+      "Revisar o vocabulário do A2 com 200 cartões do Anki",
+      "Identificar as 5 maiores dificuldades do A2 e planejar reforço",
+      "Definir a meta do B1, a data e o exame-alvo (DELF B1, TCF ou TEF)",
+      "Escolher o livro-texto principal do B1",
+      "Montar a rotina semanal de estudo com blocos de escuta, leitura, escrita e fala",
+      "Gravar um áudio de 2 minutos sobre um tema livre como linha de base",
+      "Escrever um texto de 120 palavras como linha de base",
+      "Atualizar a planilha de progresso",
+      "Definir o primeiro objetivo de conversa: 20 minutos sem trocar para o português"
+     ]
+    },
+    {
+     "name": "Plus-que-parfait e Narrativas",
+     "items": [
+      "Estudar a formação do plus-que-parfait (imparfait de avoir ou être + particípio)",
+      "Estudar o uso para ações anteriores a outro momento do passado",
+      "Estudar os marcadores (déjà, avant, quand, après que)",
+      "Diferenciar plus-que-parfait, passé composé e imparfait",
+      "Escrever 10 frases com dois momentos do passado",
+      "Escrever uma narrativa de 120 palavras com os 3 tempos do passado",
+      "Contar uma história em voz alta com eventos em ordem diferente",
+      "Ler 3 contos curtos e identificar os tempos",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos de escolha do tempo"
+     ]
+    },
+    {
+     "name": "Passé Simple em Leitura e Contraste de Tempos",
+     "items": [
+      "Estudar o passé simple como tempo da narrativa escrita e literária (il parla, ils furent)",
+      "Aprender a reconhecer o passé simple em textos (formas de 3ª pessoa)",
+      "Estudar o passé antérieur em visão geral",
+      "Estudar a diferença entre o passé simple e o passé composé",
+      "Ler 3 trechos literários e identificar os tempos",
+      "Estudar as perífrases do passado (être en train de, venir de, il y a… que)",
+      "Estudar os conectores de narrativa (soudain, pendant ce temps, finalement)",
+      "Escrever 3 histórias de 150 palavras (sem usar passé simple)",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Registrar os erros novos no caderno"
+     ]
+    },
+    {
+     "name": "Futur, Condicional e Hipóteses",
+     "items": [
+      "Revisar o futur simple e o futur antérieur",
+      "Estudar 'si + présent + futur' (condição provável)",
+      "Estudar 'si + imparfait + conditionnel présent' (condição improvável)",
+      "Estudar 'si + plus-que-parfait + conditionnel passé' (condição irreal no passado)",
+      "Estudar o conditionnel de atenuação e de informação não confirmada (selon la presse, il aurait…)",
+      "Estudar as expressões de probabilidade (peut-être, sans doute, il se peut que)",
+      "Escrever 15 frases de hipótese sobre a sua vida",
+      "Falar 3 minutos sobre 'Si j'avais le choix…'",
+      "Fazer 60 exercícios",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos (si j'aurais)"
+     ]
+    },
+    {
+     "name": "Subjonctif Présent: Formação",
+     "items": [
+      "Estudar a formação regular do subjonctif présent (radical de ils + -e, -es, -e, -ions, -iez, -ent)",
+      "Estudar os irregulares com dois radicais (aller, vouloir, prendre, boire, venir, voir)",
+      "Estudar os totalmente irregulares (être, avoir, faire, pouvoir, savoir)",
+      "Estudar a pronúncia e a ortografia das formas",
+      "Praticar a conjugação de 40 verbos",
+      "Comparar com o subjuntivo do português e anotar as diferenças",
+      "Fazer 60 exercícios de conjugação",
+      "Criar 50 cartões de subjonctif",
+      "Corrigir os erros típicos de formação",
+      "Gravar um áudio conjugando 20 verbos",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Subjonctif: Desejo, Obrigação, Emoção e Dúvida",
+     "items": [
+      "Estudar o subjonctif com vontade e desejo (je veux que, j'aimerais que, je souhaite que)",
+      "Estudar o subjonctif com obrigação (il faut que, il est nécessaire que)",
+      "Estudar o subjonctif com emoção (je suis content que, j'ai peur que, c'est dommage que)",
+      "Estudar o subjonctif com dúvida e negação (je doute que, il n'est pas sûr que, je ne pense pas que)",
+      "Estudar quando se usa infinitivo em vez de subjonctif (je veux partir / je veux que tu partes)",
+      "Escrever 20 frases de desejo e obrigação",
+      "Escrever 20 frases de emoção e dúvida",
+      "Fazer 60 exercícios",
+      "Criar 40 cartões de frases-modelo",
+      "Corrigir os erros típicos (je veux que tu viens)",
+      "Falar 2 minutos sobre desejos e esperanças"
+     ]
+    },
+    {
+     "name": "Subjonctif versus Indicatif e Conjunções",
+     "items": [
+      "Estudar 'je pense que' + indicatif e 'je ne pense pas que' + subjonctif",
+      "Estudar a diferença entre certeza (il est vrai que) e dúvida (il se peut que)",
+      "Estudar as conjunções com subjonctif (pour que, avant que, bien que, quoique, à condition que)",
+      "Estudar as conjunções com indicatif (parce que, puisque, pendant que, après que)",
+      "Estudar a diferença entre 'avant de + infinitif' e 'avant que + subjonctif'",
+      "Estudar o subjonctif em relativas (je cherche quelqu'un qui sache)",
+      "Escrever 20 frases com conjunções",
+      "Fazer 60 exercícios",
+      "Criar 40 cartões",
+      "Corrigir os erros típicos",
+      "Debater um tema por 5 minutos com um tutor"
+     ]
+    },
+    {
+     "name": "Discurso Indireto e Verbos de Fala",
+     "items": [
+      "Estudar o discurso indireto no presente (il dit que, elle demande si)",
+      "Estudar a concordância dos tempos no passado (il a dit qu'il viendrait)",
+      "Estudar as mudanças de pronomes e de expressões de tempo e lugar",
+      "Estudar os verbos de fala (dire, demander, répondre, expliquer, annoncer, affirmer)",
+      "Estudar o impératif no discurso indireto (il m'a dit de + infinitif)",
+      "Estudar o discurso indireto livre em visão geral",
+      "Transformar 25 frases do discurso direto para o indireto",
+      "Reportar uma conversa ouvida em um áudio",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Voz Passiva e Formas Impessoais",
+     "items": [
+      "Estudar a voz passiva (être + particípio + par)",
+      "Estudar a passiva com 'se faire' e 'se voir'",
+      "Estudar as alternativas à passiva (on, pronominal passivo)",
+      "Estudar as formas impessoais (il faut, il s'agit de, il paraît que, il y a)",
+      "Estudar a nominalização (décider → la décision)",
+      "Transformar 20 frases ativas em passivas",
+      "Descrever um processo com a passiva (comment on fait le pain)",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Ler 3 textos e sublinhar a passiva",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Pronomes Relativos: Qui, Que, Où, Dont e Lequel",
+     "items": [
+      "Revisar qui, que e où",
+      "Estudar 'dont' (parler de, avoir besoin de, o dono de)",
+      "Estudar 'lequel, laquelle, lesquels' e com preposição (auquel, duquel)",
+      "Estudar 'ce qui, ce que, ce dont, ce à quoi'",
+      "Estudar a preposição antes do relativo (la personne avec qui j'ai parlé)",
+      "Combinar 25 pares de frases em uma frase com relativo",
+      "Ler 3 textos e sublinhar os relativos",
+      "Fazer 60 exercícios",
+      "Criar 30 cartões",
+      "Escrever um parágrafo de 120 palavras com 8 relativos",
+      "Corrigir os erros típicos (la femme que son fils…)"
+     ]
+    },
+    {
+     "name": "Pronomes Demonstrativos, Possessivos e Indefinidos",
+     "items": [
+      "Estudar os demonstrativos (celui, celle, ceux, celles; ceci, cela, ça)",
+      "Estudar os possessivos (le mien, la tienne, les nôtres)",
+      "Estudar os indefinidos (quelqu'un, personne, quelque chose, rien, chacun, plusieurs, aucun)",
+      "Estudar a negação com indefinidos (personne ne…, rien ne…)",
+      "Estudar 'on' em seus diversos valores",
+      "Estudar 'même', 'autre', 'tout' como adjetivo e pronome",
+      "Escrever 20 frases com esses pronomes",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Ouvir 3 áudios e identificar os pronomes",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Gérondif, Particípio Presente e Orações Reduzidas",
+     "items": [
+      "Estudar o gérondif (en + particípio presente: en marchant)",
+      "Estudar o uso do gérondif (simultaneidade, modo e causa)",
+      "Estudar o particípio presente e o adjetivo verbal (une histoire amusante)",
+      "Estudar o infinitivo passado (après avoir mangé)",
+      "Estudar as orações com 'avant de', 'après', 'sans' + infinitivo",
+      "Estudar 'être en train de' e 'venir de'",
+      "Transformar 20 frases em orações reduzidas",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Ler 3 textos e sublinhar as formas",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Ênfase, Destaque e Ordem de Palavras",
+     "items": [
+      "Estudar as estruturas de destaque (c'est… qui, c'est… que)",
+      "Estudar a dislocação (Moi, je…, Ce livre, je l'ai lu)",
+      "Estudar 'ce que… c'est…' e 'ce qui… c'est…'",
+      "Estudar a posição dos advérbios e dos adjetivos",
+      "Estudar a inversão em perguntas formais e em frases curtas",
+      "Estudar os pronomes tônicos (moi, toi, lui, elle, nous, vous, eux, elles)",
+      "Reescrever 20 frases com ênfase diferente",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Analisar a ênfase em 3 discursos",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Conectores e Organização do Discurso",
+     "items": [
+      "Listar 40 conectores úteis por função (adição, oposição, causa, consequência e exemplo)",
+      "Estudar o uso dos conectores com indicatif e com subjonctif (bien que, afin que, de sorte que)",
+      "Estudar os marcadores do discurso (en premier lieu, d'une part… d'autre part, en conclusion)",
+      "Estudar a posição e a pontuação dos conectores",
+      "Escrever um parágrafo de 120 palavras com 8 conectores",
+      "Ler um texto e destacar os conectores e a sua função",
+      "Reescrever 5 textos com frases soltas usando conectores",
+      "Fazer 40 exercícios",
+      "Criar 30 cartões",
+      "Receber feedback sobre a coesão",
+      "Corrigir os erros típicos"
+     ]
+    },
+    {
+     "name": "Vocabulário: Trabalho, Carreira e Estudos",
+     "items": [
+      "Aprender 50 palavras de carreira e processos seletivos",
+      "Aprender 40 palavras de reuniões e de projetos",
+      "Aprender 30 palavras de finanças básicas",
+      "Aprender as frases comuns de e-mail profissional",
+      "Escrever 3 e-mails profissionais de 100 a 120 palavras",
+      "Fazer um role-play de entrevista de emprego",
+      "Escrever o CV e a lettre de motivation em francês",
+      "Ouvir uma entrevista de trabalho e anotar as perguntas",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Praticar 10 minutos de conversa profissional"
+     ]
+    },
+    {
+     "name": "Vocabulário: Meio Ambiente, Tecnologia e Sociedade",
+     "items": [
+      "Aprender 50 palavras de tecnologia e internet",
+      "Aprender 40 palavras de meio ambiente",
+      "Aprender 40 palavras de sociedade e notícias",
+      "Ler 5 notícias de nível B1 e resumir em 3 frases",
+      "Ouvir 5 podcasts curtos e anotar os argumentos",
+      "Escrever um texto de opinião de 120 palavras sobre tecnologia",
+      "Escrever um texto de opinião de 120 palavras sobre meio ambiente",
+      "Fazer um debate de 5 minutos com um tutor",
+      "Criar 60 cartões",
+      "Fazer um quiz de vocabulário temático",
+      "Montar um glossário de 100 palavras"
+     ]
+    },
+    {
+     "name": "Vocabulário: Cultura, Mídia, Saúde e Lazer",
+     "items": [
+      "Aprender 40 palavras de cultura, arte e entretenimento",
+      "Aprender 30 palavras de saúde e bem-estar",
+      "Aprender 30 palavras de educação",
+      "Aprender 30 palavras de esportes e lazer",
+      "Falar sobre um filme ou livro recente em 2 minutos",
+      "Escrever uma crítica de 120 palavras",
+      "Ouvir 3 entrevistas curtas e anotar as ideias",
+      "Conhecer 5 festas e tradições francófonas (14 juillet, Fête de la musique, Carnaval, Chandeleur, Galette des rois)",
+      "Criar 50 cartões",
+      "Fazer um quiz",
+      "Montar um glossário de 80 palavras"
+     ]
+    },
+    {
+     "name": "Expressões Idiomáticas, Coloquialismos e Registro Familiar",
+     "items": [
+      "Aprender 30 expressões idiomáticas comuns (avoir le cafard, poser un lapin, coûter les yeux de la tête)",
+      "Aprender 20 colocações verbo + substantivo (prendre une décision, poser une question)",
+      "Aprender 20 expressões coloquiais de reação (ça marche, carrément, n'importe quoi)",
+      "Aprender o 'verlan' em nível introdutório (meuf, ouf, relou)",
+      "Aprender as muletillas da fala (euh, ben, alors, du coup, en fait)",
+      "Aprender a diferença entre registros (travail/boulot, voiture/bagnole)",
+      "Escrever 20 frases com as novas expressões",
+      "Reconhecer expressões em 3 episódios de série",
+      "Criar 60 cartões",
+      "Usar 5 expressões em uma conversa de 5 minutos",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Opinar, Argumentar e Discutir",
+     "items": [
+      "Aprender 30 expressões para dar opinião (à mon avis, selon moi, il me semble que)",
+      "Aprender 20 expressões para concordar e discordar",
+      "Aprender a estrutura de um argumento (afirmação, razão e exemplo)",
+      "Praticar um debate de 5 minutos com um tutor",
+      "Praticar prós e contras de um tema em 2 minutos",
+      "Escrever um parágrafo de opinião de 100 palavras",
+      "Escrever um texto de prós e contras de 150 palavras",
+      "Ouvir um debate curto e anotar os argumentos",
+      "Gravar uma resposta de 2 minutos a 'Pensez-vous que… ?'",
+      "Pedir feedback sobre a clareza dos argumentos",
+      "Criar 30 cartões de expressões de opinião"
+     ]
+    },
+    {
+     "name": "Listening B1",
+     "items": [
+      "Ouvir 25 áudios de nível B1 (livros-texto e TV5Monde)",
+      "Ouvir 10 episódios do InnerFrench e do Journal en français facile",
+      "Assistir a 20 vídeos de nível intermediário com legenda em francês",
+      "Assistir a 5 episódios de uma série em francês com legenda em francês",
+      "Fazer 15 ditados de trechos de 20 a 25 palavras",
+      "Fazer shadowing de 10 minutos por dia durante 3 semanas",
+      "Resumir cada áudio em 3 a 5 frases",
+      "Treinar a escuta de formas reduzidas e de liaisons em fala natural",
+      "Treinar a escuta de sotaques diferentes (França, Canadá e Bélgica)",
+      "Fazer um teste de escuta do DELF B1",
+      "Registrar o percentual de compreensão"
+     ]
+    },
+    {
+     "name": "Reading B1",
+     "items": [
+      "Ler 25 textos de nível B1",
+      "Ler um livro graduado ou um conto autêntico curto",
+      "Ler 20 notícias de RFI, TV5Monde e 1jour1actu e resumir em 3 frases",
+      "Ler 5 artigos de opinião curtos e identificar a opinião do autor",
+      "Ler 5 e-mails e relatórios curtos de trabalho",
+      "Treinar a leitura rápida (skimming) e a busca de informação (scanning)",
+      "Treinar a inferência de significado pelo contexto",
+      "Ler em voz alta 10 minutos por dia durante 2 semanas",
+      "Criar 10 cartões por texto no Anki",
+      "Fazer um teste de leitura do DELF B1",
+      "Registrar semanalmente o que leu"
+     ]
+    },
+    {
+     "name": "Writing B1: E-mails, Relatos e Textos de Opinião",
+     "items": [
+      "Escrever 4 e-mails formais e semiformais de 100 a 140 palavras",
+      "Escrever 3 relatos de experiência de 120 a 150 palavras",
+      "Escrever 3 textos de opinião de 130 a 160 palavras",
+      "Escrever 2 resenhas de 120 palavras",
+      "Escrever 2 histórias de 150 palavras com início, meio e fim",
+      "Estudar a estrutura de parágrafo e a coesão",
+      "Usar subjonctif e conectores em cada texto",
+      "Revisar cada texto com checklist (tempos, subjonctif, acentos, concordância e pontuação)",
+      "Reescrever os textos depois da correção",
+      "Pedir a correção de um tutor e anotar os erros mais frequentes",
+      "Fazer a simulação da prova escrita do DELF B1"
+     ]
+    },
+    {
+     "name": "Speaking B1 e Pronúncia",
+     "items": [
+      "Fazer 10 conversas de 20 minutos com um tutor sobre temas variados",
+      "Falar 2 minutos sobre um tema sem preparação, 3 vezes por semana",
+      "Contar uma história pessoal por 3 minutos",
+      "Descrever uma foto por 1 minuto e discutir por mais 2",
+      "Fazer um role-play de situação de trabalho e de viagem",
+      "Praticar entonação e ritmo com 20 frases em shadowing",
+      "Treinar os sons difíceis (u, eu, r, nasais) e as liaisons",
+      "Gravar e ouvir 5 conversas anotando 5 erros por conversa",
+      "Aprender 30 muletillas naturais (du coup, en fait, bref)",
+      "Fazer a simulação da prova oral do DELF B1",
+      "Registrar o tempo de fala por semana"
+     ]
+    },
+    {
+     "name": "Falsos Amigos, Interferências e Erros Comuns do B1",
+     "items": [
+      "Estudar os falsos amigos de nível B1 (assister, prétendre, déception, éventuellement, sensible)",
+      "Estudar os falsos amigos de gramática (avoir x être no passé, depuis x il y a)",
+      "Estudar os erros de subjonctif causados pelo português (je veux que tu viens)",
+      "Estudar os erros de pronomes (y, en, lui, leur) e de preposições",
+      "Estudar a diferença entre 'à' e 'de' e 'depuis', 'pendant' e 'il y a' em tempo",
+      "Estudar o uso do artigo em contextos errados",
+      "Criar 60 cartões de armadilhas com erro e acerto",
+      "Fazer um quiz",
+      "Revisar os textos antigos e corrigir os erros recorrentes",
+      "Anotar os 15 erros que mais cometeu",
+      "Praticar 10 frases por dia evitando misturar português e francês"
+     ]
+    },
+    {
+     "name": "Revisão, Checkpoint B1 e Planejamento do B2",
+     "items": [
+      "Revisar o caderno de erros e escolher os 20 mais frequentes",
+      "Revisar os cartões do Anki por 20 minutos por dia durante 14 dias",
+      "Refazer os exercícios dos tópicos com menos de 80% de acerto",
+      "Fazer um simulado completo do DELF B1",
+      "Refazer o teste de nível e comparar com o anterior",
+      "Gravar um vídeo de 4 minutos com opinião, experiência e planos",
+      "Escrever um texto de 150 palavras sem consulta",
+      "Fazer uma conversa de 15 minutos com um tutor sem consultar notas",
+      "Preencher a lista de 'eu consigo' do CEFR B1 e marcar o que falta",
+      "Planejar duas semanas de reforço nos pontos fracos",
+      "Planejar o início do B2 e a rotina das próximas 4 semanas"
+     ]
+    }
+   ]
+  }
+ ]
+}

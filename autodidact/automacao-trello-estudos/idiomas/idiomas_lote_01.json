@@ -1,0 +1,1646 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "ENGLISH",
+   "name": "EN 01 · A1 Iniciante",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão leva você do zero absoluto ao nível A1 do CEFR (Quadro Europeu Comum de Referência). Cobre alfabeto e sons básicos, cumprimentos e apresentação, números, datas e horas, verbo to be, presente simples e contínuo, there is/there are, can, imperativo, perguntas com wh-, e o vocabulário essencial do dia a dia (família, casa, comida, roupas, trabalho, cidade e viagem). Inclui as primeiras leituras, escritas, escutas e conversas simples, além de um checkpoint para confirmar que você realmente alcançou o nível.",
+    "",
+    "**Nível:** A1 (Iniciante) · **Carga estimada:** 90 a 100 horas guiadas (valor aproximado da Cambridge English), mais prática autônoma · **Pré-requisitos:** nenhum.",
+    "",
+    "## 🎯 Por que estudar",
+    "- Sem uma base sólida de estrutura e pronúncia, os níveis seguintes ficam lentos e cheios de erros fossilizados.",
+    "- Inglês é a língua da documentação técnica, de cursos, de artigos científicos e de grande parte do mercado de trabalho.",
+    "- O A1 é a fase em que se formam os hábitos: rotina de estudo, repetição espaçada e fala em voz alta.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Inglês aparece como requisito ou diferencial em grande parte das vagas de tecnologia, finanças, indústria e atendimento internacional.",
+    "- Entrevistas, reuniões e documentação em inglês são comuns até em empresas brasileiras.",
+    "- Testes de nível online (EF SET e Cambridge English Test) permitem medir o progresso sem custo ou a baixo custo.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Apresentar-se, falar de família, rotina, gostos e do lugar onde mora, com frases curtas e corretas.",
+    "- Fazer e responder perguntas simples (nome, idade, origem, horário, preço e localização).",
+    "- Entender frases e avisos do cotidiano, falados devagar e com clareza.",
+    "- Ler textos curtos e mensagens simples e preencher formulários básicos.",
+    "- Escrever frases e mensagens curtas sobre si e sobre assuntos conhecidos.",
+    "- Pronunciar o alfabeto, números e as palavras mais frequentes de forma compreensível.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Gramática e vocabulário**",
+    "- *Essential Grammar in Use*, de Raymond Murphy (Cambridge University Press).",
+    "- *English Vocabulary in Use: Elementary* (Cambridge).",
+    "- Cambridge Dictionary e Oxford Learner's Dictionaries (com áudio britânico e americano).",
+    "- Lista Oxford 3000 (as palavras mais importantes).",
+    "",
+    "**Cursos e materiais gratuitos**",
+    "- British Council LearnEnglish (níveis A1 e A2: gramática, leitura e escuta).",
+    "- BBC Learning English (Basic English e The English We Speak).",
+    "- Coleções de livros didáticos: *English File Beginner* (Oxford) e *Headway Beginner* (Oxford).",
+    "",
+    "**Pronúncia e escuta**",
+    "- Rachel's English (YouTube, pronúncia americana).",
+    "- Alfabeto fonético internacional (IPA) em Cambridge Dictionary.",
+    "- VOA Learning English (Learning English Broadcast, em ritmo lento).",
+    "",
+    "**Memorização**",
+    "- Anki (cartões com repetição espaçada).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Estude 30 a 60 minutos por dia, todos os dias. É melhor que 5 horas no fim de semana.",
+    "- Fale em voz alta desde o primeiro dia. Ler em silêncio não treina a boca.",
+    "- Aprenda palavras em frases, não soltas. 'I live in São Paulo' vale mais que 'live = morar'.",
+    "- Cuidado com falsos cognatos (pretend, push, library, parents, actually) e com o 'h' e o 'th'.",
+    "- Não traduza frase por frase do português. A ordem em inglês é sujeito, verbo e complemento.",
+    "- Não pule o checkpoint final. Ele mostra o que ainda precisa de reforço antes do A2."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Rotina de Estudo",
+     "items": [
+      "Fazer o teste de nível gratuito EF SET e registrar o resultado",
+      "Fazer o teste de nível do British Council LearnEnglish e registrar o resultado",
+      "Escrever o motivo principal para aprender inglês (trabalho, viagem, estudo ou carreira)",
+      "Definir a meta de 6 meses: terminar o A1 e o A2",
+      "Escolher um horário fixo de estudo e bloquear na agenda",
+      "Escolher o livro principal (Essential Grammar in Use ou English File Beginner)",
+      "Criar a conta no Anki e instalar o aplicativo no celular",
+      "Criar uma pasta de anotações com o título 'English Notebook'",
+      "Criar uma planilha de acompanhamento com data, tempo estudado e o que foi feito",
+      "Gravar um áudio de 30 segundos falando em inglês o que souber, para comparar depois",
+      "Definir um dia semanal para a revisão dos erros"
+     ]
+    },
+    {
+     "name": "Alfabeto, Sons Básicos e Spelling",
+     "items": [
+      "Aprender os 26 nomes das letras em inglês e repetir em voz alta",
+      "Soletrar o próprio nome, o sobrenome e a rua onde mora",
+      "Soletrar 20 palavras ouvindo o áudio no Cambridge Dictionary",
+      "Aprender os símbolos IPA das vogais mais comuns (/i:/, /ɪ/, /æ/, /ʌ/, /ɑ:/)",
+      "Praticar o som do 'th' (/θ/ e /ð/) em 20 palavras",
+      "Praticar a diferença entre 'sheep' e 'ship' com pares mínimos",
+      "Aprender a pronúncia do -s final (/s/, /z/, /ɪz/) em 15 palavras",
+      "Aprender a pronúncia do -ed final (/t/, /d/, /ɪd/) em 15 palavras",
+      "Aprender a regra do 'e' mudo (hat/hate, cut/cute)",
+      "Assistir a um vídeo do Rachel's English sobre vogais e repetir junto",
+      "Gravar a leitura de 10 palavras difíceis e comparar com o áudio de referência"
+     ]
+    },
+    {
+     "name": "Cumprimentos, Apresentação e Dados Pessoais",
+     "items": [
+      "Aprender 10 cumprimentos e despedidas (hello, hi, good morning, see you…)",
+      "Aprender a diferença entre 'How are you?' e 'How do you do?'",
+      "Apresentar-se com nome, idade, cidade e profissão em voz alta",
+      "Perguntar e responder 'What's your name?', 'Where are you from?' e 'What do you do?'",
+      "Aprender as nacionalidades e os países mais comuns",
+      "Preencher um formulário em inglês com nome, endereço, telefone e e-mail",
+      "Falar o número de telefone e o e-mail em inglês",
+      "Escrever um perfil de 5 linhas para um aplicativo de intercâmbio",
+      "Apresentar outra pessoa (a minha amiga se chama…)",
+      "Memorizar 5 formas educadas de agradecer e de pedir desculpas",
+      "Gravar um vídeo de 1 minuto se apresentando e guardar na pasta de progresso"
+     ]
+    },
+    {
+     "name": "Números, Datas, Horas e Dinheiro",
+     "items": [
+      "Aprender os números de 0 a 20 e repetir em voz alta",
+      "Aprender as dezenas (20, 30… 100) e a diferença entre 13 e 30, 14 e 40",
+      "Aprender centenas e milhares e ler 10 números grandes em voz alta",
+      "Aprender os números ordinais (first, second, third…)",
+      "Aprender os dias da semana e os meses do ano",
+      "Dizer a data de hoje e a do aniversário em inglês",
+      "Aprender a dizer as horas (o'clock, half past, quarter to)",
+      "Perguntar e responder 'What time is it?' e 'What time does it start?'",
+      "Aprender os valores em dólares e libras e ler 10 preços",
+      "Fazer um ditado de 10 números, datas e preços ouvidos em áudio",
+      "Criar um cartão no Anki para cada conjunto de números e revisar por 7 dias"
+     ]
+    },
+    {
+     "name": "Verbo To Be",
+     "items": [
+      "Estudar o verbo to be afirmativo (I am, you are, he is…) na unidade 1 do Essential Grammar in Use",
+      "Escrever 10 frases afirmativas com to be sobre você e sua família",
+      "Estudar as contrações (I'm, you're, he's, isn't, aren't)",
+      "Estudar o to be negativo e escrever 10 frases",
+      "Estudar o to be interrogativo (Are you…? Is she…?)",
+      "Responder a 10 perguntas com respostas curtas (Yes, I am. No, she isn't.)",
+      "Estudar as perguntas com wh- e to be (Where is…? Who are…?)",
+      "Corrigir 10 frases erradas com 'I have 20 years' → 'I am 20 years old'",
+      "Fazer os exercícios do livro e conferir o gabarito",
+      "Gravar um áudio descrevendo três pessoas da família usando to be",
+      "Criar 10 cartões de frases no Anki com to be e revisá-los por 7 dias"
+     ]
+    },
+    {
+     "name": "Pronomes, Possessivos e Demonstrativos",
+     "items": [
+      "Estudar os pronomes pessoais sujeito (I, you, he, she, it, we, they)",
+      "Estudar os pronomes objeto (me, you, him, her, it, us, them)",
+      "Estudar os adjetivos possessivos (my, your, his, her, its, our, their)",
+      "Estudar os pronomes possessivos (mine, yours, his, hers, ours, theirs)",
+      "Diferenciar 'his' e 'her' escrevendo 10 frases",
+      "Estudar this, that, these e those com objetos ao redor",
+      "Estudar o possessivo 's (John's book) e o plural s'",
+      "Fazer 15 exercícios de substituição de nomes por pronomes",
+      "Descrever o próprio quarto com 5 frases usando this, that, these e those",
+      "Ler um texto curto e sublinhar todos os pronomes e possessivos",
+      "Rever os erros e anotar os 5 mais frequentes no English Notebook"
+     ]
+    },
+    {
+     "name": "Artigos, Substantivos e Plurais",
+     "items": [
+      "Estudar o uso de a, an e the",
+      "Diferenciar a e an pelo som (an hour, a university)",
+      "Estudar plurais regulares (-s, -es, -ies)",
+      "Estudar plurais irregulares (man/men, child/children, foot/feet…)",
+      "Estudar substantivos contáveis e incontáveis (water, money, information)",
+      "Usar some e any em afirmativas, negativas e perguntas",
+      "Estudar a omissão do artigo (I like music. I go to school.)",
+      "Fazer 20 exercícios de a/an/the/zero article",
+      "Escrever uma lista de compras com 15 itens e as quantidades",
+      "Revisar com 20 cartões de plurais irregulares no Anki",
+      "Escrever 10 frases e pedir a correção para um tutor ou a uma IA, anotando as correções"
+     ]
+    },
+    {
+     "name": "Presente Simples",
+     "items": [
+      "Estudar o presente simples afirmativo (I work, he works)",
+      "Estudar a regra do -s/-es/-ies na terceira pessoa",
+      "Estudar o presente simples negativo com don't e doesn't",
+      "Estudar o presente simples interrogativo com do e does",
+      "Praticar as respostas curtas (Yes, I do. No, he doesn't.)",
+      "Escrever 10 frases sobre rotina de trabalho ou estudo",
+      "Escrever 10 frases sobre gostos (I like, I love, I hate)",
+      "Fazer uma entrevista com um colega ou um tutor sobre a rotina e gravar a conversa",
+      "Corrigir 10 erros típicos (He work, Does she works?)",
+      "Fazer os exercícios do livro e conferir o gabarito",
+      "Criar 15 cartões no Anki com presente simples e revisar por 7 dias"
+     ]
+    },
+    {
+     "name": "Advérbios de Frequência e Rotina Diária",
+     "items": [
+      "Aprender always, usually, often, sometimes, rarely e never",
+      "Estudar a posição dos advérbios de frequência na frase",
+      "Aprender 25 verbos da rotina (wake up, have breakfast, take a shower…)",
+      "Descrever a própria rotina da manhã em 8 frases",
+      "Descrever a própria rotina da noite em 8 frases",
+      "Aprender as expressões de tempo (in the morning, at night, on Sundays)",
+      "Perguntar 'How often do you…?' e responder",
+      "Escrever um parágrafo de 60 palavras sobre um dia típico",
+      "Ouvir três áudios curtos de rotina e anotar as horas e as atividades",
+      "Gravar um áudio de 1 minuto sobre a sua rotina",
+      "Comparar a rotina com a de um colega e fazer 5 frases comparativas simples"
+     ]
+    },
+    {
+     "name": "Present Continuous",
+     "items": [
+      "Estudar o present continuous (I am working) e as formas negativas e interrogativas",
+      "Estudar a regra de formação do -ing (make → making, run → running)",
+      "Diferenciar presente simples e presente contínuo com 15 exercícios",
+      "Descrever o que as pessoas estão fazendo em 5 fotos",
+      "Fazer a atividade 'What are you doing?' com 10 situações reais",
+      "Aprender os verbos de estado que não usam -ing (like, know, want)",
+      "Estudar o presente contínuo para planos próximos (I'm meeting a friend tomorrow)",
+      "Escrever uma mensagem para um amigo dizendo o que está fazendo agora",
+      "Assistir a um vídeo de 3 minutos e narrar o que as pessoas fazem",
+      "Corrigir 10 erros (I am work, She is wanting)",
+      "Fazer os exercícios do livro e conferir o gabarito"
+     ]
+    },
+    {
+     "name": "There is / There are e Preposições de Lugar",
+     "items": [
+      "Estudar there is e there are nas formas afirmativa, negativa e interrogativa",
+      "Estudar some, any e a lot of com there is/are",
+      "Aprender as preposições in, on, at, under, next to, between, behind e in front of",
+      "Descrever o próprio quarto com 8 frases",
+      "Descrever a sala, a cozinha e o banheiro com 8 frases cada",
+      "Aprender os móveis e objetos da casa (30 palavras)",
+      "Descrever a rua em que mora, com 8 frases",
+      "Fazer um desenho simples e descrevê-lo para um colega que desenha sem ver",
+      "Ouvir um áudio de descrição de uma casa e identificar os cômodos",
+      "Praticar perguntas: Is there a bank near here?",
+      "Corrigir 10 erros (It has a book on the table → There is a book on the table)"
+     ]
+    },
+    {
+     "name": "Can, Can't e Imperativo",
+     "items": [
+      "Estudar can e can't para habilidade (I can swim) e para permissão",
+      "Estudar can nas perguntas e respostas curtas",
+      "Estudar 'could' como pedido educado básico (Could you help me?)",
+      "Listar 15 coisas que você sabe e 10 que não sabe fazer, em inglês",
+      "Aprender os pedidos e ofertas com can (Can I have…? Can I help you?)",
+      "Estudar o imperativo afirmativo e negativo (Open the door. Don't touch.)",
+      "Ler 10 placas e avisos do dia a dia em inglês",
+      "Escrever 8 instruções de uma receita simples",
+      "Fazer um jogo de 'Simon says' com um colega ou vídeo",
+      "Gravar um áudio de 1 minuto dando instruções para chegar de um lugar a outro",
+      "Fazer os exercícios do livro e conferir o gabarito"
+     ]
+    },
+    {
+     "name": "Perguntas com Wh- e Question Words",
+     "items": [
+      "Estudar what, where, when, who, why, how e which",
+      "Estudar how many, how much, how old e how often",
+      "Estudar a ordem das palavras nas perguntas (Where do you live?)",
+      "Fazer 10 perguntas sobre cada tema: família, trabalho e casa",
+      "Fazer uma entrevista de 3 minutos com um tutor ou colega",
+      "Responder a 20 perguntas ouvidas em áudio e gravar as respostas",
+      "Aprender a pedir repetição (Sorry, could you repeat that?)",
+      "Aprender a pedir esclarecimento (What does … mean? How do you spell…?)",
+      "Corrigir 10 perguntas erradas (Where you live? → Where do you live?)",
+      "Criar 15 cartões de perguntas no Anki",
+      "Revisar o English Notebook e marcar as perguntas que ainda erra"
+     ]
+    },
+    {
+     "name": "Vocabulário: Família, Pessoas e Descrição Física",
+     "items": [
+      "Aprender 25 palavras de família (mother, uncle, cousin, grandfather…)",
+      "Desenhar a própria árvore genealógica e legendar em inglês",
+      "Aprender 30 adjetivos para descrever pessoas (tall, short, young, friendly…)",
+      "Aprender as partes do corpo (25 palavras)",
+      "Aprender as cores e as características do cabelo e dos olhos",
+      "Descrever 3 pessoas famosas em 5 frases cada",
+      "Aprender 'have' e 'has' para descrever (She has long hair)",
+      "Escrever um parágrafo de 60 palavras sobre a sua família",
+      "Fazer uma conversa de 2 minutos sobre a família com um tutor",
+      "Criar 25 cartões de imagem no Anki",
+      "Fazer o quiz de vocabulário do British Council sobre família e descrição"
+     ]
+    },
+    {
+     "name": "Vocabulário: Casa, Objetos e Cidade",
+     "items": [
+      "Aprender 30 palavras de lugares da cidade (bank, library, bus stop…)",
+      "Aprender 25 objetos da casa e do escritório",
+      "Aprender os tipos de moradia (apartment, house, flat)",
+      "Aprender as palavras de eletrônicos e tecnologia básica (phone, laptop, charger)",
+      "Escrever 10 frases sobre os lugares do seu bairro",
+      "Descrever o caminho de casa até o trabalho ou a escola",
+      "Fazer o mapa do bairro e legendar em inglês",
+      "Ouvir um áudio sobre uma cidade e anotar 10 lugares citados",
+      "Criar um anúncio simples de aluguel de um quarto",
+      "Criar 25 cartões de imagem no Anki",
+      "Fazer um mini jogo: nomear 20 objetos da casa em 60 segundos"
+     ]
+    },
+    {
+     "name": "Vocabulário: Comida, Bebidas e Restaurantes",
+     "items": [
+      "Aprender 40 alimentos e bebidas",
+      "Aprender as refeições e os pratos mais comuns",
+      "Aprender as palavras de sabor e de preparo (spicy, fried, boiled)",
+      "Aprender o vocabulário de restaurante (menu, bill, waiter, tip)",
+      "Praticar o pedido: 'I'd like… Can I have…?'",
+      "Ler 2 cardápios em inglês e anotar as palavras novas",
+      "Fazer um role-play de pedido em restaurante, em duas funções",
+      "Escrever a receita de um prato simples em 8 frases",
+      "Aprender os utensílios e as embalagens (a bottle of, a packet of)",
+      "Ouvir um diálogo em restaurante e responder a 5 perguntas",
+      "Criar 30 cartões de imagem no Anki"
+     ]
+    },
+    {
+     "name": "Vocabulário: Roupas, Compras e Cores",
+     "items": [
+      "Aprender 30 peças de roupa e acessórios",
+      "Aprender os tamanhos e as cores (small, medium, large)",
+      "Aprender as perguntas de preço (How much is this? How much are these?)",
+      "Aprender as expressões de loja (Can I try it on? Do you have it in blue?)",
+      "Fazer um role-play de compra de roupas",
+      "Ler 3 anúncios de loja online e anotar os preços",
+      "Aprender as palavras de pagamento (cash, card, receipt, change)",
+      "Descrever o que você está vestindo agora em 6 frases",
+      "Escrever uma lista de compras de viagem com 15 itens",
+      "Ouvir um diálogo de compra e responder 5 perguntas",
+      "Criar 25 cartões no Anki"
+     ]
+    },
+    {
+     "name": "Vocabulário: Trabalho, Escola e Hobbies",
+     "items": [
+      "Aprender 30 profissões e locais de trabalho",
+      "Falar a profissão e o que se faz no trabalho em 5 frases",
+      "Aprender as matérias escolares e os termos de estudo",
+      "Aprender 30 atividades de lazer (play football, watch TV, go hiking)",
+      "Combinar verbo + atividade: play, do, go (play tennis, do yoga, go running)",
+      "Falar sobre 5 hobbies e quando os pratica",
+      "Fazer perguntas sobre gostos (What do you like doing?)",
+      "Escrever um perfil profissional de 5 linhas",
+      "Ouvir 3 pessoas falando sobre o trabalho e anotar as profissões",
+      "Fazer uma conversa de 3 minutos sobre trabalho e hobbies",
+      "Criar 25 cartões no Anki"
+     ]
+    },
+    {
+     "name": "Clima, Estações e Viagens Básicas",
+     "items": [
+      "Aprender 25 palavras de clima e as estações do ano",
+      "Perguntar e responder 'What's the weather like?'",
+      "Ler a previsão do tempo de uma cidade em inglês",
+      "Aprender os países, continentes e idiomas mais comuns",
+      "Aprender o vocabulário de aeroporto (passport, ticket, gate, luggage)",
+      "Aprender o vocabulário de hotel (reservation, room, check-in)",
+      "Fazer um role-play de check-in em hotel",
+      "Fazer um role-play de compra de passagem",
+      "Escrever um cartão-postal de 40 palavras",
+      "Ouvir um anúncio de aeroporto e anotar o portão e o horário",
+      "Criar 25 cartões no Anki"
+     ]
+    },
+    {
+     "name": "Direções, Transporte e Situações de Viagem",
+     "items": [
+      "Aprender os meios de transporte (bus, train, subway, taxi)",
+      "Aprender as direções (turn left, go straight, on the corner)",
+      "Pedir e dar direções com um mapa",
+      "Perguntar o horário e o preço do transporte",
+      "Fazer um role-play de pedir ajuda na rua",
+      "Fazer um role-play de comprar um bilhete de trem",
+      "Aprender frases de emergência (I need a doctor. Call the police.)",
+      "Ouvir 3 diálogos de direção e traçar o caminho no mapa",
+      "Escrever um e-mail curto pedindo informações sobre um hotel",
+      "Praticar 20 frases-chave de viagem e gravar em áudio",
+      "Criar 20 cartões no Anki"
+     ]
+    },
+    {
+     "name": "Primeira Leitura e Escrita",
+     "items": [
+      "Ler 10 textos curtos do British Council LearnEnglish nível A1",
+      "Ler 5 avisos, cardápios e anúncios reais em inglês",
+      "Ler um texto de 100 palavras e responder a 5 perguntas de compreensão",
+      "Ler 3 diálogos curtos em voz alta",
+      "Escrever uma mensagem de texto de 20 palavras",
+      "Escrever um e-mail curto de apresentação (30 a 40 palavras)",
+      "Escrever um parágrafo de 50 palavras sobre sua rotina",
+      "Preencher dois formulários em inglês (hotel e cadastro)",
+      "Revisar um texto seu e corrigir pontuação, maiúsculas e ortografia",
+      "Pedir a revisão de um tutor ou de uma IA e anotar as 5 correções mais frequentes",
+      "Guardar os textos em uma pasta 'Writing A1' com a data"
+     ]
+    },
+    {
+     "name": "Compreensão Auditiva e Conversas Simples",
+     "items": [
+      "Ouvir 10 áudios de nível A1 do British Council LearnEnglish",
+      "Assistir a 5 vídeos do BBC Learning English para iniciantes com legenda em inglês",
+      "Ouvir um áudio curto 3 vezes: sem texto, com texto e sem texto de novo",
+      "Fazer 5 ditados curtos de frases de 6 a 8 palavras",
+      "Repetir (shadowing) 10 frases ouvidas, imitando o ritmo",
+      "Fazer 3 conversas de 5 minutos com um tutor (italki, Preply ou parceiro)",
+      "Praticar perguntas e respostas rápidas por 10 minutos em voz alta",
+      "Gravar uma conversa e ouvir de novo, anotando 5 erros",
+      "Aprender 15 expressões úteis para quando não entende",
+      "Assistir a um episódio curto de desenho animado em inglês e anotar 20 palavras",
+      "Registrar no caderno 'o que entendi' e 'o que não entendi' de cada escuta"
+     ]
+    },
+    {
+     "name": "Falsos Cognatos e Erros Comuns de Brasileiros no A1",
+     "items": [
+      "Estudar a lista de falsos cognatos mais comuns (actually, pretend, push, library, parents)",
+      "Estudar os erros de 'have' e 'be' para idade, fome e sede (I am hungry)",
+      "Estudar a ausência do sujeito em português e a obrigação de usar it e there em inglês",
+      "Estudar a ordem adjetivo + substantivo (a red car)",
+      "Evitar o erro de dupla negação (I don't know nothing)",
+      "Estudar os sons que não existem em português (th, h, vogais curtas e longas)",
+      "Evitar a vogal extra no fim de palavras (stop-i, bike-i)",
+      "Estudar o uso de 'the' que difere do português (I like music, not the music)",
+      "Gravar 20 frases com os erros comuns e corrigi-las",
+      "Revisar o English Notebook e escolher os 10 erros pessoais mais frequentes",
+      "Criar 20 cartões no Anki com 'errado → certo'"
+     ]
+    },
+    {
+     "name": "Revisão Espaçada e Consolidação",
+     "items": [
+      "Revisar os cartões do Anki por 15 minutos por dia durante 14 dias",
+      "Revisar a gramática de cada tópico com um resumo de uma página",
+      "Refazer os exercícios que errou nas unidades de gramática",
+      "Reler os textos produzidos e reescrever com as correções",
+      "Rever as 100 palavras mais importantes do Oxford 3000",
+      "Fazer uma revisão de pronúncia com 20 palavras difíceis",
+      "Fazer a revisão do vocabulário de cada tema com um quiz do Quizlet ou do Anki",
+      "Praticar 30 minutos de fala livre sobre os temas do A1",
+      "Pedir feedback de um tutor sobre os 3 pontos mais fracos",
+      "Planejar duas semanas de reforço nos pontos fracos",
+      "Registrar o progresso na planilha de acompanhamento"
+     ]
+    },
+    {
+     "name": "Checkpoint A1 e Projeto Final",
+     "items": [
+      "Refazer o teste de nível EF SET e comparar com o resultado inicial",
+      "Fazer um simulado de A1 (A1 Movers ou o teste de nível do British Council)",
+      "Gravar um vídeo de 2 minutos: apresentação, família, rotina e gostos",
+      "Escrever um texto de 80 palavras sobre você",
+      "Ler um texto novo de 150 palavras e responder a perguntas",
+      "Ouvir um áudio novo e anotar 5 informações",
+      "Fazer uma conversa de 5 minutos com um tutor, sem consultar notas",
+      "Preencher a lista de 'eu consigo' do CEFR A1 e marcar o que falta",
+      "Revisar os pontos que ficaram abaixo de 80% de acerto",
+      "Premiar-se pelo marco e registrar no English Notebook",
+      "Planejar o início do A2 e a rotina das próximas 4 semanas"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "ENGLISH",
+   "name": "EN 02 · A2 Básico",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão leva você de A1 a A2, o nível em que o inglês deixa de ser só sobrevivência e passa a permitir conversas simples sobre o passado, planos futuros, comparações e experiências de vida. Cobre os tempos passados (simple e continuous), as formas de futuro, comparativos e superlativos, modais básicos, o primeiro contato com o present perfect, quantificadores, conectores e verbos frasais básicos, além de vocabulário de saúde, viagens, trabalho e tecnologia. O cartão também treina leitura, escrita (e-mails e mensagens), escuta e conversas simuladas.",
+    "",
+    "**Nível:** A2 (Básico) · **Carga estimada:** 180 a 200 horas guiadas acumuladas (valor aproximado da Cambridge English) · **Pré-requisitos:** Cartão EN 01 (A1) concluído.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O A2 é onde muita gente para. Passar dele exige consistência e prática de fala e escrita, não apenas gramática.",
+    "- É o primeiro nível em que você consegue se virar em viagens, mensagens de trabalho simples e redes sociais.",
+    "- A base de passado e futuro é necessária para qualquer conversa útil.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- A2 já permite ler e-mails simples, entender instruções básicas e participar de atividades de baixo risco em ambientes internacionais.",
+    "- Muitas empresas pedem pelo menos B1 ou B2. O A2 é a ponte obrigatória para chegar lá.",
+    "- Exames como o Cambridge A2 Key (KET) certificam esse nível.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Contar o que fez ontem, no fim de semana e nas férias, com frases no passado.",
+    "- Falar de planos e previsões com going to e will.",
+    "- Comparar pessoas, lugares e coisas (bigger than, the most expensive).",
+    "- Dar conselhos e falar de obrigações (should, must, have to).",
+    "- Fazer pedidos, convites e sugestões educadas.",
+    "- Escrever e-mails, mensagens e cartões simples de 60 a 100 palavras.",
+    "- Entender conversas lentas e claras sobre assuntos conhecidos.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Gramática e vocabulário**",
+    "- *Essential Grammar in Use*, de Raymond Murphy (Cambridge University Press), unidades de passado, futuro e comparativos.",
+    "- *English Vocabulary in Use: Pre-intermediate* (Cambridge).",
+    "- Oxford 3000 (A1–A2).",
+    "- Cambridge Dictionary e Oxford Learner's Dictionaries.",
+    "",
+    "**Cursos e materiais**",
+    "- British Council LearnEnglish (níveis A2) e LearnEnglish Grammar.",
+    "- BBC Learning English (English at Work, The English We Speak).",
+    "- Livros-texto: *English File Elementary* (Oxford) e *Headway Elementary* (Oxford).",
+    "- Cambridge A2 Key: materiais oficiais e provas de amostra (cambridgeenglish.org).",
+    "",
+    "**Escuta e leitura**",
+    "- VOA Learning English.",
+    "- Leituras graduadas de nível A2 (Oxford Bookworms 1–2 e Cambridge English Readers 1–2).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Aprenda verbos irregulares em grupos, não em ordem alfabética (buy/bought, bring/brought, think/thought).",
+    "- Não confunda 'did' + verbo no infinitivo (Did you go?) com o passado direto (Did you went?).",
+    "- O present perfect em inglês não equivale ao pretérito perfeito composto em português. Veja só o essencial no A2.",
+    "- Fale sobre o passado e o futuro em voz alta todos os dias, mesmo sozinho.",
+    "- Mantenha o hábito de revisar o Anki e o caderno de erros semanalmente."
+   ],
+   "checklists": [
+    {
+     "name": "Ponte A1 → A2: Revisão e Diagnóstico",
+     "items": [
+      "Refazer o teste de nível EF SET e registrar o resultado",
+      "Revisar os verbos to be, presente simples e present continuous com 30 exercícios",
+      "Revisar o vocabulário do A1 com 100 cartões do Anki",
+      "Identificar as 5 maiores dificuldades do A1 e planejar reforço",
+      "Definir a meta do A2 e a data de término",
+      "Escolher o livro principal do A2 (Essential Grammar in Use ou English File Elementary)",
+      "Montar a rotina semanal de estudo com 5 dias de prática",
+      "Gravar um áudio de 1 minuto descrevendo um dia e guardar como linha de base",
+      "Escrever um parágrafo de 60 palavras sobre você e guardar",
+      "Atualizar a planilha de progresso",
+      "Definir o primeiro objetivo de conversa: 10 minutos sem pausas longas"
+     ]
+    },
+    {
+     "name": "Past Simple: Verbo To Be e Verbos Regulares",
+     "items": [
+      "Estudar was e were nas formas afirmativa, negativa e interrogativa",
+      "Estudar a formação do past simple regular com -ed",
+      "Estudar as regras de grafia (stop → stopped, study → studied)",
+      "Estudar a pronúncia do -ed (/t/, /d/, /ɪd/) com 20 verbos",
+      "Escrever 10 frases sobre o que fez ontem",
+      "Escrever 10 frases sobre o fim de semana passado",
+      "Estudar o past simple negativo com didn't",
+      "Estudar o past simple interrogativo com did",
+      "Responder às perguntas 'What did you do…?' em voz alta",
+      "Fazer os exercícios do livro e conferir o gabarito",
+      "Criar 20 cartões no Anki com past simple e revisar por 7 dias"
+     ]
+    },
+    {
+     "name": "Past Simple: Verbos Irregulares",
+     "items": [
+      "Aprender 20 verbos irregulares mais frequentes (be, have, do, go, see, get, make, take, come, know…)",
+      "Aprender mais 20 verbos irregulares (give, find, think, tell, become, leave, feel, bring, buy, write…)",
+      "Aprender mais 20 verbos irregulares (run, eat, drink, sit, stand, speak, read, sleep, meet, lose…)",
+      "Agrupar os verbos por padrão (sing/sang, ring/rang; buy/bought, bring/brought)",
+      "Fazer 5 minutos de repetição dos verbos no Anki por 14 dias",
+      "Contar uma história curta no passado, com 10 verbos irregulares",
+      "Escrever um diário de 5 frases por dia durante uma semana",
+      "Ouvir uma história curta no passado e anotar os verbos",
+      "Corrigir 10 erros (I goed → I went)",
+      "Fazer uma conversa de 5 minutos sobre as últimas férias com um tutor",
+      "Fazer o quiz de verbos irregulares do British Council"
+     ]
+    },
+    {
+     "name": "Past Continuous e Narrativas Simples",
+     "items": [
+      "Estudar o past continuous (I was working)",
+      "Diferenciar past simple e past continuous (I was walking when I saw…)",
+      "Estudar when e while em frases de passado",
+      "Escrever 10 frases combinando as duas formas",
+      "Descrever uma cena do passado: o que cada pessoa estava fazendo",
+      "Aprender conectores de narrativa (first, then, after that, finally)",
+      "Escrever uma história de 80 palavras com conectores",
+      "Contar uma história em voz alta e gravar",
+      "Ouvir uma narrativa curta e anotar a ordem dos eventos",
+      "Corrigir 10 erros típicos de tempo verbal",
+      "Fazer os exercícios do livro e conferir o gabarito"
+     ]
+    },
+    {
+     "name": "Futuro: Going To, Will e Present Continuous",
+     "items": [
+      "Estudar going to para planos e intenções",
+      "Estudar will para decisões espontâneas e previsões",
+      "Estudar o present continuous para planos marcados",
+      "Diferenciar will e going to com 15 exercícios",
+      "Aprender as expressões de tempo futuro (tomorrow, next week, in two days)",
+      "Escrever 10 frases sobre planos para o fim de semana",
+      "Escrever 10 previsões sobre o próprio futuro",
+      "Falar sobre planos de férias por 2 minutos e gravar",
+      "Fazer um role-play de combinar um encontro",
+      "Ouvir 3 diálogos de planos e anotar dia e hora",
+      "Fazer os exercícios do livro e conferir o gabarito"
+     ]
+    },
+    {
+     "name": "Comparativos e Superlativos",
+     "items": [
+      "Estudar o comparativo de adjetivos curtos (taller than)",
+      "Estudar o comparativo de adjetivos longos (more expensive than)",
+      "Estudar o superlativo (the tallest, the most interesting)",
+      "Estudar os irregulares (good/better/best, bad/worse/worst)",
+      "Estudar as estruturas as… as e not as… as",
+      "Comparar 5 cidades, 5 carros ou 5 celulares com 10 frases",
+      "Comparar o passado e o presente da sua vida com 8 frases",
+      "Falar sobre os melhores e os piores lugares que conhece",
+      "Aprender o vocabulário de adjetivos de opinião (30 palavras)",
+      "Escrever um parágrafo de 80 palavras comparando dois lugares",
+      "Fazer os exercícios do livro e conferir o gabarito"
+     ]
+    },
+    {
+     "name": "Substantivos, Quantificadores e Determinantes",
+     "items": [
+      "Revisar substantivos contáveis e incontáveis com 20 exemplos",
+      "Estudar much, many, a lot of, a few, a little e enough",
+      "Estudar too e enough com adjetivos",
+      "Estudar some, any, no e none",
+      "Estudar a diferença entre few e a few, little e a little",
+      "Estudar pronomes indefinidos (someone, anything, nobody)",
+      "Estudar os artigos em contextos mais difíceis (the + superlativos, lugares)",
+      "Fazer 20 exercícios de escolha do quantificador",
+      "Escrever uma receita com as quantidades corretas",
+      "Corrigir 10 erros típicos (How much people → How many people)",
+      "Criar 20 cartões no Anki"
+     ]
+    },
+    {
+     "name": "Modais: Should, Must, Have To, Might e May",
+     "items": [
+      "Estudar should e shouldn't para conselhos",
+      "Estudar must e mustn't para obrigação e proibição",
+      "Estudar have to e don't have to e a diferença entre mustn't e don't have to",
+      "Estudar might, may e could para possibilidade",
+      "Estudar can, could e may para pedidos e permissões",
+      "Escrever 10 conselhos para um amigo que quer aprender inglês",
+      "Escrever 10 regras de um local (escola, escritório, aeroporto)",
+      "Fazer um role-play de pedido de conselho",
+      "Fazer um role-play de pedido de permissão",
+      "Ouvir 3 diálogos e anotar quais modais aparecem",
+      "Fazer os exercícios do livro e conferir o gabarito"
+     ]
+    },
+    {
+     "name": "Present Perfect: Primeiro Contato",
+     "items": [
+      "Estudar a formação do present perfect (have/has + particípio)",
+      "Aprender os particípios irregulares mais comuns (been, done, seen, gone, eaten…)",
+      "Estudar o uso para experiências de vida (Have you ever…?)",
+      "Estudar ever, never, already, yet e just",
+      "Diferenciar present perfect e past simple de forma básica",
+      "Estudar for e since com exemplos",
+      "Escrever 10 frases sobre experiências (I have visited…)",
+      "Fazer uma entrevista 'Have you ever…?' com 10 perguntas",
+      "Ouvir 3 pessoas contando experiências e anotar os verbos",
+      "Corrigir 10 erros (I have gone there yesterday)",
+      "Fazer os exercícios do livro e conferir o gabarito"
+     ]
+    },
+    {
+     "name": "Preposições, Tempo e Lugar",
+     "items": [
+      "Estudar in, on e at para tempo (in May, on Monday, at 5 pm)",
+      "Estudar in, on e at para lugar",
+      "Estudar preposições de movimento (to, from, into, out of, through)",
+      "Estudar for, during e while",
+      "Estudar from… to e between… and",
+      "Estudar preposições com adjetivos (interested in, good at, afraid of)",
+      "Estudar preposições com verbos (listen to, wait for, look at)",
+      "Fazer 30 exercícios de preposições",
+      "Escrever um parágrafo sobre a agenda da semana com 10 preposições",
+      "Revisar os erros mais frequentes no caderno",
+      "Criar 20 cartões no Anki de preposições com frases"
+     ]
+    },
+    {
+     "name": "Conectores, Frases Compostas e Ordem das Palavras",
+     "items": [
+      "Estudar and, but, or, so e because",
+      "Estudar although, however, also e too em frases simples",
+      "Estudar if (condicional zero e primeiro) de forma introdutória",
+      "Estudar when, while, before e after",
+      "Estudar a ordem das palavras em frases afirmativas, negativas e interrogativas",
+      "Estudar a posição dos advérbios (always, quickly, here)",
+      "Escrever 10 frases compostas com dois conectores",
+      "Transformar 10 frases simples em frases compostas",
+      "Ler um texto curto e sublinhar todos os conectores",
+      "Escrever um parágrafo de 80 palavras com 6 conectores",
+      "Revisar os erros mais comuns de ordem das palavras"
+     ]
+    },
+    {
+     "name": "Phrasal Verbs e Expressões Básicas",
+     "items": [
+      "Aprender 15 phrasal verbs de rotina (get up, wake up, turn on, turn off, put on…)",
+      "Aprender 15 phrasal verbs de movimento (go out, come back, look for, pick up…)",
+      "Aprender 10 phrasal verbs de comunicação (call back, hang up, write down…)",
+      "Aprender a diferença entre phrasal verbs separáveis e inseparáveis",
+      "Escrever 15 frases com os phrasal verbs aprendidos",
+      "Aprender 20 expressões comuns do dia a dia (by the way, in a hurry, take care…)",
+      "Aprender 15 colocações básicas (make a mistake, do homework, take a photo)",
+      "Reconhecer phrasal verbs em um texto ou vídeo curto",
+      "Fazer um quiz de phrasal verbs do British Council",
+      "Criar 30 cartões no Anki com exemplos",
+      "Usar 5 phrasal verbs em uma conversa de 5 minutos"
+     ]
+    },
+    {
+     "name": "Vocabulário: Saúde, Corpo e Bem-Estar",
+     "items": [
+      "Aprender 30 palavras de sintomas e doenças comuns (headache, fever, cough…)",
+      "Aprender o vocabulário de farmácia e de consulta",
+      "Fazer um role-play de consulta médica",
+      "Fazer um role-play de compra de remédios",
+      "Aprender conselhos de saúde (get some rest, drink water)",
+      "Falar sobre hábitos saudáveis em 8 frases",
+      "Ler um texto simples sobre exercícios e alimentação",
+      "Ouvir um diálogo de consulta e anotar sintomas e conselhos",
+      "Escrever uma mensagem avisando que está doente e não irá ao trabalho",
+      "Criar 25 cartões no Anki",
+      "Fazer um quiz sobre as partes do corpo e sintomas"
+     ]
+    },
+    {
+     "name": "Vocabulário: Viagens, Hotéis e Transporte",
+     "items": [
+      "Aprender 30 palavras de aeroporto e viagem",
+      "Aprender 25 palavras de hotel e acomodação",
+      "Aprender expressões de reserva e cancelamento",
+      "Aprender o vocabulário de passeios turísticos",
+      "Fazer um role-play de reserva de hotel por telefone",
+      "Fazer um role-play de reclamação simples sobre um quarto",
+      "Escrever um e-mail de reserva de 60 palavras",
+      "Ler um roteiro de viagem em inglês e anotar os horários",
+      "Ouvir uma conversa de turista e responder a 5 perguntas",
+      "Planejar uma viagem de 3 dias e descrever em 10 frases",
+      "Criar 30 cartões no Anki"
+     ]
+    },
+    {
+     "name": "Vocabulário: Trabalho, Estudos e Profissões",
+     "items": [
+      "Aprender 30 palavras do ambiente de trabalho (meeting, deadline, boss, team…)",
+      "Aprender 20 palavras de escritório e de tecnologia (email, file, attachment, password)",
+      "Aprender frases comuns de e-mail (Dear…, Best regards, Please find attached)",
+      "Falar sobre o trabalho atual e as tarefas, em 8 frases",
+      "Falar sobre experiências anteriores no passado, em 8 frases",
+      "Escrever uma apresentação profissional de 60 palavras",
+      "Fazer um role-play de uma ligação de trabalho simples",
+      "Ler 3 descrições de vagas básicas e anotar os requisitos",
+      "Ouvir um diálogo de entrevista de emprego simples",
+      "Criar 25 cartões no Anki",
+      "Escrever o seu currículo básico em inglês (5 linhas)"
+     ]
+    },
+    {
+     "name": "Vocabulário: Tecnologia, Mídia e Vida Social",
+     "items": [
+      "Aprender 30 palavras de tecnologia de uso comum (app, website, download, screen…)",
+      "Aprender 20 palavras de redes sociais e mensagens",
+      "Aprender as abreviações e as expressões de mensagens (BTW, ASAP, FYI)",
+      "Aprender os verbos de mídia (watch, stream, post, share, follow)",
+      "Falar sobre os aplicativos que mais usa em 8 frases",
+      "Escrever 5 mensagens curtas de convite, desculpa e agradecimento",
+      "Fazer um role-play de convite para um evento",
+      "Ouvir um diálogo de planos de fim de semana",
+      "Assistir a um vídeo curto de um criador em inglês e anotar 15 palavras",
+      "Criar 25 cartões no Anki",
+      "Escrever uma resenha de 60 palavras sobre um filme ou aplicativo"
+     ]
+    },
+    {
+     "name": "Listening A2",
+     "items": [
+      "Ouvir 15 áudios de nível A2 do British Council LearnEnglish",
+      "Assistir a 10 vídeos do BBC Learning English com legenda em inglês",
+      "Ouvir um podcast lento (BBC 6 Minute English ou VOA) por 10 minutos, 3 vezes por semana",
+      "Fazer 10 ditados de frases de 10 a 12 palavras",
+      "Fazer shadowing de 10 minutos por dia durante duas semanas",
+      "Responder a perguntas de compreensão após cada áudio",
+      "Anotar números, horas e nomes ouvidos em 10 diálogos",
+      "Ouvir uma conversa de 3 minutos e resumir em 3 frases",
+      "Assistir a um episódio de série simples com legenda em inglês e anotar 25 palavras",
+      "Registrar no caderno 'o que entendi' e 'o que não entendi'",
+      "Fazer um teste de escuta do Cambridge A2 Key"
+     ]
+    },
+    {
+     "name": "Reading A2",
+     "items": [
+      "Ler 15 textos do British Council LearnEnglish de nível A2",
+      "Ler um livro graduado de nível 1 ou 2 (Oxford Bookworms ou Cambridge English Readers)",
+      "Ler 10 e-mails e mensagens reais e responder a perguntas",
+      "Ler 5 notícias simples (VOA Learning English) e resumir em 3 frases",
+      "Ler 3 anúncios de emprego ou de aluguel e extrair as informações",
+      "Ler um cardápio, um horário e um mapa e responder a perguntas",
+      "Aprender a deduzir o significado de palavras pelo contexto",
+      "Sublinhar 10 palavras novas por texto e criar cartões no Anki",
+      "Ler em voz alta 5 minutos por dia durante duas semanas",
+      "Fazer um teste de leitura do Cambridge A2 Key",
+      "Registrar no caderno o que leu em cada semana"
+     ]
+    },
+    {
+     "name": "Writing A2: E-mails, Mensagens e Textos Curtos",
+     "items": [
+      "Estudar a estrutura de um e-mail informal (saudação, corpo e despedida)",
+      "Escrever 3 e-mails informais de 60 a 80 palavras",
+      "Escrever 2 e-mails formais curtos (reserva, pedido de informação)",
+      "Escrever um cartão-postal e uma mensagem de agradecimento",
+      "Escrever uma descrição de pessoa, lugar e evento (60 a 80 palavras)",
+      "Escrever uma narrativa curta no passado (80 palavras)",
+      "Usar conectores e pontuação corretamente em cada texto",
+      "Reescrever cada texto depois da correção",
+      "Pedir a correção de um tutor ou de uma IA e anotar as 5 correções mais frequentes",
+      "Praticar a escrita de datas, horas e endereços",
+      "Guardar os textos em uma pasta 'Writing A2' com a data"
+     ]
+    },
+    {
+     "name": "Speaking A2: Conversas Simuladas",
+     "items": [
+      "Fazer 10 role-plays sobre situações do dia a dia (loja, restaurante, hotel e transporte)",
+      "Fazer 5 conversas de 10 minutos com um tutor",
+      "Falar por 1 minuto sobre um tema simples sem parar",
+      "Falar sobre o passado e o futuro por 2 minutos",
+      "Descrever uma foto por 1 minuto",
+      "Fazer e responder a 20 perguntas pessoais",
+      "Aprender 20 expressões para ganhar tempo (well, let me think, I mean…)",
+      "Gravar uma conversa e anotar 5 erros",
+      "Praticar a pronúncia dos sons difíceis (th, r, h, vogais)",
+      "Fazer uma simulação da parte oral do Cambridge A2 Key",
+      "Registrar o tempo de fala por semana na planilha"
+     ]
+    },
+    {
+     "name": "Pronúncia: Ritmo, Acentuação e Formas Fracas",
+     "items": [
+      "Aprender a acentuação das palavras de duas e três sílabas",
+      "Aprender o som schwa /ə/ e as formas fracas (to, of, for, and)",
+      "Treinar a entonação de perguntas e afirmações",
+      "Treinar as contrações (I'll, we've, wouldn't)",
+      "Treinar a ligação entre palavras (connected speech)",
+      "Treinar os finais -s e -ed em frases",
+      "Treinar os sons /ɪ/ e /i:/, /æ/ e /e/",
+      "Fazer shadowing de 20 frases curtas",
+      "Gravar um texto de 60 palavras e comparar com o áudio",
+      "Pedir feedback de pronúncia a um tutor",
+      "Anotar os 10 sons mais difíceis e fazer um plano de reforço"
+     ]
+    },
+    {
+     "name": "Revisão, Erros Comuns e Checkpoint A2",
+     "items": [
+      "Revisar o English Notebook e escolher os 15 erros mais frequentes",
+      "Revisar os cartões do Anki por 15 minutos por dia durante 14 dias",
+      "Fazer a revisão de verbos irregulares com um quiz",
+      "Refazer os exercícios em que errou mais de 30%",
+      "Fazer um simulado completo do Cambridge A2 Key",
+      "Refazer o teste EF SET e comparar com o anterior",
+      "Gravar um vídeo de 3 minutos contando uma experiência recente e planos futuros",
+      "Escrever um e-mail de 100 palavras sobre uma viagem",
+      "Preencher a lista de 'eu consigo' do CEFR A2 e marcar o que falta",
+      "Planejar duas semanas de reforço nos pontos fracos",
+      "Planejar o início do B1 e a rotina das próximas 4 semanas"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "ENGLISH",
+   "name": "EN 03 · B1 Intermediário",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão leva você do A2 ao B1, o nível em que você passa a ter independência básica no idioma: entender o essencial de assuntos de trabalho, estudo e lazer, lidar com a maioria das situações em viagens, e produzir textos simples e coesos sobre temas conhecidos. Cobre present perfect (simples e contínuo), past perfect, used to e would, formas de futuro, condicionais (zero, 1 e 2), voz passiva, discurso indireto, orações relativas, modais de dedução, gerúndio e infinitivo, conectores, phrasal verbs e colocações, e vocabulário de trabalho, tecnologia, meio ambiente, saúde e opiniões. Treina leitura, escrita, escuta e conversação com tarefas progressivas.",
+    "",
+    "**Nível:** B1 (Intermediário) · **Carga estimada:** 350 a 400 horas guiadas acumuladas (valor aproximado da Cambridge English) · **Pré-requisitos:** Cartão EN 02 (A2) concluído.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O B1 é o primeiro nível de usuário independente. É onde o inglês começa a ser útil de verdade no trabalho e em viagens.",
+    "- É o mínimo exigido em muitos processos seletivos e em intercâmbios.",
+    "- Dá base para o B2, nível em que a maioria das empresas e das universidades internacionais passa a ser acessível.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- B1 permite ler documentação técnica simples, participar de reuniões com apoio e escrever e-mails objetivos.",
+    "- Muitos programas de bolsas e de trainee pedem B1 ou B2 comprovado com Cambridge B1 Preliminary, IELTS 4.0–5.0 ou testes equivalentes.",
+    "- Aplicações de IA e ferramentas de produtividade em inglês ficam mais acessíveis com este nível.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Contar histórias e experiências com clareza, usando os tempos verbais adequados.",
+    "- Dar opiniões e justificar com razões simples.",
+    "- Falar de planos, esperanças e hipóteses (if I had…).",
+    "- Entender os pontos principais de áudios e textos sobre assuntos familiares, em linguagem padrão.",
+    "- Escrever e-mails, relatos e textos de opinião de 120 a 180 palavras.",
+    "- Reportar o que alguém disse (discurso indireto) e descrever processos (voz passiva).",
+    "- Conduzir conversas em viagens e no trabalho sem depender de tradução.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Gramática e vocabulário**",
+    "- *English Grammar in Use* (intermediate), de Raymond Murphy (Cambridge University Press).",
+    "- *English Vocabulary in Use: Intermediate* (Cambridge).",
+    "- *English Collocations in Use: Intermediate* (Cambridge).",
+    "- *English Phrasal Verbs in Use: Intermediate* (Cambridge).",
+    "- Oxford 3000 e Oxford 5000 (B1).",
+    "- Cambridge Dictionary e Oxford Learner's Dictionaries.",
+    "",
+    "**Cursos e materiais**",
+    "- British Council LearnEnglish (nível B1) e LearnEnglish Grammar.",
+    "- BBC Learning English (6 Minute English, English at Work, Words in the News).",
+    "- Livros-texto: *English File Intermediate* (Oxford) e *Headway Intermediate* (Oxford).",
+    "- Cambridge B1 Preliminary (PET): provas de amostra e preparação (cambridgeenglish.org).",
+    "",
+    "**Escuta e leitura**",
+    "- Podcasts: BBC 6 Minute English, Luke's English Podcast e All Ears English.",
+    "- TED-Ed e TED Talks com legenda em inglês.",
+    "- Leituras graduadas de nível 3 e 4 (Oxford Bookworms e Cambridge English Readers).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Pare de traduzir. Treine pensar diretamente em inglês com frases curtas e comuns.",
+    "- Consuma conteúdo que você gosta: séries, vídeos e podcasts de temas do seu interesse mantêm a constância.",
+    "- Grave sua voz e escreva todos os dias. Sem produzir, o B1 vira um platô.",
+    "- Aprenda colocações (make a decision, take a risk), não palavras isoladas.",
+    "- Peça correção a um tutor humano ao menos 2 vezes por mês. Erros recorrentes se fossilizam."
+   ],
+   "checklists": [
+    {
+     "name": "Ponte A2 → B1: Revisão e Diagnóstico",
+     "items": [
+      "Fazer o teste EF SET e registrar o resultado",
+      "Fazer um teste de nível do British Council LearnEnglish e registrar o resultado",
+      "Revisar passado simples, passado contínuo e futuro com 40 exercícios",
+      "Revisar o vocabulário do A2 com 150 cartões do Anki",
+      "Identificar as 5 maiores dificuldades do A2 e planejar reforço",
+      "Escolher o livro principal do B1 (English Grammar in Use ou English File Intermediate)",
+      "Definir a meta do B1, o prazo e o formato de comprovação (Cambridge B1 Preliminary, por exemplo)",
+      "Montar a rotina semanal de estudo com 5 dias e blocos de escuta, leitura, escrita e fala",
+      "Gravar um áudio de 2 minutos sobre um tema livre como linha de base",
+      "Escrever um texto de 120 palavras como linha de base",
+      "Atualizar a planilha de progresso"
+     ]
+    },
+    {
+     "name": "Present Perfect Simple e Past Simple",
+     "items": [
+      "Estudar o present perfect para ações que continuam até agora",
+      "Estudar o present perfect para resultados e experiências",
+      "Estudar for, since, already, yet, just, still e ever",
+      "Diferenciar present perfect e past simple com expressões de tempo",
+      "Estudar 'have been to' e 'have gone to'",
+      "Escrever 15 frases sobre suas experiências e conquistas",
+      "Fazer uma entrevista sobre experiências com 10 perguntas",
+      "Corrigir 15 erros (I have seen him yesterday)",
+      "Assistir a 3 vídeos curtos e anotar os usos do present perfect",
+      "Fazer os exercícios do livro e conferir o gabarito",
+      "Criar 20 cartões no Anki com frases de present perfect"
+     ]
+    },
+    {
+     "name": "Present Perfect Continuous e Tempos Perfeitos",
+     "items": [
+      "Estudar o present perfect continuous (I have been working)",
+      "Diferenciar present perfect simple e continuous",
+      "Estudar o past perfect (I had finished)",
+      "Diferenciar past perfect e past simple em narrativas",
+      "Estudar o past perfect continuous de forma introdutória",
+      "Estudar as expressões by the time, before, after e already",
+      "Escrever uma narrativa de 120 palavras usando os três tempos",
+      "Contar uma história em voz alta com eventos em ordem diferente",
+      "Corrigir 15 erros de escolha do tempo verbal",
+      "Fazer os exercícios do livro e conferir o gabarito",
+      "Ouvir um relato e identificar a ordem dos eventos"
+     ]
+    },
+    {
+     "name": "Used To, Would e Hábitos no Passado",
+     "items": [
+      "Estudar used to para hábitos e estados passados",
+      "Estudar would para hábitos passados e a diferença para used to",
+      "Estudar be used to e get used to",
+      "Estudar a diferença entre used to + verbo e be used to + -ing",
+      "Escrever 10 frases sobre a sua infância",
+      "Escrever 10 frases sobre mudanças na sua rotina",
+      "Falar 2 minutos sobre como a sua cidade mudou",
+      "Fazer uma entrevista com alguém mais velho sobre como era antes",
+      "Corrigir 10 erros típicos (I am used to wake up early)",
+      "Fazer os exercícios do livro e conferir o gabarito",
+      "Criar 15 cartões no Anki"
+     ]
+    },
+    {
+     "name": "Formas de Futuro e Previsões",
+     "items": [
+      "Revisar will, going to e present continuous para o futuro",
+      "Estudar o present simple para horários e programações",
+      "Estudar o future continuous (I will be working)",
+      "Estudar o future perfect (I will have finished)",
+      "Estudar as expressões de probabilidade (probably, definitely, I doubt)",
+      "Estudar be about to, be likely to e be due to",
+      "Escrever 10 previsões para a sua carreira e 10 para a sua cidade",
+      "Falar sobre os planos de 5 anos por 2 minutos",
+      "Escrever um e-mail de agenda para uma reunião (80 palavras)",
+      "Corrigir 10 erros de futuro",
+      "Fazer os exercícios do livro e conferir o gabarito"
+     ]
+    },
+    {
+     "name": "Condicionais: Zero, Primeira e Segunda",
+     "items": [
+      "Estudar a condicional zero (If you heat ice, it melts)",
+      "Estudar a primeira condicional (If it rains, I will stay)",
+      "Estudar a segunda condicional (If I had time, I would travel)",
+      "Estudar 'if I were you' para dar conselhos",
+      "Estudar unless, as long as, provided that e in case",
+      "Diferenciar as três condicionais com 20 exercícios",
+      "Escrever 10 frases hipotéticas sobre a sua vida",
+      "Falar por 2 minutos 'If I could change one thing in my life…'",
+      "Ouvir 3 áudios curtos e identificar as condicionais",
+      "Corrigir 10 erros típicos (If I will go…)",
+      "Criar 20 cartões no Anki"
+     ]
+    },
+    {
+     "name": "Voz Passiva",
+     "items": [
+      "Estudar a formação da voz passiva (be + particípio)",
+      "Estudar a passiva no presente, no passado e no futuro",
+      "Estudar a passiva com modais (can be done)",
+      "Estudar quando usar a voz passiva (agente desconhecido ou irrelevante)",
+      "Transformar 20 frases da voz ativa para a passiva",
+      "Descrever um processo (como o café é produzido) em 8 frases",
+      "Ler 3 textos técnicos curtos e sublinhar as estruturas passivas",
+      "Escrever um parágrafo de 100 palavras sobre como um produto é feito",
+      "Corrigir 10 erros (The car was stolen by someone → The car was stolen)",
+      "Fazer os exercícios do livro e conferir o gabarito",
+      "Criar 15 cartões no Anki"
+     ]
+    },
+    {
+     "name": "Discurso Indireto e Perguntas Indiretas",
+     "items": [
+      "Estudar o discurso indireto (He said that…)",
+      "Estudar as mudanças de tempo verbal (present → past)",
+      "Estudar as mudanças de pronomes e de expressões de tempo e lugar",
+      "Estudar say, tell, ask e suggest",
+      "Estudar perguntas indiretas (Could you tell me where…?)",
+      "Estudar as perguntas tags (isn't it? don't you?)",
+      "Transformar 20 frases do discurso direto para o indireto",
+      "Reportar uma conversa que você ouviu em um áudio",
+      "Fazer um role-play de pedido de informação com perguntas indiretas",
+      "Corrigir 10 erros típicos",
+      "Fazer os exercícios do livro e conferir o gabarito"
+     ]
+    },
+    {
+     "name": "Orações Relativas e Conectores",
+     "items": [
+      "Estudar who, which, that, whose, where e when em orações relativas",
+      "Estudar as orações relativas definidoras e não definidoras",
+      "Estudar a omissão do pronome relativo",
+      "Estudar os conectores de contraste (although, despite, however)",
+      "Estudar os conectores de causa e de resultado (because of, so, therefore)",
+      "Estudar os conectores de adição e de sequência (moreover, in addition, then)",
+      "Combinar 15 frases simples em frases mais longas com relativas",
+      "Escrever um parágrafo de 120 palavras com 8 conectores",
+      "Ler um texto e destacar os conectores e sua função",
+      "Corrigir 10 erros",
+      "Fazer os exercícios do livro e conferir o gabarito"
+     ]
+    },
+    {
+     "name": "Modais de Dedução, Obrigação e Possibilidade",
+     "items": [
+      "Estudar must, might, may, could e can't para dedução no presente",
+      "Estudar must have, might have e can't have para dedução no passado",
+      "Estudar had to, didn't have to e needn't have",
+      "Estudar be allowed to, be supposed to e be able to",
+      "Estudar should have e ought to have",
+      "Escrever 10 suposições sobre fotos ou situações",
+      "Falar sobre o que podia ter acontecido em 5 situações",
+      "Escrever 8 regras e 8 recomendações para um local",
+      "Ouvir 3 diálogos e anotar os modais usados",
+      "Corrigir 10 erros",
+      "Fazer os exercícios do livro e conferir o gabarito"
+     ]
+    },
+    {
+     "name": "Gerúndio, Infinitivo e Estruturas com Verbos",
+     "items": [
+      "Estudar verbos seguidos de gerúndio (enjoy, avoid, suggest)",
+      "Estudar verbos seguidos de infinitivo (decide, want, hope)",
+      "Estudar verbos que aceitam as duas formas com mudança de significado (stop, remember, try)",
+      "Estudar verbo + objeto + infinitivo (want you to, ask him to)",
+      "Estudar o infinitivo de finalidade (I went there to study)",
+      "Estudar a diferença entre for e to para finalidade",
+      "Estudar preposição + gerúndio (interested in learning)",
+      "Escrever 20 frases com as estruturas",
+      "Corrigir 10 erros (I enjoy to read)",
+      "Fazer os exercícios do livro e conferir o gabarito",
+      "Criar 20 cartões no Anki"
+     ]
+    },
+    {
+     "name": "Phrasal Verbs, Colocações e Expressões Idiomáticas B1",
+     "items": [
+      "Aprender 40 phrasal verbs de nível B1 (carry on, give up, find out, set up…)",
+      "Aprender 30 colocações comuns (make a decision, take a risk, do research)",
+      "Aprender 20 expressões idiomáticas básicas (a piece of cake, break the ice)",
+      "Aprender 20 preposições dependentes (depend on, apologise for)",
+      "Escrever 25 frases com as novas estruturas",
+      "Ler 3 textos e sublinhar as colocações",
+      "Fazer quizzes de colocações do Cambridge e do British Council",
+      "Usar 10 colocações novas em uma conversa de 5 minutos",
+      "Criar 40 cartões no Anki",
+      "Revisar as colocações a cada semana",
+      "Fazer um mini glossário por tema"
+     ]
+    },
+    {
+     "name": "Vocabulário: Trabalho, Carreira e Negócios",
+     "items": [
+      "Aprender 40 palavras de carreira e processos seletivos",
+      "Aprender 30 palavras de reuniões e de projetos (agenda, schedule, update…)",
+      "Aprender 30 palavras de finanças básicas (budget, profit, invoice…)",
+      "Aprender as frases comuns de e-mail profissional",
+      "Escrever 3 e-mails profissionais de 100 a 120 palavras",
+      "Fazer um role-play de entrevista de emprego (apresentação, pontos fortes e perguntas)",
+      "Fazer um role-play de reunião curta com atualização de projeto",
+      "Escrever o currículo e a carta de apresentação em inglês",
+      "Ouvir uma entrevista de trabalho e anotar as perguntas",
+      "Criar 40 cartões no Anki",
+      "Praticar 10 minutos de 'small talk' profissional"
+     ]
+    },
+    {
+     "name": "Vocabulário: Tecnologia, Meio Ambiente e Sociedade",
+     "items": [
+      "Aprender 40 palavras de tecnologia e IA (algorithm, privacy, data…)",
+      "Aprender 30 palavras de meio ambiente (climate, renewable, pollution…)",
+      "Aprender 30 palavras de sociedade e notícias (election, law, economy…)",
+      "Ler 5 notícias de nível B1 e resumir em 3 frases cada",
+      "Ouvir 5 podcasts curtos (BBC 6 Minute English) e anotar os argumentos",
+      "Escrever um texto de opinião de 120 palavras sobre tecnologia",
+      "Escrever um texto de opinião de 120 palavras sobre meio ambiente",
+      "Fazer um debate de 5 minutos com um tutor sobre um tema",
+      "Criar 40 cartões no Anki",
+      "Fazer um quiz de vocabulário temático",
+      "Montar um glossário de 100 palavras de temas atuais"
+     ]
+    },
+    {
+     "name": "Vocabulário: Saúde, Educação, Cultura e Lazer",
+     "items": [
+      "Aprender 30 palavras de saúde e bem-estar",
+      "Aprender 30 palavras de educação (degree, scholarship, course…)",
+      "Aprender 30 palavras de cultura, arte e entretenimento",
+      "Aprender 20 palavras de esporte e lazer",
+      "Falar sobre a sua experiência de estudo em 2 minutos",
+      "Falar sobre um filme ou livro recente em 2 minutos",
+      "Escrever uma resenha de 120 palavras",
+      "Ouvir 3 entrevistas curtas sobre cultura e anotar as ideias",
+      "Criar 30 cartões no Anki",
+      "Fazer um quiz de vocabulário",
+      "Montar um glossário de 80 palavras"
+     ]
+    },
+    {
+     "name": "Opiniões, Argumentos e Discussão",
+     "items": [
+      "Aprender 25 expressões para dar opinião (In my opinion, I believe…)",
+      "Aprender 20 expressões para concordar e discordar",
+      "Aprender 20 expressões para pedir e dar esclarecimentos",
+      "Aprender a estrutura de um argumento (afirmação, razão e exemplo)",
+      "Praticar um debate de 5 minutos com um tutor",
+      "Praticar dar prós e contras de um tema em 2 minutos",
+      "Escrever um parágrafo de opinião de 100 palavras",
+      "Escrever um texto 'for and against' de 150 palavras",
+      "Ouvir um debate curto e anotar os argumentos",
+      "Gravar uma resposta de 2 minutos a 'Do you think… ?'",
+      "Pedir feedback a um tutor sobre a clareza dos argumentos"
+     ]
+    },
+    {
+     "name": "Listening B1",
+     "items": [
+      "Ouvir 20 áudios de nível B1 do British Council LearnEnglish",
+      "Ouvir 10 episódios do BBC 6 Minute English com transcrição",
+      "Assistir a 10 TED Talks de até 10 minutos com legenda em inglês",
+      "Assistir a uma série em inglês com legenda em inglês (5 episódios)",
+      "Fazer 15 ditados de frases de 12 a 15 palavras",
+      "Fazer shadowing de 10 minutos por dia durante 3 semanas",
+      "Resumir cada áudio em 3 a 5 frases",
+      "Ouvir notícias do VOA Learning English e anotar 5 fatos",
+      "Aprender a reconhecer as formas fracas e as contrações em fala natural",
+      "Ouvir conversas rápidas e treinar a captar palavras-chave",
+      "Fazer um teste de escuta do Cambridge B1 Preliminary"
+     ]
+    },
+    {
+     "name": "Reading B1",
+     "items": [
+      "Ler 20 textos do British Council LearnEnglish de nível B1",
+      "Ler um livro graduado de nível 3 ou 4 e anotar 30 palavras",
+      "Ler 10 notícias do VOA Learning English ou do BBC Learning English",
+      "Ler 5 artigos de opinião curtos e identificar a ideia principal",
+      "Ler 5 e-mails e relatórios curtos de trabalho",
+      "Treinar skimming (ideia geral) e scanning (informação específica)",
+      "Treinar a inferência de significado pelo contexto",
+      "Ler em voz alta 10 minutos por dia durante 2 semanas",
+      "Criar 10 cartões por texto no Anki",
+      "Fazer um teste de leitura do Cambridge B1 Preliminary",
+      "Registrar semanalmente o que leu e quanto entendeu"
+     ]
+    },
+    {
+     "name": "Writing B1: E-mails, Relatos e Textos de Opinião",
+     "items": [
+      "Escrever 4 e-mails (formal e informal) de 100 a 140 palavras",
+      "Escrever 3 relatos de experiência de 120 a 150 palavras",
+      "Escrever 3 textos de opinião de 130 a 160 palavras",
+      "Escrever 2 resenhas de 120 palavras",
+      "Escrever 2 histórias de 150 palavras com início, desenvolvimento e fim",
+      "Praticar parágrafos com ideia principal e exemplo",
+      "Revisar cada texto com checklist (tempo verbal, conectores, pontuação e ortografia)",
+      "Reescrever cada texto depois da correção",
+      "Pedir a correção de um tutor ou de uma IA e anotar os 5 erros mais frequentes",
+      "Fazer uma simulação da parte escrita do Cambridge B1 Preliminary",
+      "Guardar os textos em uma pasta 'Writing B1' com a data"
+     ]
+    },
+    {
+     "name": "Speaking B1 e Pronúncia",
+     "items": [
+      "Fazer 10 conversas de 20 minutos com um tutor sobre temas variados",
+      "Falar 2 minutos sobre um tema sem preparação, 3 vezes por semana",
+      "Contar uma história pessoal por 3 minutos",
+      "Descrever uma foto por 1 minuto e discutir por mais 2",
+      "Fazer um role-play de situação de trabalho e de viagem",
+      "Praticar entonação e ritmo com 20 frases em shadowing",
+      "Treinar sons difíceis (th, r, h, vogais longas e curtas)",
+      "Gravar e ouvir 5 conversas anotando 5 erros por conversa",
+      "Aprender 30 'filler words' naturais (you know, I mean, actually)",
+      "Fazer uma simulação da parte oral do Cambridge B1 Preliminary",
+      "Registrar o tempo de fala por semana"
+     ]
+    },
+    {
+     "name": "Revisão, Erros Comuns e Checkpoint B1",
+     "items": [
+      "Revisar o English Notebook e escolher os 20 erros mais frequentes",
+      "Revisar os cartões do Anki por 20 minutos por dia durante 14 dias",
+      "Refazer exercícios dos tópicos com menos de 80% de acerto",
+      "Fazer um simulado completo do Cambridge B1 Preliminary",
+      "Refazer o teste EF SET e comparar com o anterior",
+      "Gravar um vídeo de 4 minutos com opinião, experiência e planos",
+      "Escrever um texto de 150 palavras sem consulta",
+      "Fazer uma conversa de 15 minutos com um tutor, sem consultar notas",
+      "Preencher a lista de 'eu consigo' do CEFR B1 e marcar o que falta",
+      "Planejar duas semanas de reforço nos pontos fracos",
+      "Planejar o início do B2 e a rotina das próximas 4 semanas"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "ENGLISH",
+   "name": "EN 04 · B2 Intermediário Superior",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão leva você de B1 a B2, o nível de usuário independente avançado: entender textos e falas complexos sobre temas concretos e abstratos, interagir com fluência e espontaneidade e produzir textos claros e detalhados. Cobre condicionais mistas, wish e if only, voz passiva avançada e causativa, discurso indireto avançado, modais perfeitos, orações relativas e particípios, inversão, artigos e determinantes, phrasal verbs, idiomatismos, colocações e formação de palavras, registro formal e informal, marcadores de discurso, e a escrita de ensaios, relatórios, propostas e resenhas. Treina escuta e leitura de materiais autênticos, apresentações e debates, e termina com um checkpoint e a preparação para provas B2.",
+    "",
+    "**Nível:** B2 (Intermediário Superior) · **Carga estimada:** 500 a 600 horas guiadas acumuladas (valor aproximado da Cambridge English) · **Pré-requisitos:** Cartão EN 03 (B1) concluído.",
+    "",
+    "## 🎯 Por que estudar",
+    "- O B2 é o nível exigido por muitas universidades, empresas multinacionais e vagas internacionais.",
+    "- Marca a passagem de 'entender e se virar' para 'trabalhar e estudar em inglês'.",
+    "- Permite consumir conteúdo autêntico (séries, podcasts, artigos e documentação) sem apoio constante.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- B2 é a referência de exigência em grande parte das vagas de tecnologia, finanças, consultoria e indústria com atuação global.",
+    "- Cambridge B2 First, IELTS (5.5 a 6.5) e TOEFL iBT (cerca de 72 a 94) são os certificados mais aceitos para esse nível.",
+    "- Com B2, entrevistas, reuniões e documentação em inglês deixam de ser um obstáculo e viram oportunidade de crescimento.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Entender as ideias principais de textos e áudios complexos, inclusive discussões técnicas na sua área.",
+    "- Interagir com falantes nativos com fluência e espontaneidade, sem esforço excessivo.",
+    "- Produzir textos claros e detalhados sobre vários temas, defendendo um ponto de vista.",
+    "- Usar com precisão condicionais, voz passiva, discurso indireto e conectores avançados.",
+    "- Adaptar o registro (formal e informal) ao contexto.",
+    "- Fazer apresentações de 5 a 10 minutos e participar de debates.",
+    "- Alcançar a pontuação-alvo em um exame B2 (Cambridge B2 First, IELTS ou TOEFL).",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Gramática e vocabulário**",
+    "- *English Grammar in Use* (intermediate) e *Advanced Grammar in Use* (partes iniciais), de Raymond Murphy e Martin Hewings (Cambridge University Press).",
+    "- *English Vocabulary in Use: Upper-intermediate* (Cambridge).",
+    "- *English Collocations in Use: Intermediate* e *Advanced* (Cambridge).",
+    "- *English Idioms in Use* e *English Phrasal Verbs in Use* (Cambridge).",
+    "- *Practical English Usage*, de Michael Swan (Oxford University Press).",
+    "- Oxford 5000 e Academic Word List (Coxhead).",
+    "",
+    "**Cursos e materiais**",
+    "- British Council LearnEnglish (B2) e LearnEnglish Grammar.",
+    "- BBC Learning English (Words in the News, English at Work).",
+    "- *English File Upper-Intermediate* (Oxford) e *Headway Upper-Intermediate* (Oxford).",
+    "- *Cambridge English: First (FCE) Practice Tests* e *Complete First* (Cambridge).",
+    "- IELTS: materiais oficiais (ielts.org) e *Cambridge IELTS* (volumes de prova).",
+    "- TOEFL iBT: materiais oficiais do ETS (ets.org).",
+    "",
+    "**Escuta e leitura autênticas**",
+    "- Podcasts: The Economist Podcasts, NPR, Stuff You Should Know, The Daily e Lex Fridman Podcast.",
+    "- TED Talks e canais de conteúdo técnico e educativo em inglês.",
+    "- The Economist, The Guardian, BBC News e The New York Times.",
+    "- Livros graduados níveis 5 e 6 e romances adaptados e originais.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- A transição para o B2 exige muito input autêntico. Aumente a escuta e a leitura de conteúdo real todos os dias.",
+    "- Evite o excesso de vocabulário rebuscado. Naturalidade vale mais que palavras complexas.",
+    "- Revise a pronúncia e a entonação com regularidade. É o que mais pesa na compreensão do ouvinte.",
+    "- Treine as provas em tempo real. Muita gente sabe o inglês, mas perde pontos por gestão do tempo.",
+    "- Peça feedback de um tutor profissional para os textos e a fala. Erros fossilizados são difíceis de perceber sozinho."
+   ],
+   "checklists": [
+    {
+     "name": "Ponte B1 → B2: Revisão e Diagnóstico",
+     "items": [
+      "Fazer o teste EF SET e registrar o resultado",
+      "Fazer o teste de nível do Cambridge English (Test Your English) e registrar o resultado",
+      "Revisar as condicionais, a voz passiva e o discurso indireto do B1 com 40 exercícios",
+      "Revisar o vocabulário do B1 com 200 cartões do Anki",
+      "Escolher a certificação-alvo (Cambridge B2 First, IELTS ou TOEFL iBT) e a data",
+      "Escolher o livro principal do B2 (English File Upper-Intermediate ou Complete First)",
+      "Montar a rotina semanal com blocos de escuta, leitura, escrita, fala e revisão",
+      "Gravar um áudio de 3 minutos sobre um tema livre como linha de base",
+      "Escrever um texto de 180 palavras como linha de base",
+      "Mapear as 5 maiores dificuldades do B1 e planejar reforço",
+      "Atualizar a planilha de progresso"
+     ]
+    },
+    {
+     "name": "Condicionais Mistas, Wish e If Only",
+     "items": [
+      "Revisar a primeira, a segunda e a terceira condicional",
+      "Estudar as condicionais mistas (If I had studied, I would be a doctor now)",
+      "Estudar wish e if only para o presente (I wish I had more time)",
+      "Estudar wish e if only para o passado (I wish I had gone)",
+      "Estudar wish + would e a diferença para 'hope'",
+      "Estudar as variações (supposing, as long as, otherwise, but for)",
+      "Escrever 15 frases sobre arrependimentos e hipóteses",
+      "Falar 3 minutos sobre 'If I could go back…'",
+      "Corrigir 15 erros de condicional",
+      "Fazer os exercícios do livro e conferir o gabarito",
+      "Criar 20 cartões no Anki"
+     ]
+    },
+    {
+     "name": "Voz Passiva Avançada e Causativa",
+     "items": [
+      "Estudar as estruturas passivas com verbos de relato (It is said that…)",
+      "Estudar a passiva com dois objetos (He was given a book)",
+      "Estudar a passiva com gerúndio e infinitivo (I hate being told what to do)",
+      "Estudar a construção causativa (have something done, get something done)",
+      "Estudar a passiva com modais perfeitos (should have been done)",
+      "Transformar 20 frases ativas em passivas mais complexas",
+      "Escrever um parágrafo formal em voz passiva (relatório)",
+      "Ler 3 textos acadêmicos e destacar as estruturas passivas",
+      "Corrigir 10 erros",
+      "Fazer os exercícios do livro e conferir o gabarito",
+      "Criar 15 cartões no Anki"
+     ]
+    },
+    {
+     "name": "Discurso Indireto Avançado e Verbos de Relato",
+     "items": [
+      "Estudar os verbos de relato (admit, claim, deny, suggest, insist…)",
+      "Estudar as estruturas dos verbos de relato (verb + that, verb + -ing, verb + to)",
+      "Estudar o discurso indireto de perguntas, pedidos e ordens",
+      "Estudar as mudanças em modais e em tempos passados",
+      "Estudar a omissão de mudança de tempo quando a informação é atual",
+      "Reportar 10 diálogos e notícias que ouviu",
+      "Escrever um resumo de uma entrevista com verbos de relato",
+      "Transformar 20 frases em discurso indireto",
+      "Corrigir 10 erros típicos",
+      "Fazer os exercícios do livro e conferir o gabarito",
+      "Criar 15 cartões no Anki"
+     ]
+    },
+    {
+     "name": "Modais Perfeitos e Dedução Avançada",
+     "items": [
+      "Estudar must have, can't have, might have e could have",
+      "Estudar should have, ought to have e needn't have",
+      "Estudar would have e a diferença para could have",
+      "Estudar a dedução com o passado contínuo (He must have been working)",
+      "Estudar a diferença entre modais de obrigação, proibição e conselho",
+      "Estudar os modais em contextos formais e informais",
+      "Analisar 5 situações e escrever hipóteses sobre o que aconteceu",
+      "Falar sobre erros do passado e o que poderia ter sido feito",
+      "Ouvir um caso curto e escrever 8 deduções",
+      "Corrigir 10 erros",
+      "Fazer os exercícios do livro e conferir o gabarito"
+     ]
+    },
+    {
+     "name": "Orações Relativas, Particípios e Estruturas Complexas",
+     "items": [
+      "Estudar as orações relativas com preposição (the person to whom I spoke)",
+      "Estudar as orações relativas não definidoras com vírgula",
+      "Estudar a redução de orações relativas com particípio (the man standing there)",
+      "Estudar as orações de particípio (Having finished, I left)",
+      "Estudar a estrutura 'the more… the more…'",
+      "Estudar as estruturas de substituição e elipse",
+      "Combinar 20 pares de frases em uma frase mais elegante",
+      "Reescrever um parágrafo seu usando estruturas mais complexas",
+      "Ler 3 textos de jornal e destacar as estruturas",
+      "Corrigir 10 erros",
+      "Fazer os exercícios do livro e conferir o gabarito"
+     ]
+    },
+    {
+     "name": "Inversão, Ênfase e Estruturas Formais",
+     "items": [
+      "Estudar a inversão após advérbios negativos (Never have I seen…)",
+      "Estudar a inversão em condicionais (Had I known, I would have…)",
+      "Estudar 'so… that' e 'such… that'",
+      "Estudar a ênfase com cleft sentences (What I need is…, It was John who…)",
+      "Estudar a ênfase com do/does/did (I did tell you)",
+      "Estudar a inversão com 'only', 'not only… but also' e 'no sooner'",
+      "Escrever 15 frases enfáticas",
+      "Ler um discurso e destacar as estruturas enfáticas",
+      "Usar 5 estruturas enfáticas em uma apresentação de 3 minutos",
+      "Corrigir 10 erros",
+      "Fazer os exercícios do livro e conferir o gabarito"
+     ]
+    },
+    {
+     "name": "Artigos, Determinantes, Quantificadores e Pronomes Avançados",
+     "items": [
+      "Revisar os usos de a, an, the e zero article com 30 exercícios",
+      "Estudar os artigos com nomes próprios, geográficos e institucionais",
+      "Estudar both, either, neither, all, each e every",
+      "Estudar os pronomes reflexivos e recíprocos (each other, one another)",
+      "Estudar substantivos coletivos e concordância (The team is/are)",
+      "Estudar a concordância com 'a number of' e 'the number of'",
+      "Estudar 'one' e 'ones' como substitutos",
+      "Estudar a diferença entre other, another, others e the other",
+      "Fazer 30 exercícios mistos",
+      "Corrigir 10 erros",
+      "Criar 20 cartões no Anki"
+     ]
+    },
+    {
+     "name": "Phrasal Verbs, Idioms e Expressões B2",
+     "items": [
+      "Aprender 50 phrasal verbs de nível B2 (carry out, come up with, put up with…)",
+      "Aprender 30 expressões idiomáticas (once in a blue moon, under the weather…)",
+      "Aprender 30 colocações de nível B2 (reach a conclusion, draw attention to…)",
+      "Aprender 20 expressões de ligação e de transição na fala",
+      "Aprender 20 expressões formais e informais equivalentes",
+      "Escrever 30 frases com as novas expressões",
+      "Ler 3 textos e sublinhar os phrasal verbs e os idioms",
+      "Usar 10 expressões novas em uma conversa de 5 minutos",
+      "Criar 50 cartões no Anki",
+      "Fazer quizzes do Cambridge e do British Council",
+      "Revisar semanalmente"
+     ]
+    },
+    {
+     "name": "Formação de Palavras e Vocabulário Acadêmico",
+     "items": [
+      "Estudar prefixos e sufixos (un-, dis-, -ment, -ness, -able)",
+      "Estudar famílias de palavras (decide, decision, decisive)",
+      "Estudar a conversão de classe (noun → verb)",
+      "Estudar os adjetivos compostos (well-known, long-term)",
+      "Estudar o Academic Word List (Coxhead) em 5 blocos de 60 palavras",
+      "Fazer 30 exercícios de formação de palavras (Use of English do B2 First)",
+      "Estudar os verbos formais equivalentes aos phrasal verbs",
+      "Ler 3 artigos acadêmicos simples e anotar o vocabulário",
+      "Usar 20 palavras acadêmicas em textos próprios",
+      "Criar 60 cartões no Anki",
+      "Fazer um mini glossário por tema"
+     ]
+    },
+    {
+     "name": "Registro, Estilo e Marcadores de Discurso",
+     "items": [
+      "Estudar a diferença entre registro formal, neutro e informal",
+      "Estudar as expressões formais de e-mail e de relatório",
+      "Estudar o uso de contrações, gírias e linguagem coloquial",
+      "Estudar a polidez em pedidos, recusas e críticas",
+      "Estudar os marcadores de discurso (on the other hand, as a result, in conclusion)",
+      "Estudar a coesão: referência, substituição e elipse",
+      "Reescrever 5 textos informais em formais e vice-versa",
+      "Analisar um e-mail ruim e reescrevê-lo",
+      "Gravar uma fala formal e uma informal sobre o mesmo tema",
+      "Corrigir 10 erros de registro",
+      "Criar 20 cartões no Anki"
+     ]
+    },
+    {
+     "name": "Listening B2: Materiais Autênticos",
+     "items": [
+      "Ouvir 20 episódios de podcasts reais (BBC, NPR ou The Economist)",
+      "Assistir a 15 TED Talks de 10 a 18 minutos com legenda em inglês",
+      "Assistir a uma série ou documentário com legenda em inglês por 10 episódios",
+      "Fazer 15 ditados de trechos de 20 a 30 palavras",
+      "Fazer shadowing de 10 minutos por dia durante 4 semanas",
+      "Resumir cada áudio em 5 a 8 frases",
+      "Treinar sotaques (britânico, americano, australiano e indiano) com 5 áudios de cada",
+      "Treinar a escuta de números, datas e nomes em contextos rápidos",
+      "Fazer 5 testes de escuta do Cambridge B2 First",
+      "Fazer 3 testes de escuta do IELTS",
+      "Anotar 20 expressões novas por semana e revisar"
+     ]
+    },
+    {
+     "name": "Reading B2: Textos Autênticos",
+     "items": [
+      "Ler 20 artigos de jornais (BBC, The Guardian, The Economist)",
+      "Ler 2 livros graduados de nível 5 ou 6, ou um romance adaptado",
+      "Ler 10 artigos técnicos de blogs da sua área",
+      "Treinar skimming e scanning em textos longos com cronômetro",
+      "Treinar a inferência de opinião, atitude e tom do autor",
+      "Treinar as perguntas de múltipla escolha e de lacunas",
+      "Resumir 10 artigos em 5 frases cada",
+      "Ler em voz alta 10 minutos por dia durante 2 semanas",
+      "Fazer 5 testes de leitura do Cambridge B2 First",
+      "Fazer 3 testes de leitura do IELTS",
+      "Criar 10 cartões por artigo no Anki"
+     ]
+    },
+    {
+     "name": "Writing B2: Ensaios, Relatórios e Propostas",
+     "items": [
+      "Estudar a estrutura de um ensaio de opinião (introdução, argumentos e conclusão)",
+      "Escrever 4 ensaios de 180 a 220 palavras",
+      "Estudar a estrutura de um relatório (título, introdução, seções e recomendações)",
+      "Escrever 2 relatórios de 180 a 220 palavras",
+      "Estudar a estrutura de uma proposta",
+      "Escrever 2 propostas de 180 a 220 palavras",
+      "Escrever 2 resenhas de 180 palavras",
+      "Escrever 3 e-mails e cartas formais de 140 a 180 palavras",
+      "Treinar o planejamento de 5 minutos antes de cada texto",
+      "Revisar cada texto com checklist (estrutura, coesão, vocabulário, gramática e registro)",
+      "Pedir a correção de um tutor e reescrever cada texto depois da correção"
+     ]
+    },
+    {
+     "name": "Speaking B2: Apresentações e Debates",
+     "items": [
+      "Fazer 10 conversas de 30 minutos com um tutor sobre temas variados",
+      "Preparar e fazer 3 apresentações de 5 minutos sobre temas da sua área",
+      "Preparar e fazer 1 apresentação de 10 minutos com slides",
+      "Participar de 5 debates com opiniões contrárias",
+      "Falar 3 minutos sem preparação sobre um tema abstrato",
+      "Descrever e comparar duas fotos por 1 minuto",
+      "Aprender 30 expressões para organizar o discurso (first of all, let me elaborate…)",
+      "Aprender 20 expressões para interromper e retomar a fala",
+      "Gravar e ouvir 5 apresentações anotando erros e hesitações",
+      "Fazer 3 simulados de speaking do Cambridge B2 First",
+      "Fazer 2 simulados de speaking do IELTS"
+     ]
+    },
+    {
+     "name": "Pronúncia, Entonação e Fala Conectada",
+     "items": [
+      "Revisar os sons difíceis do inglês para brasileiros (th, r, h, vogais)",
+      "Treinar a acentuação das palavras longas (photograph, photography, photographic)",
+      "Treinar a acentuação de frases (palavras de conteúdo e de função)",
+      "Treinar a entonação ascendente e descendente",
+      "Treinar a ligação, a elisão e a assimilação (connected speech)",
+      "Treinar as formas fracas e a redução (gonna, wanna, gotta) para compreender",
+      "Fazer shadowing de 15 minutos por dia durante 3 semanas",
+      "Gravar um texto de 150 palavras e comparar com o áudio de um nativo",
+      "Usar o Forvo e o YouGlish para ouvir exemplos reais",
+      "Pedir feedback de pronúncia a um tutor profissional",
+      "Registrar os 10 sons com mais dificuldade e treinar semanalmente"
+     ]
+    },
+    {
+     "name": "Inglês Profissional B2: Reuniões, E-mails e Negociação",
+     "items": [
+      "Aprender 40 expressões de reunião (let's kick off, to sum up, I'll follow up…)",
+      "Aprender 30 expressões de e-mail profissional avançado (further to, I am writing to confirm…)",
+      "Escrever 5 e-mails de cobrança, de recusa educada e de pedido de prazo",
+      "Participar de 3 reuniões simuladas de 20 minutos com um tutor",
+      "Praticar atualizações de status (what I did, what I'll do, blockers) em 2 minutos",
+      "Praticar apresentar uma proposta e responder a objeções",
+      "Aprender 25 expressões de negociação (meet halfway, deal-breaker, I'd propose…)",
+      "Praticar uma conversa telefônica profissional simulada",
+      "Aprender a escrever atas e resumos de reunião em 100 palavras",
+      "Ouvir 3 reuniões ou webinars reais e anotar as expressões usadas",
+      "Criar 40 cartões no Anki"
+     ]
+    },
+    {
+     "name": "Imersão Autônoma e Estratégias de Aprendizado B2",
+     "items": [
+      "Mudar o idioma do celular, do computador e das redes sociais para inglês",
+      "Escolher 3 podcasts, 3 canais e 2 newsletters em inglês sobre temas de interesse",
+      "Definir 60 minutos diários de conteúdo autêntico em inglês",
+      "Criar o hábito de 'sentence mining': extrair 5 frases por dia de conteúdo real para o Anki",
+      "Passar a assistir séries e filmes sem legenda em português",
+      "Participar de uma comunidade online em inglês (Reddit, Discord ou fórum técnico)",
+      "Escrever 3 comentários ou posts por semana em inglês",
+      "Fazer 2 trocas de idiomas (language exchange) por semana",
+      "Escrever um diário de aprendizado em inglês por 30 dias",
+      "Revisar a cada mês o que funcionou e o que não funcionou no método",
+      "Registrar o número de horas de imersão por semana na planilha"
+     ]
+    },
+    {
+     "name": "Preparação para Exame B2",
+     "items": [
+      "Conhecer o formato e a pontuação do Cambridge B2 First, do IELTS e do TOEFL iBT",
+      "Escolher o exame e a data com pelo menos 8 semanas de antecedência",
+      "Fazer um simulado completo do exame escolhido em condições reais",
+      "Analisar o resultado por habilidade e priorizar os pontos fracos",
+      "Estudar as estratégias para cada parte da prova",
+      "Treinar a gestão do tempo em cada parte",
+      "Fazer 3 simulados completos adicionais",
+      "Treinar a parte de Use of English e de gramática, se houver",
+      "Revisar os erros mais frequentes dos simulados",
+      "Preparar os documentos, o local e a logística da prova",
+      "Fazer o exame e registrar a pontuação"
+     ]
+    },
+    {
+     "name": "Checkpoint B2 e Planejamento do C1",
+     "items": [
+      "Refazer o teste EF SET e comparar com o anterior",
+      "Fazer um simulado completo do Cambridge B2 First",
+      "Gravar um vídeo de 5 minutos com apresentação e debate",
+      "Escrever um ensaio de 220 palavras sem consulta",
+      "Fazer uma conversa de 30 minutos com um tutor sem consultar notas",
+      "Ouvir um podcast de 20 minutos e resumir em 8 frases",
+      "Ler um artigo de 1200 palavras e responder a 10 perguntas",
+      "Preencher a lista de 'eu consigo' do CEFR B2 e marcar o que falta",
+      "Escolher 3 pontos fracos para reforçar nas próximas semanas",
+      "Registrar as conquistas e o plano de estudos",
+      "Planejar o início do C1 e a rotina das próximas 4 semanas"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1148 @@
+{
+ "board": "ESTUDANDO IDIOMAS",
+ "minimo_checklists": 20,
+ "cards": [
+  {
+   "list": "ITALIAN",
+   "name": "IT 10 · Módulo: Reading",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de leitura (reading) do italiano para brasileiros. Cobre a leitura intensiva e extensiva, as estratégias (skimming, scanning, inferência e leitura crítica), a leitura por nível (A1 a C2) e por gênero (notícias, e-mails, anúncios, contos, romances, poesia, ensaios, textos acadêmicos, jurídicos e administrativos), o aproveitamento da proximidade com o português (cognatos e falsos amigos), a leitura de textos longos, a velocidade, o vocabulário em contexto, o uso do dicionário, o sentence mining, a leitura para exames (CILS, CELI e PLIDA) e a manutenção do hábito.",
+    "",
+    "**Nível:** Transversal (A1 a C2) · **Carga estimada:** 3 a 5 horas semanais de leitura ativa e extensiva · **Pré-requisitos:** nenhum, pode começar no A1",
+    "",
+    "## 🎯 Por que estudar",
+    "- O brasileiro lê italiano com facilidade desde cedo, mas essa facilidade esconde falsos amigos e lacunas. Treinar a leitura com método evita os erros.",
+    "- A leitura é a forma mais barata de aumentar vocabulário e de absorver gramática e estilo.",
+    "- É a base para a escrita e para a compreensão de documentos reais.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Ler e escrever bem em italiano é exigido em estudo, trabalho, tradução, pesquisa, burocracia (cidadania, residência e contratos) e comunicação com a Itália.",
+    "- CILS, CELI e PLIDA avaliam leitura, escrita e vocabulário. Confirme formatos e critérios atuais nos sites oficiais.",
+    "- Horas e prazos são estimativas. Confirme requisitos de exames e de cidadania nos sites oficiais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Ler textos de diferentes gêneros e níveis com compreensão.",
+    "- Usar estratégias de leitura (skimming, scanning e inferência).",
+    "- Ler textos longos com constância e prazer.",
+    "- Identificar falsos amigos e estruturas enganosas.",
+    "- Ler documentos administrativos e profissionais.",
+    "- Fazer provas de leitura com segurança.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Material graduado**",
+    "- Leitores graduados (Liberty, Alma Edizioni, Cideb e Loescher; consulte as edições atuais).",
+    "- Textos para iniciantes em Italiano con Alberto, Podcast Italiano (transcrições) e Il Post (artigos curtos).",
+    "",
+    "**Material autêntico**",
+    "- La Repubblica, Corriere della Sera, Il Post, Internazionale, ANSA e Wikipedia italiana.",
+    "- Literatura (Calvino, Ginzburg, Buzzati, Levi, Ferrante e outros) e contos de domínio público (Wikisource e Liber Liber).",
+    "",
+    "**Ferramentas**",
+    "- Language Reactor, Readlang, Anki, Treccani e WordReference.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Cognatos ajudam, mas falsos amigos enganam (burro, camera, cena, caldo e salire).",
+    "- Não pare em cada palavra desconhecida: infira pelo contexto primeiro.",
+    "- Leia muito de textos de nível 'i+1' e também textos curtos e difíceis, com intensidade.",
+    "- Anote o vocabulário em contexto, não palavras isoladas.",
+    "- Leia em voz alta alguns textos para unir leitura e pronúncia.",
+    "- Registre as horas e as páginas lidas para manter a constância."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Plano de Leitura",
+     "items": [
+      "Fazer um teste de leitura de nível (A1 a C2)",
+      "Ler 3 textos de níveis diferentes e medir a compreensão",
+      "Listar o que mais gostaria de ler (notícias, ficção e trabalho)",
+      "Definir as metas de 3 e de 6 meses (páginas, livros e horas)",
+      "Escolher 5 fontes de leitura principais",
+      "Criar a planilha de leitura (data, texto, nível e palavras novas)",
+      "Criar o baralho 'IT Reading' no Anki",
+      "Definir a rotina diária de 20 a 30 minutos",
+      "Marcar a reavaliação a cada 4 semanas",
+      "Definir o ritmo (1 livro por mês no B1+)",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Como Funciona a Leitura em Língua Estrangeira",
+     "items": [
+      "Entender o papel do vocabulário (cobertura de 95 a 98% do texto)",
+      "Entender a diferença entre leitura intensiva e extensiva",
+      "Entender as etapas (decodificação, compreensão e interpretação)",
+      "Entender o efeito dos cognatos e dos falsos amigos no brasileiro",
+      "Entender o papel do conhecimento de mundo",
+      "Estudar a leitura em voz alta e a silenciosa",
+      "Identificar o seu ponto de falha principal",
+      "Escolher estratégias para cada falha",
+      "Criar 30 cartões",
+      "Registrar as lições",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Cognatos, Falsos Amigos e Armadilhas para Brasileiros",
+     "items": [
+      "Listar 100 cognatos úteis e os padrões de equivalência (-ção/-zione e -dade/-tà)",
+      "Listar 60 falsos amigos (burro, camera, cena, caldo, parenti e salire)",
+      "Listar as armadilhas de gênero (il latte, la sete)",
+      "Listar as armadilhas de preposição e de regência",
+      "Listar as armadilhas de significado (esquisito/squisito e pasta)",
+      "Treinar a identificação em textos reais",
+      "Criar 100 cartões de falsos amigos",
+      "Fazer um quiz",
+      "Ler 10 textos marcando os falsos amigos",
+      "Registrar as suas confusões",
+      "Revisar a cada 2 semanas"
+     ]
+    },
+    {
+     "name": "Leitura Intensiva: Ler, Anotar e Analisar",
+     "items": [
+      "Escolher 5 textos curtos de nível adequado",
+      "Ler uma primeira vez para a ideia geral",
+      "Ler uma segunda vez marcando as palavras novas",
+      "Analisar as estruturas gramaticais difíceis",
+      "Resumir o texto em 50 palavras",
+      "Traduzir (mentalmente ou por escrito) as frases difíceis",
+      "Criar cartões com as frases",
+      "Reler após 1 semana",
+      "Registrar o progresso",
+      "Fazer 3 textos por semana",
+      "Avaliar a evolução"
+     ]
+    },
+    {
+     "name": "Leitura Extensiva: Volume, Prazer e Constância",
+     "items": [
+      "Definir 30 a 60 minutos por dia",
+      "Escolher textos que interessam e de nível 'i+1'",
+      "Ler sem parar para consultar o dicionário o tempo todo",
+      "Anotar só as palavras que se repetem",
+      "Variar os gêneros e os autores",
+      "Ler em dispositivos com dicionário integrado",
+      "Registrar as páginas e as horas",
+      "Avaliar a compreensão a cada semana",
+      "Aumentar a dificuldade a cada mês",
+      "Manter a constância por 90 dias",
+      "Comemorar cada livro concluído"
+     ]
+    },
+    {
+     "name": "Estratégias: Skimming, Scanning e Inferência",
+     "items": [
+      "Treinar o skimming (ideia geral em 1 minuto)",
+      "Treinar o scanning (buscar informações específicas)",
+      "Treinar a leitura de títulos, de legendas e de parágrafos iniciais",
+      "Treinar a inferência de palavras pelo contexto",
+      "Treinar a identificação de palavras-chave",
+      "Treinar a identificação da estrutura do texto",
+      "Fazer 20 exercícios com tempo",
+      "Criar 40 cartões",
+      "Registrar a velocidade e a compreensão",
+      "Fazer um simulado",
+      "Revisar as estratégias"
+     ]
+    },
+    {
+     "name": "Leitura por Nível: A1 e A2",
+     "items": [
+      "Ler 30 textos de nível A1 (mensagens, cartazes e diálogos)",
+      "Ler 30 textos de nível A2 (e-mails, anúncios e notícias simples)",
+      "Ler 3 leitores graduados de nível A1 e A2",
+      "Praticar a leitura de cardápios, de placas e de horários",
+      "Anotar as palavras novas",
+      "Usar o contexto e as imagens",
+      "Fazer 3 simulados de leitura",
+      "Criar 80 cartões",
+      "Registrar o desempenho",
+      "Subir de nível quando a compreensão passar de 90%",
+      "Ler em voz alta 5 textos"
+     ]
+    },
+    {
+     "name": "Leitura por Nível: B1 e B2",
+     "items": [
+      "Ler 30 textos de nível B1 (artigos e narrativas)",
+      "Ler 30 textos de nível B2 (editoriais e reportagens)",
+      "Ler 3 leitores graduados ou contos de nível B1 e B2",
+      "Praticar a leitura de textos de opinião",
+      "Treinar a inferência de vocabulário",
+      "Identificar a tese e os argumentos",
+      "Fazer 3 simulados de leitura",
+      "Criar 80 cartões",
+      "Registrar o desempenho",
+      "Subir de nível quando a compreensão passar de 90%",
+      "Resumir 5 textos em 100 palavras"
+     ]
+    },
+    {
+     "name": "Leitura por Nível: C1 e C2",
+     "items": [
+      "Ler 30 textos de nível C1 (ensaios e artigos longos)",
+      "Ler 30 textos de nível C2 (literatura e textos especializados)",
+      "Ler 3 romances de autores diferentes",
+      "Praticar a leitura de textos com ironia e implícitos",
+      "Praticar a leitura de textos densos e longos",
+      "Identificar o estilo e o tom",
+      "Fazer 3 simulados de leitura",
+      "Criar 100 cartões",
+      "Registrar o desempenho",
+      "Manter a leitura diária",
+      "Resumir 5 textos em 200 palavras"
+     ]
+    },
+    {
+     "name": "Notícias e Imprensa",
+     "items": [
+      "Escolher 3 jornais (La Repubblica, Corriere della Sera e Il Post)",
+      "Ler 1 notícia por dia",
+      "Aprender o vocabulário de notícias",
+      "Estudar o estilo dos títulos jornalísticos",
+      "Resumir 10 notícias em 60 palavras",
+      "Acompanhar um tema por 2 semanas",
+      "Comparar a mesma notícia em duas fontes",
+      "Criar 60 cartões",
+      "Registrar o vocabulário",
+      "Discutir uma notícia com um tutor",
+      "Manter a rotina por 8 semanas"
+     ]
+    },
+    {
+     "name": "Textos do Cotidiano: E-mails, Anúncios, Avisos e Redes Sociais",
+     "items": [
+      "Ler 20 e-mails e mensagens",
+      "Ler 20 anúncios de aluguel, de emprego e de venda",
+      "Ler 20 avisos e comunicados (condomínio e escola)",
+      "Ler 20 posts e comentários de redes sociais",
+      "Aprender as abreviações comuns (es., p.es., ecc.)",
+      "Aprender o vocabulário de formulários",
+      "Praticar a leitura de contratos simples e de contas",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Registrar as expressões",
+      "Praticar com um tutor"
+     ]
+    },
+    {
+     "name": "Literatura: Contos e Romances",
+     "items": [
+      "Escolher 5 contos de autores italianos",
+      "Escolher 1 romance curto",
+      "Ler 10 páginas por dia",
+      "Anotar as palavras e as frases favoritas",
+      "Escrever uma resenha de 150 palavras",
+      "Discutir a obra com um tutor ou um clube",
+      "Ler em voz alta alguns trechos",
+      "Criar 100 cartões",
+      "Registrar as impressões",
+      "Montar uma lista de 12 livros",
+      "Comemorar cada livro concluído"
+     ]
+    },
+    {
+     "name": "Poesia, Letras de Músicas e Textos Breves",
+     "items": [
+      "Ler 20 poemas de autores italianos (Ungaretti, Montale, Quasimodo e Saba)",
+      "Ler as letras de 20 músicas",
+      "Aprender a métrica e as figuras básicas",
+      "Memorizar 5 trechos",
+      "Ler em voz alta",
+      "Estudar o léxico poético",
+      "Criar 60 cartões",
+      "Escrever um comentário de 100 palavras",
+      "Discutir com um nativo",
+      "Fazer um quiz",
+      "Registrar os trechos favoritos"
+     ]
+    },
+    {
+     "name": "Textos Acadêmicos e Científicos",
+     "items": [
+      "Ler 10 artigos acadêmicos de nível B2 e C1",
+      "Ler 10 textos de divulgação científica",
+      "Estudar a estrutura (resumo, introdução, métodos e conclusão)",
+      "Estudar o vocabulário acadêmico",
+      "Resumir 10 textos em 150 palavras",
+      "Anotar as colocações",
+      "Criar 100 cartões",
+      "Discutir um texto com um especialista",
+      "Registrar o desempenho",
+      "Montar um glossário",
+      "Fazer um quiz"
+     ]
+    },
+    {
+     "name": "Textos Jurídicos, Administrativos e Burocráticos",
+     "items": [
+      "Ler 10 modelos de documentos (consulte fontes oficiais)",
+      "Estudar o vocabulário administrativo (domanda, residenza e codice fiscale)",
+      "Estudar o vocabulário jurídico básico (contratto e atto)",
+      "Ler 5 textos sobre cidadania e imigração, quando relevantes (sites oficiais)",
+      "Praticar a leitura de formulários e de instruções",
+      "Praticar a leitura de contratos de aluguel e de trabalho",
+      "Criar 100 cartões",
+      "Resumir 5 documentos",
+      "Fazer um quiz",
+      "Registrar o vocabulário",
+      "Confirmar tudo em fontes oficiais"
+     ]
+    },
+    {
+     "name": "Textos Profissionais e da sua Área",
+     "items": [
+      "Definir a sua área e as fontes",
+      "Ler 10 textos técnicos da área",
+      "Ler 5 relatórios, e-mails ou propostas",
+      "Listar 100 termos técnicos",
+      "Resumir 10 textos em 120 palavras",
+      "Anotar as colocações",
+      "Criar 100 cartões",
+      "Montar um glossário Português–Italiano",
+      "Discutir um texto com um profissional",
+      "Fazer um quiz",
+      "Manter a leitura semanal"
+     ]
+    },
+    {
+     "name": "Vocabulário em Contexto e Uso do Dicionário",
+     "items": [
+      "Aprender a inferir palavras pelo contexto e pela raiz",
+      "Aprender a usar o Treccani e o Garzanti",
+      "Aprender a ler as entradas (gênero, regência e exemplos)",
+      "Aprender a usar dicionários de colocações e de sinônimos",
+      "Registrar as palavras novas em contexto",
+      "Criar cartões de cloze",
+      "Usar o Language Reactor ou o Readlang",
+      "Limitar as consultas durante a leitura extensiva",
+      "Registrar as palavras mais frequentes",
+      "Revisar diariamente no Anki",
+      "Avaliar o método a cada mês"
+     ]
+    },
+    {
+     "name": "Estruturas Complexas: Períodos Longos, Pronomes e Orações Reduzidas",
+     "items": [
+      "Treinar a análise de períodos longos",
+      "Treinar o reconhecimento de pronomes combinados e de ci e ne",
+      "Treinar o reconhecimento do congiuntivo e do periodo ipotetico",
+      "Treinar o reconhecimento de gerúndio, particípio e infinito",
+      "Treinar o reconhecimento de voz passiva e de si impersonale",
+      "Treinar o reconhecimento do passato remoto",
+      "Analisar 20 frases complexas",
+      "Reescrever 10 frases de forma simples",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar as estruturas difíceis"
+     ]
+    },
+    {
+     "name": "Leitura Crítica: Tese, Argumentos, Viés e Tom",
+     "items": [
+      "Identificar a tese e os argumentos do autor",
+      "Identificar as evidências e as lacunas",
+      "Identificar o tom (neutro, irônico e engajado)",
+      "Identificar o viés e a intenção",
+      "Comparar 2 textos sobre o mesmo tema",
+      "Escrever um comentário crítico de 200 palavras",
+      "Debater o texto com um tutor",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Registrar as lições",
+      "Manter a prática"
+     ]
+    },
+    {
+     "name": "Leitura para Exames (CILS, CELI e PLIDA)",
+     "items": [
+      "Estudar o formato da prova de leitura no site oficial",
+      "Treinar a leitura das perguntas antes do texto",
+      "Treinar a marcação de palavras-chave",
+      "Treinar a gestão do tempo",
+      "Fazer 5 provas de anos anteriores",
+      "Corrigir e classificar os erros",
+      "Treinar a identificação de distratores",
+      "Fazer um simulado completo",
+      "Criar 60 cartões",
+      "Registrar o desempenho",
+      "Ajustar o plano"
+     ]
+    },
+    {
+     "name": "Checkpoint de Leitura e Plano de Manutenção",
+     "items": [
+      "Refazer o teste de leitura da linha de base",
+      "Comparar a compreensão e a velocidade",
+      "Revisar os cartões do Anki",
+      "Listar o que melhorou e o que falta",
+      "Definir os gêneros prioritários",
+      "Definir a rotina de manutenção",
+      "Planejar uma reavaliação a cada 3 meses",
+      "Atualizar a lista de leitura",
+      "Registrar as conquistas",
+      "Compartilhar o progresso com um tutor",
+      "Comemorar a conclusão"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "ITALIAN",
+   "name": "IT 11 · Módulo: Writing",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de escrita (writing) do italiano para brasileiros. Cobre a ortografia, a acentuação, as maiúsculas e a pontuação, as frases e os parágrafos, a coesão e os conectivos, a escrita por nível (A1 a C2) e por gênero (mensagens, e-mails formais e informais, cartas, currículo, relatos, resenhas, ensaios, textos argumentativos, relatórios, textos acadêmicos e profissionais), os modelos e as fórmulas, o diário, o processo de escrita (planejar, redigir, revisar e reescrever), a correção e o feedback, os erros de interferência do português e a escrita para exames (CILS, CELI e PLIDA).",
+    "",
+    "**Nível:** Transversal (A1 a C2) · **Carga estimada:** 3 a 5 horas semanais de escrita com correção · **Pré-requisitos:** nenhum, pode começar no A1",
+    "",
+    "## 🎯 Por que estudar",
+    "- Escrever força a precisão: é onde o aprendiz descobre o que realmente não sabe.",
+    "- A escrita é exigida em estudo, trabalho, burocracia e exames.",
+    "- O brasileiro tende a escrever 'portuliano': a correção regular evita a fossilização.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Ler e escrever bem em italiano é exigido em estudo, trabalho, tradução, pesquisa, burocracia (cidadania, residência e contratos) e comunicação com a Itália.",
+    "- CILS, CELI e PLIDA avaliam leitura, escrita e vocabulário. Confirme formatos e critérios atuais nos sites oficiais.",
+    "- Horas e prazos são estimativas. Confirme requisitos de exames e de cidadania nos sites oficiais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Escrever textos claros e corretos de diferentes gêneros.",
+    "- Adaptar o registro ao leitor e ao contexto.",
+    "- Planejar, redigir, revisar e reescrever com método.",
+    "- Usar pontuação, conectivos e organização textual.",
+    "- Evitar interferências do português.",
+    "- Fazer provas de escrita com segurança.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Referências**",
+    "- Treccani, Garzanti, Accademia della Crusca (consulenza linguistica) e Grammatica Italiana (Serianni).",
+    "- Dicionários de sinônimos e de colocações; corretores como LanguageTool (com critério).",
+    "",
+    "**Materiais (consulte as edições atuais)**",
+    "- *Scrivere in Italiano* (Alma Edizioni), *Corso di scrittura* (Loescher) e modelos de CILS, CELI e PLIDA.",
+    "- *Il manuale di scrittura* e guias de e-mail e de redação profissional.",
+    "",
+    "**Prática**",
+    "- Diário, blog, correspondência com parceiros (Tandem e HelloTalk), tutores com correção (iTalki e Preply) e comunidades de escrita.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Cuidado com falsos amigos e com o 'portuliano': confirme no dicionário.",
+    "- Escreva todos os dias, mesmo 5 linhas. Volume e correção juntos geram progresso.",
+    "- Releia em voz alta: erros de ritmo e de concordância aparecem.",
+    "- Peça correção de nativo e reescreva. Só corrigir sem reescrever ensina pouco.",
+    "- Use conectivos com moderação e com precisão.",
+    "- Aprenda os modelos de e-mail formal: são reaproveitáveis."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Plano de Escrita",
+     "items": [
+      "Escrever um texto de 100 palavras sobre você (sem consulta)",
+      "Pedir uma correção de um tutor ou nativo",
+      "Listar os erros mais frequentes",
+      "Definir as metas de 3 e de 6 meses (por exemplo, e-mail formal sem erros)",
+      "Definir a rotina de escrita (10 a 20 minutos por dia)",
+      "Escolher o tutor ou o parceiro de correção",
+      "Criar a planilha de escrita (data, gênero e erros)",
+      "Criar o baralho 'IT Writing' no Anki",
+      "Marcar a reavaliação a cada 4 semanas",
+      "Definir os gêneros prioritários",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Ortografia, Acentuação, Maiúsculas e Elisão",
+     "items": [
+      "Estudar a ortografia (ortografia quase fonética)",
+      "Estudar o acento gráfico (è, é, à, ì, ò e ù)",
+      "Estudar o apóstrofo e a elisão (un'amica e l'anno)",
+      "Estudar o truncamento (un po', buon e bel)",
+      "Estudar o uso das maiúsculas (nomes próprios e início de frase; dias e meses em minúscula)",
+      "Estudar as consoantes duplas na escrita",
+      "Estudar a divisão em sílabas e em fim de linha",
+      "Fazer 100 exercícios",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar os erros"
+     ]
+    },
+    {
+     "name": "Pontuação e Organização do Período",
+     "items": [
+      "Estudar o ponto, a vírgula e o ponto e vírgula",
+      "Estudar os dois-pontos, as reticências e os parênteses",
+      "Estudar as aspas (« » e “ ”) e o travessão",
+      "Estudar a vírgula antes e depois de orações",
+      "Estudar a diferença de pontuação em relação ao português",
+      "Fazer 60 exercícios",
+      "Reescrever 10 textos com pontuação melhor",
+      "Criar 40 cartões",
+      "Fazer um quiz",
+      "Registrar os erros",
+      "Pedir correção"
+     ]
+    },
+    {
+     "name": "Frases Simples e Compostas (A1 e A2)",
+     "items": [
+      "Escrever 50 frases simples sobre você",
+      "Escrever 30 frases com e, ma, perché e quando",
+      "Estudar a ordem das palavras",
+      "Estudar a negação e a pergunta",
+      "Escrever um texto de 60 palavras sobre a rotina",
+      "Escrever um texto de 80 palavras sobre a família",
+      "Corrigir com um tutor",
+      "Reescrever com as correções",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar os erros"
+     ]
+    },
+    {
+     "name": "Parágrafo, Coesão e Conectivos",
+     "items": [
+      "Estudar a estrutura do parágrafo (ideia principal e apoio)",
+      "Estudar os conectivos de adição, contraste e causa",
+      "Estudar os conectivos de consequência e finalidade",
+      "Estudar os conectivos de tempo e de sequência",
+      "Estudar os pronomes e os referentes para evitar repetição",
+      "Reescrever 5 textos com mais coesão",
+      "Escrever 5 parágrafos de 80 palavras",
+      "Fazer 60 exercícios",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Pedir correção"
+     ]
+    },
+    {
+     "name": "Mensagens, Cartões e Textos Curtos",
+     "items": [
+      "Escrever 10 mensagens informais",
+      "Escrever 5 cartões (aniversário e agradecimento)",
+      "Escrever 5 convites e respostas",
+      "Escrever 5 avisos e bilhetes",
+      "Aprender as abreviações e os emojis comuns",
+      "Aprender as fórmulas de abertura e de despedida",
+      "Corrigir com um nativo",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar as fórmulas",
+      "Praticar por 4 semanas"
+     ]
+    },
+    {
+     "name": "E-mails Informais e Cartas Pessoais",
+     "items": [
+      "Estudar a estrutura (saudação, corpo e despedida)",
+      "Estudar o tom e o vocabulário informais",
+      "Escrever 6 e-mails de 80 a 120 palavras",
+      "Escrever 2 cartas pessoais",
+      "Estudar as fórmulas de abertura (caro/cara)",
+      "Estudar as fórmulas de despedida (un abbraccio e a presto)",
+      "Corrigir com um nativo",
+      "Reescrever com as correções",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar os erros"
+     ]
+    },
+    {
+     "name": "E-mails Formais e Correspondência Profissional",
+     "items": [
+      "Estudar a estrutura (oggetto, saudação, corpo e fecho)",
+      "Estudar as fórmulas de cortesia (Gentile, Egregio e Distinti saluti)",
+      "Estudar o uso de Lei e do registro formal",
+      "Escrever 8 e-mails formais (pedido, reclamação e resposta)",
+      "Escrever 2 cartas formais",
+      "Aprender os modelos de pedido de informação",
+      "Aprender os modelos de reclamação e de solicitação",
+      "Corrigir com um nativo",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Registrar os modelos"
+     ]
+    },
+    {
+     "name": "Currículo, Carta de Apresentação e Perfil Profissional",
+     "items": [
+      "Estudar o CV europeu (Europass) e o formato italiano",
+      "Escrever o seu currículo em italiano",
+      "Escrever uma carta de apresentação de 200 palavras",
+      "Escrever um perfil de LinkedIn em italiano",
+      "Aprender o vocabulário de experiência e de competências",
+      "Aprender as fórmulas de candidatura",
+      "Corrigir com um nativo",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Registrar os modelos",
+      "Atualizar a cada 6 meses"
+     ]
+    },
+    {
+     "name": "Narrativa e Relatos no Passado",
+     "items": [
+      "Revisar o passato prossimo e o imperfetto",
+      "Estudar a estrutura narrativa (cenário, evento e fim)",
+      "Escrever 5 relatos de 120 palavras",
+      "Escrever 2 relatos de 200 palavras",
+      "Estudar os marcadores de narração",
+      "Estudar o passato remoto para escrita literária (noções)",
+      "Corrigir com um nativo",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar os erros",
+      "Reescrever com as correções"
+     ]
+    },
+    {
+     "name": "Descrição de Pessoas, Lugares e Objetos",
+     "items": [
+      "Aprender 100 palavras de descrição",
+      "Estudar a ordem dos adjetivos",
+      "Estudar as comparações e as metáforas simples",
+      "Escrever 5 descrições de pessoas",
+      "Escrever 5 descrições de lugares",
+      "Escrever 3 descrições de objetos",
+      "Estudar a descrição em textos literários",
+      "Corrigir com um nativo",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar o vocabulário"
+     ]
+    },
+    {
+     "name": "Resenhas, Resumos e Paráfrases",
+     "items": [
+      "Estudar a estrutura do resumo (ideia principal e pontos de apoio)",
+      "Estudar a paráfrase e as formas de citar",
+      "Resumir 10 textos em 80 a 150 palavras",
+      "Escrever 3 resenhas de filmes ou livros",
+      "Aprender o vocabulário de avaliação",
+      "Estudar como evitar o plágio",
+      "Corrigir com um nativo",
+      "Criar 60 cartões",
+      "Fazer um quiz",
+      "Registrar os erros",
+      "Reescrever com as correções"
+     ]
+    },
+    {
+     "name": "Texto de Opinião e Ensaio Argumentativo",
+     "items": [
+      "Estudar a estrutura (tese, argumentos, contra-argumentos e conclusão)",
+      "Estudar as fórmulas de opinião e de concessão",
+      "Estudar o uso do congiuntivo em textos de opinião",
+      "Escrever 6 textos de 200 a 300 palavras",
+      "Escrever 2 ensaios de 400 palavras",
+      "Estudar o uso de dados e de exemplos",
+      "Corrigir com um nativo",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Registrar os erros",
+      "Reescrever com as correções"
+     ]
+    },
+    {
+     "name": "Relatórios, Atas e Textos Profissionais",
+     "items": [
+      "Estudar a estrutura de relatórios e de atas",
+      "Estudar o vocabulário de reunião e de projeto",
+      "Escrever 3 relatórios curtos",
+      "Escrever 3 atas ou resumos de reunião",
+      "Escrever 1 proposta de projeto",
+      "Estudar a linguagem clara e objetiva",
+      "Corrigir com um profissional ou nativo",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Registrar os modelos",
+      "Reescrever com as correções"
+     ]
+    },
+    {
+     "name": "Escrita Acadêmica: Citações, Referências e Estilo",
+     "items": [
+      "Estudar a estrutura de ensaios e de artigos",
+      "Estudar a citação, a paráfrase e as referências",
+      "Estudar o vocabulário acadêmico",
+      "Escrever 2 textos acadêmicos de 500 palavras",
+      "Escrever 1 resumo de artigo",
+      "Estudar a impessoalidade e a nominalização",
+      "Corrigir com um especialista",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Registrar os erros",
+      "Reescrever com as correções"
+     ]
+    },
+    {
+     "name": "Escrita Burocrática: Formulários, Requerimentos e Declarações",
+     "items": [
+      "Aprender o vocabulário de formulários (nome, cognome e domicilio)",
+      "Preencher 5 formulários de exemplo",
+      "Escrever 3 requerimentos (domanda)",
+      "Escrever 2 declarações e autocertificações (modelos de fontes oficiais)",
+      "Aprender as fórmulas administrativas",
+      "Estudar os modelos de cidadania e de residência, quando relevantes (sites oficiais)",
+      "Criar 80 cartões",
+      "Fazer um quiz",
+      "Registrar os modelos",
+      "Confirmar tudo em fontes oficiais",
+      "Corrigir com um nativo"
+     ]
+    },
+    {
+     "name": "Diário, Blog e Escrita Regular",
+     "items": [
+      "Escolher um formato (diário, blog ou notas)",
+      "Escrever 5 linhas por dia por 30 dias",
+      "Escrever 1 texto semanal de 150 a 250 palavras",
+      "Publicar 4 textos em um blog ou em uma comunidade",
+      "Pedir comentários e correções",
+      "Usar as palavras novas da semana",
+      "Revisar os textos antigos",
+      "Registrar a evolução",
+      "Criar cartões com as correções",
+      "Manter a prática por 12 semanas",
+      "Comemorar cada marco"
+     ]
+    },
+    {
+     "name": "Processo de Escrita: Planejar, Redigir, Revisar e Reescrever",
+     "items": [
+      "Planejar em 5 minutos (ideias e estrutura)",
+      "Redigir sem parar para corrigir",
+      "Revisar o conteúdo e a organização",
+      "Revisar a gramática, a ortografia e a pontuação",
+      "Reler em voz alta",
+      "Usar uma lista de verificação de erros pessoais",
+      "Usar um corretor com critério e conferir cada sugestão",
+      "Reescrever após a correção do tutor",
+      "Medir o tempo de cada etapa",
+      "Registrar a evolução",
+      "Ajustar o processo"
+     ]
+    },
+    {
+     "name": "Interferência do Português: Falsos Amigos e 'Portuliano' na Escrita",
+     "items": [
+      "Listar os 15 erros de interferência mais frequentes",
+      "Listar os falsos amigos que mais usou errado",
+      "Estudar as diferenças de preposição e de regência",
+      "Estudar as diferenças de gênero e de concordância",
+      "Estudar as diferenças de pronomes e de ordem das palavras",
+      "Estudar os calques comuns",
+      "Criar 100 cartões de pares português–italiano",
+      "Pedir a um nativo que aponte os calques",
+      "Revisar os seus textos antigos",
+      "Registrar os erros",
+      "Reavaliar a cada 4 semanas"
+     ]
+    },
+    {
+     "name": "Escrita para Exames (CILS, CELI e PLIDA)",
+     "items": [
+      "Estudar o formato da prova escrita no site oficial",
+      "Estudar os critérios (adequação, coerência, correção e alcance)",
+      "Treinar as tarefas típicas do nível-alvo",
+      "Treinar o planejamento de 5 minutos",
+      "Treinar a contagem de palavras",
+      "Fazer 5 provas escritas cronometradas",
+      "Corrigir com os critérios oficiais",
+      "Pedir correção de um tutor",
+      "Criar 60 cartões de fórmulas",
+      "Registrar o desempenho",
+      "Fazer um simulado final"
+     ]
+    },
+    {
+     "name": "Checkpoint de Escrita e Plano de Manutenção",
+     "items": [
+      "Reescrever o texto da linha de base",
+      "Comparar o antes e o depois",
+      "Medir a taxa de erros por 100 palavras",
+      "Revisar os cartões do Anki",
+      "Listar o que melhorou e o que falta",
+      "Definir os gêneros prioritários",
+      "Definir a rotina de manutenção",
+      "Planejar uma reavaliação a cada 3 meses",
+      "Registrar as conquistas",
+      "Compartilhar o progresso com um tutor",
+      "Comemorar a conclusão"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "ITALIAN",
+   "name": "IT 12 · Módulo: Vocabulário e Memorização",
+   "desc": [
+    "## 📌 Resumo",
+    "Módulo de vocabulário e memorização do italiano para brasileiros. Cobre o aprendizado por frequência, o aprendizado por temas, as famílias de palavras, os prefixos e os sufixos, os cognatos e os falsos amigos, as colocações e as expressões fixas, os phrasal-like verbs (verbos com partículas e pronominais), a gênero dos substantivos, as técnicas de memória (repetição espaçada com Anki e FSRS, mnemônicos, palácio da memória e associações), o uso de cartões bons, o sentence mining, a leitura e a escuta como fontes, o vocabulário por nível (A1 a C2) e por área (viagem, trabalho, saúde, tecnologia e cultura), os registros e as variedades, a revisão e a medição do vocabulário.",
+    "",
+    "**Nível:** Transversal (A1 a C2) · **Carga estimada:** 20 a 30 minutos por dia, mais sessões temáticas · **Pré-requisitos:** nenhum, pode começar no A1",
+    "",
+    "## 🎯 Por que estudar",
+    "- O vocabulário é a base da compreensão: quem conhece 95 a 98% das palavras de um texto o entende.",
+    "- O brasileiro tem uma vantagem enorme em cognatos, mas precisa cuidar dos falsos amigos e do gênero.",
+    "- Sem sistema de revisão, o vocabulário se perde. A repetição espaçada resolve isso.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Ler e escrever bem em italiano é exigido em estudo, trabalho, tradução, pesquisa, burocracia (cidadania, residência e contratos) e comunicação com a Itália.",
+    "- CILS, CELI e PLIDA avaliam leitura, escrita e vocabulário. Confirme formatos e critérios atuais nos sites oficiais.",
+    "- Horas e prazos são estimativas. Confirme requisitos de exames e de cidadania nos sites oficiais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Aprender e reter vocabulário com método e constância.",
+    "- Usar o Anki e o FSRS de forma eficiente.",
+    "- Aprender palavras em contexto, com colocações e gênero.",
+    "- Aproveitar os cognatos e evitar os falsos amigos.",
+    "- Ampliar o vocabulário por nível e por área.",
+    "- Medir e acompanhar o tamanho do vocabulário.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Listas e dicionários**",
+    "- Listas de frequência (Lessico di frequenza dell'italiano parlato, Nuovo Vocabolario di Base e Wiktionary), Treccani, Garzanti e WordReference.",
+    "- Dicionários de colocações e de sinônimos; Reverso Context e Linguee para exemplos.",
+    "",
+    "**Ferramentas**",
+    "- Anki (com FSRS), Readlang, Language Reactor, Forvo e Tatoeba para frases.",
+    "",
+    "**Materiais (consulte as edições atuais)**",
+    "- *Il vocabolario di base della lingua italiana* (De Mauro), *Vocabolario Visuale* e *Parole in Contesto*.",
+    "- *Fluent Forever* (Gabriel Wyner) para métodos de memorização.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Aprenda palavras em frases e com o artigo (il, la), não isoladas.",
+    "- Cognatos ajudam, mas falsos amigos custam caro (burro, camera, cena, caldo e salire).",
+    "- Faça poucos cartões e bons, em vez de muitos cartões ruins.",
+    "- Revise todos os dias: 10 minutos diários valem mais do que 2 horas por semana.",
+    "- Use a palavra: falar e escrever fixam mais do que apenas ler.",
+    "- Evite aprender listas de palavras sem uso real."
+   ],
+   "checklists": [
+    {
+     "name": "Diagnóstico, Metas e Plano de Vocabulário",
+     "items": [
+      "Fazer um teste de tamanho de vocabulário (consulte ferramentas online)",
+      "Listar os temas em que mais sente falta de palavras",
+      "Definir as metas de 3 e de 6 meses (por exemplo, 1000 e 2000 palavras)",
+      "Definir o ritmo (5 a 10 palavras novas por dia)",
+      "Escolher as fontes principais (listas de frequência, leitura e escuta)",
+      "Criar a planilha de vocabulário",
+      "Instalar o Anki e criar os baralhos por nível",
+      "Definir a rotina de revisão diária",
+      "Marcar a reavaliação a cada 4 semanas",
+      "Definir as áreas prioritárias",
+      "Registrar a linha de base"
+     ]
+    },
+    {
+     "name": "Como a Memória Funciona: Esquecimento e Repetição Espaçada",
+     "items": [
+      "Estudar a curva do esquecimento",
+      "Estudar a repetição espaçada e o efeito de teste",
+      "Estudar o papel do sono e da emoção na memória",
+      "Estudar a diferença entre memória de curto e de longo prazo",
+      "Estudar o efeito do contexto e da associação",
+      "Estudar o intervalo ideal de revisão",
+      "Estudar os erros comuns de memorização",
+      "Planejar a sua rotina de revisão",
+      "Criar 30 cartões",
+      "Registrar as lições",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Anki e FSRS: Configuração e Uso Eficiente",
+     "items": [
+      "Instalar o Anki no computador e no celular",
+      "Entender os tipos de nota (básico, cloze e reverso)",
+      "Entender o FSRS e ativar a configuração recomendada",
+      "Definir a retenção-alvo (por exemplo, 90%)",
+      "Definir o limite de cartões novos por dia",
+      "Configurar o áudio e as imagens",
+      "Aprender a usar etiquetas e baralhos",
+      "Aprender a lidar com cartões problemáticos (leeches)",
+      "Fazer backup do baralho",
+      "Registrar as configurações",
+      "Revisar a configuração a cada trimestre"
+     ]
+    },
+    {
+     "name": "Como Criar Cartões Bons",
+     "items": [
+      "Aprender os princípios (um fato por cartão e contexto claro)",
+      "Criar cartões com frase, áudio e imagem",
+      "Incluir o artigo e o gênero dos substantivos",
+      "Criar cartões de cloze com frases reais",
+      "Criar cartões de produção (do português para o italiano)",
+      "Evitar cartões com várias respostas",
+      "Revisar os cartões que falham",
+      "Reescrever os cartões ruins",
+      "Criar 100 cartões de exemplo",
+      "Pedir feedback a um tutor",
+      "Registrar o seu modelo de cartão"
+     ]
+    },
+    {
+     "name": "Listas de Frequência e Vocabulário Essencial",
+     "items": [
+      "Estudar as listas de frequência (as 1000, 2000 e 5000 mais comuns)",
+      "Escolher a lista de acordo com o seu nível",
+      "Aprender as 100 primeiras palavras",
+      "Aprender as palavras 101 a 500",
+      "Aprender as palavras 501 a 1000",
+      "Aprender as palavras 1001 a 2000",
+      "Aprender as palavras 2001 a 5000",
+      "Usar frases reais para cada palavra",
+      "Medir a cobertura em textos reais",
+      "Registrar o progresso",
+      "Ajustar o ritmo"
+     ]
+    },
+    {
+     "name": "Cognatos: Padrões de Equivalência Português–Italiano",
+     "items": [
+      "Listar os padrões (-ção/-zione, -dade/-tà, -mente/-mente e -ável/-abile)",
+      "Listar os padrões de vogais (ou/o, ei/e e ão/one)",
+      "Listar os padrões de consoantes (lh/gli, nh/gn e ct/tt)",
+      "Aprender 100 cognatos por padrão",
+      "Aprender as exceções",
+      "Treinar a inferência de palavras novas",
+      "Criar 100 cartões",
+      "Fazer um quiz",
+      "Ler 5 textos marcando os cognatos",
+      "Registrar as suas descobertas",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Falsos Amigos: Português × Italiano",
+     "items": [
+      "Listar 100 falsos amigos (burro, camera, cena, caldo, salire e esquisito)",
+      "Estudar os falsos amigos parciais",
+      "Estudar os falsos amigos de gênero",
+      "Estudar os falsos amigos de registro",
+      "Estudar os falsos amigos que causam constrangimento",
+      "Criar 100 cartões em pares",
+      "Fazer um quiz",
+      "Ler 10 textos e marcar os falsos amigos",
+      "Pedir a um nativo que aponte os seus erros",
+      "Registrar os que mais erra",
+      "Revisar a cada 2 semanas"
+     ]
+    },
+    {
+     "name": "Gênero dos Substantivos e Artigos",
+     "items": [
+      "Estudar as regras gerais de gênero (-o, -a e -e)",
+      "Estudar os substantivos que mudam de gênero em relação ao português",
+      "Estudar os substantivos com plural irregular (uovo/uova e braccio/braccia)",
+      "Estudar os substantivos invariáveis",
+      "Aprender 200 substantivos com o artigo",
+      "Aprender os artigos (il, lo, la, l', i, gli, le)",
+      "Criar 100 cartões com o artigo",
+      "Fazer um quiz",
+      "Registrar os que mais erra",
+      "Revisar a cada 2 semanas",
+      "Praticar em frases"
+     ]
+    },
+    {
+     "name": "Famílias de Palavras, Prefixos e Sufixos",
+     "items": [
+      "Estudar os prefixos comuns (dis-, in-, ri-, s- e pre-)",
+      "Estudar os sufixos comuns (-zione, -tore, -mente, -ità e -oso)",
+      "Estudar os alterados (-ino, -etto, -one, -accio e -ello)",
+      "Estudar a derivação de verbos, substantivos e adjetivos",
+      "Aprender 50 famílias de palavras",
+      "Treinar a inferência pela raiz",
+      "Criar 100 cartões",
+      "Fazer um quiz",
+      "Ler 5 textos e analisar as palavras derivadas",
+      "Registrar as famílias",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Colocações e Combinações de Palavras",
+     "items": [
+      "Entender o que são colocações",
+      "Aprender 100 colocações verbo + substantivo (prendere una decisione e fare una domanda)",
+      "Aprender 60 colocações adjetivo + substantivo",
+      "Aprender 60 colocações verbo + preposição",
+      "Usar dicionários de colocações",
+      "Anotar as colocações durante a leitura",
+      "Criar 100 cartões de cloze",
+      "Fazer um quiz",
+      "Usar 10 colocações novas por semana",
+      "Registrar os erros",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Verbos Pronominais, Perífrases e Locuções",
+     "items": [
+      "Estudar os verbos pronominais (andarsene, farcela e cavarsela)",
+      "Estudar os verbos com ci e ne",
+      "Estudar as perífrases (stare per, stare + gerúndio e andare + gerúndio)",
+      "Estudar as locuções verbais (avere voglia di e darsi da fare)",
+      "Estudar as locuções prepositivas e adverbiais",
+      "Aprender 60 verbos pronominais",
+      "Criar 100 cartões",
+      "Fazer um quiz",
+      "Usar 10 por semana",
+      "Registrar os erros",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Expressões Idiomáticas, Provérbios e Gírias",
+     "items": [
+      "Aprender 100 expressões idiomáticas (in bocca al lupo e non vedo l'ora)",
+      "Aprender 50 provérbios",
+      "Aprender 60 interjeições e marcadores informais (boh, dai e magari)",
+      "Aprender 30 gírias de uso comum",
+      "Estudar o uso e o registro de cada uma",
+      "Ouvir exemplos em séries e podcasts",
+      "Criar 100 cartões",
+      "Usar 10 por semana",
+      "Fazer um quiz",
+      "Registrar as favoritas",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Sinônimos, Antônimos e Nuances",
+     "items": [
+      "Estudar os pares de sinônimos próximos (guardare/osservare e parlare/dire)",
+      "Estudar os antônimos e os opostos",
+      "Estudar a diferença de registro entre sinônimos",
+      "Estudar a diferença de intensidade",
+      "Usar dicionários de sinônimos",
+      "Aprender 100 pares",
+      "Criar 100 cartões",
+      "Fazer um quiz",
+      "Reescrever 5 textos com variação lexical",
+      "Registrar as nuances",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Técnicas de Memória: Mnemônicos, Imagens e Palácio da Memória",
+     "items": [
+      "Estudar a técnica de imagens e de associações",
+      "Estudar a técnica do palácio da memória",
+      "Estudar as palavras-chave (keyword method)",
+      "Criar 30 mnemônicos para palavras difíceis",
+      "Criar um palácio da memória para 50 palavras",
+      "Usar a emoção e o humor",
+      "Combinar com o Anki",
+      "Avaliar a retenção de cada técnica",
+      "Descartar as que não ajudam",
+      "Registrar as favoritas",
+      "Revisar a cada mês"
+     ]
+    },
+    {
+     "name": "Vocabulário Temático: Vida Cotidiana",
+     "items": [
+      "Aprender 100 palavras de casa e de família",
+      "Aprender 100 palavras de comida e de bebida",
+      "Aprender 100 palavras de roupas e de compras",
+      "Aprender 100 palavras de cidade e de transporte",
+      "Aprender 100 palavras de corpo e de saúde",
+      "Aprender 100 palavras de tempo e de clima",
+      "Usar as palavras em frases",
+      "Criar 300 cartões",
+      "Fazer um quiz",
+      "Registrar o progresso",
+      "Revisar a cada semana"
+     ]
+    },
+    {
+     "name": "Vocabulário Temático: Trabalho, Estudo e Tecnologia",
+     "items": [
+      "Aprender 100 palavras de trabalho e de negócios",
+      "Aprender 100 palavras de estudo e de educação",
+      "Aprender 100 palavras de tecnologia e de internet",
+      "Aprender 100 palavras de finanças e de economia",
+      "Aprender 100 palavras de direito e de burocracia",
+      "Usar as palavras em frases",
+      "Criar 300 cartões",
+      "Fazer um quiz",
+      "Ler 5 textos de cada tema",
+      "Registrar o progresso",
+      "Revisar a cada semana"
+     ]
+    },
+    {
+     "name": "Vocabulário Temático: Cultura, Sociedade e Meio Ambiente",
+     "items": [
+      "Aprender 100 palavras de arte e de literatura",
+      "Aprender 100 palavras de política e de sociedade",
+      "Aprender 100 palavras de meio ambiente e de ciência",
+      "Aprender 100 palavras de esporte e de lazer",
+      "Aprender 100 palavras de história e de geografia",
+      "Usar as palavras em frases",
+      "Criar 300 cartões",
+      "Fazer um quiz",
+      "Ler 5 textos de cada tema",
+      "Registrar o progresso",
+      "Revisar a cada semana"
+     ]
+    },
+    {
+     "name": "Vocabulário por Nível: A1 a B1",
+     "items": [
+      "Aprender 500 palavras do A1",
+      "Aprender 700 palavras do A2",
+      "Aprender 1000 palavras do B1",
+      "Usar listas oficiais de referência (consulte os sites dos exames)",
+      "Verificar a cobertura em textos reais",
+      "Criar cartões de cada lista",
+      "Fazer um teste de vocabulário por nível",
+      "Revisar as palavras mais difíceis",
+      "Registrar o progresso",
+      "Ajustar o ritmo",
+      "Comemorar cada marco"
+     ]
+    },
+    {
+     "name": "Vocabulário por Nível: B2 a C2",
+     "items": [
+      "Aprender 1500 palavras do B2",
+      "Aprender 2000 palavras do C1",
+      "Aprender 2500 palavras do C2 (incluindo termos literários e raros)",
+      "Aprender palavras de registro formal e literário",
+      "Aprender termos acadêmicos e técnicos",
+      "Verificar a cobertura em textos reais",
+      "Criar cartões de cada lista",
+      "Fazer um teste de vocabulário por nível",
+      "Registrar o progresso",
+      "Ajustar o ritmo",
+      "Comemorar cada marco"
+     ]
+    },
+    {
+     "name": "Checkpoint de Vocabulário e Plano de Manutenção",
+     "items": [
+      "Refazer o teste de vocabulário da linha de base",
+      "Comparar o tamanho do vocabulário",
+      "Revisar as estatísticas do Anki (retenção e cartões problemáticos)",
+      "Listar o que melhorou e o que falta",
+      "Definir os temas prioritários",
+      "Definir a rotina de manutenção (10 minutos por dia)",
+      "Planejar uma reavaliação a cada 3 meses",
+      "Fazer backup do baralho",
+      "Registrar as conquistas",
+      "Compartilhar o progresso com um tutor",
+      "Comemorar a conclusão"
+     ]
+    }
+   ]
+  }
+ ]
+}

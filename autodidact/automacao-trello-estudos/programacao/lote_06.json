@@ -1,0 +1,1297 @@
+{
+ "board": "ESTUDANDO PROGRAMAÇÃO",
+ "cards": [
+  {
+   "list": "🟡 FASE 2 | INTERMEDIÁRIO (06–18)",
+   "name": "15 · Clean Code e Refatoração",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão ensina a escrever código que outras pessoas (e você daqui a seis meses) conseguem ler, entender e mudar com segurança. Cobre nomes, funções, comentários, formatação, tratamento de erros, objetos e estruturas de dados, limites entre módulos, code smells, o catálogo de refatorações de Martin Fowler, refatoração segura com testes, trabalho com código legado, análise estática e métricas, revisão de código e dívida técnica. A prática usa katas de refatoração clássicos e projetos reais do seu portfólio.",
+    "",
+    "**Fase:** 🟡 Intermediário · **Pré-requisitos:** Cartões 06 (POO) e 14 (Testes).",
+    "",
+    "## 🎯 Por que estudar",
+    "- Código é lido muito mais vezes do que é escrito. Legibilidade reduz bugs e acelera a equipe.",
+    "- Refatorar continuamente é o que impede um sistema de apodrecer e ficar impossível de mudar.",
+    "- A maior parte da carreira é passada mantendo código existente, não criando do zero.",
+    "- É a ponte entre \"código que funciona\" e design de software (Cartões 19 e 20).",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Code review é parte do dia a dia em praticamente toda empresa de tecnologia, e qualidade de código pesa em promoções.",
+    "- Com IA gerando grandes volumes de código, cresce o valor de quem identifica duplicação, complexidade e más abstrações e sabe simplificar.",
+    "- Modernização de sistemas legados é uma das maiores demandas do mercado, inclusive em bancos e governo no Brasil.",
+    "- Ferramentas como SonarQube, ruff e ESLint estão nos pipelines de CI e são cobradas em processos seletivos.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Escrever nomes claros, funções pequenas e coesas e comentários que explicam o porquê.",
+    "- Identificar os principais code smells e escolher a refatoração adequada.",
+    "- Aplicar as refatorações do catálogo de Fowler com passos pequenos e seguros, apoiado por testes e pela IDE.",
+    "- Colocar código legado sob teste com testes de caracterização e técnicas de quebra de dependências.",
+    "- Usar análise estática e métricas (complexidade ciclomática e cognitiva, duplicação) para guiar melhorias.",
+    "- Fazer e receber revisões de código construtivas.",
+    "- Gerenciar dívida técnica de forma visível e priorizada.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *Código Limpo*, de Robert C. Martin. Leia com senso crítico, nem tudo se aplica a toda linguagem.",
+    "- *Refatoração* (2ª edição), de Martin Fowler. O catálogo também está em refactoring.com.",
+    "- *Trabalho Eficaz com Código Legado*, de Michael Feathers.",
+    "- *O Programador Pragmático* (edição de 20 anos), de David Thomas e Andrew Hunt.",
+    "- *A Philosophy of Software Design*, de John Ousterhout. É um contraponto importante ao Código Limpo.",
+    "- *Tidy First?*, de Kent Beck.",
+    "- *The Art of Readable Code*, de Dustin Boswell e Trevor Foucher.",
+    "",
+    "**Referências e cursos**",
+    "- Refactoring Guru (refactoring.guru), com code smells e refatorações em português.",
+    "- Google Engineering Practices: guia de code review (google.github.io/eng-practices).",
+    "- Conventional Comments (conventionalcomments.org).",
+    "",
+    "**Prática**",
+    "- Katas de refatoração: Gilded Rose, Tennis, Trip Service, Theatrical Players e Parrot (repositórios de Emily Bache).",
+    "- SonarQube Community ou SonarCloud, CodeScene e as refatorações automáticas da IDE.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Nunca refatore sem testes. Se não houver testes, escreva testes de caracterização antes.",
+    "- Separe commits de refatoração de commits de mudança de comportamento.",
+    "- Dê passos pequenos e rode os testes a cada passo. Grandes reescritas costumam fracassar.",
+    "- Clean Code não é dogma. Funções minúsculas demais e abstrações excessivas também prejudicam.",
+    "- Duplicação é melhor que a abstração errada. Espere o padrão aparecer três vezes.",
+    "- Use as refatorações automáticas da IDE: são mais seguras que editar à mão.",
+    "- Em code review, critique o código, nunca a pessoa."
+   ],
+   "checklists": [
+    {
+     "name": "Por que Código Limpo Importa",
+     "items": [
+      "Entender o custo de manutenção ao longo da vida de um software",
+      "Ler o primeiro capítulo de Código Limpo e o de A Philosophy of Software Design",
+      "Entender complexidade essencial e complexidade acidental",
+      "Entender carga cognitiva e por que ela importa na leitura de código",
+      "Conhecer a regra do escoteiro (deixar o código melhor do que encontrou)",
+      "Comparar as visões de Robert Martin e John Ousterhout",
+      "Escolher um projeto antigo seu e listar o que dificulta a leitura",
+      "Ler um projeto open source bem escrito e anotar o que ele faz bem",
+      "Conhecer os princípios DRY, KISS, YAGNI e a Lei de Deméter",
+      "Criar o repositório estudos-clean-code",
+      "Montar um checklist pessoal de qualidade de código"
+     ]
+    },
+    {
+     "name": "Nomes Significativos",
+     "items": [
+      "Escolher nomes que revelam a intenção",
+      "Evitar abreviações, siglas obscuras e números mágicos",
+      "Usar substantivos para classes e verbos para funções",
+      "Usar nomes pronunciáveis e buscáveis",
+      "Manter uma palavra por conceito em todo o projeto",
+      "Usar termos do domínio (linguagem ubíqua)",
+      "Ajustar o tamanho do nome ao tamanho do escopo",
+      "Evitar codificações de tipo no nome (notação húngara)",
+      "Nomear booleanos como perguntas (is_active, has_permission)",
+      "Renomear variáveis e funções com a refatoração automática da IDE",
+      "Refatorar os nomes de um projeto antigo seu"
+     ]
+    },
+    {
+     "name": "Funções e Métodos",
+     "items": [
+      "Escrever funções que fazem uma única coisa",
+      "Manter um único nível de abstração por função",
+      "Reduzir o número de parâmetros e usar objetos de parâmetro",
+      "Evitar parâmetros booleanos que mudam o comportamento",
+      "Separar comandos de consultas (CQS)",
+      "Evitar efeitos colaterais escondidos",
+      "Usar retornos antecipados (guard clauses) para reduzir aninhamento",
+      "Entender funções profundas e rasas (Ousterhout)",
+      "Extrair funções de um método longo com a IDE",
+      "Medir a complexidade ciclomática antes e depois",
+      "Refatorar 3 funções longas de projetos seus"
+     ]
+    },
+    {
+     "name": "Comentários, Formatação e Documentação",
+     "items": [
+      "Entender quando um comentário ajuda e quando é sintoma de código ruim",
+      "Escrever comentários que explicam o porquê, não o quê",
+      "Remover comentários desatualizados e código comentado",
+      "Escrever boas docstrings e documentação de API",
+      "Usar TODO e FIXME com responsável e contexto",
+      "Configurar formatadores automáticos (ruff format, Prettier, Spotless)",
+      "Organizar o arquivo de cima para baixo (regra da notícia de jornal)",
+      "Agrupar conceitos relacionados e separar com espaçamento vertical",
+      "Escrever ADRs (registros de decisão de arquitetura) para decisões importantes",
+      "Escrever um bom README de projeto",
+      "Revisar a documentação de um projeto seu"
+     ]
+    },
+    {
+     "name": "Tratamento de Erros e Robustez",
+     "items": [
+      "Usar exceções em vez de códigos de erro",
+      "Escrever o try/catch primeiro ao lidar com operações que falham",
+      "Fornecer contexto nas exceções",
+      "Não retornar nem passar null sem necessidade",
+      "Usar Optional, tipos anuláveis ou o padrão Null Object",
+      "Validar na fronteira e confiar internamente",
+      "Falhar rápido em estados inválidos",
+      "Definir exceções em termos de quem as consome",
+      "Isolar o tratamento de erros da lógica principal",
+      "Revisar o tratamento de erros da sua API do Cartão 13",
+      "Escrever testes para todos os caminhos de erro"
+     ]
+    },
+    {
+     "name": "Objetos, Estruturas de Dados e Limites",
+     "items": [
+      "Entender a diferença entre objetos (comportamento) e estruturas de dados (dados)",
+      "Evitar híbridos que expõem dados e também têm regras",
+      "Esconder detalhes de implementação atrás de interfaces",
+      "Encapsular bibliotecas de terceiros em adaptadores",
+      "Escrever testes de aprendizado para APIs externas",
+      "Projetar módulos profundos com interfaces simples",
+      "Reduzir o acoplamento entre módulos",
+      "Organizar o código por funcionalidade e não por tipo técnico",
+      "Evitar dependências circulares",
+      "Desenhar o mapa de dependências de um projeto seu",
+      "Refatorar uma integração externa para usar um adaptador"
+     ]
+    },
+    {
+     "name": "Code Smells",
+     "items": [
+      "Estudar os smells de inchaço: método longo, classe grande, obsessão por primitivos e lista longa de parâmetros",
+      "Estudar os smells de abuso de orientação a objetos: switch repetido, campo temporário e herança recusada",
+      "Estudar os smells que impedem mudança: mudança divergente e cirurgia com rifle",
+      "Estudar os smells dispensáveis: código duplicado, código morto, generalidade especulativa e comentários excessivos",
+      "Estudar os smells de acoplamento: inveja de funcionalidade, intimidade inadequada e cadeias de mensagens",
+      "Conhecer o smell de dados globais e de dados mutáveis",
+      "Usar o Refactoring Guru como referência",
+      "Identificar smells em código open source",
+      "Identificar smells no seu próprio código",
+      "Criar uma tabela de smell e refatoração correspondente",
+      "Apresentar 3 smells encontrados para um colega ou comunidade"
+     ]
+    },
+    {
+     "name": "Catálogo de Refatorações (Parte 1)",
+     "items": [
+      "Ler os capítulos iniciais de Refatoração, de Martin Fowler",
+      "Aplicar Extrair Função e Internalizar Função",
+      "Aplicar Extrair Variável e Internalizar Variável",
+      "Aplicar Mudar Declaração de Função",
+      "Aplicar Encapsular Variável e Renomear Variável",
+      "Aplicar Introduzir Objeto de Parâmetro",
+      "Aplicar Combinar Funções em Classe",
+      "Aplicar Dividir Fase",
+      "Fazer o exemplo Theatrical Players do livro, passo a passo",
+      "Fazer commits pequenos a cada refatoração",
+      "Rodar os testes depois de cada passo"
+     ]
+    },
+    {
+     "name": "Catálogo de Refatorações (Parte 2)",
+     "items": [
+      "Aplicar Mover Função e Mover Campo",
+      "Aplicar Substituir Laço por Pipeline",
+      "Aplicar Decompor Condicional e Consolidar Expressão Condicional",
+      "Aplicar Substituir Condicional por Polimorfismo",
+      "Aplicar Introduzir Caso Especial (Null Object)",
+      "Aplicar Substituir Primitivo por Objeto",
+      "Aplicar Extrair Classe e Internalizar Classe",
+      "Aplicar Substituir Herança por Delegação",
+      "Aplicar Separar Consulta de Modificador",
+      "Aplicar Remover Código Morto",
+      "Resolver o kata Gilded Rose com refatoração"
+     ]
+    },
+    {
+     "name": "Refatoração Segura com Testes e IDE",
+     "items": [
+      "Garantir uma rede de testes antes de refatorar",
+      "Usar as refatorações automáticas da IDE (renomear, extrair, mover, mudar assinatura)",
+      "Aplicar a técnica de mudanças paralelas (expandir e contrair)",
+      "Aplicar a técnica Branch by Abstraction",
+      "Refatorar com feature flags para mudanças grandes",
+      "Separar commits de refatoração e de comportamento",
+      "Ler o livro Tidy First?, de Kent Beck",
+      "Praticar pequenas arrumações antes de uma mudança de funcionalidade",
+      "Resolver os katas Tennis e Parrot",
+      "Usar IA para sugerir refatorações e revisar cada sugestão com testes",
+      "Registrar um diário de refatorações com antes e depois"
+     ]
+    },
+    {
+     "name": "Trabalhando com Código Legado",
+     "items": [
+      "Entender a definição de Feathers: código legado é código sem testes",
+      "Ler os capítulos principais de Trabalho Eficaz com Código Legado",
+      "Escrever testes de caracterização para registrar o comportamento atual",
+      "Usar testes de aprovação (approval tests / snapshot)",
+      "Identificar pontos de costura (seams)",
+      "Quebrar dependências com Extrair Interface e Subclassificar e Sobrescrever",
+      "Aplicar Sprout Method e Wrap Method para adicionar funcionalidades",
+      "Entender o padrão Strangler Fig para substituir sistemas aos poucos",
+      "Resolver o kata Trip Service",
+      "Escolher um projeto open source antigo e colocar um módulo sob teste",
+      "Escrever um plano de modernização para um sistema legado fictício"
+     ]
+    },
+    {
+     "name": "Análise Estática e Métricas de Código",
+     "items": [
+      "Configurar linters rigorosos (ruff, ESLint, Checkstyle)",
+      "Configurar verificação de tipos (mypy, tsc strict)",
+      "Medir complexidade ciclomática e cognitiva (radon, SonarQube)",
+      "Medir duplicação de código",
+      "Entender métricas de acoplamento e coesão",
+      "Configurar o SonarCloud num repositório do GitHub",
+      "Definir um quality gate e bloquear merges que pioram o código",
+      "Analisar hotspots com o histórico do Git (frequência de mudança e complexidade)",
+      "Conhecer o CodeScene e a análise comportamental de código",
+      "Evitar perseguir métricas em vez de qualidade real",
+      "Melhorar as métricas de um projeto e documentar o antes e depois"
+     ]
+    },
+    {
+     "name": "Revisão de Código",
+     "items": [
+      "Ler o guia de code review do Google Engineering Practices",
+      "Escrever pull requests pequenos e com boa descrição",
+      "Revisar procurando correção, design, legibilidade, testes e segurança",
+      "Fazer comentários construtivos e específicos",
+      "Usar Conventional Comments (sugestão, dúvida, problema, elogio)",
+      "Separar o que bloqueia do que é opcional",
+      "Receber críticas sem levar para o lado pessoal",
+      "Automatizar o que puder (formatação, lint, testes) para focar no design",
+      "Revisar código gerado por IA com o mesmo rigor",
+      "Revisar 5 pull requests em projetos open source",
+      "Criar um template de pull request para seus projetos"
+     ]
+    },
+    {
+     "name": "Dívida Técnica e Qualidade Contínua",
+     "items": [
+      "Entender o conceito de dívida técnica e o quadrante de Fowler",
+      "Diferenciar dívida deliberada e dívida acidental",
+      "Registrar a dívida técnica de forma visível (backlog, etiquetas)",
+      "Estimar o custo da dívida (juros) e o custo de pagá-la",
+      "Priorizar a dívida com base em hotspots e impacto",
+      "Negociar tempo para pagar a dívida com o negócio",
+      "Entender a teoria das janelas quebradas",
+      "Conhecer a abordagem de arquitetura evolutiva",
+      "Ler O Programador Pragmático",
+      "Criar um registro de dívida técnica para um projeto seu",
+      "Pagar os 3 itens mais importantes do registro"
+     ]
+    },
+    {
+     "name": "Clean Code em Diferentes Linguagens e Paradigmas",
+     "items": [
+      "Comparar as convenções de Python (PEP 8, Zen of Python) com as de Java e TypeScript",
+      "Ler o guia de estilo do Google para uma linguagem que você usa",
+      "Escrever código idiomático em vez de traduzir padrões de outra linguagem",
+      "Aplicar princípios funcionais para reduzir estado mutável",
+      "Entender o estilo de código limpo em Go (simplicidade e erros explícitos)",
+      "Comparar o tratamento de erros em Python, Java, Go e Rust",
+      "Reescrever um trecho em estilo funcional e comparar a legibilidade",
+      "Conhecer o livro Clean Code in Python, de Mariano Anaya",
+      "Avaliar o código da biblioteca padrão de uma linguagem",
+      "Montar um guia de estilo para sua equipe ou seus projetos",
+      "Revisar o checklist pessoal criado no Macro Passo 01"
+     ]
+    },
+    {
+     "name": "Projeto Final: Refatoração de um Sistema Real",
+     "items": [
+      "Escolher um sistema: seu projeto mais antigo, um kata grande ou um projeto open source legado",
+      "Medir o estado inicial (complexidade, duplicação, cobertura, smells)",
+      "Escrever testes de caracterização para os fluxos principais",
+      "Criar um plano de refatoração priorizado por hotspots",
+      "Refatorar em passos pequenos com commits separados",
+      "Eliminar os principais code smells encontrados",
+      "Encapsular dependências externas em adaptadores",
+      "Configurar linters, verificação de tipos e quality gate no CI",
+      "Medir o estado final e comparar com o inicial",
+      "Escrever um artigo com o antes e depois e as lições aprendidas",
+      "Abrir um pull request de melhoria em um projeto open source",
+      "Adicionar o projeto ao portfólio"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "🟡 FASE 2 | INTERMEDIÁRIO (06–18)",
+   "name": "16 · Engenharia de Requisitos e Modelagem de Sistemas (UML, C4)",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão ensina a descobrir o que deve ser construído e a comunicar o design do sistema antes e durante o desenvolvimento. Cobre Engenharia de Requisitos (elicitação, análise, especificação, validação e gestão), requisitos funcionais e não funcionais, histórias de usuário e critérios de aceitação, casos de uso, descoberta de produto, modelagem de processos (BPMN), modelagem com UML (casos de uso, classes, sequência, atividades, estados, componentes e implantação), o Modelo C4, Event Storming e Domain-Driven Design estratégico, prototipação e documentação técnica como código.",
+    "",
+    "**Fase:** 🟡 Intermediário · **Pré-requisitos:** Cartões 06 (POO) e 11 (SQL). Estude junto com o Cartão 17 (Gestão e Ágil).",
+    "",
+    "## 🎯 Por que estudar",
+    "- A maior parte dos projetos que fracassam erra no que construir, não em como construir.",
+    "- Requisitos claros reduzem retrabalho, conflitos e estimativas erradas.",
+    "- Diagramas bem escolhidos (C4, sequência, estados) comunicam decisões em minutos.",
+    "- É essencial para atuar como analista, tech lead, arquiteto ou desenvolvedor sênior que conversa com o negócio.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Engenharia de Requisitos e UML são disciplinas centrais de ADS e Engenharia de Software e caem em concursos públicos de TI.",
+    "- O Modelo C4 e a documentação como código (Mermaid, Structurizr, PlantUML) viraram padrão em empresas de produto.",
+    "- DDD e Event Storming são muito usados para dividir sistemas em microsserviços e equipes.",
+    "- Com IA gerando código, especificar bem (prompts, requisitos, critérios de aceitação) virou habilidade de produtividade direta.",
+    "- Analistas de requisitos, Product Owners e analistas de negócios continuam com demanda no Brasil.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Conduzir entrevistas, workshops e observação para levantar requisitos.",
+    "- Escrever requisitos funcionais e não funcionais verificáveis e priorizá-los.",
+    "- Escrever histórias de usuário com critérios de aceitação e quebrar épicos.",
+    "- Escrever casos de uso e modelar processos de negócio com BPMN.",
+    "- Criar os principais diagramas UML e saber quando cada um vale a pena.",
+    "- Documentar a arquitetura com o Modelo C4 e ADRs, usando diagramas como código.",
+    "- Facilitar um Event Storming e identificar contextos delimitados (bounded contexts).",
+    "- Validar ideias com protótipos antes de desenvolver.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *Software Requirements*, de Karl Wiegers e Joy Beatty (3ª edição).",
+    "- *Engenharia de Software*, de Ian Sommerville, e *Engenharia de Software: Uma Abordagem Profissional*, de Roger Pressman.",
+    "- *User Stories Applied*, de Mike Cohn.",
+    "- *User Story Mapping*, de Jeff Patton.",
+    "- *UML Essencial*, de Martin Fowler.",
+    "- *Domain-Driven Design*, de Eric Evans, e *Learning Domain-Driven Design*, de Vlad Khononov.",
+    "- *Introducing EventStorming*, de Alberto Brandolini.",
+    "",
+    "**Referências**",
+    "- c4model.com, de Simon Brown.",
+    "- Especificação BPMN 2.0 (OMG) e o guia BABOK (IIBA).",
+    "- Syllabus CPRE Foundation Level (IREB), gratuito.",
+    "- ISO/IEC 25010 (modelo de qualidade de software).",
+    "",
+    "**Ferramentas**",
+    "- Mermaid, PlantUML e Structurizr (diagramas como código).",
+    "- draw.io, Miro ou Excalidraw (workshops e esboços).",
+    "- Bizagi Modeler ou Camunda Modeler (BPMN).",
+    "- Figma (protótipos).",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Requisito sem critério de verificação não é requisito, é desejo.",
+    "- Pergunte \"por quê?\" até chegar ao problema real. O cliente costuma pedir uma solução.",
+    "- Não modele tudo em UML. Escolha o diagrama que responde à pergunta do momento.",
+    "- Mantenha os diagramas perto do código e versionados, senão eles ficam desatualizados.",
+    "- Requisitos não funcionais (desempenho, segurança, disponibilidade) são os mais esquecidos e os mais caros de corrigir depois.",
+    "- Valide cedo com protótipos e usuários reais.",
+    "- Use a linguagem do negócio nos documentos e no código."
+   ],
+   "checklists": [
+    {
+     "name": "Fundamentos de Engenharia de Requisitos",
+     "items": [
+      "Entender o que é um requisito e por que ele importa",
+      "Conhecer as atividades: elicitação, análise, especificação, validação e gestão",
+      "Entender requisitos de negócio, de usuário e de sistema",
+      "Entender partes interessadas (stakeholders) e seus interesses",
+      "Estudar casos de projetos que fracassaram por requisitos ruins",
+      "Diferenciar problema e solução",
+      "Conhecer o papel do analista de requisitos, do Product Owner e do analista de negócios",
+      "Ler os capítulos de requisitos de Sommerville",
+      "Conhecer o syllabus CPRE Foundation Level do IREB",
+      "Criar o repositório estudos-requisitos",
+      "Escolher um sistema fictício (clínica, escola ou loja) para usar em todo o cartão"
+     ]
+    },
+    {
+     "name": "Elicitação de Requisitos",
+     "items": [
+      "Mapear as partes interessadas com uma matriz de poder e interesse",
+      "Preparar e conduzir uma entrevista com perguntas abertas",
+      "Aplicar a técnica dos 5 porquês",
+      "Conduzir um workshop de requisitos",
+      "Usar observação e etnografia",
+      "Aplicar questionários",
+      "Analisar documentos e sistemas existentes",
+      "Usar brainstorming e mapas mentais",
+      "Registrar a elicitação em atas e notas organizadas",
+      "Entrevistar uma pessoa real sobre um problema do dia a dia dela",
+      "Transformar a entrevista numa lista de necessidades"
+     ]
+    },
+    {
+     "name": "Requisitos Funcionais, Não Funcionais e Regras de Negócio",
+     "items": [
+      "Diferenciar requisitos funcionais e não funcionais",
+      "Conhecer as categorias da ISO/IEC 25010 (desempenho, segurança, usabilidade, confiabilidade etc.)",
+      "Escrever requisitos não funcionais mensuráveis",
+      "Identificar e documentar regras de negócio separadamente",
+      "Aplicar os critérios de qualidade: claro, completo, consistente, verificável e rastreável",
+      "Evitar palavras ambíguas (rápido, fácil, amigável)",
+      "Usar a sintaxe EARS para escrever requisitos",
+      "Priorizar com MoSCoW",
+      "Priorizar com o modelo Kano",
+      "Escrever 20 requisitos para o sistema fictício",
+      "Revisar os requisitos em dupla procurando ambiguidades"
+     ]
+    },
+    {
+     "name": "Especificação e Documentação de Requisitos",
+     "items": [
+      "Conhecer a estrutura de um documento de requisitos (ISO/IEC/IEEE 29148)",
+      "Escrever a visão do produto",
+      "Escrever o escopo e o que está fora do escopo",
+      "Criar um glossário do domínio",
+      "Documentar premissas e restrições",
+      "Criar uma matriz de rastreabilidade",
+      "Escrever um PRD (documento de requisitos de produto) enxuto",
+      "Comparar documentação tradicional e ágil",
+      "Manter requisitos versionados em Markdown no Git",
+      "Escrever a especificação do sistema fictício",
+      "Pedir a alguém de fora para ler e anotar dúvidas"
+     ]
+    },
+    {
+     "name": "Histórias de Usuário e Critérios de Aceitação",
+     "items": [
+      "Escrever histórias no formato 'Como, quero, para'",
+      "Aplicar o critério INVEST",
+      "Escrever critérios de aceitação claros",
+      "Escrever critérios em Gherkin (Dado, Quando, Então)",
+      "Definir a Definição de Pronto (DoD) e a Definição de Preparado (DoR)",
+      "Quebrar épicos em histórias com as técnicas de divisão (SPIDR)",
+      "Escrever histórias técnicas e spikes",
+      "Conhecer Jobs To Be Done como alternativa",
+      "Refinar histórias em uma sessão simulada",
+      "Escrever 15 histórias com critérios para o sistema fictício",
+      "Ler User Stories Applied, de Mike Cohn"
+     ]
+    },
+    {
+     "name": "Mapeamento de Histórias e Descoberta de Produto",
+     "items": [
+      "Entender descoberta (discovery) e entrega (delivery)",
+      "Criar um mapa de histórias (User Story Mapping)",
+      "Definir o MVP com fatias de release no mapa",
+      "Criar personas baseadas em dados",
+      "Criar um mapa de jornada do usuário",
+      "Usar o Lean Canvas para o sistema fictício",
+      "Definir hipóteses e como validá-las",
+      "Conhecer o Design Sprint",
+      "Conhecer o Opportunity Solution Tree",
+      "Ler User Story Mapping, de Jeff Patton",
+      "Apresentar o mapa de histórias para alguém e ajustar com o feedback"
+     ]
+    },
+    {
+     "name": "Casos de Uso",
+     "items": [
+      "Entender atores, objetivos e fronteira do sistema",
+      "Escrever casos de uso no formato completo (fluxo principal, alternativos e de exceção)",
+      "Definir pré-condições e pós-condições",
+      "Escrever casos de uso em diferentes níveis (resumo, usuário, subfunção)",
+      "Usar os relacionamentos include e extend com moderação",
+      "Desenhar o diagrama de casos de uso",
+      "Comparar casos de uso e histórias de usuário",
+      "Conhecer a abordagem Use-Case 2.0",
+      "Escrever 5 casos de uso completos para o sistema fictício",
+      "Derivar casos de teste a partir dos casos de uso",
+      "Revisar os casos de uso com um colega"
+     ]
+    },
+    {
+     "name": "Validação, Gestão e Mudança de Requisitos",
+     "items": [
+      "Fazer revisões e inspeções de requisitos",
+      "Validar requisitos com protótipos",
+      "Validar requisitos com testes de aceitação",
+      "Gerenciar mudanças com análise de impacto",
+      "Controlar versões e o histórico dos requisitos",
+      "Lidar com requisitos conflitantes entre partes interessadas",
+      "Negociar escopo com prazos e orçamento",
+      "Conhecer ferramentas de gestão (Jira, Azure Boards, Linear)",
+      "Medir a volatilidade dos requisitos",
+      "Simular uma mudança grande de requisito e fazer a análise de impacto",
+      "Escrever um processo simples de gestão de mudanças"
+     ]
+    },
+    {
+     "name": "Modelagem de Processos com BPMN",
+     "items": [
+      "Entender por que modelar processos de negócio",
+      "Conhecer os elementos BPMN: eventos, atividades, gateways e fluxos",
+      "Usar piscinas (pools) e raias (lanes)",
+      "Usar gateways exclusivos, paralelos e inclusivos",
+      "Usar eventos de início, intermediários e de fim",
+      "Modelar o processo atual (AS-IS)",
+      "Modelar o processo desejado (TO-BE)",
+      "Identificar gargalos e oportunidades de automação",
+      "Usar o Bizagi Modeler ou o Camunda Modeler",
+      "Modelar o processo de atendimento do sistema fictício",
+      "Conhecer motores de workflow (Camunda, Temporal)"
+     ]
+    },
+    {
+     "name": "UML: Diagramas Estruturais",
+     "items": [
+      "Conhecer a visão geral dos 14 diagramas da UML",
+      "Revisar o diagrama de classes do Cartão 06",
+      "Modelar um diagrama de classes de domínio completo",
+      "Criar um diagrama de objetos para exemplificar instâncias",
+      "Criar um diagrama de pacotes",
+      "Criar um diagrama de componentes",
+      "Criar um diagrama de implantação",
+      "Escrever os diagramas com Mermaid ou PlantUML",
+      "Ler UML Essencial, de Martin Fowler",
+      "Escolher o nível de detalhe certo para cada público",
+      "Incluir os diagramas no repositório"
+     ]
+    },
+    {
+     "name": "UML: Diagramas Comportamentais",
+     "items": [
+      "Criar diagramas de sequência para fluxos importantes",
+      "Representar chamadas síncronas, assíncronas, retornos e fragmentos (alt, loop, opt)",
+      "Criar diagramas de atividades",
+      "Criar diagramas de máquina de estados",
+      "Modelar o ciclo de vida de um pedido com estados e transições",
+      "Criar um diagrama de comunicação",
+      "Usar diagramas de sequência para documentar integrações entre sistemas",
+      "Gerar diagramas de sequência com Mermaid",
+      "Comparar o diagrama de atividades com o BPMN",
+      "Modelar o fluxo de login com autenticação em dois fatores",
+      "Revisar os diagramas com um colega"
+     ]
+    },
+    {
+     "name": "Modelo C4 e Documentação de Arquitetura",
+     "items": [
+      "Estudar o Modelo C4 em c4model.com",
+      "Criar o diagrama de Contexto do Sistema",
+      "Criar o diagrama de Contêineres",
+      "Criar o diagrama de Componentes",
+      "Entender quando o nível de Código vale a pena",
+      "Criar diagramas complementares: dinâmico e de implantação",
+      "Escrever os diagramas como código com Structurizr DSL ou Mermaid",
+      "Escrever ADRs para as decisões principais",
+      "Conhecer o template arc42",
+      "Documentar a arquitetura da sua API do Cartão 13 com C4",
+      "Publicar a documentação junto com o código"
+     ]
+    },
+    {
+     "name": "Event Storming e DDD Estratégico",
+     "items": [
+      "Entender os conceitos de domínio, subdomínio e linguagem ubíqua",
+      "Classificar subdomínios em principal, de suporte e genérico",
+      "Entender contextos delimitados (bounded contexts)",
+      "Criar um mapa de contextos com os padrões de relacionamento",
+      "Conhecer o Event Storming e seus níveis (big picture, processo, design)",
+      "Facilitar um Event Storming com eventos, comandos, atores, políticas e agregados",
+      "Fazer um Event Storming do sistema fictício no Miro ou Excalidraw",
+      "Conhecer o Domain Storytelling",
+      "Ler Learning Domain-Driven Design, de Vlad Khononov",
+      "Identificar os bounded contexts do sistema fictício",
+      "Anotar os temas táticos para o Cartão 20"
+     ]
+    },
+    {
+     "name": "Prototipação e Validação com Usuários",
+     "items": [
+      "Entender protótipos de baixa e alta fidelidade",
+      "Criar wireframes à mão e no Excalidraw",
+      "Criar um protótipo navegável no Figma",
+      "Testar o protótipo com 3 a 5 usuários",
+      "Registrar problemas e ajustar o protótipo",
+      "Usar protótipos para validar requisitos ambíguos",
+      "Conhecer ferramentas de prototipação com IA",
+      "Entender os riscos de um protótipo confundido com o produto",
+      "Ligar o protótipo às histórias e critérios de aceitação",
+      "Documentar as decisões tiradas dos testes",
+      "Anotar temas para o Cartão 18"
+     ]
+    },
+    {
+     "name": "Requisitos para Sistemas com IA e Especificação para Agentes",
+     "items": [
+      "Entender requisitos específicos de sistemas com IA (dados, qualidade, explicabilidade, viés)",
+      "Definir critérios de aceitação para respostas não determinísticas",
+      "Definir requisitos de privacidade e LGPD",
+      "Escrever especificações claras para desenvolvimento assistido por IA",
+      "Conhecer o desenvolvimento orientado por especificação (spec-driven development)",
+      "Escrever um documento de especificação que um agente de código consiga seguir",
+      "Definir requisitos de observabilidade e custo para sistemas com LLM",
+      "Conhecer o EU AI Act e as discussões regulatórias no Brasil de forma introdutória",
+      "Especificar uma funcionalidade de IA para o sistema fictício",
+      "Definir evals como critérios de aceitação",
+      "Revisar a especificação procurando lacunas"
+     ]
+    },
+    {
+     "name": "Projeto Final: Especificação Completa de um Sistema",
+     "items": [
+      "Escolher o sistema: o fictício usado no cartão ou um problema real de alguém próximo",
+      "Conduzir pelo menos 2 entrevistas com partes interessadas",
+      "Escrever visão, escopo, glossário, requisitos funcionais e não funcionais",
+      "Criar o mapa de histórias com o MVP definido",
+      "Escrever histórias com critérios de aceitação em Gherkin",
+      "Modelar o processo principal em BPMN",
+      "Criar diagramas UML de classes, sequência e estados",
+      "Documentar a arquitetura com o Modelo C4 e ADRs",
+      "Fazer um Event Storming e um mapa de contextos",
+      "Criar e testar um protótipo no Figma",
+      "Publicar toda a documentação como código num repositório",
+      "Adicionar ao portfólio como estudo de caso"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "🟡 FASE 2 | INTERMEDIÁRIO (06–18)",
+   "name": "17 · Gestão de Projetos e Metodologias Ágeis",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão ensina como equipes de software planejam, organizam e entregam valor. Cobre os modelos de processo (cascata, iterativo, ágil), o Manifesto Ágil, Scrum, Kanban, Lean e XP, estimativas e previsões, métricas de fluxo e DORA, gestão de produto e de projetos (PMBOK, riscos, escopo, custos), OKRs, gestão de times e comunicação, ferramentas como Jira e Linear, práticas de DevOps do ponto de vista de processo e agilidade em escala. Termina com a simulação completa de um projeto ágil.",
+    "",
+    "**Fase:** 🟡 Intermediário · **Pré-requisitos:** Cartão 16 (Requisitos e Modelagem).",
+    "",
+    "## 🎯 Por que estudar",
+    "- Quase todo desenvolvedor trabalha em equipes ágeis. Entender o processo melhora sua participação em planejamentos, dailies e retrospectivas.",
+    "- Saber estimar, quebrar trabalho e comunicar riscos é o que separa um júnior de um pleno ou sênior.",
+    "- Métricas de fluxo e DORA mostram onde o processo trava e como melhorar a entrega.",
+    "- É base para carreiras de tech lead, gerente de engenharia, Scrum Master, Agile Coach e Product Manager.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Scrum e Kanban seguem como os métodos mais usados nas empresas de software, segundo o State of Agile Report.",
+    "- Empresas buscam profissionais que entendam de fluxo, previsibilidade e foco em resultado, além de \"seguir o ritual\".",
+    "- As métricas DORA e o framework SPACE são usados para medir produtividade e saúde das equipes de engenharia.",
+    "- Certificações como PSM I (Scrum.org), CSM, KMP e PMP continuam valorizadas no Brasil.",
+    "- Equipes remotas e híbridas tornaram a comunicação assíncrona e a documentação habilidades essenciais.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Comparar modelos de processo e escolher o adequado a cada contexto.",
+    "- Aplicar Scrum com papéis, eventos e artefatos e facilitar suas cerimônias.",
+    "- Aplicar Kanban com limites de WIP, políticas explícitas e métricas de fluxo.",
+    "- Aplicar práticas Lean e XP para reduzir desperdício e melhorar a qualidade.",
+    "- Estimar com pontos, tamanhos e previsões probabilísticas (Monte Carlo).",
+    "- Gerenciar escopo, riscos, prazos e partes interessadas.",
+    "- Definir OKRs e acompanhar resultados de produto.",
+    "- Usar Jira, Linear ou GitHub Projects com fluxos bem configurados.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Guias oficiais**",
+    "- Guia do Scrum (scrumguides.org), gratuito e em português.",
+    "- Guia Kanban (kanbanguides.org) e o Kanban Guide for Scrum Teams.",
+    "- Manifesto Ágil e seus 12 princípios (agilemanifesto.org).",
+    "- Guia PMBOK (7ª edição), do PMI.",
+    "",
+    "**Livros**",
+    "- *Scrum: A Arte de Fazer o Dobro do Trabalho na Metade do Tempo*, de Jeff Sutherland.",
+    "- *Kanban*, de David J. Anderson.",
+    "- *Programação Extrema Explicada*, de Kent Beck.",
+    "- *Accelerate*, de Nicole Forsgren, Jez Humble e Gene Kim.",
+    "- *O Projeto Fênix*, de Gene Kim, Kevin Behr e George Spafford.",
+    "- *Inspired*, de Marty Cagan.",
+    "- *Team Topologies*, de Matthew Skelton e Manuel Pais.",
+    "- *Actionable Agile Metrics for Predictability*, de Daniel Vacanti.",
+    "",
+    "**Cursos e certificações**",
+    "- Scrum.org (Open Assessments gratuitos) e a certificação PSM I.",
+    "- Coursera: Agile Development (Universidade da Virgínia) e Google Project Management.",
+    "- Relatórios State of DevOps (DORA) e State of Agile.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Agilidade não é ter dailies e sprints. É entregar valor em ciclos curtos e aprender com o feedback.",
+    "- Cuidado com o \"Scrum de fachada\" (dark Scrum): cerimônias sem autonomia nem melhoria.",
+    "- Pontos de história não medem produtividade e não devem comparar pessoas ou equipes.",
+    "- Limite o trabalho em andamento. Começar menos e terminar mais aumenta a vazão.",
+    "- Prefira previsões probabilísticas com dados históricos a promessas de data única.",
+    "- Retrospectivas sem ações concretas e acompanhadas viram perda de tempo.",
+    "- Adapte o processo ao contexto, mas entenda bem as regras antes de quebrá-las."
+   ],
+   "checklists": [
+    {
+     "name": "Modelos de Processo de Software",
+     "items": [
+      "Entender o ciclo de vida de desenvolvimento de software (SDLC)",
+      "Estudar o modelo cascata, suas vantagens e limitações",
+      "Estudar os modelos em V, incremental, iterativo e espiral",
+      "Conhecer o RUP de forma resumida",
+      "Entender quando processos preditivos ainda fazem sentido",
+      "Entender o modelo de Cynefin e os tipos de problema",
+      "Comparar as abordagens preditiva, adaptativa e híbrida",
+      "Ler os capítulos de processo de Sommerville ou Pressman",
+      "Analisar como uma empresa conhecida desenvolve software",
+      "Criar o repositório estudos-gestao",
+      "Escolher um projeto pessoal para aplicar as práticas do cartão"
+     ]
+    },
+    {
+     "name": "Manifesto Ágil e Mentalidade Ágil",
+     "items": [
+      "Ler o Manifesto Ágil e os 12 princípios",
+      "Conhecer a história do encontro de Snowbird em 2001",
+      "Entender o ciclo de construir, medir e aprender",
+      "Entender entrega incremental e iterativa",
+      "Entender equipes auto-organizadas e multifuncionais",
+      "Entender segurança psicológica e o estudo Aristóteles do Google",
+      "Conhecer as críticas ao 'ágil corporativo'",
+      "Comparar a mentalidade ágil com a de comando e controle",
+      "Escrever, com suas palavras, o que é agilidade",
+      "Discutir os princípios com colegas ou numa comunidade",
+      "Listar práticas ágeis que você já usa no dia a dia"
+     ]
+    },
+    {
+     "name": "Scrum: Papéis, Eventos e Artefatos",
+     "items": [
+      "Ler o Guia do Scrum completo",
+      "Entender os pilares: transparência, inspeção e adaptação",
+      "Entender os valores do Scrum",
+      "Entender as responsabilidades de Product Owner, Scrum Master e Developers",
+      "Entender a Sprint, o Planejamento, a Daily, a Revisão e a Retrospectiva",
+      "Entender o Product Backlog, o Sprint Backlog e o Incremento",
+      "Entender os compromissos: Meta do Produto, Meta da Sprint e Definição de Pronto",
+      "Fazer os Open Assessments da Scrum.org até acertar 90% ou mais",
+      "Identificar os antipadrões mais comuns do Scrum",
+      "Simular uma Sprint de uma semana no seu projeto pessoal",
+      "Avaliar fazer a certificação PSM I"
+     ]
+    },
+    {
+     "name": "Facilitação de Cerimônias Ágeis",
+     "items": [
+      "Preparar e conduzir um Planejamento da Sprint",
+      "Conduzir uma Daily objetiva de 15 minutos",
+      "Conduzir uma Revisão da Sprint com demonstração e feedback",
+      "Conduzir retrospectivas com formatos variados (Estrela do Mar, 4Ls, Barco à Vela)",
+      "Conduzir sessões de refinamento do backlog",
+      "Usar timeboxing e acordos de equipe",
+      "Lidar com pessoas dominantes e silenciosas em reuniões",
+      "Usar técnicas de decisão em grupo (votação por pontos, punho de cinco)",
+      "Conhecer o livro Agile Retrospectives, de Esther Derby e Diana Larsen",
+      "Usar ferramentas online (Miro, FunRetro, Parabol)",
+      "Transformar as ações da retrospectiva em itens acompanhados"
+     ]
+    },
+    {
+     "name": "Kanban e Gestão de Fluxo",
+     "items": [
+      "Ler o Guia Kanban",
+      "Entender as práticas: visualizar, limitar o WIP, gerenciar o fluxo e tornar políticas explícitas",
+      "Montar um quadro Kanban com etapas reais do trabalho",
+      "Definir e aplicar limites de WIP",
+      "Entender a Lei de Little",
+      "Medir tempo de ciclo (cycle time), vazão (throughput) e idade dos itens",
+      "Criar diagramas de fluxo cumulativo (CFD)",
+      "Criar gráficos de dispersão do tempo de ciclo",
+      "Definir classes de serviço",
+      "Aplicar Kanban ao seu próprio quadro de estudos no Trello",
+      "Ler Actionable Agile Metrics, de Daniel Vacanti"
+     ]
+    },
+    {
+     "name": "Lean e Extreme Programming (XP)",
+     "items": [
+      "Entender os princípios Lean e o Sistema Toyota de Produção",
+      "Identificar os 7 desperdícios no desenvolvimento de software",
+      "Fazer um mapeamento do fluxo de valor (Value Stream Mapping)",
+      "Entender lotes pequenos e fluxo contínuo",
+      "Conhecer os valores e práticas de XP",
+      "Praticar programação em pares",
+      "Conhecer o mob programming (ensemble)",
+      "Relacionar TDD, integração contínua e refatoração com XP",
+      "Entender o ritmo sustentável",
+      "Ler Programação Extrema Explicada, de Kent Beck",
+      "Aplicar uma prática XP no projeto pessoal por duas semanas"
+     ]
+    },
+    {
+     "name": "Estimativas e Previsões",
+     "items": [
+      "Entender por que estimar é difícil (cone da incerteza)",
+      "Estimar com pontos de história e Planning Poker",
+      "Estimar com tamanhos de camiseta e afinidade",
+      "Entender velocidade e suas limitações",
+      "Conhecer o movimento #NoEstimates",
+      "Fazer previsões probabilísticas com simulação de Monte Carlo",
+      "Implementar uma simulação de Monte Carlo em Python com dados de vazão",
+      "Comunicar previsões com intervalos de confiança",
+      "Quebrar o trabalho em itens pequenos para melhorar a previsibilidade",
+      "Estimar o seu projeto pessoal e comparar com o realizado",
+      "Escrever as lições aprendidas sobre estimativas"
+     ]
+    },
+    {
+     "name": "Métricas de Engenharia e de Produto",
+     "items": [
+      "Estudar as 4 métricas DORA (e a quinta, de confiabilidade)",
+      "Ler o livro Accelerate",
+      "Conhecer o framework SPACE",
+      "Conhecer o DevEx (experiência do desenvolvedor)",
+      "Diferenciar métricas de vaidade e métricas acionáveis",
+      "Entender a Lei de Goodhart",
+      "Conhecer métricas de produto (ativação, retenção, NPS, North Star Metric)",
+      "Conhecer o framework HEART do Google",
+      "Medir métricas DORA de um projeto seu no GitHub",
+      "Montar um painel simples de métricas de fluxo",
+      "Escrever uma proposta de métricas para uma equipe fictícia"
+     ]
+    },
+    {
+     "name": "Gestão de Produto",
+     "items": [
+      "Entender o papel do Product Manager e do Product Owner",
+      "Entender visão de produto, estratégia e roadmap",
+      "Criar um roadmap orientado a resultados (Now, Next, Later)",
+      "Priorizar com RICE, WSJF e matriz de valor e esforço",
+      "Entender descoberta contínua",
+      "Conduzir entrevistas com clientes",
+      "Fazer experimentos e testes A/B de forma introdutória",
+      "Ler Inspired, de Marty Cagan",
+      "Conhecer o Product-Led Growth",
+      "Criar a visão e o roadmap do projeto pessoal",
+      "Apresentar o roadmap para alguém e coletar feedback"
+     ]
+    },
+    {
+     "name": "Gestão de Projetos Tradicional e Híbrida",
+     "items": [
+      "Conhecer o PMBOK (7ª edição) e seus princípios e domínios",
+      "Entender o termo de abertura do projeto",
+      "Criar uma Estrutura Analítica do Projeto (EAP)",
+      "Criar um cronograma com dependências e caminho crítico",
+      "Criar um gráfico de Gantt",
+      "Entender gestão de custos e o valor agregado de forma introdutória",
+      "Conhecer o PRINCE2 de forma resumida",
+      "Entender abordagens híbridas",
+      "Gerenciar contratos e projetos de escopo fechado",
+      "Criar o plano de um projeto fictício com escopo, prazo e custo",
+      "Comparar o plano tradicional com um plano ágil do mesmo projeto"
+     ]
+    },
+    {
+     "name": "Gestão de Riscos, Escopo e Partes Interessadas",
+     "items": [
+      "Identificar riscos com brainstorming e listas de verificação",
+      "Avaliar riscos por probabilidade e impacto",
+      "Definir respostas: evitar, mitigar, transferir e aceitar",
+      "Manter um registro de riscos atualizado",
+      "Gerenciar o aumento descontrolado de escopo (scope creep)",
+      "Mapear e engajar as partes interessadas",
+      "Criar um plano de comunicação",
+      "Escrever relatórios de status claros e honestos",
+      "Comunicar más notícias cedo e com alternativas",
+      "Fazer um pré-mortem do projeto pessoal",
+      "Criar o registro de riscos do projeto fictício"
+     ]
+    },
+    {
+     "name": "OKRs e Alinhamento Estratégico",
+     "items": [
+      "Entender objetivos e resultados-chave (OKRs)",
+      "Ler Avalie o Que Importa, de John Doerr",
+      "Diferenciar resultados (outcomes) e entregas (outputs)",
+      "Escrever OKRs ambiciosos e mensuráveis",
+      "Desdobrar OKRs da empresa para as equipes",
+      "Acompanhar OKRs com check-ins semanais",
+      "Conhecer os erros comuns com OKRs",
+      "Comparar OKRs e KPIs",
+      "Escrever OKRs para o seu plano de estudos neste trimestre",
+      "Fazer check-ins quinzenais dos OKRs de estudo",
+      "Revisar os OKRs no fim do trimestre"
+     ]
+    },
+    {
+     "name": "Times, Comunicação e Trabalho Remoto",
+     "items": [
+      "Estudar os estágios de Tuckman (formação, conflito, normatização e desempenho)",
+      "Estudar Team Topologies (tipos de equipe e modos de interação)",
+      "Entender a Lei de Conway",
+      "Praticar comunicação não violenta",
+      "Dar e receber feedback com o modelo SBI",
+      "Praticar comunicação assíncrona (documentos, RFCs, mensagens claras)",
+      "Escrever um documento de RFC técnico",
+      "Conduzir reuniões eficientes com pauta e registro de decisões",
+      "Conhecer reuniões 1:1",
+      "Definir acordos de trabalho de uma equipe",
+      "Anotar temas para o Cartão 36 (Carreira e Liderança)"
+     ]
+    },
+    {
+     "name": "Ferramentas de Gestão Ágil",
+     "items": [
+      "Configurar um projeto no Jira com Scrum e com Kanban",
+      "Configurar o fluxo de trabalho e os estados",
+      "Criar épicos, histórias, tarefas e subtarefas",
+      "Usar filtros e consultas JQL",
+      "Configurar painéis e relatórios",
+      "Conhecer Linear, Azure Boards e GitHub Projects",
+      "Configurar o GitHub Projects ligado a issues e pull requests",
+      "Automatizar transições ligadas ao Git",
+      "Organizar documentação em Confluence, Notion ou wiki do GitHub",
+      "Migrar o projeto pessoal para uma ferramenta de gestão",
+      "Comparar as ferramentas e escolher uma"
+     ]
+    },
+    {
+     "name": "DevOps, Entrega Contínua e Agilidade em Escala",
+     "items": [
+      "Entender a cultura DevOps e o modelo CALMS",
+      "Entender integração contínua, entrega contínua e implantação contínua do ponto de vista do processo",
+      "Entender o desenvolvimento baseado em tronco (trunk-based) e feature flags",
+      "Ler O Projeto Fênix",
+      "Entender as Três Maneiras de DevOps",
+      "Conhecer frameworks de escala: SAFe, LeSS, Nexus e o modelo Spotify",
+      "Conhecer as críticas a esses frameworks",
+      "Entender engenharia de plataforma e equipes de plataforma",
+      "Conhecer o ITIL 4 e a gestão de serviços",
+      "Estudar como uma grande empresa organiza suas equipes",
+      "Anotar temas técnicos para o Cartão 22"
+     ]
+    },
+    {
+     "name": "Projeto Final: Simulação de um Projeto Ágil Completo",
+     "items": [
+      "Escolher um produto (pode ser o sistema especificado no Cartão 16)",
+      "Definir visão, Meta do Produto, OKRs e roadmap",
+      "Montar e priorizar o Product Backlog",
+      "Configurar o quadro no Jira, Linear ou GitHub Projects",
+      "Executar pelo menos 4 Sprints de uma semana (sozinho ou com colegas)",
+      "Realizar todas as cerimônias e registrar as atas",
+      "Medir vazão, tempo de ciclo e métricas DORA",
+      "Fazer uma previsão de entrega com Monte Carlo",
+      "Manter o registro de riscos e o plano de comunicação",
+      "Escrever um relatório final com resultados, métricas e lições aprendidas",
+      "Publicar o relatório e os artefatos no GitHub ou num blog",
+      "Adicionar ao portfólio como estudo de caso"
+     ]
+    }
+   ]
+  },
+  {
+   "list": "🟡 FASE 2 | INTERMEDIÁRIO (06–18)",
+   "name": "18 · IHC, UX e Acessibilidade",
+   "desc": [
+    "## 📌 Resumo",
+    "Este cartão ensina a projetar interfaces que as pessoas conseguem usar, entendem e gostam de usar, incluindo pessoas com deficiência. Cobre os fundamentos de Interação Humano-Computador (IHC), percepção e cognição, heurísticas de usabilidade, pesquisa com usuários, arquitetura da informação, design de interação, design visual (tipografia, cor, grid, hierarquia), design systems, UX writing, acessibilidade em profundidade (WCAG 2.2, ARIA, tecnologias assistivas, legislação), testes de usabilidade, métricas de UX, design para mobile e para produtos com IA, e ética e design inclusivo.",
+    "",
+    "**Fase:** 🟡 Intermediário · **Pré-requisitos:** Cartões 12 (Frontend) e 16 (Requisitos e Modelagem).",
+    "",
+    "## 🎯 Por que estudar",
+    "- Software que as pessoas não conseguem usar não entrega valor, por melhor que seja o código.",
+    "- Desenvolvedores que entendem UX tomam melhores decisões e colaboram melhor com designers.",
+    "- Acessibilidade amplia o público, é obrigação legal e melhora a experiência de todos.",
+    "- É fundamental para frontend, mobile, produto e para quem cria interfaces de produtos com IA.",
+    "",
+    "## 💼 Importância no mercado (2024–2026)",
+    "- Cerca de 1,3 bilhão de pessoas no mundo vivem com alguma deficiência significativa, segundo a OMS.",
+    "- O European Accessibility Act entrou em vigor em junho de 2025, e a Lei Brasileira de Inclusão (Lei 13.146/2015) exige acessibilidade em sites.",
+    "- Empresas valorizam desenvolvedores frontend com conhecimento de design, Figma e design systems.",
+    "- Produtos com IA (chat, agentes, copilotos) criaram novos desafios de UX: confiança, transparência e controle.",
+    "- A certificação IAAP (CPACC, WAS) e o conhecimento de WCAG viraram diferencial em vagas de frontend.",
+    "",
+    "## ✅ Habilidades ao finalizar",
+    "- Explicar os fundamentos de percepção, cognição e modelos mentais aplicados a interfaces.",
+    "- Avaliar interfaces com as heurísticas de Nielsen e as leis de UX.",
+    "- Conduzir pesquisas com usuários e testes de usabilidade.",
+    "- Organizar a informação com card sorting, árvores de navegação e fluxos.",
+    "- Aplicar princípios de design visual: hierarquia, tipografia, cor, espaçamento e grid.",
+    "- Criar wireframes e protótipos no Figma e usar e contribuir com design systems.",
+    "- Implementar e auditar acessibilidade conforme as WCAG 2.2 nível AA.",
+    "- Medir a experiência com SUS, taxa de sucesso, tempo na tarefa e métricas comportamentais.",
+    "",
+    "## 📚 Fontes de estudo",
+    "**Livros**",
+    "- *O Design do Dia a Dia*, de Don Norman.",
+    "- *Não Me Faça Pensar*, de Steve Krug.",
+    "- *Interaction Design: Beyond Human-Computer Interaction*, de Preece, Rogers e Sharp.",
+    "- *Interação Humano-Computador*, de Simone Barbosa e Bruno Silva. É a referência brasileira.",
+    "- *Refactoring UI*, de Adam Wathan e Steve Schoger.",
+    "- *Laws of UX*, de Jon Yablonski.",
+    "- *Inclusive Design Patterns*, de Heydon Pickering.",
+    "- *Mismatch*, de Kat Holmes.",
+    "",
+    "**Referências online**",
+    "- Nielsen Norman Group (nngroup.com), com artigos gratuitos.",
+    "- WCAG 2.2 e o WAI-ARIA Authoring Practices Guide (w3.org/WAI).",
+    "- Laws of UX (lawsofux.com).",
+    "- Material Design 3 e Apple Human Interface Guidelines.",
+    "- Modelo de Acessibilidade em Governo Eletrônico (eMAG) e o Guia de Boas Práticas para Acessibilidade Digital do governo brasileiro.",
+    "",
+    "**Cursos**",
+    "- Google UX Design Professional Certificate (Coursera).",
+    "- Web Accessibility, do Google (Udacity), e Introduction to Web Accessibility, da W3C (edX).",
+    "- Interaction Design Foundation.",
+    "",
+    "**Ferramentas**",
+    "- Figma, Maze ou Useberry (testes), Optimal Workshop (card sorting).",
+    "- axe DevTools, WAVE, Lighthouse, NVDA, VoiceOver e TalkBack.",
+    "",
+    "## 💡 Dicas e armadilhas",
+    "- Você não é o usuário. Teste com pessoas reais, mesmo que sejam só cinco.",
+    "- Acessibilidade não é um item do fim do projeto. Planeje desde o início, é muito mais barato.",
+    "- Use HTML nativo antes de ARIA. ARIA mal usada piora a acessibilidade.",
+    "- Não confie só em ferramentas automáticas: elas detectam apenas parte dos problemas. Teste com teclado e leitor de tela.",
+    "- Consistência vale mais que criatividade em interfaces de produto.",
+    "- Evite padrões enganosos (dark patterns), mesmo que pareçam aumentar métricas no curto prazo.",
+    "- Escreva textos de interface claros e curtos: a palavra certa resolve muitos problemas de UX."
+   ],
+   "checklists": [
+    {
+     "name": "Fundamentos de IHC e UX",
+     "items": [
+      "Entender IHC, usabilidade, experiência do usuário (UX) e design de interface (UI)",
+      "Conhecer a definição de usabilidade da ISO 9241-11 (eficácia, eficiência e satisfação)",
+      "Entender o design centrado no usuário (ISO 9241-210)",
+      "Conhecer o processo Double Diamond",
+      "Entender o Design Thinking",
+      "Ler O Design do Dia a Dia, de Don Norman",
+      "Entender affordances, significantes, mapeamentos, feedback e restrições",
+      "Entender os golfos de execução e de avaliação",
+      "Analisar 3 objetos do cotidiano com os conceitos de Norman",
+      "Criar o repositório estudos-ux",
+      "Iniciar um caderno de observações de UX"
+     ]
+    },
+    {
+     "name": "Percepção, Cognição e Psicologia Aplicada",
+     "items": [
+      "Entender os princípios da Gestalt (proximidade, similaridade, continuidade, fechamento)",
+      "Entender atenção, memória de trabalho e carga cognitiva",
+      "Estudar a Lei de Hick e a Lei de Fitts",
+      "Estudar a Lei de Jakob e o efeito de posição serial",
+      "Estudar o efeito Von Restorff e o efeito estético-usabilidade",
+      "Entender modelos mentais",
+      "Conhecer vieses cognitivos relevantes para interfaces",
+      "Entender os tempos de resposta e a percepção de desempenho (0,1 s, 1 s e 10 s)",
+      "Ler o site Laws of UX",
+      "Identificar as leis de UX em 3 aplicativos que você usa",
+      "Redesenhar uma tela aplicando 3 leis de UX"
+     ]
+    },
+    {
+     "name": "Heurísticas e Avaliação de Interfaces",
+     "items": [
+      "Estudar as 10 heurísticas de Nielsen",
+      "Fazer uma avaliação heurística de um site real",
+      "Classificar os problemas por gravidade",
+      "Conhecer as 8 regras de ouro de Shneiderman",
+      "Conhecer o percurso cognitivo (cognitive walkthrough)",
+      "Conhecer a avaliação de comunicabilidade (Engenharia Semiótica)",
+      "Comparar métodos de inspeção e métodos com usuários",
+      "Escrever um relatório de avaliação com recomendações",
+      "Avaliar um projeto seu de frontend",
+      "Corrigir os problemas mais graves encontrados",
+      "Ler os artigos da Nielsen Norman Group sobre as heurísticas"
+     ]
+    },
+    {
+     "name": "Pesquisa com Usuários",
+     "items": [
+      "Conhecer os métodos de pesquisa: qualitativos, quantitativos, atitudinais e comportamentais",
+      "Planejar uma pesquisa com objetivos e perguntas claras",
+      "Recrutar participantes e conduzir entrevistas em profundidade",
+      "Evitar perguntas tendenciosas",
+      "Aplicar questionários e pesquisas online",
+      "Fazer estudos de diário e pesquisa contextual",
+      "Sintetizar dados com diagrama de afinidade",
+      "Criar personas e mapas de empatia baseados em dados",
+      "Criar mapas de jornada do usuário",
+      "Conduzir 5 entrevistas para um produto fictício",
+      "Escrever um relatório de insights"
+     ]
+    },
+    {
+     "name": "Arquitetura da Informação",
+     "items": [
+      "Entender os componentes da arquitetura da informação: organização, rotulagem, navegação e busca",
+      "Aplicar card sorting aberto e fechado",
+      "Aplicar teste de árvore (tree testing)",
+      "Criar o mapa do site",
+      "Criar fluxos de usuário e fluxos de tarefas",
+      "Projetar a navegação global, local e contextual",
+      "Projetar a busca e os filtros",
+      "Escrever rótulos claros",
+      "Conhecer padrões de navegação em mobile",
+      "Reorganizar a arquitetura da informação de um site confuso",
+      "Validar a nova estrutura com teste de árvore"
+     ]
+    },
+    {
+     "name": "Design de Interação",
+     "items": [
+      "Entender as cinco dimensões do design de interação",
+      "Projetar estados dos componentes (padrão, foco, ativo, desabilitado, carregando, erro, vazio)",
+      "Projetar feedback e estados de sistema",
+      "Projetar mensagens de erro úteis e prevenção de erros",
+      "Projetar formulários usáveis",
+      "Projetar microinterações",
+      "Entender animação com propósito",
+      "Projetar desfazer e confirmação de ações destrutivas",
+      "Conhecer padrões de interação (onboarding, paginação, rolagem infinita, modais)",
+      "Estudar os padrões de Material Design 3 e Apple HIG",
+      "Redesenhar o fluxo de cadastro de um aplicativo"
+     ]
+    },
+    {
+     "name": "Design Visual e Interfaces",
+     "items": [
+      "Entender hierarquia visual",
+      "Aplicar tipografia: escolha de fontes, escalas, altura de linha e comprimento de linha",
+      "Aplicar teoria das cores, paletas e contraste",
+      "Usar espaçamento consistente com uma escala",
+      "Usar grids e alinhamento",
+      "Usar ícones e imagens com propósito",
+      "Ler Refactoring UI e aplicar as dicas",
+      "Analisar interfaces bem desenhadas (Stripe, Linear, Apple)",
+      "Recriar 3 telas de referência no Figma",
+      "Criar uma tela original com hierarquia clara",
+      "Pedir feedback da tela numa comunidade de design"
+     ]
+    },
+    {
+     "name": "Figma, Wireframes e Prototipação",
+     "items": [
+      "Aprender a interface do Figma",
+      "Usar frames, auto layout e constraints",
+      "Criar componentes e variantes",
+      "Usar estilos e variáveis",
+      "Criar wireframes de baixa fidelidade",
+      "Criar telas de alta fidelidade",
+      "Criar protótipos interativos com transições",
+      "Usar o modo Dev para passar especificações ao desenvolvimento",
+      "Trabalhar com bibliotecas de componentes da comunidade",
+      "Conhecer ferramentas de design com IA",
+      "Prototipar um aplicativo completo com 8 telas"
+     ]
+    },
+    {
+     "name": "Design Systems",
+     "items": [
+      "Entender o que é um design system e seus componentes (princípios, tokens, componentes, padrões, documentação)",
+      "Estudar design systems públicos (Material, Carbon, Polaris, GOV.UK, Gov.br DS)",
+      "Entender o Atomic Design, de Brad Frost",
+      "Definir design tokens de cor, tipografia, espaçamento e raio",
+      "Sincronizar tokens entre Figma e código",
+      "Criar componentes no Figma alinhados aos componentes de código",
+      "Documentar componentes com Storybook",
+      "Incluir acessibilidade na especificação de cada componente",
+      "Entender governança e versionamento de um design system",
+      "Criar um mini design system com 10 componentes",
+      "Usar o mini design system em um projeto"
+     ]
+    },
+    {
+     "name": "UX Writing e Conteúdo",
+     "items": [
+      "Entender o papel do UX writing",
+      "Escrever textos claros, concisos e úteis",
+      "Definir voz e tom de um produto",
+      "Escrever rótulos de botões e chamadas para ação",
+      "Escrever mensagens de erro, de sucesso e de estados vazios",
+      "Escrever textos de onboarding",
+      "Aplicar linguagem simples (plain language)",
+      "Escrever textos inclusivos",
+      "Conhecer o guia de conteúdo de grandes empresas (Mailchimp, Shopify)",
+      "Reescrever os textos de interface de um projeto seu",
+      "Testar os textos com usuários"
+     ]
+    },
+    {
+     "name": "Acessibilidade: WCAG e Legislação",
+     "items": [
+      "Conhecer os tipos de deficiência: visual, auditiva, motora, cognitiva e situacional",
+      "Estudar as WCAG 2.2 e os níveis A, AA e AAA",
+      "Estudar os princípios POUR (perceptível, operável, compreensível e robusto)",
+      "Estudar os critérios novos da WCAG 2.2 (tamanho do alvo, foco não obscurecido, autenticação acessível)",
+      "Conhecer as WCAG 3.0 em desenvolvimento",
+      "Conhecer a Lei Brasileira de Inclusão e o eMAG",
+      "Conhecer o European Accessibility Act e a ADA",
+      "Entender modelos de deficiência (médico e social)",
+      "Ler Mismatch, de Kat Holmes",
+      "Criar um checklist de WCAG 2.2 nível AA",
+      "Escrever uma declaração de acessibilidade para um projeto"
+     ]
+    },
+    {
+     "name": "Acessibilidade na Prática: Implementação",
+     "items": [
+      "Revisar HTML semântico e landmarks",
+      "Implementar navegação completa por teclado",
+      "Gerenciar o foco em modais, menus e rotas de SPA",
+      "Estudar o WAI-ARIA Authoring Practices Guide",
+      "Implementar componentes acessíveis: abas, acordeão, modal, menu e combobox",
+      "Implementar textos alternativos e descrições de imagens complexas",
+      "Implementar legendas e transcrições para vídeos",
+      "Garantir contraste, redimensionamento de texto até 200% e reflow",
+      "Respeitar preferências do usuário (movimento reduzido, alto contraste)",
+      "Implementar formulários acessíveis com erros anunciados",
+      "Tornar acessível um componente complexo do seu projeto"
+     ]
+    },
+    {
+     "name": "Acessibilidade na Prática: Testes e Tecnologias Assistivas",
+     "items": [
+      "Testar com axe DevTools, WAVE e Lighthouse",
+      "Automatizar testes de acessibilidade com axe-core no CI",
+      "Usar o leitor de tela NVDA no Windows",
+      "Usar o VoiceOver no macOS e no iOS",
+      "Usar o TalkBack no Android",
+      "Testar com ampliação de tela e alto contraste",
+      "Testar navegação apenas com teclado",
+      "Testar com controle por voz",
+      "Conhecer as limitações das ferramentas automáticas",
+      "Fazer uma auditoria completa de acessibilidade de um site real",
+      "Avaliar estudar para a certificação IAAP CPACC ou WAS"
+     ]
+    },
+    {
+     "name": "Testes de Usabilidade e Métricas de UX",
+     "items": [
+      "Planejar um teste de usabilidade com tarefas e roteiro",
+      "Conduzir testes moderados presenciais e remotos",
+      "Conduzir testes não moderados com Maze ou similar",
+      "Aplicar o protocolo de pensar em voz alta",
+      "Medir taxa de sucesso, tempo na tarefa e erros",
+      "Aplicar o questionário SUS e calcular a pontuação",
+      "Conhecer as métricas UMUX-Lite e SEQ",
+      "Entender por que 5 usuários encontram a maioria dos problemas",
+      "Usar analytics, mapas de calor e gravações de sessão com ética",
+      "Testar seu protótipo com 5 pessoas",
+      "Escrever um relatório com problemas priorizados e recomendações"
+     ]
+    },
+    {
+     "name": "Design para Mobile, IA e Design Ético",
+     "items": [
+      "Aplicar princípios de design mobile (zona do polegar, alvos de toque, gestos)",
+      "Estudar Material Design 3 e Apple HIG para mobile",
+      "Projetar para diferentes tamanhos de tela e orientações",
+      "Entender os desafios de UX de produtos com IA (incerteza, erros, expectativas)",
+      "Estudar os guias People + AI Guidebook (Google) e HAX Toolkit (Microsoft)",
+      "Projetar interfaces de chat e agentes com transparência e controle do usuário",
+      "Projetar indicadores de carregamento e streaming de respostas",
+      "Identificar padrões enganosos (dark patterns) e evitá-los",
+      "Entender privacidade desde a concepção e consentimento (LGPD)",
+      "Conhecer o design inclusivo da Microsoft",
+      "Redesenhar uma funcionalidade de IA de um aplicativo conhecido"
+     ]
+    },
+    {
+     "name": "Projeto Final: Estudo de Caso de UX Completo",
+     "items": [
+      "Escolher um problema real ou um produto existente para redesenhar",
+      "Conduzir pesquisa com pelo menos 5 usuários",
+      "Criar personas, mapa de jornada e definição do problema",
+      "Organizar a arquitetura da informação e validar com teste de árvore",
+      "Criar wireframes e protótipo de alta fidelidade no Figma",
+      "Criar um mini design system com tokens e componentes acessíveis",
+      "Testar o protótipo com 5 usuários e aplicar o SUS",
+      "Iterar o design com base nos resultados",
+      "Implementar as telas principais em React com WCAG 2.2 nível AA",
+      "Auditar a implementação com ferramentas e leitor de tela",
+      "Escrever o estudo de caso com processo, decisões e resultados",
+      "Publicar no portfólio, no Behance ou no Medium"
+     ]
+    }
+   ]
+  }
+ ]
+}
