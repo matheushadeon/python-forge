@@ -1,21 +1,15 @@
 import os
-from datetime import datetime
 
-import click
-import sqlalchemy as sa
-from apispec import APISpec # type: ignore
-from apispec.ext.marshmallow import MarshmallowPlugin # type: ignore
-from apispec_webframeworks.flask import FlaskPlugin # type: ignore
-from flask import Flask, abort, json, request
+from apispec import APISpec  # type: ignore
+from apispec.ext.marshmallow import MarshmallowPlugin  # type: ignore
+from apispec_webframeworks.flask import FlaskPlugin  # type: ignore
+from flask import Flask, json
 from flask_bcrypt import Bcrypt
 from flask_jwt_extended import JWTManager
 from flask_marshmallow import Marshmallow
 from flask_migrate import Migrate
-from flask_sqlalchemy import SQLAlchemy
-from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
-from werkzeug.exceptions import HTTPException
-
 from src.models import db
+from werkzeug.exceptions import HTTPException
 
 migrate = Migrate()
 jwt = JWTManager()

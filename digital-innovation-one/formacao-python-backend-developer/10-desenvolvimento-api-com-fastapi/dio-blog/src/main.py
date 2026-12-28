@@ -1,13 +1,13 @@
 from contextlib import asynccontextmanager
 
-from controllers import post
-from database import database, engine, metadata
 from fastapi import FastAPI
+from src.controllers import auth, post
+from src.database import database, engine, metadata
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    from models.post import posts  # noqa
+    from src.models.post import posts  # noqa
 
     await database.connect()
     metadata.create_all(engine)
@@ -17,3 +17,4 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(lifespan=lifespan)
 app.include_router(post.router)
+app.include_router(auth.router)

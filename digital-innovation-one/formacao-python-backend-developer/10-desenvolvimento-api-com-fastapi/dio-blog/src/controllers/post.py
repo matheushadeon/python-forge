@@ -1,11 +1,12 @@
-from database import database
-from fastapi import APIRouter, status
+from fastapi import APIRouter, Depends, status
+from src.database import database
 from src.models.post import posts
 from src.schemas.post import PostIn, PostUpdateIn
+from src.security import login_required
 from src.services.post import PostService
 from src.views.post import PostOut
 
-router = APIRouter(prefix="/posts")
+router = APIRouter(prefix="/posts", dependencies=[Depends(login_required)])
 
 service = PostService()
 

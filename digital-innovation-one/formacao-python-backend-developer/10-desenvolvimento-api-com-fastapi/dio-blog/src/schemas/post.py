@@ -7,7 +7,7 @@ class PostIn(BaseModel):
     title: str
     content: str
     published_at: datetime | None = None
-    published: bool = False
+    published: bool | None = False
 
 class PostUpdateIn(BaseModel):
     title: str | None = None
