@@ -1,0 +1,23 @@
+[project]
+name = "api-bank"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "matheushadeon",email = "matheusneves.dns@gmail.com"}
+]
+requires-python = ">=3.15"
+dependencies = [
+    "alembic",
+    "fastapi[standard]",
+    "sqlalchemy",
+    "bcrypt",
+    "uvicorn[standard]",
+    "databases[aiosqlite]",
+    "pyjwt",
+    "pwdlib[argon2]"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
