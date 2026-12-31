@@ -1,7 +1,7 @@
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
-from src.controllers import account, transaction
+from src.controllers import account, transaction, auth
 from src.database import database, engine, metadata
 
 
@@ -18,3 +18,4 @@ async def lifespan(app: FastAPI):
 app = FastAPI(lifespan=lifespan)
 app.include_router(account.router)
 app.include_router(transaction.router)
+app.include_router(auth.router)

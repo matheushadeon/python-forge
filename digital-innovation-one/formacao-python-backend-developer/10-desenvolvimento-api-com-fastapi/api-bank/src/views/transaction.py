@@ -5,8 +5,15 @@ from pydantic import BaseModel
 
 class TransactionOut(BaseModel):
     id: int
-    num_account: int
+    num_account: str
     transaction_type: str
     value: float
     new_account_balance: float
-    effective_date: datetime
+    created_at: datetime
+
+class ExtractOut(BaseModel):
+    id: int
+    num_account: str
+    transaction_type: str
+    value: float
+    created_at: datetime

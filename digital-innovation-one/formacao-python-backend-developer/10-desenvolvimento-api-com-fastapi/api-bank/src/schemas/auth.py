@@ -1,6 +1,6 @@
-from pydantic import BaseModel, SecretStr
+from pydantic import BaseModel
 
 
 class LoginIn(BaseModel):
     username: str
-    password: SecretStr
+    password: str
